@@ -1,0 +1,910 @@
+{
+  "version": 1,
+  "count": 100,
+  "fields": {
+    "birthYear": "Approximate year of birth for ranking gameplay",
+    "photoOk": "True when a usable JPG exists under photos/"
+  },
+  "actresses": [
+    {
+      "id": "meryl-streep",
+      "name": "Meryl Streep",
+      "wikipediaTitle": "Meryl_Streep",
+      "birthYear": 1949,
+      "photo": "/assets/actresses/photos/meryl-streep.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Meryl_Streep-_Press_conference_for_the_film_%22The_Devil_Wears_Prada_2%22_-_55194765350_%28cropped1%29.jpg/330px-Meryl_Streep-_Press_conference_for_the_film_%22The_Devil_Wears_Prada_2%22_-_55194765350_%28cropped1%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "scarlett-johansson",
+      "name": "Scarlett Johansson",
+      "wikipediaTitle": "Scarlett_Johansson",
+      "birthYear": 1984,
+      "photo": "/assets/actresses/photos/scarlett-johansson.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Scarlett_Johansson-8588.jpg/330px-Scarlett_Johansson-8588.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "jennifer-lawrence",
+      "name": "Jennifer Lawrence",
+      "wikipediaTitle": "Jennifer_Lawrence",
+      "birthYear": 1990,
+      "photo": "/assets/actresses/photos/jennifer-lawrence.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Jennifer_Lawrence%2C_Cannes_Film_Festival_2025.jpg/330px-Jennifer_Lawrence%2C_Cannes_Film_Festival_2025.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "natalie-portman",
+      "name": "Natalie Portman",
+      "wikipediaTitle": "Natalie_Portman",
+      "birthYear": 1981,
+      "photo": "/assets/actresses/photos/natalie-portman.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/NataliePortman.jpg/330px-NataliePortman.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "emma-stone",
+      "name": "Emma Stone",
+      "wikipediaTitle": "Emma_Stone",
+      "birthYear": 1988,
+      "photo": "/assets/actresses/photos/emma-stone.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Emma_Stone_at_the_2025_Venice_Film_Festival-6313_%28cropped%29.jpg/330px-Emma_Stone_at_the_2025_Venice_Film_Festival-6313_%28cropped%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "anne-hathaway",
+      "name": "Anne Hathaway",
+      "wikipediaTitle": "Anne_Hathaway",
+      "birthYear": 1982,
+      "photo": "/assets/actresses/photos/anne-hathaway.svg",
+      "photoSource": null,
+      "photoOk": false
+    },
+    {
+      "id": "sandra-bullock",
+      "name": "Sandra Bullock",
+      "wikipediaTitle": "Sandra_Bullock",
+      "birthYear": 1964,
+      "photo": "/assets/actresses/photos/sandra-bullock.svg",
+      "photoSource": null,
+      "photoOk": false
+    },
+    {
+      "id": "julia-roberts",
+      "name": "Julia Roberts",
+      "wikipediaTitle": "Julia_Roberts",
+      "birthYear": 1967,
+      "photo": "/assets/actresses/photos/julia-roberts.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Julia_Roberts_2025.jpg/330px-Julia_Roberts_2025.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "nicole-kidman",
+      "name": "Nicole Kidman",
+      "wikipediaTitle": "Nicole_Kidman",
+      "birthYear": 1967,
+      "photo": "/assets/actresses/photos/nicole-kidman.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/MKr384262_Nicole_Kidman_%28Women_In_Motion%2C_Cannes_2025%29.jpg/330px-MKr384262_Nicole_Kidman_%28Women_In_Motion%2C_Cannes_2025%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "cate-blanchett",
+      "name": "Cate Blanchett",
+      "wikipediaTitle": "Cate_Blanchett",
+      "birthYear": 1969,
+      "photo": "/assets/actresses/photos/cate-blanchett.svg",
+      "photoSource": null,
+      "photoOk": false
+    },
+    {
+      "id": "charlize-theron",
+      "name": "Charlize Theron",
+      "wikipediaTitle": "Charlize_Theron",
+      "birthYear": 1975,
+      "photo": "/assets/actresses/photos/charlize-theron.svg",
+      "photoSource": null,
+      "photoOk": false
+    },
+    {
+      "id": "angelina-jolie",
+      "name": "Angelina Jolie",
+      "wikipediaTitle": "Angelina_Jolie",
+      "birthYear": 1975,
+      "photo": "/assets/actresses/photos/angelina-jolie.svg",
+      "photoSource": null,
+      "photoOk": false
+    },
+    {
+      "id": "halle-berry",
+      "name": "Halle Berry",
+      "wikipediaTitle": "Halle_Berry",
+      "birthYear": 1966,
+      "photo": "/assets/actresses/photos/halle-berry.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Halle_Berry-1910.jpg/330px-Halle_Berry-1910.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "viola-davis",
+      "name": "Viola Davis",
+      "wikipediaTitle": "Viola_Davis",
+      "birthYear": 1965,
+      "photo": "/assets/actresses/photos/viola-davis.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Viola_Davis_2026_%28cropped%29.jpg/330px-Viola_Davis_2026_%28cropped%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "michelle-yeoh",
+      "name": "Michelle Yeoh",
+      "wikipediaTitle": "Michelle_Yeoh",
+      "birthYear": 1962,
+      "photo": "/assets/actresses/photos/michelle-yeoh.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Michelle_Yeoh-2268.jpg/330px-Michelle_Yeoh-2268.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "zoe-saldana",
+      "name": "Zoe Saldaña",
+      "wikipediaTitle": "Zoe_Saldaña",
+      "birthYear": 1978,
+      "photo": "/assets/actresses/photos/zoe-saldana.svg",
+      "photoSource": null,
+      "photoOk": false
+    },
+    {
+      "id": "gal-gadot",
+      "name": "Gal Gadot",
+      "wikipediaTitle": "Gal_Gadot",
+      "birthYear": 1985,
+      "photo": "/assets/actresses/photos/gal-gadot.svg",
+      "photoSource": null,
+      "photoOk": false
+    },
+    {
+      "id": "margot-robbie",
+      "name": "Margot Robbie",
+      "wikipediaTitle": "Margot_Robbie",
+      "birthYear": 1990,
+      "photo": "/assets/actresses/photos/margot-robbie.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Margot_Robbie_Wuthering_Heights_premiere_%28cropped%29.jpg/330px-Margot_Robbie_Wuthering_Heights_premiere_%28cropped%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "zendaya",
+      "name": "Zendaya",
+      "wikipediaTitle": "Zendaya",
+      "birthYear": 1996,
+      "photo": "/assets/actresses/photos/zendaya.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Zendaya-byPhilipRomano.jpg/330px-Zendaya-byPhilipRomano.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "florence-pugh",
+      "name": "Florence Pugh",
+      "wikipediaTitle": "Florence_Pugh",
+      "birthYear": 1996,
+      "photo": "/assets/actresses/photos/florence-pugh.svg",
+      "photoSource": null,
+      "photoOk": false
+    },
+    {
+      "id": "anya-taylor-joy",
+      "name": "Anya Taylor-Joy",
+      "wikipediaTitle": "Anya_Taylor-Joy",
+      "birthYear": 1996,
+      "photo": "/assets/actresses/photos/anya-taylor-joy.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Anya_Taylor-Joy_at_the_2025_Toronto_International_Film_Festival._07_%28cropped%29.jpg/330px-Anya_Taylor-Joy_at_the_2025_Toronto_International_Film_Festival._07_%28cropped%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "saoirse-ronan",
+      "name": "Saoirse Ronan",
+      "wikipediaTitle": "Saoirse_Ronan",
+      "birthYear": 1994,
+      "photo": "/assets/actresses/photos/saoirse-ronan.svg",
+      "photoSource": null,
+      "photoOk": false
+    },
+    {
+      "id": "emma-watson",
+      "name": "Emma Watson",
+      "wikipediaTitle": "Emma_Watson",
+      "birthYear": 1990,
+      "photo": "/assets/actresses/photos/emma-watson.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Emma_Watson_2013.jpg/330px-Emma_Watson_2013.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "keira-knightley",
+      "name": "Keira Knightley",
+      "wikipediaTitle": "Keira_Knightley",
+      "birthYear": 1985,
+      "photo": "/assets/actresses/photos/keira-knightley.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Knightley_Bafta_2015_07.png/330px-Knightley_Bafta_2015_07.png",
+      "photoOk": true
+    },
+    {
+      "id": "kate-winslet",
+      "name": "Kate Winslet",
+      "wikipediaTitle": "Kate_Winslet",
+      "birthYear": 1975,
+      "photo": "/assets/actresses/photos/kate-winslet.svg",
+      "photoSource": null,
+      "photoOk": false
+    },
+    {
+      "id": "helen-mirren",
+      "name": "Helen Mirren",
+      "wikipediaTitle": "Helen_Mirren",
+      "birthYear": 1945,
+      "photo": "/assets/actresses/photos/helen-mirren.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Helen_Mirren_-_Tribute_Awards_-_TIFF_2026-2.jpg/330px-Helen_Mirren_-_Tribute_Awards_-_TIFF_2026-2.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "judi-dench",
+      "name": "Judi Dench",
+      "wikipediaTitle": "Judi_Dench",
+      "birthYear": 1934,
+      "photo": "/assets/actresses/photos/judi-dench.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Judi_Dench_2023.jpg/330px-Judi_Dench_2023.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "maggie-smith",
+      "name": "Maggie Smith",
+      "wikipediaTitle": "Maggie_Smith",
+      "birthYear": 1934,
+      "photo": "/assets/actresses/photos/maggie-smith.svg",
+      "photoSource": null,
+      "photoOk": false
+    },
+    {
+      "id": "julianne-moore",
+      "name": "Julianne Moore",
+      "wikipediaTitle": "Julianne_Moore",
+      "birthYear": 1960,
+      "photo": "/assets/actresses/photos/julianne-moore.svg",
+      "photoSource": null,
+      "photoOk": false
+    },
+    {
+      "id": "amy-adams",
+      "name": "Amy Adams",
+      "wikipediaTitle": "Amy_Adams",
+      "birthYear": 1974,
+      "photo": "/assets/actresses/photos/amy-adams.svg",
+      "photoSource": null,
+      "photoOk": false
+    },
+    {
+      "id": "jessica-chastain",
+      "name": "Jessica Chastain",
+      "wikipediaTitle": "Jessica_Chastain",
+      "birthYear": 1977,
+      "photo": "/assets/actresses/photos/jessica-chastain.svg",
+      "photoSource": null,
+      "photoOk": false
+    },
+    {
+      "id": "reese-witherspoon",
+      "name": "Reese Witherspoon",
+      "wikipediaTitle": "Reese_Witherspoon",
+      "birthYear": 1976,
+      "photo": "/assets/actresses/photos/reese-witherspoon.svg",
+      "photoSource": null,
+      "photoOk": false
+    },
+    {
+      "id": "jennifer-aniston",
+      "name": "Jennifer Aniston",
+      "wikipediaTitle": "Jennifer_Aniston",
+      "birthYear": 1969,
+      "photo": "/assets/actresses/photos/jennifer-aniston.svg",
+      "photoSource": null,
+      "photoOk": false
+    },
+    {
+      "id": "courteney-cox",
+      "name": "Courteney Cox",
+      "wikipediaTitle": "Courteney_Cox",
+      "birthYear": 1964,
+      "photo": "/assets/actresses/photos/courteney-cox.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Courteney_Cox_%2710_PaleyFest.jpg/330px-Courteney_Cox_%2710_PaleyFest.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "lisa-kudrow",
+      "name": "Lisa Kudrow",
+      "wikipediaTitle": "Lisa_Kudrow",
+      "birthYear": 1963,
+      "photo": "/assets/actresses/photos/lisa-kudrow.svg",
+      "photoSource": null,
+      "photoOk": false
+    },
+    {
+      "id": "sarah-jessica-parker",
+      "name": "Sarah Jessica Parker",
+      "wikipediaTitle": "Sarah_Jessica_Parker",
+      "birthYear": 1965,
+      "photo": "/assets/actresses/photos/sarah-jessica-parker.svg",
+      "photoSource": null,
+      "photoOk": false
+    },
+    {
+      "id": "gwyneth-paltrow",
+      "name": "Gwyneth Paltrow",
+      "wikipediaTitle": "Gwyneth_Paltrow",
+      "birthYear": 1972,
+      "photo": "/assets/actresses/photos/gwyneth-paltrow.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Gwyneth_Paltrow_-_Marty_Supreme.jpg/330px-Gwyneth_Paltrow_-_Marty_Supreme.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "cameron-diaz",
+      "name": "Cameron Diaz",
+      "wikipediaTitle": "Cameron_Diaz",
+      "birthYear": 1972,
+      "photo": "/assets/actresses/photos/cameron-diaz.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Cameron_Diaz_at_WWD_Style_Awards_2026-1998.jpg/330px-Cameron_Diaz_at_WWD_Style_Awards_2026-1998.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "drew-barrymore",
+      "name": "Drew Barrymore",
+      "wikipediaTitle": "Drew_Barrymore",
+      "birthYear": 1975,
+      "photo": "/assets/actresses/photos/drew-barrymore.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Drew_Barrymore_in_2019_%28cropped%29.jpg/330px-Drew_Barrymore_in_2019_%28cropped%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "winona-ryder",
+      "name": "Winona Ryder",
+      "wikipediaTitle": "Winona_Ryder",
+      "birthYear": 1971,
+      "photo": "/assets/actresses/photos/winona-ryder.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Winona_Ryder-63849_%28cropped%29.jpg/330px-Winona_Ryder-63849_%28cropped%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "uma-thurman",
+      "name": "Uma Thurman",
+      "wikipediaTitle": "Uma_Thurman",
+      "birthYear": 1970,
+      "photo": "/assets/actresses/photos/uma-thurman.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/UmaThurman-byPhilipRomano.jpg/330px-UmaThurman-byPhilipRomano.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "penelope-cruz",
+      "name": "Penélope Cruz",
+      "wikipediaTitle": "Penélope_Cruz",
+      "birthYear": 1974,
+      "photo": "/assets/actresses/photos/penelope-cruz.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Penelope_Cruz_Venice_Film_Festival.jpg/330px-Penelope_Cruz_Venice_Film_Festival.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "salma-hayek",
+      "name": "Salma Hayek",
+      "wikipediaTitle": "Salma_Hayek",
+      "birthYear": 1966,
+      "photo": "/assets/actresses/photos/salma-hayek.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/MKr383631_Salma_Hayek_%28Women_In_Motion%2C_Cannes_2025%29_crop.jpg/330px-MKr383631_Salma_Hayek_%28Women_In_Motion%2C_Cannes_2025%29_crop.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "jennifer-lopez",
+      "name": "Jennifer Lopez",
+      "wikipediaTitle": "Jennifer_Lopez",
+      "birthYear": 1969,
+      "photo": "/assets/actresses/photos/jennifer-lopez.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Jennifer_Lopez_at_the_2025_Sundance_Film_Festival_%28cropped_3%29.jpg/330px-Jennifer_Lopez_at_the_2025_Sundance_Film_Festival_%28cropped_3%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "eva-mendes",
+      "name": "Eva Mendes",
+      "wikipediaTitle": "Eva_Mendes",
+      "birthYear": 1974,
+      "photo": "/assets/actresses/photos/eva-mendes.svg",
+      "photoSource": null,
+      "photoOk": false
+    },
+    {
+      "id": "rachel-mcadams",
+      "name": "Rachel McAdams",
+      "wikipediaTitle": "Rachel_McAdams",
+      "birthYear": 1978,
+      "photo": "/assets/actresses/photos/rachel-mcadams.svg",
+      "photoSource": null,
+      "photoOk": false
+    },
+    {
+      "id": "blake-lively",
+      "name": "Blake Lively",
+      "wikipediaTitle": "Blake_Lively",
+      "birthYear": 1987,
+      "photo": "/assets/actresses/photos/blake-lively.svg",
+      "photoSource": null,
+      "photoOk": false
+    },
+    {
+      "id": "emily-blunt",
+      "name": "Emily Blunt",
+      "wikipediaTitle": "Emily_Blunt",
+      "birthYear": 1983,
+      "photo": "/assets/actresses/photos/emily-blunt.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Emily_Blunt_at_WWD_Style_Awards_2026-02.jpg/330px-Emily_Blunt_at_WWD_Style_Awards_2026-02.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "rosamund-pike",
+      "name": "Rosamund Pike",
+      "wikipediaTitle": "Rosamund_Pike",
+      "birthYear": 1979,
+      "photo": "/assets/actresses/photos/rosamund-pike.svg",
+      "photoSource": null,
+      "photoOk": false
+    },
+    {
+      "id": "rebecca-ferguson",
+      "name": "Rebecca Ferguson",
+      "wikipediaTitle": "Rebecca_Ferguson",
+      "birthYear": 1983,
+      "photo": "/assets/actresses/photos/rebecca-ferguson.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Rebecca_Ferguson_A_House_of_Dynamite-67_%28cropped2%29.jpg/330px-Rebecca_Ferguson_A_House_of_Dynamite-67_%28cropped2%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "lupita-nyongo",
+      "name": "Lupita Nyong'o",
+      "wikipediaTitle": "Lupita_Nyong'o",
+      "birthYear": 1983,
+      "photo": "/assets/actresses/photos/lupita-nyongo.svg",
+      "photoSource": null,
+      "photoOk": false
+    },
+    {
+      "id": "janelle-monae",
+      "name": "Janelle Monáe",
+      "wikipediaTitle": "Janelle_Monáe",
+      "birthYear": 1985,
+      "photo": "/assets/actresses/photos/janelle-monae.svg",
+      "photoSource": null,
+      "photoOk": false
+    },
+    {
+      "id": "tessa-thompson",
+      "name": "Tessa Thompson",
+      "wikipediaTitle": "Tessa_Thompson",
+      "birthYear": 1983,
+      "photo": "/assets/actresses/photos/tessa-thompson.svg",
+      "photoSource": null,
+      "photoOk": false
+    },
+    {
+      "id": "brie-larson",
+      "name": "Brie Larson",
+      "wikipediaTitle": "Brie_Larson",
+      "birthYear": 1989,
+      "photo": "/assets/actresses/photos/brie-larson.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Brie_Larson_at_29th_Critics%27_Choice_Awards_%28brightened%29.jpg/330px-Brie_Larson_at_29th_Critics%27_Choice_Awards_%28brightened%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "elizabeth-olsen",
+      "name": "Elizabeth Olsen",
+      "wikipediaTitle": "Elizabeth_Olsen",
+      "birthYear": 1989,
+      "photo": "/assets/actresses/photos/elizabeth-olsen.svg",
+      "photoSource": null,
+      "photoOk": false
+    },
+    {
+      "id": "sophie-turner",
+      "name": "Sophie Turner",
+      "wikipediaTitle": "Sophie_Turner",
+      "birthYear": 1996,
+      "photo": "/assets/actresses/photos/sophie-turner.svg",
+      "photoSource": null,
+      "photoOk": false
+    },
+    {
+      "id": "maisie-williams",
+      "name": "Maisie Williams",
+      "wikipediaTitle": "Maisie_Williams",
+      "birthYear": 1997,
+      "photo": "/assets/actresses/photos/maisie-williams.svg",
+      "photoSource": null,
+      "photoOk": false
+    },
+    {
+      "id": "millie-bobby-brown",
+      "name": "Millie Bobby Brown",
+      "wikipediaTitle": "Millie_Bobby_Brown",
+      "birthYear": 2004,
+      "photo": "/assets/actresses/photos/millie-bobby-brown.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Millie_Bobby_Brown_2025_%281%29.png/330px-Millie_Bobby_Brown_2025_%281%29.png",
+      "photoOk": true
+    },
+    {
+      "id": "sydney-sweeney",
+      "name": "Sydney Sweeney",
+      "wikipediaTitle": "Sydney_Sweeney",
+      "birthYear": 1997,
+      "photo": "/assets/actresses/photos/sydney-sweeney.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Sydney_Sweeney_at_the_2024_Toronto_International_Film_Festival_01_%283x4_cropped_and_rotated%29.jpg/330px-Sydney_Sweeney_at_the_2024_Toronto_International_Film_Festival_01_%283x4_cropped_and_rotated%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "jenna-ortega",
+      "name": "Jenna Ortega",
+      "wikipediaTitle": "Jenna_Ortega",
+      "birthYear": 2002,
+      "photo": "/assets/actresses/photos/jenna-ortega.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Jenna_Ortega-63799_%28cropped%29.jpg/330px-Jenna_Ortega-63799_%28cropped%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "ariana-grande",
+      "name": "Ariana Grande",
+      "wikipediaTitle": "Ariana_Grande",
+      "birthYear": 1993,
+      "photo": "/assets/actresses/photos/ariana-grande.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/ArianaGrande-byPhilipRomano6_%28crop_1%29.jpg/330px-ArianaGrande-byPhilipRomano6_%28crop_1%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "lady-gaga",
+      "name": "Lady Gaga",
+      "wikipediaTitle": "Lady_Gaga",
+      "birthYear": 1986,
+      "photo": "/assets/actresses/photos/lady-gaga.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Lady_Gaga_at_Joe_Biden%27s_inauguration_%28cropped_5%29.jpg/330px-Lady_Gaga_at_Joe_Biden%27s_inauguration_%28cropped_5%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "beyonce",
+      "name": "Beyoncé",
+      "wikipediaTitle": "Beyoncé",
+      "birthYear": 1981,
+      "photo": "/assets/actresses/photos/beyonce.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Beyonc%C3%A9_-_Tottenham_Hotspur_Stadium_-_1st_June_2023_%2810_of_118%29_%2852946364598%29_%28best_crop%29.jpg/330px-Beyonc%C3%A9_-_Tottenham_Hotspur_Stadium_-_1st_June_2023_%2810_of_118%29_%2852946364598%29_%28best_crop%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "rihanna",
+      "name": "Rihanna",
+      "wikipediaTitle": "Rihanna",
+      "birthYear": 1988,
+      "photo": "/assets/actresses/photos/rihanna.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Rihanna_Fenty_2018.png/330px-Rihanna_Fenty_2018.png",
+      "photoOk": true
+    },
+    {
+      "id": "kirsten-dunst",
+      "name": "Kirsten Dunst",
+      "wikipediaTitle": "Kirsten_Dunst",
+      "birthYear": 1982,
+      "photo": "/assets/actresses/photos/kirsten-dunst.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Kirsten_Dunst_Cannes_2016.jpg/330px-Kirsten_Dunst_Cannes_2016.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "carey-mulligan",
+      "name": "Carey Mulligan",
+      "wikipediaTitle": "Carey_Mulligan",
+      "birthYear": 1985,
+      "photo": "/assets/actresses/photos/carey-mulligan.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Carey_Mulligan_at_the_2025_Sundance_Film_Festival_%28cropped%29.jpg/330px-Carey_Mulligan_at_the_2025_Sundance_Film_Festival_%28cropped%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "olivia-colman",
+      "name": "Olivia Colman",
+      "wikipediaTitle": "Olivia_Colman",
+      "birthYear": 1974,
+      "photo": "/assets/actresses/photos/olivia-colman.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Olivia_Colman_2022_%28cropped_%29.jpg/330px-Olivia_Colman_2022_%28cropped_%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "emma-thompson",
+      "name": "Emma Thompson",
+      "wikipediaTitle": "Emma_Thompson",
+      "birthYear": 1959,
+      "photo": "/assets/actresses/photos/emma-thompson.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Emma_Thompson_at_the_78th_Locarno_Film_Festival_photocall_01_%28cropped%29.jpg/330px-Emma_Thompson_at_the_78th_Locarno_Film_Festival_photocall_01_%28cropped%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "sigourney-weaver",
+      "name": "Sigourney Weaver",
+      "wikipediaTitle": "Sigourney_Weaver",
+      "birthYear": 1949,
+      "photo": "/assets/actresses/photos/sigourney-weaver.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Sigourney_Weaver_at_the_2025_Toronto_International_Film_Festival_%28cropped%29.jpg/330px-Sigourney_Weaver_at_the_2025_Toronto_International_Film_Festival_%28cropped%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "glenn-close",
+      "name": "Glenn Close",
+      "wikipediaTitle": "Glenn_Close",
+      "birthYear": 1947,
+      "photo": "/assets/actresses/photos/glenn-close.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Glenn_Close_TIFF_2025_%28cropped%29.jpg/330px-Glenn_Close_TIFF_2025_%28cropped%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "susan-sarandon",
+      "name": "Susan Sarandon",
+      "wikipediaTitle": "Susan_Sarandon",
+      "birthYear": 1946,
+      "photo": "/assets/actresses/photos/susan-sarandon.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Premios_Goya_2026_-_Susan_Sarandon_%28cropped%29.jpg/330px-Premios_Goya_2026_-_Susan_Sarandon_%28cropped%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "diane-keaton",
+      "name": "Diane Keaton",
+      "wikipediaTitle": "Diane_Keaton",
+      "birthYear": 1946,
+      "photo": "/assets/actresses/photos/diane-keaton.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Diane_Keaton_2012-1_%28cropped%29_%28cropped%29.jpg/330px-Diane_Keaton_2012-1_%28cropped%29_%28cropped%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "whoopi-goldberg",
+      "name": "Whoopi Goldberg",
+      "wikipediaTitle": "Whoopi_Goldberg",
+      "birthYear": 1955,
+      "photo": "/assets/actresses/photos/whoopi-goldberg.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/WhoopiGoldberg-byPhilipRomano2.jpg/330px-WhoopiGoldberg-byPhilipRomano2.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "oprah-winfrey",
+      "name": "Oprah Winfrey",
+      "wikipediaTitle": "Oprah_Winfrey",
+      "birthYear": 1954,
+      "photo": "/assets/actresses/photos/oprah-winfrey.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Oprah_Winfrey_2016.jpg/330px-Oprah_Winfrey_2016.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "angela-bassett",
+      "name": "Angela Bassett",
+      "wikipediaTitle": "Angela_Bassett",
+      "birthYear": 1958,
+      "photo": "/assets/actresses/photos/angela-bassett.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Angela_Basset_at_the_2025_Cannes_Film_Festival_04_%28cropped%29.jpg/330px-Angela_Basset_at_the_2025_Cannes_Film_Festival_04_%28cropped%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "octavia-spencer",
+      "name": "Octavia Spencer",
+      "wikipediaTitle": "Octavia_Spencer",
+      "birthYear": 1970,
+      "photo": "/assets/actresses/photos/octavia-spencer.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/%22Hidden_Figures%22_Screening_at_the_White_House_%28NHQ201612150008%29_%28cropped%29.jpg/330px-%22Hidden_Figures%22_Screening_at_the_White_House_%28NHQ201612150008%29_%28cropped%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "taraji-p-henson",
+      "name": "Taraji P. Henson",
+      "wikipediaTitle": "Taraji_P._Henson",
+      "birthYear": 1970,
+      "photo": "/assets/actresses/photos/taraji-p-henson.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/TarajiPHenson-byPhilipRomano.jpg/330px-TarajiPHenson-byPhilipRomano.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "regina-king",
+      "name": "Regina King",
+      "wikipediaTitle": "Regina_King",
+      "birthYear": 1971,
+      "photo": "/assets/actresses/photos/regina-king.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Regina_King_by_Gage_Skidmore.jpg/330px-Regina_King_by_Gage_Skidmore.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "kerry-washington",
+      "name": "Kerry Washington",
+      "wikipediaTitle": "Kerry_Washington",
+      "birthYear": 1977,
+      "photo": "/assets/actresses/photos/kerry-washington.svg",
+      "photoSource": null,
+      "photoOk": false
+    },
+    {
+      "id": "zoe-kravitz",
+      "name": "Zoe Kravitz",
+      "wikipediaTitle": "Zoe_Kravitz",
+      "birthYear": 1988,
+      "photo": "/assets/actresses/photos/zoe-kravitz.svg",
+      "photoSource": null,
+      "photoOk": false
+    },
+    {
+      "id": "laura-dern",
+      "name": "Laura Dern",
+      "wikipediaTitle": "Laura_Dern",
+      "birthYear": 1967,
+      "photo": "/assets/actresses/photos/laura-dern.svg",
+      "photoSource": null,
+      "photoOk": false
+    },
+    {
+      "id": "tilda-swinton",
+      "name": "Tilda Swinton",
+      "wikipediaTitle": "Tilda_Swinton",
+      "birthYear": 1960,
+      "photo": "/assets/actresses/photos/tilda-swinton.svg",
+      "photoSource": null,
+      "photoOk": false
+    },
+    {
+      "id": "frances-mcdormand",
+      "name": "Frances McDormand",
+      "wikipediaTitle": "Frances_McDormand",
+      "birthYear": 1957,
+      "photo": "/assets/actresses/photos/frances-mcdormand.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Frances_McDormand_2015_%28cropped%29.jpg/330px-Frances_McDormand_2015_%28cropped%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "melissa-mccarthy",
+      "name": "Melissa McCarthy",
+      "wikipediaTitle": "Melissa_McCarthy",
+      "birthYear": 1970,
+      "photo": "/assets/actresses/photos/melissa-mccarthy.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Melissa_McCarthy_in_2018_%28cropped%29.jpg/330px-Melissa_McCarthy_in_2018_%28cropped%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "kristen-wiig",
+      "name": "Kristen Wiig",
+      "wikipediaTitle": "Kristen_Wiig",
+      "birthYear": 1973,
+      "photo": "/assets/actresses/photos/kristen-wiig.svg",
+      "photoSource": null,
+      "photoOk": false
+    },
+    {
+      "id": "tina-fey",
+      "name": "Tina Fey",
+      "wikipediaTitle": "Tina_Fey",
+      "birthYear": 1970,
+      "photo": "/assets/actresses/photos/tina-fey.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/TinaFey-byPhilipRomano2.jpg/330px-TinaFey-byPhilipRomano2.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "amy-poehler",
+      "name": "Amy Poehler",
+      "wikipediaTitle": "Amy_Poehler",
+      "birthYear": 1971,
+      "photo": "/assets/actresses/photos/amy-poehler.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Amy_Poehler_%2853671989427%29_cropped.jpg/330px-Amy_Poehler_%2853671989427%29_cropped.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "awkwafina",
+      "name": "Awkwafina",
+      "wikipediaTitle": "Awkwafina",
+      "birthYear": 1988,
+      "photo": "/assets/actresses/photos/awkwafina.svg",
+      "photoSource": null,
+      "photoOk": false
+    },
+    {
+      "id": "constance-wu",
+      "name": "Constance Wu",
+      "wikipediaTitle": "Constance_Wu",
+      "birthYear": 1982,
+      "photo": "/assets/actresses/photos/constance-wu.svg",
+      "photoSource": null,
+      "photoOk": false
+    },
+    {
+      "id": "gemma-chan",
+      "name": "Gemma Chan",
+      "wikipediaTitle": "Gemma_Chan",
+      "birthYear": 1982,
+      "photo": "/assets/actresses/photos/gemma-chan.svg",
+      "photoSource": null,
+      "photoOk": false
+    },
+    {
+      "id": "sandra-oh",
+      "name": "Sandra Oh",
+      "wikipediaTitle": "Sandra_Oh",
+      "birthYear": 1971,
+      "photo": "/assets/actresses/photos/sandra-oh.svg",
+      "photoSource": null,
+      "photoOk": false
+    },
+    {
+      "id": "lucy-liu",
+      "name": "Lucy Liu",
+      "wikipediaTitle": "Lucy_Liu",
+      "birthYear": 1968,
+      "photo": "/assets/actresses/photos/lucy-liu.svg",
+      "photoSource": null,
+      "photoOk": false
+    },
+    {
+      "id": "zhang-ziyi",
+      "name": "Zhang Ziyi",
+      "wikipediaTitle": "Zhang_Ziyi",
+      "birthYear": 1979,
+      "photo": "/assets/actresses/photos/zhang-ziyi.svg",
+      "photoSource": null,
+      "photoOk": false
+    },
+    {
+      "id": "gong-li",
+      "name": "Gong Li",
+      "wikipediaTitle": "Gong_Li",
+      "birthYear": 1965,
+      "photo": "/assets/actresses/photos/gong-li.svg",
+      "photoSource": null,
+      "photoOk": false
+    },
+    {
+      "id": "priyanka-chopra",
+      "name": "Priyanka Chopra",
+      "wikipediaTitle": "Priyanka_Chopra",
+      "birthYear": 1982,
+      "photo": "/assets/actresses/photos/priyanka-chopra.svg",
+      "photoSource": null,
+      "photoOk": false
+    },
+    {
+      "id": "deepika-padukone",
+      "name": "Deepika Padukone",
+      "wikipediaTitle": "Deepika_Padukone",
+      "birthYear": 1986,
+      "photo": "/assets/actresses/photos/deepika-padukone.svg",
+      "photoSource": null,
+      "photoOk": false
+    },
+    {
+      "id": "ana-de-armas",
+      "name": "Ana de Armas",
+      "wikipediaTitle": "Ana_de_Armas",
+      "birthYear": 1988,
+      "photo": "/assets/actresses/photos/ana-de-armas.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Ana_de_Armas_%2854462619561%29_%28cropped_3%29.jpg/330px-Ana_de_Armas_%2854462619561%29_%28cropped_3%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "eiza-gonzalez",
+      "name": "Eiza González",
+      "wikipediaTitle": "Eiza_González",
+      "birthYear": 1990,
+      "photo": "/assets/actresses/photos/eiza-gonzalez.svg",
+      "photoSource": null,
+      "photoOk": false
+    },
+    {
+      "id": "daisy-ridley",
+      "name": "Daisy Ridley",
+      "wikipediaTitle": "Daisy_Ridley",
+      "birthYear": 1992,
+      "photo": "/assets/actresses/photos/daisy-ridley.svg",
+      "photoSource": null,
+      "photoOk": false
+    },
+    {
+      "id": "felicity-jones",
+      "name": "Felicity Jones",
+      "wikipediaTitle": "Felicity_Jones",
+      "birthYear": 1983,
+      "photo": "/assets/actresses/photos/felicity-jones.svg",
+      "photoSource": null,
+      "photoOk": false
+    }
+  ]
+}
