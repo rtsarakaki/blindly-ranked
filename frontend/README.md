@@ -14,8 +14,11 @@ npm run lint
 
 Requer Node **≥ 20.9**.
 
-## Vercel
+## Vercel (manual no painel)
 
-No projeto Vercel, defina **Root Directory** = `frontend`. O arquivo `vercel.json` desta pasta marca o framework como Next.js.
+Ao importar o GitHub no Dashboard:
 
-Detalhes: [README na raiz do repositório](../README.md).
+- **Root Directory:** `frontend`
+- **Framework:** Next.js (ver `vercel.json` nesta pasta)
+
+Sem deploy via CLI — só conectar o repo e publicar no painel. Detalhes: [README na raiz](../README.md).

@@ -2,14 +2,19 @@
 
 Jogo de ranking às cegas (futebol, Hollywood, filmes, músicas). **Produção é frontend-only** — Next.js carrega catálogos e mídia de `frontend/public/assets`. A pasta `backend/` (FastAPI de experimento) **não** é usada no deploy.
 
-## Deploy na Vercel
+## Deploy na Vercel (painel — manual)
 
-1. Importe o repositório no [Vercel Dashboard](https://vercel.com/new).
-2. Em **Root Directory**, escolha `frontend` (obrigatório — o app Next.js fica nessa pasta).
-3. Framework Preset: **Next.js** (já definido em `frontend/vercel.json`).
-4. Deploy.
+Conecte o repo no [Dashboard](https://vercel.com/new) e configure:
 
-Comandos locais (equivalente ao build da Vercel):
+| Setting | Valor |
+|---------|--------|
+| **Root Directory** | `frontend` |
+| **Framework Preset** | Next.js (`frontend/vercel.json` já define `"framework": "nextjs"`) |
+| Install / Build | padrão (`npm install` / `npm run build` dentro de `frontend`) |
+
+Não é necessário Vercel CLI nem build hacks na raiz do monorepo. O `backend/` Python fica no Git só como legado e **não** entra no runtime publicado.
+
+Antes de publicar, valide localmente:
 
 ```bash
 cd frontend
