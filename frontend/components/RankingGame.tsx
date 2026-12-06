@@ -33,6 +33,7 @@ import {
   type GameMode,
   type MetricPresentation,
 } from "@/lib/catalog";
+import { CategoryIcon } from "@/components/CategoryIcon";
 import {
   PLAYER_POSITIONS,
   filterMatchPool,
@@ -597,7 +598,10 @@ export function RankingGame({ pools }: RankingGameProps) {
 
   if (phase === "setup" && setupStep === "category") {
     return (
-      <div className="game-shell setup-shell theme-lobby" data-category="lobby">
+      <div
+        className="game-shell setup-shell lobby-picker theme-lobby"
+        data-category="lobby"
+      >
         <header className="game-header hero-brand">
           <p className="eyebrow brand-mark">Blindly Ranked</p>
           <h1>{homeHeadline()}</h1>
@@ -627,6 +631,9 @@ export function RankingGame({ pools }: RankingGameProps) {
                 onClick={() => selectCategory(id)}
               >
                 <span className="category-glow" aria-hidden />
+                <span className="category-icon-wrap" aria-hidden>
+                  <CategoryIcon category={id} />
+                </span>
                 <span className="eyebrow">{item.eyebrow}</span>
                 <strong>{item.label}</strong>
                 <small>{item.tagline}</small>
