@@ -112,7 +112,7 @@ export function RankingGame({ pools }: RankingGameProps) {
   const [category, setCategory] = useState<GameCategory>("football");
   const [mode, setMode] = useState<GameMode>("metric");
   const [presentation, setPresentation] =
-    useState<MetricPresentation>("sequential");
+    useState<MetricPresentation>("board");
   const [criterion, setCriterion] = useState<AnyCriterion>("goals");
   const [filter, setFilter] = useState<PositionFilter>("ALL");
   const [phase, setPhase] = useState<GamePhase>("setup");
@@ -333,7 +333,7 @@ export function RankingGame({ pools }: RankingGameProps) {
     setCriterion(nextCriteria[0] ?? "birthYear");
     setFilter("ALL");
     setMode("metric");
-    setPresentation("sequential");
+    setPresentation("board");
     setSetupStep("mode");
   }
 
