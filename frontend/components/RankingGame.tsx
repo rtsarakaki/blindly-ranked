@@ -189,6 +189,36 @@ export function RankingGame({ pools }: RankingGameProps) {
     (criterion === "cleanSheets" ? "cleanSheets" : "goals") as RankingCriterion,
   );
 
+  const setupEligibleCount = useMemo(() => {
+    if (mode === "favorites") {
+      return filterEligible(pools, category, "favorites", "favorites").length;
+    }
+    return filterEligible(
+      pools,
+      category,
+      criterion,
+      "metric",
+      category === "football" ? effectiveFilter : "ALL",
+    ).length;
+  }, [category, criterion, effectiveFilter, mode, pools]);
+
+  const criterionCounts = useMemo(() => {
+    if (mode !== "metric") {
+      return null;
+    }
+    const counts: Partial<Record<AnyCriterion, number>> = {};
+    for (const choice of categoryCriteria) {
+      counts[choice] = filterEligible(
+        pools,
+        category,
+        choice,
+        "metric",
+        "ALL",
+      ).length;
+    }
+    return counts;
+  }, [category, categoryCriteria, mode, pools]);
+
   const filterCounts = useMemo(() => {
     if (category !== "football" || mode !== "metric") {
       return null;
@@ -657,7 +687,8 @@ export function RankingGame({ pools }: RankingGameProps) {
             <HeadlineTitle text={setupModeHeadline(mode)} />
           </h1>
           <p className="lede setup-lede">
-            {meta.tagline} · {photoReadyPool}
+            {meta.tagline} · {setupEligibleCount} elegíveis
+            {mode === "favorites" ? ` · ${photoReadyPool} com foto` : ""}
           </p>
         </header>
 
@@ -745,6 +776,7 @@ export function RankingGame({ pools }: RankingGameProps) {
               >
                 {categoryCriteria.map((choice) => {
                   const selected = criterion === choice && mode === "metric";
+                  const count = criterionCounts?.[choice];
                   return (
                     <button
                       key={choice}
@@ -755,6 +787,7 @@ export function RankingGame({ pools }: RankingGameProps) {
                       <strong>{formatCriterionLabel(category, choice)}</strong>
                       <small>
                         {formatCriterionObjective(category, choice)}
+                        {typeof count === "number" ? ` · ${count}` : ""}
                       </small>
                     </button>
                   );

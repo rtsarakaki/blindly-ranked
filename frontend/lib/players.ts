@@ -95,11 +95,18 @@ export function filterMatchPool(
 ): Player[] {
   const position = resolvePositionFilter(filter, criterion);
   let eligible = filterPoolByPosition(filterPhotoReady(pool), position);
-  if (criterion === "cleanSheets") {
-    eligible = eligible.filter((player) => player.cleanSheets !== null);
-  }
-  if (criterion === "birthYear") {
-    eligible = eligible.filter((player) => player.birthYear !== null);
+  if (criterion === "goals") {
+    eligible = eligible.filter((player) => player.goals >= 1);
+  } else if (criterion === "appearances") {
+    eligible = eligible.filter((player) => player.appearances >= 1);
+  } else if (criterion === "cleanSheets") {
+    eligible = eligible.filter(
+      (player) => player.cleanSheets !== null && player.cleanSheets >= 1,
+    );
+  } else if (criterion === "birthYear") {
+    eligible = eligible.filter(
+      (player) => player.birthYear !== null && player.birthYear > 0,
+    );
   }
   return eligible;
 }

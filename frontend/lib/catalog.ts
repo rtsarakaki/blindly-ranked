@@ -193,6 +193,10 @@ export function youtubeId(item: CatalogItem): string | null {
   return null;
 }
 
+function hasValidYear(value: number | null | undefined): boolean {
+  return typeof value === "number" && Number.isFinite(value) && value > 0;
+}
+
 function personEligible(
   pool: PersonItem[],
   criterion: AnyCriterion,
@@ -202,7 +206,7 @@ function personEligible(
       return false;
     }
     if (criterion === "birthYear") {
-      return item.birthYear !== null;
+      return hasValidYear(item.birthYear);
     }
     return true;
   });
@@ -214,10 +218,10 @@ function filmEligible(pool: FilmItem[], criterion: AnyCriterion): FilmItem[] {
       return false;
     }
     if (criterion === "boxOffice") {
-      return typeof item.boxOffice === "number";
+      return typeof item.boxOffice === "number" && item.boxOffice > 0;
     }
     if (criterion === "releaseYear") {
-      return typeof item.releaseYear === "number";
+      return hasValidYear(item.releaseYear);
     }
     return true;
   });
@@ -236,10 +240,12 @@ function songEligible(
       return false;
     }
     if (criterion === "spotifyStreams") {
-      return typeof item.spotifyStreams === "number";
+      return (
+        typeof item.spotifyStreams === "number" && item.spotifyStreams >= 1
+      );
     }
     if (criterion === "releaseYear") {
-      return typeof item.releaseYear === "number";
+      return hasValidYear(item.releaseYear);
     }
     return true;
   });
