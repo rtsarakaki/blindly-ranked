@@ -5,10 +5,10 @@ type CategoryIconProps = {
   className?: string;
 };
 
-/** Distinctive line icons for universe cards — stroke inherits currentColor. */
+/** Bold silhouette icons for universe cards — stroke inherits currentColor. */
 export function CategoryIcon({ category, className }: CategoryIconProps) {
   const common = {
-    viewBox: "0 0 48 48",
+    viewBox: "0 0 64 64",
     fill: "none",
     xmlns: "http://www.w3.org/2000/svg",
     "aria-hidden": true as const,
@@ -21,23 +21,23 @@ export function CategoryIcon({ category, className }: CategoryIconProps) {
   if (category === "football") {
     return (
       <svg {...common}>
-        <circle cx="24" cy="24" r="16.5" stroke="currentColor" strokeWidth="1.75" />
+        <circle cx="32" cy="32" r="22" stroke="currentColor" strokeWidth="2.4" />
         <path
-          d="M24 7.5v6.2M24 34.3v6.2M7.5 24h6.2M34.3 24h6.2"
+          d="M32 10v8.5M32 45.5V54M10 32h8.5M45.5 32H54"
           stroke="currentColor"
-          strokeWidth="1.4"
+          strokeWidth="1.8"
           strokeLinecap="round"
         />
         <path
-          d="M24 18.2 28.6 21.5l-1.8 5.4h-5.6l-1.8-5.4L24 18.2Z"
+          d="M32 22.5 39 27.5l-2.7 8.2H27.7L25 27.5 32 22.5Z"
           stroke="currentColor"
-          strokeWidth="1.5"
+          strokeWidth="2.1"
           strokeLinejoin="round"
         />
         <path
-          d="M24 18.2 19.8 14.4M24 18.2 28.2 14.4M26.8 26.9 31.4 29.8M21.2 26.9 16.6 29.8"
+          d="M32 22.5 26.2 16.8M32 22.5 37.8 16.8M36.3 35.7 42.8 40.5M27.7 35.7 21.2 40.5"
           stroke="currentColor"
-          strokeWidth="1.35"
+          strokeWidth="1.9"
           strokeLinecap="round"
         />
       </svg>
@@ -48,27 +48,27 @@ export function CategoryIcon({ category, className }: CategoryIconProps) {
     return (
       <svg {...common}>
         <rect
-          x="11"
-          y="14"
-          width="26"
-          height="18"
-          rx="2.5"
+          x="12"
+          y="20"
+          width="40"
+          height="28"
+          rx="3"
           stroke="currentColor"
-          strokeWidth="1.75"
+          strokeWidth="2.4"
         />
         <path
-          d="M11 18.5h26M17 14V10.5M23.5 14V9.5M31 14V10.5"
+          d="M12 27h40M20 20v-6.5M32 20v-8M44 20v-6.5"
           stroke="currentColor"
-          strokeWidth="1.55"
+          strokeWidth="2.1"
           strokeLinecap="round"
         />
         <path
-          d="M18 27.5h4M26 27.5h4"
+          d="M22 40h6M36 40h6"
           stroke="currentColor"
-          strokeWidth="1.55"
+          strokeWidth="2.2"
           strokeLinecap="round"
         />
-        <circle cx="24" cy="23" r="2.2" fill="currentColor" />
+        <circle cx="32" cy="33.5" r="3.2" fill="currentColor" />
       </svg>
     );
   }
@@ -77,15 +77,15 @@ export function CategoryIcon({ category, className }: CategoryIconProps) {
     return (
       <svg {...common}>
         <path
-          d="M24 9.5 26.4 16.8l7.8.7-5.9 5.1 1.8 7.6L24 26.6l-6.1 3.6 1.8-7.6-5.9-5.1 7.8-.7L24 9.5Z"
+          d="M32 8.5 36.2 21.5l13.6 1.2-10.3 8.9 3.1 13.3L32 37.8 21.4 44.9l3.1-13.3-10.3-8.9 13.6-1.2L32 8.5Z"
           stroke="currentColor"
-          strokeWidth="1.7"
+          strokeWidth="2.35"
           strokeLinejoin="round"
         />
         <path
-          d="M14 38.5c2.4-4.2 6.2-6.3 10-6.3s7.6 2.1 10 6.3"
+          d="M16 54c3.6-6.2 9.2-9.4 16-9.4s12.4 3.2 16 9.4"
           stroke="currentColor"
-          strokeWidth="1.55"
+          strokeWidth="2.1"
           strokeLinecap="round"
         />
       </svg>
@@ -96,52 +96,122 @@ export function CategoryIcon({ category, className }: CategoryIconProps) {
     return (
       <svg {...common}>
         <rect
-          x="8.5"
-          y="13"
-          width="31"
-          height="22"
-          rx="3"
+          x="8"
+          y="16"
+          width="48"
+          height="32"
+          rx="4"
           stroke="currentColor"
-          strokeWidth="1.75"
+          strokeWidth="2.4"
         />
         <path
-          d="M14.5 13v22M33.5 13v22"
+          d="M18 16v32M46 16v32"
           stroke="currentColor"
-          strokeWidth="1.55"
+          strokeWidth="2.1"
         />
         <path
-          d="M14.5 17.5H11M14.5 22.5H11M14.5 27.5H11M14.5 32.5H11M37 17.5h-3.5M37 22.5h-3.5M37 27.5h-3.5M37 32.5h-3.5"
+          d="M18 22H12M18 29H12M18 36H12M18 43H12M52 22h-6M52 29h-6M52 36h-6M52 43h-6"
           stroke="currentColor"
-          strokeWidth="1.45"
+          strokeWidth="2"
           strokeLinecap="round"
         />
         <path
-          d="M20 21.5 28.5 24 20 26.5v-5Z"
+          d="M26 28.5 38 32 26 35.5v-7Z"
           fill="currentColor"
-          opacity="0.9"
         />
       </svg>
     );
   }
 
+  if (category === "songs") {
+    return (
+      <svg {...common}>
+        <circle
+          cx="28"
+          cy="36"
+          r="14"
+          stroke="currentColor"
+          strokeWidth="2.4"
+        />
+        <circle cx="28" cy="36" r="4.2" stroke="currentColor" strokeWidth="1.9" />
+        <path
+          d="M42 36V14.5l13-3.2V36"
+          stroke="currentColor"
+          strokeWidth="2.35"
+          strokeLinecap="round"
+          strokeLinejoin="round"
+        />
+        <circle cx="55" cy="36" r="5.5" stroke="currentColor" strokeWidth="2.1" />
+      </svg>
+    );
+  }
+
+  if (category === "countries") {
+    return (
+      <svg {...common}>
+        <circle cx="32" cy="32" r="22" stroke="currentColor" strokeWidth="2.4" />
+        <path
+          d="M10 32h44M32 10c6.5 6.8 10 14.5 10 22s-3.5 15.2-10 22c-6.5-6.8-10-14.5-10-22s3.5-15.2 10-22Z"
+          stroke="currentColor"
+          strokeWidth="2.1"
+          strokeLinejoin="round"
+        />
+        <path
+          d="M14 22h36M14 42h36"
+          stroke="currentColor"
+          strokeWidth="1.7"
+          strokeLinecap="round"
+          opacity="0.85"
+        />
+      </svg>
+    );
+  }
+
+  if (category === "bands") {
+    return (
+      <svg {...common}>
+        <path
+          d="M18 46V22l10-4v28"
+          stroke="currentColor"
+          strokeWidth="2.4"
+          strokeLinecap="round"
+          strokeLinejoin="round"
+        />
+        <circle cx="18" cy="48" r="5.5" stroke="currentColor" strokeWidth="2.1" />
+        <circle cx="28" cy="48" r="5.5" stroke="currentColor" strokeWidth="2.1" />
+        <path
+          d="M42 16v28M42 16l10 4v8"
+          stroke="currentColor"
+          strokeWidth="2.3"
+          strokeLinecap="round"
+          strokeLinejoin="round"
+        />
+        <path
+          d="M48 28c3.2 1.2 5.2 3.4 5.2 6.2 0 4.4-4.2 7.4-11.2 7.4"
+          stroke="currentColor"
+          strokeWidth="2"
+          strokeLinecap="round"
+        />
+      </svg>
+    );
+  }
+
+  // clubs — stadium crest / shield
   return (
     <svg {...common}>
-      <circle
-        cx="22"
-        cy="28"
-        r="9.5"
-        stroke="currentColor"
-        strokeWidth="1.75"
-      />
-      <circle cx="22" cy="28" r="3" stroke="currentColor" strokeWidth="1.4" />
       <path
-        d="M31.5 28V12.5l9-2.2V28"
+        d="M32 8 50 14v16c0 14-10.5 22.5-18 26-7.5-3.5-18-12-18-26V14L32 8Z"
         stroke="currentColor"
-        strokeWidth="1.7"
-        strokeLinecap="round"
+        strokeWidth="2.4"
         strokeLinejoin="round"
       />
-      <circle cx="40.5" cy="28" r="4.2" stroke="currentColor" strokeWidth="1.55" />
+      <circle cx="32" cy="30" r="9" stroke="currentColor" strokeWidth="2.1" />
+      <path
+        d="M32 24.5v11M26.5 30H37.5"
+        stroke="currentColor"
+        strokeWidth="1.9"
+        strokeLinecap="round"
+      />
     </svg>
   );
 }

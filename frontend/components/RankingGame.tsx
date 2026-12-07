@@ -30,6 +30,7 @@ import {
   isOrderedByMetric,
   matchHeadline,
   photoReadyCount,
+  poolForCategory,
   setupModeHeadline,
   youtubeId,
   type AnyCriterion,
@@ -37,7 +38,6 @@ import {
   type CatalogPools,
   type GameCategory,
   type GameMode,
-  type MetricPresentation,
 } from "@/lib/catalog";
 import { CategoryIcon } from "@/components/CategoryIcon";
 import {
@@ -118,8 +118,6 @@ export function RankingGame({ pools }: RankingGameProps) {
   const [setupStep, setSetupStep] = useState<SetupStep>("category");
   const [category, setCategory] = useState<GameCategory>("football");
   const [mode, setMode] = useState<GameMode>("metric");
-  const [presentation, setPresentation] =
-    useState<MetricPresentation>("board");
   const [criterion, setCriterion] = useState<AnyCriterion>("goals");
   const [filter, setFilter] = useState<PositionFilter>("ALL");
   const [phase, setPhase] = useState<GamePhase>("setup");
@@ -135,8 +133,8 @@ export function RankingGame({ pools }: RankingGameProps) {
   const [celebrationActive, setCelebrationActive] = useState(false);
 
   const meta = CATEGORY_META[category];
-  const isBoard =
-    mode === "metric" && presentation === "board" && phase === "playing";
+  /** Metric challenges always use ver-todos (board). Favorites stay sequential. */
+  const isBoard = mode === "metric" && phase === "playing";
   const slotCount = mode === "favorites" ? FAVORITES_SLOTS : METRIC_SLOTS;
   const matchTarget = mode === "favorites" ? FAVORITES_DRAW : METRIC_DRAW;
   const tones = mode === "favorites" ? FAVORITE_TONES : METRIC_TONES;
@@ -179,11 +177,7 @@ export function RankingGame({ pools }: RankingGameProps) {
   );
 
   const photoReadyPool = useMemo(() => {
-    if (category === "football") return photoReadyCount(pools.football);
-    if (category === "actors") return photoReadyCount(pools.actors);
-    if (category === "actresses") return photoReadyCount(pools.actresses);
-    if (category === "films") return photoReadyCount(pools.films);
-    return photoReadyCount(pools.songs);
+    return photoReadyCount(poolForCategory(pools, category));
   }, [category, pools]);
 
   const positionLockedToGk =
@@ -399,7 +393,6 @@ export function RankingGame({ pools }: RankingGameProps) {
     setCriterion(nextCriteria[0] ?? "birthYear");
     setFilter("ALL");
     setMode("metric");
-    setPresentation("board");
     setSetupStep("mode");
   }
 
@@ -478,7 +471,7 @@ export function RankingGame({ pools }: RankingGameProps) {
     const note =
       drawn.length < matchTarget
         ? `Só há ${drawn.length} elegíveis — a partida usará todos eles.`
-        : activeMode === "metric" && presentation === "board"
+        : activeMode === "metric"
           ? "Números ocultos. Monte a ordem vendo todos, depois confirme."
           : null;
 
@@ -512,12 +505,9 @@ export function RankingGame({ pools }: RankingGameProps) {
       setPhase("favoritesDone");
       return;
     }
-    if (presentation === "board") {
+    // Metric uses board confirm — sequential auto-finish only for favorites path above.
+    if (mode === "metric") {
       return;
-    }
-    if (nextCursor >= matchSize && nextFilled === METRIC_SLOTS) {
-      setRevealCount(0);
-      setPhase("reveal");
     }
   }
 
@@ -671,22 +661,13 @@ export function RankingGame({ pools }: RankingGameProps) {
           <p className="eyebrow brand-mark">Blindly Ranked</p>
           <h1>{homeHeadline()}</h1>
           <p className="lede">
-            Desafio por métrica ou favoritos — cinco universos.
+            Desafio por métrica ou favoritos — oito universos.
           </p>
         </header>
         <section className="category-grid" aria-label="Categorias">
           {GAME_CATEGORIES.map((id) => {
             const item = CATEGORY_META[id];
-            const ready =
-              id === "football"
-                ? photoReadyCount(pools.football)
-                : id === "actors"
-                  ? photoReadyCount(pools.actors)
-                  : id === "actresses"
-                    ? photoReadyCount(pools.actresses)
-                    : id === "films"
-                      ? photoReadyCount(pools.films)
-                      : photoReadyCount(pools.songs);
+            const ready = photoReadyCount(poolForCategory(pools, id));
             return (
               <button
                 key={id}
@@ -695,13 +676,17 @@ export function RankingGame({ pools }: RankingGameProps) {
                 data-category={id}
                 onClick={() => selectCategory(id)}
               >
-                <span className="category-glow" aria-hidden />
-                <span className="category-icon-wrap" aria-hidden>
-                  <CategoryIcon category={id} />
+                <span className="category-wash" aria-hidden />
+                <span className="category-head">
+                  <span className="category-icon-wrap" aria-hidden>
+                    <CategoryIcon category={id} />
+                  </span>
+                  <span className="category-copy">
+                    <span className="eyebrow">{item.eyebrow}</span>
+                    <strong>{item.label}</strong>
+                  </span>
                 </span>
-                <span className="eyebrow">{item.eyebrow}</span>
-                <strong>{item.label}</strong>
-                <small>{item.tagline}</small>
+                <small className="category-blurb">{item.tagline}</small>
                 <span className="category-meta">{ready}</span>
               </button>
             );
@@ -747,7 +732,8 @@ export function RankingGame({ pools }: RankingGameProps) {
             >
               <strong>Desafio por métrica</strong>
               <small>
-                Sorteio de {METRIC_DRAW} · top {METRIC_SLOTS} · números ocultos
+                Sorteio de {METRIC_DRAW} · top {METRIC_SLOTS} · veja todos ·
+                números ocultos
               </small>
             </button>
             <button
@@ -765,71 +751,36 @@ export function RankingGame({ pools }: RankingGameProps) {
         </section>
 
         {mode === "metric" ? (
-          <>
-            <section className="setup-card" aria-label="Apresentação">
-              <div className="setup-card-head">
-                <p className="eyebrow">Apresentação</p>
-                <h2>Como ver os sorteados?</h2>
-              </div>
-              <div
-                className="filter-grid criterion-grid"
-                role="group"
-                aria-label="Modo de apresentação"
-              >
-                <button
-                  type="button"
-                  className={`filter-option ${presentation === "sequential" ? "selected" : ""}`}
-                  onClick={() => setPresentation("sequential")}
-                >
-                  <strong>Um por um</strong>
-                  <small>
-                    Aparecem em sequência — coloque cada um sem ver o restante
-                  </small>
-                </button>
-                <button
-                  type="button"
-                  className={`filter-option ${presentation === "board" ? "selected" : ""}`}
-                  onClick={() => setPresentation("board")}
-                >
-                  <strong>Ver todos</strong>
-                  <small>
-                    Lista completa visível — arrume nos slots e confirme a ordem
-                  </small>
-                </button>
-              </div>
-            </section>
-
-            <section className="setup-card" aria-label="Critério do ranking">
-              <div className="setup-card-head">
-                <p className="eyebrow">Critério</p>
-                <h2>O que ordenar?</h2>
-              </div>
-              <div
-                className="filter-grid criterion-grid"
-                role="group"
-                aria-label="Escolher critério"
-              >
-                {categoryCriteria.map((choice) => {
-                  const selected = criterion === choice && mode === "metric";
-                  const count = criterionCounts?.[choice];
-                  return (
-                    <button
-                      key={choice}
-                      type="button"
-                      className={`filter-option ${selected ? "selected" : ""}`}
-                      onClick={() => selectCriterion(choice)}
-                    >
-                      <strong>{formatCriterionLabel(category, choice)}</strong>
-                      <small>
-                        {formatCriterionObjective(category, choice)}
-                        {typeof count === "number" ? ` · ${count}` : ""}
-                      </small>
-                    </button>
-                  );
-                })}
-              </div>
-            </section>
-          </>
+          <section className="setup-card" aria-label="Critério do ranking">
+            <div className="setup-card-head">
+              <p className="eyebrow">Critério</p>
+              <h2>O que ordenar?</h2>
+            </div>
+            <div
+              className="filter-grid criterion-grid"
+              role="group"
+              aria-label="Escolher critério"
+            >
+              {categoryCriteria.map((choice) => {
+                const selected = criterion === choice && mode === "metric";
+                const count = criterionCounts?.[choice];
+                return (
+                  <button
+                    key={choice}
+                    type="button"
+                    className={`filter-option ${selected ? "selected" : ""}`}
+                    onClick={() => selectCriterion(choice)}
+                  >
+                    <strong>{formatCriterionLabel(category, choice)}</strong>
+                    <small>
+                      {formatCriterionObjective(category, choice)}
+                      {typeof count === "number" ? ` · ${count}` : ""}
+                    </small>
+                  </button>
+                );
+              })}
+            </div>
+          </section>
         ) : (
           <section className="setup-card" aria-label="Regras de favoritos">
             <div className="setup-card-head">
@@ -878,7 +829,7 @@ export function RankingGame({ pools }: RankingGameProps) {
         ) : null}
 
         {setupError ? <p className="banner">{setupError}</p> : null}
-        <div className="actions">
+        <div className="actions sticky-actions">
           <button type="button" className="ghost" onClick={returnToCategory}>
             Trocar categoria
           </button>
@@ -891,30 +842,28 @@ export function RankingGame({ pools }: RankingGameProps) {
   }
 
   return (
-    <div className="game-shell" data-category={category}>
+    <div
+      className={`game-shell match-shell phase-${phase}`}
+      data-category={category}
+    >
       <div className="theme-atmosphere" aria-hidden />
-      <header className="game-header">
-        <p className="eyebrow brand-mark">Blindly Ranked</p>
-        <p className="category-signal">{meta.label}</p>
+      <header className="game-header match-header">
+        <div className="match-header-top">
+          <p className="eyebrow brand-mark">Blindly Ranked</p>
+          <p className="category-signal">{meta.label}</p>
+        </div>
         <h1>
           <HeadlineTitle text={matchHeadline(mode, category, criterion)} />
         </h1>
-        <p className="lede">
+        <p className="lede match-lede">
           {mode === "favorites" ? (
             "Subjetivo: sem nota por números. Pule o que não for favorito."
-          ) : isBoard ? (
-            <>
-              <strong>
-                {formatCriterionObjective(category, criterion)}
-              </strong>
-              . Veja todos, monte a ordem — números só na revelação.
-            </>
           ) : (
             <>
               <strong>
                 {formatCriterionObjective(category, criterion)}
               </strong>
-              . Números escondidos até o fim.
+              . Veja todos, monte a ordem — números só na revelação.
             </>
           )}
         </p>
@@ -927,13 +876,14 @@ export function RankingGame({ pools }: RankingGameProps) {
           <span>
             {mode === "favorites"
               ? "Favoritos"
-              : presentation === "board"
-                ? "Ver todos"
-                : formatCriterionLabel(category, criterion)}
+              : formatCriterionLabel(category, criterion)}
           </span>
         </div>
       </header>
 
+      <p className="carousel-hint" aria-hidden="true">
+        Deslize os slots →
+      </p>
       <section
         ref={slotsRailRef}
         className={`slots-grid carousel-rail ${mode === "favorites" ? "slots-10" : ""} ${
@@ -1020,11 +970,11 @@ export function RankingGame({ pools }: RankingGameProps) {
                     </small>
                   ) : mode === "favorites" ? (
                     <small className="slot-stat is-hidden">
-                      {current ? "Clique para trocar" : "Favorito"}
+                      {current ? "Toque para trocar" : "Favorito"}
                     </small>
                   ) : (
                     <small className="slot-stat is-hidden">
-                      {isBoard ? "Clique para devolver" : "Número oculto"}
+                      {isBoard ? "Toque para devolver" : "Número oculto"}
                     </small>
                   )}
                 </>
@@ -1035,9 +985,9 @@ export function RankingGame({ pools }: RankingGameProps) {
                   <small>
                     {isBoard
                       ? selectedId
-                        ? "Clique para colocar"
+                        ? "Toque para colocar"
                         : "Selecione na bandeja"
-                      : "Clique para colocar"}
+                      : "Toque para colocar"}
                   </small>
                 </>
               )}
@@ -1054,9 +1004,12 @@ export function RankingGame({ pools }: RankingGameProps) {
                 <p className="eyebrow">Bandeja</p>
                 <h2>Ordenar vendo a lista</h2>
                 <p className="hint">
-                  Clique num candidato, depois num slot. Clique num slot
+                  Toque num candidato, depois num slot. Toque num slot
                   preenchido para devolver ou reposicionar. Números continuam
                   ocultos.
+                </p>
+                <p className="carousel-hint tray-hint" aria-hidden="true">
+                  Deslize a bandeja →
                 </p>
               </div>
               <div className="tray-grid carousel-rail">
@@ -1100,7 +1053,7 @@ export function RankingGame({ pools }: RankingGameProps) {
               </div>
             ) : null}
 
-            <div className="actions board-actions">
+            <div className="actions board-actions sticky-actions">
               {selectedId ? (
                 <button
                   type="button"
@@ -1173,7 +1126,7 @@ export function RankingGame({ pools }: RankingGameProps) {
                     ? "Obrigatório: clique no espaço vazio acima."
                     : `Obrigatório: clique em um dos ${emptySlotCount} espaços vazios.`}
               </p>
-              <div className="actions">
+              <div className="actions sticky-actions">
                 {mode === "favorites" ? (
                   <button type="button" className="ghost" onClick={skipCurrent}>
                     Pular
@@ -1202,9 +1155,11 @@ export function RankingGame({ pools }: RankingGameProps) {
               Você viu os {matchSize} sorteados. Sem placar por estatística —
               este ranking é só o seu critério de favoritos.
             </p>
-            <button type="button" onClick={returnToModeSetup}>
-              Nova partida
-            </button>
+            <div className="actions sticky-actions">
+              <button type="button" onClick={returnToModeSetup}>
+                Nova partida
+              </button>
+            </div>
           </div>
         ) : null}
 
@@ -1238,9 +1193,11 @@ export function RankingGame({ pools }: RankingGameProps) {
                       ? "O 1º deveria ser o mais alto."
                       : `O 1º deveria ter o maior valor de ${formatCriterionLabel(category, criterion).toLowerCase()}.`}
             </p>
-            <button type="button" onClick={returnToModeSetup}>
-              Nova partida
-            </button>
+            <div className="actions sticky-actions">
+              <button type="button" onClick={returnToModeSetup}>
+                Nova partida
+              </button>
+            </div>
           </div>
         ) : null}
 

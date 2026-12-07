@@ -85,6 +85,36 @@ CATALOGS: list[dict] = [
         "kind": "song",
         "extra_query": "song",
     },
+    {
+        "id": "countries",
+        "meta": ROOT / "frontend/public/assets/countries/countries.json",
+        "photos": ROOT / "frontend/public/assets/countries/photos",
+        "prefix": "/assets/countries/photos",
+        "key": "countries",
+        "label": "name",
+        "kind": "country",
+        "extra_query": "country",
+    },
+    {
+        "id": "bands",
+        "meta": ROOT / "frontend/public/assets/bands/bands.json",
+        "photos": ROOT / "frontend/public/assets/bands/photos",
+        "prefix": "/assets/bands/photos",
+        "key": "bands",
+        "label": "name",
+        "kind": "band",
+        "extra_query": "band",
+    },
+    {
+        "id": "clubs",
+        "meta": ROOT / "frontend/public/assets/clubs/clubs.json",
+        "photos": ROOT / "frontend/public/assets/clubs/photos",
+        "prefix": "/assets/clubs/photos",
+        "key": "clubs",
+        "label": "name",
+        "kind": "club",
+        "extra_query": "football club",
+    },
 ]
 
 
@@ -260,6 +290,14 @@ def candidate_titles(item: dict, cfg: dict) -> list[str]:
             titles.append(f"{label} ({cfg['extra_query']})")
             if cfg["id"] == "players":
                 titles.append(f"{label} (footballer)")
+        if cfg["kind"] == "band":
+            titles.append(f"{label} (band)")
+            titles.append(f"{label} (group)")
+        if cfg["kind"] == "club":
+            titles.append(f"{label} (football club)")
+            titles.append(f"{label} FC")
+        if cfg["kind"] == "country":
+            titles.append(f"{label} (country)")
     # dedupe preserving order
     seen: set[str] = set()
     out: list[str] = []
@@ -301,6 +339,16 @@ def find_image_url(item: dict, cfg: dict) -> tuple[str | None, str | None]:
             commons_queries.append(artist)
     if cfg["kind"] == "person" and label:
         commons_queries.append(f"{label} {cfg['extra_query']}")
+    if cfg["kind"] == "band" and label:
+        commons_queries.append(f"{label} band")
+        commons_queries.append(f"{label} concert")
+    if cfg["kind"] == "club" and label:
+        commons_queries.append(f"{label} logo")
+        commons_queries.append(f"{label} crest")
+        commons_queries.append(f"{label} football")
+    if cfg["kind"] == "country" and label:
+        commons_queries.append(f"{label} landscape")
+        commons_queries.append(f"{label} map")
     for q in commons_queries:
         url = commons_search_thumb(q)
         if url:

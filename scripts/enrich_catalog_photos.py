@@ -72,6 +72,45 @@ CATALOGS = [
             "text": "#eaeaea",
         },
     },
+    {
+        "meta": ROOT / "frontend/public/assets/countries/countries.json",
+        "photos": ROOT / "frontend/public/assets/countries/photos",
+        "prefix": "/assets/countries/photos",
+        "key": "countries",
+        "label": "name",
+        "colors": {
+            "top": "#0b3d4a",
+            "bottom": "#061820",
+            "accent": "#3d9aad",
+            "text": "#e6f4f6",
+        },
+    },
+    {
+        "meta": ROOT / "frontend/public/assets/bands/bands.json",
+        "photos": ROOT / "frontend/public/assets/bands/photos",
+        "prefix": "/assets/bands/photos",
+        "key": "bands",
+        "label": "name",
+        "colors": {
+            "top": "#2a1a0c",
+            "bottom": "#120c08",
+            "accent": "#d4a05a",
+            "text": "#f4ebe0",
+        },
+    },
+    {
+        "meta": ROOT / "frontend/public/assets/clubs/clubs.json",
+        "photos": ROOT / "frontend/public/assets/clubs/photos",
+        "prefix": "/assets/clubs/photos",
+        "key": "clubs",
+        "label": "name",
+        "colors": {
+            "top": "#1a2740",
+            "bottom": "#0a101c",
+            "accent": "#c9a227",
+            "text": "#f2ead8",
+        },
+    },
 ]
 
 

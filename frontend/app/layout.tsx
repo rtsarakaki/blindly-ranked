@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Barlow, Bebas_Neue } from "next/font/google";
 import "./globals.css";
 
@@ -17,7 +17,31 @@ const barlow = Barlow({
 export const metadata: Metadata = {
   title: "Blindly Ranked",
   description:
-    "Rankings às cegas — futebol, atores e atrizes de Hollywood, cinema e músicas. Métricas ocultas ou favoritos.",
+    "Rankings às cegas — jogadores de futebol, Hollywood, cinema, músicas, países, bandas e times. Métricas ocultas ou favoritos.",
+  applicationName: "Blindly Ranked",
+  appleWebApp: {
+    capable: true,
+    title: "Blindly Ranked",
+    statusBarStyle: "black-translucent",
+  },
+  formatDetection: {
+    telephone: false,
+  },
+  icons: {
+    icon: [
+      { url: "/icons/icon-192.png", sizes: "192x192", type: "image/png" },
+      { url: "/icons/icon-512.png", sizes: "512x512", type: "image/png" },
+    ],
+    apple: [{ url: "/icons/apple-touch-icon.png", sizes: "180x180" }],
+  },
+};
+
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
+  viewportFit: "cover",
+  themeColor: "#071018",
+  colorScheme: "dark",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
@@ -26,7 +50,11 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       lang="pt-BR"
       className={`${bebas.variable} ${barlow.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col">{children}</body>
+      <head>
+        {/* iOS still recognizes the legacy apple- prefix alongside mobile-web-app-capable */}
+        <meta name="apple-mobile-web-app-capable" content="yes" />
+      </head>
+      <body className="min-h-full flex flex-col app-body">{children}</body>
     </html>
   );
 }

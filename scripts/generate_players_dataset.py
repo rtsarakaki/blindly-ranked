@@ -942,6 +942,7 @@ def build_players() -> list[dict]:
             "appearances": appearances,
             "cleanSheets": clean_sheets if position == "GK" else None,
             "birthYear": None,
+            "nationalTeams": [nationality],
             "photo": f"/assets/players/photos/{key}.jpg",
             "photoSource": None,
             "photoOk": False,
@@ -1096,6 +1097,7 @@ def main() -> None:
                     "appearances": "Approximate career matches played",
                     "cleanSheets": "For goalkeepers only: approximate matches without conceding",
                     "birthYear": "Approximate year of birth when known; null excluded from birthYear rankings",
+                    "nationalTeams": "Senior national teams represented (e.g. [\"Brazil\"])",
                     "photoOk": "True when a usable JPG exists under photos/; SVG placeholders are false",
                 },
                 "players": enriched,
@@ -1133,6 +1135,12 @@ Enrich `birthYear` from Wikidata (P569):
 
 ```bash
 python3 scripts/enrich_birth_years.py
+```
+
+Strengthen Brazilian / national-team coverage (`nationalTeams`):
+
+```bash
+python3 scripts/enrich_selecao_players.py
 ```
 """,
         encoding="utf-8",

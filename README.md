@@ -1,6 +1,6 @@
 # Blindly Ranked
 
-Jogo de ranking às cegas (futebol, Hollywood, filmes, músicas). **Produção é frontend-only** — Next.js carrega catálogos e mídia de `frontend/public/assets`. A pasta `backend/` (FastAPI de experimento) **não** é usada no deploy.
+Jogo de ranking às cegas (jogadores de futebol, Hollywood, filmes, músicas, países, bandas e times). **Produção é frontend-only** — Next.js carrega catálogos e mídia de `frontend/public/assets`. A pasta `backend/` (FastAPI de experimento) **não** é usada no deploy.
 
 ## Deploy na Vercel (painel — manual)
 

@@ -22,12 +22,12 @@ export type GameCategory =
   | "actors"
   | "actresses"
   | "films"
-  | "songs";
+  | "songs"
+  | "countries"
+  | "bands"
+  | "clubs";
 
 export type GameMode = "metric" | "favorites";
-
-/** How metric challenges present the drawn set. Favorites always use sequential. */
-export type MetricPresentation = "sequential" | "board";
 
 export type PersonItem = {
   id: string;
@@ -70,12 +70,60 @@ export type SongItem = {
   photoSource?: string | null;
 };
 
-export type CatalogItem = Player | PersonItem | FilmItem | SongItem;
+export type CountryItem = {
+  id: string;
+  name: string;
+  population: number;
+  foundingYear: number;
+  region?: string;
+  photo: string;
+  photoOk?: boolean;
+  wikipediaTitle?: string;
+  photoSource?: string | null;
+};
+
+export type BandItem = {
+  id: string;
+  name: string;
+  formedYear: number;
+  longevityYears: number;
+  activeEndYear?: number | null;
+  origin?: string;
+  photo: string;
+  photoOk?: boolean;
+  wikipediaTitle?: string;
+  photoSource?: string | null;
+};
+
+export type ClubItem = {
+  id: string;
+  name: string;
+  foundedYear: number;
+  majorTitles: number;
+  lastTitleYear: number;
+  country?: string;
+  photo: string;
+  photoOk?: boolean;
+  wikipediaTitle?: string;
+  photoSource?: string | null;
+};
+
+export type CatalogItem =
+  | Player
+  | PersonItem
+  | FilmItem
+  | SongItem
+  | CountryItem
+  | BandItem
+  | ClubItem;
 
 export type ActorCriterion = "birthYear" | "heightCm" | "firstFilmYear";
 export type ActressCriterion = "birthYear" | "heightCm" | "firstFilmYear";
 export type FilmCriterion = "boxOffice" | "releaseYear";
 export type SongCriterion = "spotifyStreams" | "releaseYear";
+export type CountryCriterion = "population" | "foundingYear";
+export type BandCriterion = "formedYear" | "longevityYears";
+export type ClubCriterion = "foundedYear" | "majorTitles" | "lastTitleYear";
 
 export type AnyCriterion =
   | FootballCriterion
@@ -83,6 +131,9 @@ export type AnyCriterion =
   | ActressCriterion
   | FilmCriterion
   | SongCriterion
+  | CountryCriterion
+  | BandCriterion
+  | ClubCriterion
   | "favorites";
 
 export const FAVORITES_DRAW = 20;
@@ -96,6 +147,9 @@ export const GAME_CATEGORIES: readonly GameCategory[] = [
   "actresses",
   "films",
   "songs",
+  "countries",
+  "bands",
+  "clubs",
 ] as const;
 
 export type CategoryMeta = {
@@ -110,9 +164,9 @@ export type CategoryMeta = {
 export const CATEGORY_META: Record<GameCategory, CategoryMeta> = {
   football: {
     id: "football",
-    label: "Futebol",
+    label: "Jogadores de futebol",
     eyebrow: "Placar às cegas",
-    tagline: "Estádio noturno — ordene lendas sem ver os números.",
+    tagline: "Estádio noturno — ordene jogadores sem ver os números.",
     perfectTitle: "Placar limpo",
   },
   actors: {
@@ -143,6 +197,27 @@ export const CATEGORY_META: Record<GameCategory, CategoryMeta> = {
     tagline: "Ouça o clip, esconda as streams — e ranqueie de ouvido.",
     perfectTitle: "Hit perfeito",
   },
+  countries: {
+    id: "countries",
+    label: "Países",
+    eyebrow: "Atlas noturno",
+    tagline: "Cartografia às cegas — população e ano de fundação.",
+    perfectTitle: "Mapa perfeito",
+  },
+  bands: {
+    id: "bands",
+    label: "Bandas",
+    eyebrow: "Backstage âmbar",
+    tagline: "Amplificadores no escuro — formação e longevidade.",
+    perfectTitle: "Setlist perfeita",
+  },
+  clubs: {
+    id: "clubs",
+    label: "Times de futebol",
+    eyebrow: "Arquibancada",
+    tagline: "Crestes e taças — fundação, títulos e último troféu.",
+    perfectTitle: "Hexa mental",
+  },
 };
 
 export function criteriaForCategory(category: GameCategory): AnyCriterion[] {
@@ -155,7 +230,16 @@ export function criteriaForCategory(category: GameCategory): AnyCriterion[] {
   if (category === "films") {
     return ["boxOffice", "releaseYear"];
   }
-  return ["spotifyStreams", "releaseYear"];
+  if (category === "songs") {
+    return ["spotifyStreams", "releaseYear"];
+  }
+  if (category === "countries") {
+    return ["population", "foundingYear"];
+  }
+  if (category === "bands") {
+    return ["formedYear", "longevityYears"];
+  }
+  return ["foundedYear", "majorTitles", "lastTitleYear"];
 }
 
 export function isPhotoOk(item: CatalogItem): boolean {
@@ -185,8 +269,16 @@ export function displaySubtitle(
   if (category === "actors" || category === "actresses") {
     return "Hollywood";
   }
-  // Films: do not return releaseYear/boxOffice — both are ranking metrics and
-  // must stay hidden until slot reveal (sequential current card + board tray).
+  if (category === "countries" && "region" in item && item.region) {
+    return item.region;
+  }
+  if (category === "bands" && "origin" in item && item.origin) {
+    return item.origin;
+  }
+  if (category === "clubs" && "country" in item && item.country) {
+    return item.country;
+  }
+  // Never leak ranking metrics (years, titles, population, streams, etc.) until reveal.
   return null;
 }
 
@@ -261,6 +353,59 @@ function songEligible(
   });
 }
 
+function countryEligible(
+  pool: CountryItem[],
+  criterion: AnyCriterion,
+): CountryItem[] {
+  return pool.filter((item) => {
+    if (!isPhotoOk(item)) {
+      return false;
+    }
+    if (criterion === "population") {
+      return typeof item.population === "number" && item.population >= 1;
+    }
+    if (criterion === "foundingYear") {
+      return hasValidYear(item.foundingYear);
+    }
+    return true;
+  });
+}
+
+function bandEligible(pool: BandItem[], criterion: AnyCriterion): BandItem[] {
+  return pool.filter((item) => {
+    if (!isPhotoOk(item)) {
+      return false;
+    }
+    if (criterion === "formedYear") {
+      return hasValidYear(item.formedYear);
+    }
+    if (criterion === "longevityYears") {
+      return (
+        typeof item.longevityYears === "number" && item.longevityYears >= 1
+      );
+    }
+    return true;
+  });
+}
+
+function clubEligible(pool: ClubItem[], criterion: AnyCriterion): ClubItem[] {
+  return pool.filter((item) => {
+    if (!isPhotoOk(item)) {
+      return false;
+    }
+    if (criterion === "foundedYear") {
+      return hasValidYear(item.foundedYear);
+    }
+    if (criterion === "majorTitles") {
+      return typeof item.majorTitles === "number" && item.majorTitles >= 1;
+    }
+    if (criterion === "lastTitleYear") {
+      return hasValidYear(item.lastTitleYear);
+    }
+    return true;
+  });
+}
+
 export function shuffleFisherYates<T>(items: T[]): T[] {
   const copy = [...items];
   for (let i = copy.length - 1; i > 0; i -= 1) {
@@ -278,7 +423,17 @@ export type CatalogPools = {
   actresses: PersonItem[];
   films: FilmItem[];
   songs: SongItem[];
+  countries: CountryItem[];
+  bands: BandItem[];
+  clubs: ClubItem[];
 };
+
+export function poolForCategory(
+  pools: CatalogPools,
+  category: GameCategory,
+): CatalogItem[] {
+  return pools[category];
+}
 
 export function filterEligible(
   pools: CatalogPools,
@@ -315,10 +470,28 @@ export function filterEligible(
       mode === "favorites" ? "favorites" : criterion,
     );
   }
-  return songEligible(
-    pools.songs,
+  if (category === "songs") {
+    return songEligible(
+      pools.songs,
+      mode === "favorites" ? "favorites" : criterion,
+      mode === "metric",
+    );
+  }
+  if (category === "countries") {
+    return countryEligible(
+      pools.countries,
+      mode === "favorites" ? "favorites" : criterion,
+    );
+  }
+  if (category === "bands") {
+    return bandEligible(
+      pools.bands,
+      mode === "favorites" ? "favorites" : criterion,
+    );
+  }
+  return clubEligible(
+    pools.clubs,
     mode === "favorites" ? "favorites" : criterion,
-    mode === "metric",
   );
 }
 
@@ -371,7 +544,11 @@ export function isAscendingCriterion(
   return (
     criterion === "birthYear" ||
     criterion === "releaseYear" ||
-    criterion === "firstFilmYear"
+    criterion === "firstFilmYear" ||
+    criterion === "foundingYear" ||
+    criterion === "formedYear" ||
+    criterion === "foundedYear" ||
+    criterion === "lastTitleYear"
   );
 }
 
@@ -400,6 +577,27 @@ export function getMetricValue(
   }
   if (criterion === "spotifyStreams" && "spotifyStreams" in item) {
     return item.spotifyStreams;
+  }
+  if (criterion === "population" && "population" in item) {
+    return item.population;
+  }
+  if (criterion === "foundingYear" && "foundingYear" in item) {
+    return item.foundingYear;
+  }
+  if (criterion === "formedYear" && "formedYear" in item) {
+    return item.formedYear;
+  }
+  if (criterion === "longevityYears" && "longevityYears" in item) {
+    return item.longevityYears;
+  }
+  if (criterion === "foundedYear" && "foundedYear" in item) {
+    return item.foundedYear;
+  }
+  if (criterion === "majorTitles" && "majorTitles" in item) {
+    return item.majorTitles;
+  }
+  if (criterion === "lastTitleYear" && "lastTitleYear" in item) {
+    return item.lastTitleYear;
   }
   return 0;
 }
@@ -431,6 +629,27 @@ export function formatCriterionLabel(
   }
   if (criterion === "spotifyStreams") {
     return "Streams / downloads";
+  }
+  if (criterion === "population") {
+    return "População";
+  }
+  if (criterion === "foundingYear") {
+    return "Ano de fundação";
+  }
+  if (criterion === "formedYear") {
+    return "Ano de criação";
+  }
+  if (criterion === "longevityYears") {
+    return "Tempo de duração";
+  }
+  if (criterion === "foundedYear") {
+    return "Ano de fundação";
+  }
+  if (criterion === "majorTitles") {
+    return "Quantidade de títulos";
+  }
+  if (criterion === "lastTitleYear") {
+    return "Ano do último título";
   }
   return String(criterion);
 }
@@ -492,6 +711,24 @@ export function matchHeadline(
   if (criterion === "spotifyStreams") {
     return "Ordene as streams";
   }
+  if (criterion === "population") {
+    return "Ordene a população";
+  }
+  if (criterion === "foundingYear" || criterion === "foundedYear") {
+    return "Ordene a fundação";
+  }
+  if (criterion === "formedYear") {
+    return "Ordene a criação";
+  }
+  if (criterion === "longevityYears") {
+    return "Ordene a duração";
+  }
+  if (criterion === "majorTitles") {
+    return "Ordene os títulos";
+  }
+  if (criterion === "lastTitleYear") {
+    return "Ordene o último título";
+  }
   return "Acerte a ordem";
 }
 
@@ -522,6 +759,24 @@ export function formatCriterionObjective(
   }
   if (criterion === "spotifyStreams") {
     return "Ordene do maior para o menor em streams";
+  }
+  if (criterion === "population") {
+    return "Ordene do mais populoso para o menos populoso";
+  }
+  if (criterion === "foundingYear" || criterion === "foundedYear") {
+    return "Ordene do mais antigo para o mais recente";
+  }
+  if (criterion === "formedYear") {
+    return "Ordene da banda mais antiga para a mais recente";
+  }
+  if (criterion === "longevityYears") {
+    return "Ordene da maior para a menor duração";
+  }
+  if (criterion === "majorTitles") {
+    return "Ordene do mais para o menos titulados";
+  }
+  if (criterion === "lastTitleYear") {
+    return "Ordene do título mais antigo para o mais recente";
   }
   return "";
 }
@@ -562,6 +817,30 @@ export function formatMetricValue(
       return `${(value / 1_000_000_000).toFixed(1)} bi streams`;
     }
     return `${Math.round(value / 1_000_000)} mi streams`;
+  }
+  if (criterion === "population") {
+    if (value >= 1_000_000_000) {
+      return `${(value / 1_000_000_000).toFixed(2).replace(".", ",")} bi`;
+    }
+    if (value >= 1_000_000) {
+      return `${Math.round(value / 1_000_000).toLocaleString("pt-BR")} mi`;
+    }
+    return value.toLocaleString("pt-BR");
+  }
+  if (criterion === "foundingYear" || criterion === "foundedYear") {
+    return `Fund. ${value}`;
+  }
+  if (criterion === "formedYear") {
+    return `Criada em ${value}`;
+  }
+  if (criterion === "longevityYears") {
+    return `${value} anos`;
+  }
+  if (criterion === "majorTitles") {
+    return `${value} títulos`;
+  }
+  if (criterion === "lastTitleYear") {
+    return `Último título ${value}`;
   }
   return String(value);
 }

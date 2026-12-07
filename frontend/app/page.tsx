@@ -1,5 +1,8 @@
 import { RankingGame } from "@/components/RankingGame";
 import type {
+  BandItem,
+  ClubItem,
+  CountryItem,
   FilmItem,
   PersonItem,
   SongItem,
@@ -7,6 +10,9 @@ import type {
 import type { Player, PlayersDataset } from "@/lib/players";
 import actorsDataset from "@/public/assets/actors/actors.json";
 import actressesDataset from "@/public/assets/actresses/actresses.json";
+import bandsDataset from "@/public/assets/bands/bands.json";
+import clubsDataset from "@/public/assets/clubs/clubs.json";
+import countriesDataset from "@/public/assets/countries/countries.json";
 import filmsDataset from "@/public/assets/films/films.json";
 import playersDataset from "@/public/assets/players/players.json";
 import songsDataset from "@/public/assets/songs/songs.json";
@@ -15,6 +21,9 @@ type ActorsDataset = { actors: PersonItem[] };
 type ActressesDataset = { actresses: PersonItem[] };
 type FilmsDataset = { films: FilmItem[] };
 type SongsDataset = { songs: SongItem[] };
+type CountriesDataset = { countries: CountryItem[] };
+type BandsDataset = { bands: BandItem[] };
+type ClubsDataset = { clubs: ClubItem[] };
 
 function loadPools() {
   const players = playersDataset as PlayersDataset;
@@ -22,6 +31,9 @@ function loadPools() {
   const actresses = actressesDataset as ActressesDataset;
   const films = filmsDataset as FilmsDataset;
   const songs = songsDataset as SongsDataset;
+  const countries = countriesDataset as CountriesDataset;
+  const bands = bandsDataset as BandsDataset;
+  const clubs = clubsDataset as ClubsDataset;
 
   return {
     football: players.players as Player[],
@@ -29,6 +41,9 @@ function loadPools() {
     actresses: actresses.actresses ?? [],
     films: films.films ?? [],
     songs: songs.songs ?? [],
+    countries: countries.countries ?? [],
+    bands: bands.bands ?? [],
+    clubs: clubs.clubs ?? [],
   };
 }
 

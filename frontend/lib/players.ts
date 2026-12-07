@@ -11,6 +11,8 @@ export type Player = {
   cleanSheets: number | null;
   /** Approximate year of birth; null when unknown. */
   birthYear: number | null;
+  /** Senior national teams represented (e.g. ["Brazil"]). Optional; does not affect draw filters. */
+  nationalTeams?: string[];
   photo: string;
   photoSource: string | null;
   /** True when a real JPG photo exists and is usable (not an SVG placeholder). */
