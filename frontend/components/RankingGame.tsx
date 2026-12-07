@@ -1,6 +1,12 @@
 "use client";
 
-import { useEffect, useMemo, useState, type CSSProperties } from "react";
+import {
+  useEffect,
+  useMemo,
+  useRef,
+  useState,
+  type CSSProperties,
+} from "react";
 import {
   CATEGORY_META,
   FAVORITES_DRAW,
@@ -263,6 +269,8 @@ export function RankingGame({ pools }: RankingGameProps) {
   const perfectScore =
     revealDone && mode === "metric" && rankingCorrect;
 
+  const slotsRailRef = useRef<HTMLElement | null>(null);
+
   useEffect(() => {
     if (phase !== "reveal") {
       return;
@@ -275,6 +283,33 @@ export function RankingGame({ pools }: RankingGameProps) {
     }, revealCount === 0 ? 350 : 520);
     return () => window.clearTimeout(timer);
   }, [phase, revealCount, slotCount]);
+
+  /** On mobile carousel, keep the slot just revealed snapped into view. */
+  useEffect(() => {
+    if (phase !== "reveal" || revealCount < 1) {
+      return;
+    }
+    if (
+      typeof window === "undefined" ||
+      !window.matchMedia("(max-width: 720px)").matches
+    ) {
+      return;
+    }
+    const rail = slotsRailRef.current;
+    if (!rail) {
+      return;
+    }
+    const activeIndex = revealCount - 1;
+    const card = rail.querySelector(`[data-slot-index="${activeIndex}"]`);
+    if (!(card instanceof HTMLElement)) {
+      return;
+    }
+    card.scrollIntoView({
+      behavior: "smooth",
+      inline: "center",
+      block: "nearest",
+    });
+  }, [phase, revealCount]);
 
   const celebrateVisible = perfectScore && celebrationActive;
 
@@ -900,6 +935,7 @@ export function RankingGame({ pools }: RankingGameProps) {
       </header>
 
       <section
+        ref={slotsRailRef}
         className={`slots-grid carousel-rail ${mode === "favorites" ? "slots-10" : ""} ${
           phase === "reveal" ? "revealing" : ""
         } ${isBoard ? "board-slots" : ""}`}
@@ -915,16 +951,20 @@ export function RankingGame({ pools }: RankingGameProps) {
             (mode === "favorites" || !isFilled);
           const canInteractBoard = phase === "playing" && isBoard;
           const revealed = phase === "reveal" && index < revealCount;
+          const revealingNow =
+            phase === "reveal" && revealCount > 0 && index === revealCount - 1;
           const correctness = slotCorrectness[index] ?? false;
           const slotSelected = Boolean(slot && selectedId === slot.id);
           return (
             <button
               key={`slot-${index}`}
               type="button"
+              data-slot-index={index}
               className={[
                 "rank-slot",
                 isFilled ? "filled" : "empty",
                 revealed ? "stat-revealed" : "",
+                revealingNow ? "slot-revealing" : "",
                 revealed && correctness ? "slot-correct" : "",
                 revealed && !correctness ? "slot-wrong" : "",
                 slotSelected ? "slot-selected" : "",
