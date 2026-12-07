@@ -33,6 +33,10 @@ export type PersonItem = {
   id: string;
   name: string;
   birthYear: number | null;
+  /** Height in centimeters for sorting; null when unknown. */
+  heightCm: number | null;
+  /** Calendar year of first credited film; null when unknown. */
+  firstFilmYear: number | null;
   photo: string;
   photoOk?: boolean;
   wikipediaTitle?: string;
@@ -68,8 +72,8 @@ export type SongItem = {
 
 export type CatalogItem = Player | PersonItem | FilmItem | SongItem;
 
-export type ActorCriterion = "birthYear";
-export type ActressCriterion = "birthYear";
+export type ActorCriterion = "birthYear" | "heightCm" | "firstFilmYear";
+export type ActressCriterion = "birthYear" | "heightCm" | "firstFilmYear";
 export type FilmCriterion = "boxOffice" | "releaseYear";
 export type SongCriterion = "spotifyStreams" | "releaseYear";
 
@@ -115,14 +119,14 @@ export const CATEGORY_META: Record<GameCategory, CategoryMeta> = {
     id: "actors",
     label: "Atores de Hollywood",
     eyebrow: "Hollywood · premiere",
-    tagline: "Tapete vermelho — atores de Hollywood, idade sob os holofotes.",
+    tagline: "Tapete vermelho — idade, altura e estreia sob os holofotes.",
     perfectTitle: "Premiere perfeita",
   },
   actresses: {
     id: "actresses",
     label: "Atrizes de Hollywood",
     eyebrow: "Hollywood · premiere",
-    tagline: "Noir glamouroso — atrizes de Hollywood sob os holofotes.",
+    tagline: "Noir glamouroso — idade, altura e estreia sob os holofotes.",
     perfectTitle: "Premiere perfeita",
   },
   films: {
@@ -146,7 +150,7 @@ export function criteriaForCategory(category: GameCategory): AnyCriterion[] {
     return [...FOOTBALL_CRITERIA];
   }
   if (category === "actors" || category === "actresses") {
-    return ["birthYear"];
+    return ["birthYear", "heightCm", "firstFilmYear"];
   }
   if (category === "films") {
     return ["boxOffice", "releaseYear"];
@@ -207,6 +211,12 @@ function personEligible(
     }
     if (criterion === "birthYear") {
       return hasValidYear(item.birthYear);
+    }
+    if (criterion === "heightCm") {
+      return typeof item.heightCm === "number" && item.heightCm >= 1;
+    }
+    if (criterion === "firstFilmYear") {
+      return hasValidYear(item.firstFilmYear);
     }
     return true;
   });
@@ -358,7 +368,11 @@ export function isAscendingCriterion(
   if (category === "football") {
     return isFootballAscending(criterion as FootballCriterion);
   }
-  return criterion === "birthYear" || criterion === "releaseYear";
+  return (
+    criterion === "birthYear" ||
+    criterion === "releaseYear" ||
+    criterion === "firstFilmYear"
+  );
 }
 
 export function getMetricValue(
@@ -371,6 +385,12 @@ export function getMetricValue(
   }
   if (criterion === "birthYear" && "birthYear" in item) {
     return item.birthYear ?? 0;
+  }
+  if (criterion === "heightCm" && "heightCm" in item) {
+    return item.heightCm ?? 0;
+  }
+  if (criterion === "firstFilmYear" && "firstFilmYear" in item) {
+    return item.firstFilmYear ?? 0;
   }
   if (criterion === "boxOffice" && "boxOffice" in item) {
     return item.boxOffice;
@@ -396,6 +416,12 @@ export function formatCriterionLabel(
   }
   if (criterion === "birthYear") {
     return "Ano de nascimento";
+  }
+  if (criterion === "heightCm") {
+    return "Altura";
+  }
+  if (criterion === "firstFilmYear") {
+    return "Ano do primeiro filme";
   }
   if (criterion === "boxOffice") {
     return "Bilheteria";
@@ -451,6 +477,12 @@ export function matchHeadline(
   if (criterion === "birthYear") {
     return "Ordene pela idade";
   }
+  if (criterion === "heightCm") {
+    return "Ordene pela altura";
+  }
+  if (criterion === "firstFilmYear") {
+    return "Ordene pela estreia";
+  }
   if (criterion === "boxOffice") {
     return "Ordene a bilheteria";
   }
@@ -476,6 +508,12 @@ export function formatCriterionObjective(
   if (criterion === "birthYear") {
     return "Ordene do mais velho para o mais novo";
   }
+  if (criterion === "heightCm") {
+    return "Ordene do mais alto para o mais baixo";
+  }
+  if (criterion === "firstFilmYear") {
+    return "Ordene de quem estreou antes para quem estreou depois";
+  }
   if (criterion === "boxOffice") {
     return "Ordene da maior para a menor bilheteria";
   }
@@ -499,6 +537,13 @@ export function formatMetricValue(
   const value = getMetricValue(item, category, criterion);
   if (criterion === "birthYear") {
     return `Nasc. ${value}`;
+  }
+  if (criterion === "heightCm") {
+    const meters = value / 100;
+    return `${meters.toFixed(2).replace(".", ",")} m`;
+  }
+  if (criterion === "firstFilmYear") {
+    return `Estreia ${value}`;
   }
   if (criterion === "boxOffice") {
     if (value >= 1_000_000_000) {

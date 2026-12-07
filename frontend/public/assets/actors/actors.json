@@ -13,7 +13,9 @@
       "birthYear": 1956,
       "photo": "/assets/actors/photos/tom-hanks.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/TomHanksPrincEdw031223_%2811_of_41%29_%28cropped%29.jpg/330px-TomHanksPrincEdw031223_%2811_of_41%29_%28cropped%29.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "heightCm": 183,
+      "firstFilmYear": 1980
     },
     {
       "id": "leonardo-dicaprio",
@@ -22,7 +24,9 @@
       "birthYear": 1974,
       "photo": "/assets/actors/photos/leonardo-dicaprio.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/LeoPTABFI191125-28_%28cropped%29.jpg/330px-LeoPTABFI191125-28_%28cropped%29.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "heightCm": 183,
+      "firstFilmYear": 1991
     },
     {
       "id": "denzel-washington",
@@ -31,7 +35,9 @@
       "birthYear": 1954,
       "photo": "/assets/actors/photos/denzel-washington.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Denzel_Washington_at_the_2025_Cannes_Film_Festival.jpg/330px-Denzel_Washington_at_the_2025_Cannes_Film_Festival.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "heightCm": 185,
+      "firstFilmYear": 1981
     },
     {
       "id": "brad-pitt",
@@ -40,7 +46,9 @@
       "birthYear": 1963,
       "photo": "/assets/actors/photos/brad-pitt.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Brad_Pitt-69858.jpg/330px-Brad_Pitt-69858.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "heightCm": 180,
+      "firstFilmYear": 1987
     },
     {
       "id": "robert-downey-jr",
@@ -49,7 +57,9 @@
       "birthYear": 1965,
       "photo": "/assets/actors/photos/robert-downey-jr.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/RobertDowneyJr-byPhilipRomano7_%28cropped%29.jpg/330px-RobertDowneyJr-byPhilipRomano7_%28cropped%29.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "heightCm": 174,
+      "firstFilmYear": 1970
     },
     {
       "id": "johnny-depp",
@@ -58,7 +68,9 @@
       "birthYear": 1963,
       "photo": "/assets/actors/photos/johnny-depp.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Johnny_Depp_2020.jpg/330px-Johnny_Depp_2020.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "heightCm": 178,
+      "firstFilmYear": 1984
     },
     {
       "id": "morgan-freeman",
@@ -67,7 +79,9 @@
       "birthYear": 1937,
       "photo": "/assets/actors/photos/morgan-freeman.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Morgan_Freeman_at_The_Pentagon_on_2_August_2023_-_230802-D-PM193-3363_%28cropped%29.jpg/330px-Morgan_Freeman_at_The_Pentagon_on_2_August_2023_-_230802-D-PM193-3363_%28cropped%29.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "heightCm": 188,
+      "firstFilmYear": 1964
     },
     {
       "id": "al-pacino",
@@ -76,7 +90,9 @@
       "birthYear": 1940,
       "photo": "/assets/actors/photos/al-pacino.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Al_Pacino_-_Killing_Castro_-_Q%26A_-_Tribeca_2026_-_by_%40JJxFile-23_%28cropped%29.jpg/330px-Al_Pacino_-_Killing_Castro_-_Q%26A_-_Tribeca_2026_-_by_%40JJxFile-23_%28cropped%29.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "heightCm": 170,
+      "firstFilmYear": 1969
     },
     {
       "id": "robert-de-niro",
@@ -85,7 +101,9 @@
       "birthYear": 1943,
       "photo": "/assets/actors/photos/robert-de-niro.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Robert_de_Niro_Cannes_Film_Festival_%283x4_cropped%29.jpg/330px-Robert_de_Niro_Cannes_Film_Festival_%283x4_cropped%29.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "heightCm": 178,
+      "firstFilmYear": 1965
     },
     {
       "id": "tom-cruise",
@@ -94,7 +112,9 @@
       "birthYear": 1962,
       "photo": "/assets/actors/photos/tom-cruise.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Tom_Cruise_at_53rd_Saturn_Awards_2026-01.jpg/330px-Tom_Cruise_at_53rd_Saturn_Awards_2026-01.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "heightCm": 170,
+      "firstFilmYear": 1981
     },
     {
       "id": "will-smith",
@@ -103,7 +123,9 @@
       "birthYear": 1968,
       "photo": "/assets/actors/photos/will-smith.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/TechCrunch_Disrupt_San_Francisco_2019_-_Day_1_%2848834070763%29_%28cropped%29.jpg/330px-TechCrunch_Disrupt_San_Francisco_2019_-_Day_1_%2848834070763%29_%28cropped%29.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "heightCm": 188,
+      "firstFilmYear": 1992
     },
     {
       "id": "matt-damon",
@@ -112,7 +134,9 @@
       "birthYear": 1970,
       "photo": "/assets/actors/photos/matt-damon.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/MattDamon-byPhilipRomano2.jpg/330px-MattDamon-byPhilipRomano2.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "heightCm": 178,
+      "firstFilmYear": 1988
     },
     {
       "id": "george-clooney",
@@ -121,7 +145,9 @@
       "birthYear": 1961,
       "photo": "/assets/actors/photos/george-clooney.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/George_Clooney_Jay_Kelly-19_%28cropped%29.jpg/330px-George_Clooney_Jay_Kelly-19_%28cropped%29.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "heightCm": 180,
+      "firstFilmYear": 1983
     },
     {
       "id": "harrison-ford",
@@ -130,7 +156,9 @@
       "birthYear": 1942,
       "photo": "/assets/actors/photos/harrison-ford.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Harrison_Ford_-_Televerse_2025-03.jpg/330px-Harrison_Ford_-_Televerse_2025-03.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "heightCm": 185,
+      "firstFilmYear": 1966
     },
     {
       "id": "samuel-l-jackson",
@@ -139,7 +167,9 @@
       "birthYear": 1948,
       "photo": "/assets/actors/photos/samuel-l-jackson.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/SamuelLJackson.jpg/330px-SamuelLJackson.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "heightCm": 189,
+      "firstFilmYear": 1972
     },
     {
       "id": "christian-bale",
@@ -148,7 +178,9 @@
       "birthYear": 1974,
       "photo": "/assets/actors/photos/christian-bale.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Christian_Bale-7837.jpg/330px-Christian_Bale-7837.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "heightCm": 183,
+      "firstFilmYear": 1987
     },
     {
       "id": "hugh-jackman",
@@ -157,7 +189,9 @@
       "birthYear": 1968,
       "photo": "/assets/actors/photos/hugh-jackman.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Hugh_Jackman_Is_This_Thing_On-68_%28cropped%29.jpg/330px-Hugh_Jackman_Is_This_Thing_On-68_%28cropped%29.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "heightCm": 190,
+      "firstFilmYear": 1994
     },
     {
       "id": "keanu-reeves",
@@ -166,7 +200,9 @@
       "birthYear": 1964,
       "photo": "/assets/actors/photos/keanu-reeves.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Keanu_Reeves_at_TIFF_2025_02_%28Cropped%29.jpg/330px-Keanu_Reeves_at_TIFF_2025_02_%28Cropped%29.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "heightCm": 186,
+      "firstFilmYear": 1986
     },
     {
       "id": "ryan-gosling",
@@ -175,7 +211,9 @@
       "birthYear": 1980,
       "photo": "/assets/actors/photos/ryan-gosling.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/GoslingBFI081223_%2810_of_30%29_%2853389077811%29_%28cropped%29.jpg/330px-GoslingBFI081223_%2810_of_30%29_%2853389077811%29_%28cropped%29.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "heightCm": 184,
+      "firstFilmYear": 1997
     },
     {
       "id": "chris-hemsworth",
@@ -184,7 +222,9 @@
       "birthYear": 1983,
       "photo": "/assets/actors/photos/chris-hemsworth.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Chris_Hemsworth_-_Crime_101.jpg/330px-Chris_Hemsworth_-_Crime_101.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "heightCm": 190,
+      "firstFilmYear": 2009
     },
     {
       "id": "chris-evans",
@@ -193,7 +233,9 @@
       "birthYear": 1981,
       "photo": "/assets/actors/photos/chris-evans.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Chris_Evans_at_the_2025_Toronto_International_Film_Festival_%28cropped%29.jpg/330px-Chris_Evans_at_the_2025_Toronto_International_Film_Festival_%28cropped%29.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "heightCm": 183,
+      "firstFilmYear": 2001
     },
     {
       "id": "chris-pratt",
@@ -202,7 +244,9 @@
       "birthYear": 1979,
       "photo": "/assets/actors/photos/chris-pratt.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Chris_Pratt_Jurassic_World_Fallen_Kingdom_Japan_Premiere_Red_Carpet_%283x4_cropped%29.jpg/330px-Chris_Pratt_Jurassic_World_Fallen_Kingdom_Japan_Premiere_Red_Carpet_%283x4_cropped%29.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "heightCm": 188,
+      "firstFilmYear": 2000
     },
     {
       "id": "mark-ruffalo",
@@ -211,7 +255,9 @@
       "birthYear": 1967,
       "photo": "/assets/actors/photos/mark-ruffalo.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Mark_Ruffalo_%2836201774756%29_%28cropped%29.jpg/330px-Mark_Ruffalo_%2836201774756%29_%28cropped%29.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "heightCm": 173,
+      "firstFilmYear": 1996
     },
     {
       "id": "benedict-cumberbatch",
@@ -220,7 +266,9 @@
       "birthYear": 1976,
       "photo": "/assets/actors/photos/benedict-cumberbatch.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Benedict_Cumberbatch-67555.jpg/330px-Benedict_Cumberbatch-67555.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "heightCm": 183,
+      "firstFilmYear": 2002
     },
     {
       "id": "michael-b-jordan",
@@ -229,7 +277,9 @@
       "birthYear": 1987,
       "photo": "/assets/actors/photos/michael-b-jordan.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Michael_B_Jordan_-_Sinners_%28cropped%29.jpg/330px-Michael_B_Jordan_-_Sinners_%28cropped%29.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "heightCm": 183,
+      "firstFilmYear": 2009
     },
     {
       "id": "idris-elba",
@@ -238,7 +288,9 @@
       "birthYear": 1972,
       "photo": "/assets/actors/photos/idris-elba.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Idris_Elba_A_House_of_Dynamite-21_%28cropped%29.jpg/330px-Idris_Elba_A_House_of_Dynamite-21_%28cropped%29.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "heightCm": 189,
+      "firstFilmYear": 1999
     },
     {
       "id": "daniel-craig",
@@ -247,7 +299,9 @@
       "birthYear": 1968,
       "photo": "/assets/actors/photos/daniel-craig.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Daniel_Craig_TIFF_2025_Red_Carpet_%28cropped%29.jpg/330px-Daniel_Craig_TIFF_2025_Red_Carpet_%28cropped%29.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "heightCm": 178,
+      "firstFilmYear": 1992
     },
     {
       "id": "joaquin-phoenix",
@@ -256,7 +310,9 @@
       "birthYear": 1974,
       "photo": "/assets/actors/photos/joaquin-phoenix.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Joaquin_Phoenix-64908_%28cropped%29.jpg/330px-Joaquin_Phoenix-64908_%28cropped%29.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "heightCm": 173,
+      "firstFilmYear": 1986
     },
     {
       "id": "anthony-hopkins",
@@ -265,7 +321,9 @@
       "birthYear": 1937,
       "photo": "/assets/actors/photos/anthony-hopkins.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Anthony_Hopkins_Red_Sea_Festival_2025_Portrait_%28cropped%29.jpg/330px-Anthony_Hopkins_Red_Sea_Festival_2025_Portrait_%28cropped%29.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "heightCm": 174,
+      "firstFilmYear": 1968
     },
     {
       "id": "ian-mckellen",
@@ -274,7 +332,9 @@
       "birthYear": 1939,
       "photo": "/assets/actors/photos/ian-mckellen.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/SDCC13_-_Ian_McKellen.jpg/330px-SDCC13_-_Ian_McKellen.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "heightCm": 180,
+      "firstFilmYear": 1969
     },
     {
       "id": "patrick-stewart",
@@ -283,7 +343,9 @@
       "birthYear": 1940,
       "photo": "/assets/actors/photos/patrick-stewart.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Patrick_Stewart_1999_%28retouch%29.jpg/330px-Patrick_Stewart_1999_%28retouch%29.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "heightCm": 178,
+      "firstFilmYear": 1975
     },
     {
       "id": "jake-gyllenhaal",
@@ -292,7 +354,9 @@
       "birthYear": 1980,
       "photo": "/assets/actors/photos/jake-gyllenhaal.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Jake_Gyllenhaal_2019_by_Glenn_Francis.jpg/330px-Jake_Gyllenhaal_2019_by_Glenn_Francis.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "heightCm": 182,
+      "firstFilmYear": 1991
     },
     {
       "id": "ryan-reynolds",
@@ -301,7 +365,9 @@
       "birthYear": 1976,
       "photo": "/assets/actors/photos/ryan-reynolds.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Deadpool_2_Japan_Premiere_Red_Carpet_Ryan_Reynolds_%28cropped%29.jpg/330px-Deadpool_2_Japan_Premiere_Red_Carpet_Ryan_Reynolds_%28cropped%29.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "heightCm": 188,
+      "firstFilmYear": 1999
     },
     {
       "id": "timothee-chalamet",
@@ -310,7 +376,9 @@
       "birthYear": 1995,
       "photo": "/assets/actors/photos/timothee-chalamet.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Timoth%C3%A9e_Chalamet-63482_%28cropped%29.jpg/330px-Timoth%C3%A9e_Chalamet-63482_%28cropped%29.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "heightCm": 178,
+      "firstFilmYear": 2014
     },
     {
       "id": "adam-driver",
@@ -319,7 +387,9 @@
       "birthYear": 1983,
       "photo": "/assets/actors/photos/adam-driver.svg",
       "photoSource": null,
-      "photoOk": false
+      "photoOk": false,
+      "heightCm": 189,
+      "firstFilmYear": 2011
     },
     {
       "id": "oscar-isaac",
@@ -328,7 +398,9 @@
       "birthYear": 1979,
       "photo": "/assets/actors/photos/oscar-isaac.svg",
       "photoSource": null,
-      "photoOk": false
+      "photoOk": false,
+      "heightCm": 174,
+      "firstFilmYear": 2006
     },
     {
       "id": "pedro-pascal",
@@ -337,7 +409,9 @@
       "birthYear": 1975,
       "photo": "/assets/actors/photos/pedro-pascal.svg",
       "photoSource": null,
-      "photoOk": false
+      "photoOk": false,
+      "heightCm": 178,
+      "firstFilmYear": 2005
     },
     {
       "id": "javier-bardem",
@@ -346,7 +420,9 @@
       "birthYear": 1969,
       "photo": "/assets/actors/photos/javier-bardem.svg",
       "photoSource": null,
-      "photoOk": false
+      "photoOk": false,
+      "heightCm": 181,
+      "firstFilmYear": 1992
     },
     {
       "id": "antonio-banderas",
@@ -355,7 +431,9 @@
       "birthYear": 1960,
       "photo": "/assets/actors/photos/antonio-banderas.svg",
       "photoSource": null,
-      "photoOk": false
+      "photoOk": false,
+      "heightCm": 174,
+      "firstFilmYear": 1982
     },
     {
       "id": "sean-connery",
@@ -364,7 +442,9 @@
       "birthYear": 1930,
       "photo": "/assets/actors/photos/sean-connery.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Sean_Connery_as_James_Bond_at_Switzerland_1964_%28two_thirds_crop%29.jpg/330px-Sean_Connery_as_James_Bond_at_Switzerland_1964_%28two_thirds_crop%29.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "heightCm": 188,
+      "firstFilmYear": 1957
     },
     {
       "id": "clint-eastwood",
@@ -373,7 +453,9 @@
       "birthYear": 1930,
       "photo": "/assets/actors/photos/clint-eastwood.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Clint_Eastwood_visits_MCB_Camp_Pendleton_%281%29_%28cropped%29.jpg/330px-Clint_Eastwood_visits_MCB_Camp_Pendleton_%281%29_%28cropped%29.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "heightCm": 193,
+      "firstFilmYear": 1955
     },
     {
       "id": "jack-nicholson",
@@ -382,7 +464,9 @@
       "birthYear": 1937,
       "photo": "/assets/actors/photos/jack-nicholson.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Jack_Nicholson_2002.jpg/330px-Jack_Nicholson_2002.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "heightCm": 177,
+      "firstFilmYear": 1958
     },
     {
       "id": "marlon-brando",
@@ -391,7 +475,9 @@
       "birthYear": 1924,
       "photo": "/assets/actors/photos/marlon-brando.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Marlon_Brando_publicity_for_One-Eyed_Jacks.png/330px-Marlon_Brando_publicity_for_One-Eyed_Jacks.png",
-      "photoOk": true
+      "photoOk": true,
+      "heightCm": 175,
+      "firstFilmYear": 1950
     },
     {
       "id": "paul-newman",
@@ -400,7 +486,9 @@
       "birthYear": 1925,
       "photo": "/assets/actors/photos/paul-newman.svg",
       "photoSource": null,
-      "photoOk": false
+      "photoOk": false,
+      "heightCm": 177,
+      "firstFilmYear": 1954
     },
     {
       "id": "steve-mcqueen",
@@ -409,7 +497,9 @@
       "birthYear": 1930,
       "photo": "/assets/actors/photos/steve-mcqueen.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Steve-McQueen-1968.jpg/330px-Steve-McQueen-1968.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "heightCm": 177,
+      "firstFilmYear": 1956
     },
     {
       "id": "dustin-hoffman",
@@ -418,7 +508,9 @@
       "birthYear": 1937,
       "photo": "/assets/actors/photos/dustin-hoffman.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Dustin_Hoffman_at_the_2025_Toronto_International_Film_Festival._02_%28cropped%29.jpg/330px-Dustin_Hoffman_at_the_2025_Toronto_International_Film_Festival._02_%28cropped%29.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "heightCm": 166,
+      "firstFilmYear": 1967
     },
     {
       "id": "gene-hackman",
@@ -427,7 +519,9 @@
       "birthYear": 1930,
       "photo": "/assets/actors/photos/gene-hackman.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Gene_Hackman_in_the_White_House%2C_1987.jpg/330px-Gene_Hackman_in_the_White_House%2C_1987.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "heightCm": 188,
+      "firstFilmYear": 1961
     },
     {
       "id": "robin-williams",
@@ -436,7 +530,9 @@
       "birthYear": 1951,
       "photo": "/assets/actors/photos/robin-williams.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Robin_Williams_1996_%28cropped%29_2.jpg/330px-Robin_Williams_1996_%28cropped%29_2.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "heightCm": 170,
+      "firstFilmYear": 1977
     },
     {
       "id": "jim-carrey",
@@ -445,7 +541,9 @@
       "birthYear": 1962,
       "photo": "/assets/actors/photos/jim-carrey.svg",
       "photoSource": null,
-      "photoOk": false
+      "photoOk": false,
+      "heightCm": 188,
+      "firstFilmYear": 1983
     },
     {
       "id": "eddie-murphy",
@@ -454,7 +552,9 @@
       "birthYear": 1961,
       "photo": "/assets/actors/photos/eddie-murphy.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Eddie_Murphy_by_David_Shankbone.jpg/330px-Eddie_Murphy_by_David_Shankbone.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "heightCm": 175,
+      "firstFilmYear": 1982
     },
     {
       "id": "steve-carell",
@@ -463,7 +563,9 @@
       "birthYear": 1962,
       "photo": "/assets/actors/photos/steve-carell.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Steve_Carell_-_The_40-Year-Old-Virgin.jpg/330px-Steve_Carell_-_The_40-Year-Old-Virgin.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "heightCm": 175,
+      "firstFilmYear": 2003
     },
     {
       "id": "seth-rogen",
@@ -472,7 +574,9 @@
       "birthYear": 1982,
       "photo": "/assets/actors/photos/seth-rogen.svg",
       "photoSource": null,
-      "photoOk": false
+      "photoOk": false,
+      "heightCm": 180,
+      "firstFilmYear": 2001
     },
     {
       "id": "jonah-hill",
@@ -481,7 +585,9 @@
       "birthYear": 1983,
       "photo": "/assets/actors/photos/jonah-hill.svg",
       "photoSource": null,
-      "photoOk": false
+      "photoOk": false,
+      "heightCm": 170,
+      "firstFilmYear": 2004
     },
     {
       "id": "paul-rudd",
@@ -490,7 +596,9 @@
       "birthYear": 1969,
       "photo": "/assets/actors/photos/paul-rudd.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Paul_Rudd_at_the_2026_New_York_Film_Festival-003.jpg/330px-Paul_Rudd_at_the_2026_New_York_Film_Festival-003.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "heightCm": 178,
+      "firstFilmYear": 1995
     },
     {
       "id": "jason-statham",
@@ -499,7 +607,9 @@
       "birthYear": 1967,
       "photo": "/assets/actors/photos/jason-statham.svg",
       "photoSource": null,
-      "photoOk": false
+      "photoOk": false,
+      "heightCm": 178,
+      "firstFilmYear": 1998
     },
     {
       "id": "dwayne-johnson",
@@ -508,7 +618,9 @@
       "birthYear": 1972,
       "photo": "/assets/actors/photos/dwayne-johnson.svg",
       "photoSource": null,
-      "photoOk": false
+      "photoOk": false,
+      "heightCm": 196,
+      "firstFilmYear": 2001
     },
     {
       "id": "vin-diesel",
@@ -517,7 +629,9 @@
       "birthYear": 1967,
       "photo": "/assets/actors/photos/vin-diesel.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Vin_Diesel_by_Gage_Skidmore_2.jpg/330px-Vin_Diesel_by_Gage_Skidmore_2.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "heightCm": 182,
+      "firstFilmYear": 1999
     },
     {
       "id": "bruce-willis",
@@ -526,7 +640,9 @@
       "birthYear": 1955,
       "photo": "/assets/actors/photos/bruce-willis.svg",
       "photoSource": null,
-      "photoOk": false
+      "photoOk": false,
+      "heightCm": 183,
+      "firstFilmYear": 1980
     },
     {
       "id": "arnold-schwarzenegger",
@@ -535,7 +651,9 @@
       "birthYear": 1947,
       "photo": "/assets/actors/photos/arnold-schwarzenegger.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Arnold_Schwarzenegger_-_Austrian_World_Summit_2026_BHO-2906.jpg/330px-Arnold_Schwarzenegger_-_Austrian_World_Summit_2026_BHO-2906.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "heightCm": 188,
+      "firstFilmYear": 1970
     },
     {
       "id": "sylvester-stallone",
@@ -544,7 +662,9 @@
       "birthYear": 1946,
       "photo": "/assets/actors/photos/sylvester-stallone.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/P20251206DT-0472_%283x4_cropped_on_Stallone_with_moderate_headroom%29.jpg/330px-P20251206DT-0472_%283x4_cropped_on_Stallone_with_moderate_headroom%29.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "heightCm": 177,
+      "firstFilmYear": 1970
     },
     {
       "id": "jackie-chan",
@@ -553,7 +673,9 @@
       "birthYear": 1954,
       "photo": "/assets/actors/photos/jackie-chan.svg",
       "photoSource": null,
-      "photoOk": false
+      "photoOk": false,
+      "heightCm": 174,
+      "firstFilmYear": 1971
     },
     {
       "id": "jet-li",
@@ -562,7 +684,9 @@
       "birthYear": 1963,
       "photo": "/assets/actors/photos/jet-li.svg",
       "photoSource": null,
-      "photoOk": false
+      "photoOk": false,
+      "heightCm": 168,
+      "firstFilmYear": 1982
     },
     {
       "id": "nicolas-cage",
@@ -571,7 +695,9 @@
       "birthYear": 1964,
       "photo": "/assets/actors/photos/nicolas-cage.svg",
       "photoSource": null,
-      "photoOk": false
+      "photoOk": false,
+      "heightCm": 183,
+      "firstFilmYear": 1981
     },
     {
       "id": "john-travolta",
@@ -580,7 +706,9 @@
       "birthYear": 1954,
       "photo": "/assets/actors/photos/john-travolta.svg",
       "photoSource": null,
-      "photoOk": false
+      "photoOk": false,
+      "heightCm": 188,
+      "firstFilmYear": 1975
     },
     {
       "id": "kevin-costner",
@@ -589,7 +717,9 @@
       "birthYear": 1955,
       "photo": "/assets/actors/photos/kevin-costner.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Kevin_Costner_at_81st_Venice_Film_Festival_%28cropped%29.jpg/330px-Kevin_Costner_at_81st_Venice_Film_Festival_%28cropped%29.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "heightCm": 185,
+      "firstFilmYear": 1981
     },
     {
       "id": "mel-gibson",
@@ -598,7 +728,9 @@
       "birthYear": 1956,
       "photo": "/assets/actors/photos/mel-gibson.svg",
       "photoSource": null,
-      "photoOk": false
+      "photoOk": false,
+      "heightCm": 177,
+      "firstFilmYear": 1977
     },
     {
       "id": "russell-crowe",
@@ -607,7 +739,9 @@
       "birthYear": 1964,
       "photo": "/assets/actors/photos/russell-crowe.svg",
       "photoSource": null,
-      "photoOk": false
+      "photoOk": false,
+      "heightCm": 182,
+      "firstFilmYear": 1990
     },
     {
       "id": "hugh-grant",
@@ -616,7 +750,9 @@
       "birthYear": 1960,
       "photo": "/assets/actors/photos/hugh-grant.svg",
       "photoSource": null,
-      "photoOk": false
+      "photoOk": false,
+      "heightCm": 180,
+      "firstFilmYear": 1987
     },
     {
       "id": "colin-firth",
@@ -625,7 +761,9 @@
       "birthYear": 1960,
       "photo": "/assets/actors/photos/colin-firth.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Colin_Firth_%2836124162705%29_%28cropped%29.jpg/330px-Colin_Firth_%2836124162705%29_%28cropped%29.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "heightCm": 187,
+      "firstFilmYear": 1984
     },
     {
       "id": "jude-law",
@@ -634,7 +772,9 @@
       "birthYear": 1972,
       "photo": "/assets/actors/photos/jude-law.svg",
       "photoSource": null,
-      "photoOk": false
+      "photoOk": false,
+      "heightCm": 180,
+      "firstFilmYear": 1994
     },
     {
       "id": "ewan-mcgregor",
@@ -643,7 +783,9 @@
       "birthYear": 1971,
       "photo": "/assets/actors/photos/ewan-mcgregor.svg",
       "photoSource": null,
-      "photoOk": false
+      "photoOk": false,
+      "heightCm": 178,
+      "firstFilmYear": 1994
     },
     {
       "id": "orlando-bloom",
@@ -652,7 +794,9 @@
       "birthYear": 1977,
       "photo": "/assets/actors/photos/orlando-bloom.svg",
       "photoSource": null,
-      "photoOk": false
+      "photoOk": false,
+      "heightCm": 180,
+      "firstFilmYear": 1997
     },
     {
       "id": "viggo-mortensen",
@@ -661,7 +805,9 @@
       "birthYear": 1958,
       "photo": "/assets/actors/photos/viggo-mortensen.svg",
       "photoSource": null,
-      "photoOk": false
+      "photoOk": false,
+      "heightCm": 180,
+      "firstFilmYear": 1985
     },
     {
       "id": "sean-penn",
@@ -670,7 +816,9 @@
       "birthYear": 1960,
       "photo": "/assets/actors/photos/sean-penn.svg",
       "photoSource": null,
-      "photoOk": false
+      "photoOk": false,
+      "heightCm": 173,
+      "firstFilmYear": 1981
     },
     {
       "id": "edward-norton",
@@ -679,7 +827,9 @@
       "birthYear": 1969,
       "photo": "/assets/actors/photos/edward-norton.svg",
       "photoSource": null,
-      "photoOk": false
+      "photoOk": false,
+      "heightCm": 183,
+      "firstFilmYear": 1996
     },
     {
       "id": "ralph-fiennes",
@@ -688,7 +838,9 @@
       "birthYear": 1962,
       "photo": "/assets/actors/photos/ralph-fiennes.svg",
       "photoSource": null,
-      "photoOk": false
+      "photoOk": false,
+      "heightCm": 180,
+      "firstFilmYear": 1992
     },
     {
       "id": "gary-oldman",
@@ -697,7 +849,9 @@
       "birthYear": 1958,
       "photo": "/assets/actors/photos/gary-oldman.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Gary_Oldman_%2813925515511%29_%28cropped%29.jpg/330px-Gary_Oldman_%2813925515511%29_%28cropped%29.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "heightCm": 174,
+      "firstFilmYear": 1986
     },
     {
       "id": "willem-dafoe",
@@ -706,7 +860,9 @@
       "birthYear": 1955,
       "photo": "/assets/actors/photos/willem-dafoe.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Willem_Dafoe_at_78th_Locarno_Film_Festival_%28cropped%29.jpg/330px-Willem_Dafoe_at_78th_Locarno_Film_Festival_%28cropped%29.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "heightCm": 175,
+      "firstFilmYear": 1981
     },
     {
       "id": "jeff-goldblum",
@@ -715,7 +871,9 @@
       "birthYear": 1952,
       "photo": "/assets/actors/photos/jeff-goldblum.svg",
       "photoSource": null,
-      "photoOk": false
+      "photoOk": false,
+      "heightCm": 194,
+      "firstFilmYear": 1974
     },
     {
       "id": "bill-murray",
@@ -724,7 +882,9 @@
       "birthYear": 1950,
       "photo": "/assets/actors/photos/bill-murray.svg",
       "photoSource": null,
-      "photoOk": false
+      "photoOk": false,
+      "heightCm": 185,
+      "firstFilmYear": 1979
     },
     {
       "id": "owen-wilson",
@@ -733,7 +893,9 @@
       "birthYear": 1968,
       "photo": "/assets/actors/photos/owen-wilson.svg",
       "photoSource": null,
-      "photoOk": false
+      "photoOk": false,
+      "heightCm": 180,
+      "firstFilmYear": 1996
     },
     {
       "id": "ben-stiller",
@@ -742,7 +904,9 @@
       "birthYear": 1965,
       "photo": "/assets/actors/photos/ben-stiller.svg",
       "photoSource": null,
-      "photoOk": false
+      "photoOk": false,
+      "heightCm": 173,
+      "firstFilmYear": 1987
     },
     {
       "id": "vince-vaughn",
@@ -751,7 +915,9 @@
       "birthYear": 1970,
       "photo": "/assets/actors/photos/vince-vaughn.svg",
       "photoSource": null,
-      "photoOk": false
+      "photoOk": false,
+      "heightCm": 196,
+      "firstFilmYear": 1996
     },
     {
       "id": "matthew-mcconaughey",
@@ -760,7 +926,9 @@
       "birthYear": 1969,
       "photo": "/assets/actors/photos/matthew-mcconaughey.svg",
       "photoSource": null,
-      "photoOk": false
+      "photoOk": false,
+      "heightCm": 182,
+      "firstFilmYear": 1993
     },
     {
       "id": "woody-harrelson",
@@ -769,7 +937,9 @@
       "birthYear": 1961,
       "photo": "/assets/actors/photos/woody-harrelson.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Woody_Harrelson_191020-N-NU281-1028_%28cropped%29.jpg/330px-Woody_Harrelson_191020-N-NU281-1028_%28cropped%29.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "heightCm": 178,
+      "firstFilmYear": 1986
     },
     {
       "id": "john-goodman",
@@ -778,7 +948,9 @@
       "birthYear": 1952,
       "photo": "/assets/actors/photos/john-goodman.svg",
       "photoSource": null,
-      "photoOk": false
+      "photoOk": false,
+      "heightCm": 188,
+      "firstFilmYear": 1983
     },
     {
       "id": "forest-whitaker",
@@ -787,7 +959,9 @@
       "birthYear": 1961,
       "photo": "/assets/actors/photos/forest-whitaker.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Forest_Whitaker_TIFF_2026_02_%28cropped%29.jpg/330px-Forest_Whitaker_TIFF_2026_02_%28cropped%29.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "heightCm": 188,
+      "firstFilmYear": 1982
     },
     {
       "id": "jamie-foxx",
@@ -796,7 +970,9 @@
       "birthYear": 1967,
       "photo": "/assets/actors/photos/jamie-foxx.svg",
       "photoSource": null,
-      "photoOk": false
+      "photoOk": false,
+      "heightCm": 175,
+      "firstFilmYear": 1992
     },
     {
       "id": "don-cheadle",
@@ -805,7 +981,9 @@
       "birthYear": 1964,
       "photo": "/assets/actors/photos/don-cheadle.svg",
       "photoSource": null,
-      "photoOk": false
+      "photoOk": false,
+      "heightCm": 173,
+      "firstFilmYear": 1987
     },
     {
       "id": "mahershala-ali",
@@ -814,7 +992,9 @@
       "birthYear": 1974,
       "photo": "/assets/actors/photos/mahershala-ali.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Mahershala_Ali_at_TIFF_2026_01.jpg/330px-Mahershala_Ali_at_TIFF_2026_01.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "heightCm": 178,
+      "firstFilmYear": 2001
     },
     {
       "id": "chadwick-boseman",
@@ -823,7 +1003,9 @@
       "birthYear": 1976,
       "photo": "/assets/actors/photos/chadwick-boseman.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Chadwick_Boseman_by_Gage_Skidmore_July_2017_%28cropped%29.jpg/330px-Chadwick_Boseman_by_Gage_Skidmore_July_2017_%28cropped%29.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "heightCm": 183,
+      "firstFilmYear": 2008
     },
     {
       "id": "john-david-washington",
@@ -832,7 +1014,9 @@
       "birthYear": 1984,
       "photo": "/assets/actors/photos/john-david-washington.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/John_David_Washington_in_2024.jpg/330px-John_David_Washington_in_2024.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "heightCm": 178,
+      "firstFilmYear": 2017
     },
     {
       "id": "lakeith-stanfield",
@@ -841,7 +1025,9 @@
       "birthYear": 1991,
       "photo": "/assets/actors/photos/lakeith-stanfield.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/LaKeith_Stanfield_by_Gage_Skidmore.jpg/330px-LaKeith_Stanfield_by_Gage_Skidmore.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "heightCm": 183,
+      "firstFilmYear": 2013
     },
     {
       "id": "dev-patel",
@@ -850,7 +1036,9 @@
       "birthYear": 1990,
       "photo": "/assets/actors/photos/dev-patel.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Dev_Patel_%2829870651654%29.jpg/330px-Dev_Patel_%2829870651654%29.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "heightCm": 185,
+      "firstFilmYear": 2008
     },
     {
       "id": "riz-ahmed",
@@ -859,7 +1047,9 @@
       "birthYear": 1982,
       "photo": "/assets/actors/photos/riz-ahmed.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Riz_Ahmed-7658_%28cropped%29.jpg/330px-Riz_Ahmed-7658_%28cropped%29.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "heightCm": 173,
+      "firstFilmYear": 2006
     },
     {
       "id": "andrew-garfield",
@@ -868,7 +1058,9 @@
       "birthYear": 1983,
       "photo": "/assets/actors/photos/andrew-garfield.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Andrew_Garfield_at_the_2026_New_York_Film_Festival-18.jpg/330px-Andrew_Garfield_at_the_2026_New_York_Film_Festival-18.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "heightCm": 180,
+      "firstFilmYear": 2007
     },
     {
       "id": "tobey-maguire",
@@ -877,7 +1069,9 @@
       "birthYear": 1975,
       "photo": "/assets/actors/photos/tobey-maguire.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Tobey_Maguire_2014.jpg/330px-Tobey_Maguire_2014.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "heightCm": 173,
+      "firstFilmYear": 1993
     },
     {
       "id": "tom-holland",
@@ -886,7 +1080,9 @@
       "birthYear": 1996,
       "photo": "/assets/actors/photos/tom-holland.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/TomHolland-byPhilipRomano.jpg/330px-TomHolland-byPhilipRomano.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "heightCm": 173,
+      "firstFilmYear": 2012
     },
     {
       "id": "austin-butler",
@@ -895,7 +1091,9 @@
       "birthYear": 1991,
       "photo": "/assets/actors/photos/austin-butler.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Austin_Butler_at_the_2025_Cannes_Film_Festival_02.jpg/330px-Austin_Butler_at_the_2025_Cannes_Film_Festival_02.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "heightCm": 178,
+      "firstFilmYear": 2012
     },
     {
       "id": "barry-keoghan",
@@ -904,7 +1102,9 @@
       "birthYear": 1992,
       "photo": "/assets/actors/photos/barry-keoghan.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Barry_Keoghan_at_the_2024_Toronto_International_Film_Festival_%28cropped%29.jpg/330px-Barry_Keoghan_at_the_2024_Toronto_International_Film_Festival_%28cropped%29.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "heightCm": 173,
+      "firstFilmYear": 2016
     }
   ]
 }

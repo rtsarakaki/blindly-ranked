@@ -900,7 +900,7 @@ export function RankingGame({ pools }: RankingGameProps) {
       </header>
 
       <section
-        className={`slots-grid ${mode === "favorites" ? "slots-10" : ""} ${
+        className={`slots-grid carousel-rail ${mode === "favorites" ? "slots-10" : ""} ${
           phase === "reveal" ? "revealing" : ""
         } ${isBoard ? "board-slots" : ""}`}
         aria-label={`Ranking de ${slotCount}`}
@@ -1019,7 +1019,7 @@ export function RankingGame({ pools }: RankingGameProps) {
                   ocultos.
                 </p>
               </div>
-              <div className="tray-grid">
+              <div className="tray-grid carousel-rail">
                 {tray.map((item) => {
                   const selected = selectedId === item.id;
                   return (
@@ -1183,12 +1183,20 @@ export function RankingGame({ pools }: RankingGameProps) {
             </h2>
             <p>
               {rankingCorrect
-                ? isAscendingCriterion(category, criterion)
-                  ? "Você ordenou do mais antigo / mais velho para o mais novo."
-                  : `Você ordenou do maior para o menor em ${formatCriterionLabel(category, criterion).toLowerCase()}.`
-                : isAscendingCriterion(category, criterion)
-                  ? "O 1º deveria ser o mais antigo / mais velho."
-                  : `O 1º deveria ter o maior valor de ${formatCriterionLabel(category, criterion).toLowerCase()}.`}
+                ? criterion === "firstFilmYear"
+                  ? "Você ordenou de quem estreou antes para quem estreou depois."
+                  : isAscendingCriterion(category, criterion)
+                    ? "Você ordenou do mais antigo / mais velho para o mais novo."
+                    : criterion === "heightCm"
+                      ? "Você ordenou do mais alto para o mais baixo."
+                      : `Você ordenou do maior para o menor em ${formatCriterionLabel(category, criterion).toLowerCase()}.`
+                : criterion === "firstFilmYear"
+                  ? "O 1º deveria ser quem estreou antes (menor ano)."
+                  : isAscendingCriterion(category, criterion)
+                    ? "O 1º deveria ser o mais antigo / mais velho."
+                    : criterion === "heightCm"
+                      ? "O 1º deveria ser o mais alto."
+                      : `O 1º deveria ter o maior valor de ${formatCriterionLabel(category, criterion).toLowerCase()}.`}
             </p>
             <button type="button" onClick={returnToModeSetup}>
               Nova partida

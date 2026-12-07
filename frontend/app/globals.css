@@ -1425,3 +1425,80 @@ input {
     width: min(100% - 1.25rem, 1320px);
   }
 }
+
+/* —— Mobile carousels: ranking slots + ver-todos tray —— */
+@media (max-width: 720px) {
+  .carousel-rail.slots-grid,
+  .carousel-rail.slots-grid.slots-10,
+  .carousel-rail.tray-grid {
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: stretch;
+    gap: 0.75rem;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scroll-snap-type: x mandatory;
+    scroll-padding-inline: 0.85rem;
+    -webkit-overflow-scrolling: touch;
+    overscroll-behavior-x: contain;
+    padding-block: 0.15rem 0.55rem;
+    padding-inline: 0.15rem 1.35rem;
+    margin-inline: 0;
+    grid-template-columns: none;
+    mask-image: linear-gradient(
+      90deg,
+      #000 0%,
+      #000 calc(100% - 2.25rem),
+      transparent 100%
+    );
+    scrollbar-width: thin;
+    scrollbar-color: color-mix(in srgb, var(--accent) 45%, transparent) transparent;
+  }
+
+  .carousel-rail.slots-grid::-webkit-scrollbar,
+  .carousel-rail.tray-grid::-webkit-scrollbar {
+    height: 4px;
+  }
+
+  .carousel-rail.slots-grid::-webkit-scrollbar-thumb,
+  .carousel-rail.tray-grid::-webkit-scrollbar-thumb {
+    background: color-mix(in srgb, var(--accent) 40%, transparent);
+    border-radius: 999px;
+  }
+
+  .carousel-rail.slots-grid > .rank-slot {
+    flex: 0 0 min(68vw, 13.5rem);
+    width: min(68vw, 13.5rem);
+    min-height: 11.5rem;
+    scroll-snap-align: start;
+    scroll-snap-stop: normal;
+  }
+
+  .carousel-rail.tray-grid > .tray-card {
+    flex: 0 0 min(58vw, 11.5rem);
+    width: min(58vw, 11.5rem);
+    scroll-snap-align: start;
+    scroll-snap-stop: normal;
+  }
+
+  .carousel-rail.tray-grid > .tray-empty {
+    flex: 0 0 min(80vw, 18rem);
+    width: min(80vw, 18rem);
+    scroll-snap-align: start;
+  }
+
+  .candidate-tray .carousel-rail.tray-grid {
+    margin-inline: -0.35rem;
+    padding-inline: 0.35rem 1.5rem;
+  }
+
+  .carousel-rail .slot-photo,
+  .carousel-rail .tray-photo {
+    max-height: 7.5rem;
+  }
+
+  .carousel-rail.slots-grid > .rank-slot strong,
+  .carousel-rail.tray-grid > .tray-card strong {
+    font-size: 0.95rem;
+  }
+}

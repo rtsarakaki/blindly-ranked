@@ -147,6 +147,8 @@ def build_actors() -> list[dict]:
                 "name": name,
                 "wikipediaTitle": wiki,
                 "birthYear": birth_year,
+                "heightCm": None,
+                "firstFilmYear": None,
                 "photo": f"{ASSET_PREFIX}/{key}.jpg",
                 "photoSource": None,
                 "photoOk": False,
