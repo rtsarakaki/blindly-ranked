@@ -10,6 +10,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 
 from asset_utils import enrich_photos, slugify, sync_photo_ok, write_dataset  # noqa: E402
+from film_pt_titles import pt_title  # noqa: E402
 
 OUT_DIR = ROOT / "frontend" / "public" / "assets" / "films"
 PHOTOS_DIR = OUT_DIR / "photos"
@@ -18,7 +19,8 @@ README_PATH = OUT_DIR / "README.md"
 TARGET_COUNT = 200
 ASSET_PREFIX = "/assets/films/photos"
 
-# title, wikipediaTitle, boxOfficeUSD (approx worldwide), releaseYear
+# original English title (stable id source), wikipediaTitle, boxOfficeUSD, releaseYear
+# Display title/name uses Brazilian Portuguese via film_pt_titles.pt_title()
 FILMS: list[tuple[str, str, int, int]] = [
     ("Avatar", "Avatar_(2009_film)", 2_923_000_000, 2009),
     ("Avengers: Endgame", "Avengers:_Endgame", 2_799_000_000, 2019),
@@ -273,18 +275,20 @@ FILMS: list[tuple[str, str, int, int]] = [
 def build_films() -> list[dict]:
     seen: set[str] = set()
     out: list[dict] = []
-    for title, wiki, box_office, year in FILMS:
-        key = slugify(f"{title}-{year}")
+    for original, wiki, box_office, year in FILMS:
+        key = slugify(f"{original}-{year}")
         wiki_key = wiki.lower()
         if key in seen or wiki_key in seen:
             continue
         seen.add(key)
         seen.add(wiki_key)
+        display = pt_title(original)
         out.append(
             {
                 "id": key,
-                "title": title,
-                "name": title,
+                "title": display,
+                "name": display,
+                "originalTitle": original,
                 "wikipediaTitle": wiki,
                 "boxOffice": box_office,
                 "releaseYear": year,
@@ -308,21 +312,28 @@ def write_readme() -> None:
 
 | Field | Meaning |
 | --- | --- |
-| `title` / `name` | Display title |
+| `title` / `name` | Display title in **Brazilian Portuguese** (common theatrical name) |
+| `originalTitle` | English original title (reference; ids stay based on this) |
 | `boxOffice` | Approximate worldwide box office in USD |
 | `releaseYear` | Year of theatrical release |
 | `photo` | Local poster/thumb under `/assets/films/photos/` |
 | `photoOk` | `true` when a real JPG exists |
 
+## Titles
+
+Display names use the usual BR release title (e.g. *O Poderoso Chefão*, *Interestelar*).  
+Stable photo ids keep the English slug (`the-godfather-1972.jpg`). Mapping lives in `scripts/film_pt_titles.py`.
+
 ## Honesty
 
-Box-office figures are approximate (rounded, often cited worldwide totals) for gameplay — not audited financial data.
+Box-office figures are approximate (rounded, often cited worldwide totals) for gameplay — not audited financial data. PT titles are the common Brazilian market names, not a legal localization audit.
 
 ## Regenerate
 
 ```bash
 python3 scripts/generate_films_dataset.py
 python3 scripts/generate_films_dataset.py --sync-photos
+python3 scripts/apply_film_pt_titles.py
 ```
 """,
         encoding="utf-8",
@@ -352,6 +363,8 @@ def main() -> None:
             "version": 1,
             "count": len(enriched),
             "fields": {
+                "title": "Brazilian Portuguese display title",
+                "originalTitle": "English original title (id source)",
                 "boxOffice": "Approximate worldwide box office USD",
                 "releaseYear": "Theatrical release year",
                 "photoOk": "True when a usable JPG poster exists",
@@ -369,3 +382,4 @@ if __name__ == "__main__":
         print(f"Synced photoOk: true={ok} false={bad}")
     else:
         main()
+

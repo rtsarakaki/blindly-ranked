@@ -4,7 +4,9 @@
   "fields": {
     "boxOffice": "Approximate worldwide box office USD",
     "releaseYear": "Theatrical release year",
-    "photoOk": "True when usable JPG exists"
+    "photoOk": "True when usable JPG exists",
+    "title": "Brazilian Portuguese display title",
+    "originalTitle": "English original title (id source)"
   },
   "films": [
     {
@@ -16,29 +18,32 @@
       "releaseYear": 2009,
       "photo": "/assets/films/photos/avatar-2009.jpg",
       "photoSource": "https://upload.wikimedia.org/wikipedia/en/d/d6/Avatar_%282009_film%29_poster.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "originalTitle": "Avatar"
     },
     {
       "id": "avengers-endgame-2019",
-      "title": "Avengers: Endgame",
-      "name": "Avengers: Endgame",
+      "title": "Vingadores: Ultimato",
+      "name": "Vingadores: Ultimato",
       "wikipediaTitle": "Avengers:_Endgame",
       "boxOffice": 2799000000,
       "releaseYear": 2019,
       "photo": "/assets/films/photos/avengers-endgame-2019.jpg",
       "photoSource": "https://upload.wikimedia.org/wikipedia/en/0/0d/Avengers_Endgame_poster.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "originalTitle": "Avengers: Endgame"
     },
     {
       "id": "avatar-the-way-of-water-2022",
-      "title": "Avatar: The Way of Water",
-      "name": "Avatar: The Way of Water",
+      "title": "Avatar: O Caminho da Água",
+      "name": "Avatar: O Caminho da Água",
       "wikipediaTitle": "Avatar:_The_Way_of_Water",
       "boxOffice": 2320000000,
       "releaseYear": 2022,
       "photo": "/assets/films/photos/avatar-the-way-of-water-2022.jpg",
       "photoSource": "https://upload.wikimedia.org/wikipedia/en/5/54/Avatar_The_Way_of_Water_poster.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "originalTitle": "Avatar: The Way of Water"
     },
     {
       "id": "titanic-1997",
@@ -49,84 +54,92 @@
       "releaseYear": 1997,
       "photo": "/assets/films/photos/titanic-1997.jpg",
       "photoSource": "https://upload.wikimedia.org/wikipedia/en/1/18/Titanic_%281997_film%29_poster.png",
-      "photoOk": true
+      "photoOk": true,
+      "originalTitle": "Titanic"
     },
     {
       "id": "star-wars-the-force-awakens-2015",
-      "title": "Star Wars: The Force Awakens",
-      "name": "Star Wars: The Force Awakens",
+      "title": "Star Wars: O Despertar da Força",
+      "name": "Star Wars: O Despertar da Força",
       "wikipediaTitle": "Star_Wars:_The_Force_Awakens",
       "boxOffice": 2071000000,
       "releaseYear": 2015,
       "photo": "/assets/films/photos/star-wars-the-force-awakens-2015.svg",
       "photoSource": null,
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "Star Wars: The Force Awakens"
     },
     {
       "id": "avengers-infinity-war-2018",
-      "title": "Avengers: Infinity War",
-      "name": "Avengers: Infinity War",
+      "title": "Vingadores: Guerra Infinita",
+      "name": "Vingadores: Guerra Infinita",
       "wikipediaTitle": "Avengers:_Infinity_War",
       "boxOffice": 2052000000,
       "releaseYear": 2018,
       "photo": "/assets/films/photos/avengers-infinity-war-2018.svg",
       "photoSource": "https://upload.wikimedia.org/wikipedia/en/4/4d/Avengers_Infinity_War_poster.jpg",
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "Avengers: Infinity War"
     },
     {
       "id": "spider-man-no-way-home-2021",
-      "title": "Spider-Man: No Way Home",
-      "name": "Spider-Man: No Way Home",
+      "title": "Homem-Aranha: Sem Volta para Casa",
+      "name": "Homem-Aranha: Sem Volta para Casa",
       "wikipediaTitle": "Spider-Man:_No_Way_Home",
       "boxOffice": 1921000000,
       "releaseYear": 2021,
       "photo": "/assets/films/photos/spider-man-no-way-home-2021.svg",
       "photoSource": "https://upload.wikimedia.org/wikipedia/en/0/00/Spider-Man_No_Way_Home_poster.jpg",
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "Spider-Man: No Way Home"
     },
     {
       "id": "jurassic-world-2015",
-      "title": "Jurassic World",
-      "name": "Jurassic World",
+      "title": "Jurassic World: O Mundo dos Dinossauros",
+      "name": "Jurassic World: O Mundo dos Dinossauros",
       "wikipediaTitle": "Jurassic_World",
       "boxOffice": 1671000000,
       "releaseYear": 2015,
       "photo": "/assets/films/photos/jurassic-world-2015.jpg",
       "photoSource": "https://upload.wikimedia.org/wikipedia/en/6/6e/Jurassic_World_poster.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "originalTitle": "Jurassic World"
     },
     {
       "id": "the-lion-king-2019",
-      "title": "The Lion King",
-      "name": "The Lion King",
+      "title": "O Rei Leão",
+      "name": "O Rei Leão",
       "wikipediaTitle": "The_Lion_King_(2019_film)",
       "boxOffice": 1663000000,
       "releaseYear": 2019,
       "photo": "/assets/films/photos/the-lion-king-2019.svg",
       "photoSource": null,
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "The Lion King"
     },
     {
       "id": "the-avengers-2012",
-      "title": "The Avengers",
-      "name": "The Avengers",
+      "title": "Os Vingadores",
+      "name": "Os Vingadores",
       "wikipediaTitle": "The_Avengers_(2012_film)",
       "boxOffice": 1519000000,
       "releaseYear": 2012,
       "photo": "/assets/films/photos/the-avengers-2012.jpg",
       "photoSource": "https://upload.wikimedia.org/wikipedia/en/8/8a/The_Avengers_%282012_film%29_poster.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "originalTitle": "The Avengers"
     },
     {
       "id": "furious-7-2015",
-      "title": "Furious 7",
-      "name": "Furious 7",
+      "title": "Velozes & Furiosos 7",
+      "name": "Velozes & Furiosos 7",
       "wikipediaTitle": "Furious_7",
       "boxOffice": 1515000000,
       "releaseYear": 2015,
       "photo": "/assets/films/photos/furious-7-2015.svg",
       "photoSource": null,
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "Furious 7"
     },
     {
       "id": "top-gun-maverick-2022",
@@ -137,18 +150,20 @@
       "releaseYear": 2022,
       "photo": "/assets/films/photos/top-gun-maverick-2022.svg",
       "photoSource": "https://upload.wikimedia.org/wikipedia/en/1/13/Top_Gun_Maverick_Poster.jpg",
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "Top Gun: Maverick"
     },
     {
       "id": "frozen-ii-2019",
-      "title": "Frozen II",
-      "name": "Frozen II",
+      "title": "Frozen 2",
+      "name": "Frozen 2",
       "wikipediaTitle": "Frozen_II",
       "boxOffice": 1450000000,
       "releaseYear": 2019,
       "photo": "/assets/films/photos/frozen-ii-2019.svg",
       "photoSource": null,
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "Frozen II"
     },
     {
       "id": "barbie-2023",
@@ -159,128 +174,140 @@
       "releaseYear": 2023,
       "photo": "/assets/films/photos/barbie-2023.jpg",
       "photoSource": "https://upload.wikimedia.org/wikipedia/en/0/0b/Barbie_2023_poster.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "originalTitle": "Barbie"
     },
     {
       "id": "avengers-age-of-ultron-2015",
-      "title": "Avengers: Age of Ultron",
-      "name": "Avengers: Age of Ultron",
+      "title": "Vingadores: Era de Ultron",
+      "name": "Vingadores: Era de Ultron",
       "wikipediaTitle": "Avengers:_Age_of_Ultron",
       "boxOffice": 1405000000,
       "releaseYear": 2015,
       "photo": "/assets/films/photos/avengers-age-of-ultron-2015.svg",
       "photoSource": null,
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "Avengers: Age of Ultron"
     },
     {
       "id": "the-super-mario-bros-movie-2023",
-      "title": "The Super Mario Bros. Movie",
-      "name": "The Super Mario Bros. Movie",
+      "title": "Super Mario Bros. O Filme",
+      "name": "Super Mario Bros. O Filme",
       "wikipediaTitle": "The_Super_Mario_Bros._Movie",
       "boxOffice": 1361000000,
       "releaseYear": 2023,
       "photo": "/assets/films/photos/the-super-mario-bros-movie-2023.svg",
       "photoSource": null,
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "The Super Mario Bros. Movie"
     },
     {
       "id": "black-panther-2018",
-      "title": "Black Panther",
-      "name": "Black Panther",
+      "title": "Pantera Negra",
+      "name": "Pantera Negra",
       "wikipediaTitle": "Black_Panther_(film)",
       "boxOffice": 1349000000,
       "releaseYear": 2018,
       "photo": "/assets/films/photos/black-panther-2018.svg",
       "photoSource": "https://upload.wikimedia.org/wikipedia/en/d/d6/Black_Panther_%28film%29_poster.jpg",
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "Black Panther"
     },
     {
       "id": "harry-potter-and-the-deathly-hallows-part-2-2011",
-      "title": "Harry Potter and the Deathly Hallows – Part 2",
-      "name": "Harry Potter and the Deathly Hallows – Part 2",
+      "title": "Harry Potter e as Relíquias da Morte: Parte 2",
+      "name": "Harry Potter e as Relíquias da Morte: Parte 2",
       "wikipediaTitle": "Harry_Potter_and_the_Deathly_Hallows_–_Part_2",
       "boxOffice": 1342000000,
       "releaseYear": 2011,
       "photo": "/assets/films/photos/harry-potter-and-the-deathly-hallows-part-2-2011.jpg",
       "photoSource": "https://upload.wikimedia.org/wikipedia/en/d/df/Harry_Potter_and_the_Deathly_Hallows_%E2%80%93_Part_2.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "originalTitle": "Harry Potter and the Deathly Hallows – Part 2"
     },
     {
       "id": "star-wars-the-last-jedi-2017",
-      "title": "Star Wars: The Last Jedi",
-      "name": "Star Wars: The Last Jedi",
+      "title": "Star Wars: Os Últimos Jedi",
+      "name": "Star Wars: Os Últimos Jedi",
       "wikipediaTitle": "Star_Wars:_The_Last_Jedi",
       "boxOffice": 1333000000,
       "releaseYear": 2017,
       "photo": "/assets/films/photos/star-wars-the-last-jedi-2017.jpg",
       "photoSource": "https://upload.wikimedia.org/wikipedia/en/7/7f/Star_Wars_The_Last_Jedi.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "originalTitle": "Star Wars: The Last Jedi"
     },
     {
       "id": "jurassic-world-fallen-kingdom-2018",
-      "title": "Jurassic World: Fallen Kingdom",
-      "name": "Jurassic World: Fallen Kingdom",
+      "title": "Jurassic World: Reino Ameaçado",
+      "name": "Jurassic World: Reino Ameaçado",
       "wikipediaTitle": "Jurassic_World:_Fallen_Kingdom",
       "boxOffice": 1310000000,
       "releaseYear": 2018,
       "photo": "/assets/films/photos/jurassic-world-fallen-kingdom-2018.jpg",
       "photoSource": "https://upload.wikimedia.org/wikipedia/en/c/c6/Jurassic_World_Fallen_Kingdom.png",
-      "photoOk": true
+      "photoOk": true,
+      "originalTitle": "Jurassic World: Fallen Kingdom"
     },
     {
       "id": "frozen-2013",
-      "title": "Frozen",
-      "name": "Frozen",
+      "title": "Frozen: Uma Aventura Congelante",
+      "name": "Frozen: Uma Aventura Congelante",
       "wikipediaTitle": "Frozen_(2013_film)",
       "boxOffice": 1290000000,
       "releaseYear": 2013,
       "photo": "/assets/films/photos/frozen-2013.svg",
       "photoSource": null,
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "Frozen"
     },
     {
       "id": "beauty-and-the-beast-2017",
-      "title": "Beauty and the Beast",
-      "name": "Beauty and the Beast",
+      "title": "A Bela e a Fera",
+      "name": "A Bela e a Fera",
       "wikipediaTitle": "Beauty_and_the_Beast_(2017_film)",
       "boxOffice": 1264000000,
       "releaseYear": 2017,
       "photo": "/assets/films/photos/beauty-and-the-beast-2017.jpg",
       "photoSource": "https://upload.wikimedia.org/wikipedia/en/d/d6/Beauty_and_the_Beast_2017_poster.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "originalTitle": "Beauty and the Beast"
     },
     {
       "id": "incredibles-2-2018",
-      "title": "Incredibles 2",
-      "name": "Incredibles 2",
+      "title": "Os Incríveis 2",
+      "name": "Os Incríveis 2",
       "wikipediaTitle": "Incredibles_2",
       "boxOffice": 1243000000,
       "releaseYear": 2018,
       "photo": "/assets/films/photos/incredibles-2-2018.svg",
       "photoSource": "https://upload.wikimedia.org/wikipedia/en/1/1f/Incredibles_2_%282018_animated_film%29.jpg",
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "Incredibles 2"
     },
     {
       "id": "the-fate-of-the-furious-2017",
-      "title": "The Fate of the Furious",
-      "name": "The Fate of the Furious",
+      "title": "Velozes & Furiosos 8",
+      "name": "Velozes & Furiosos 8",
       "wikipediaTitle": "The_Fate_of_the_Furious",
       "boxOffice": 1236000000,
       "releaseYear": 2017,
       "photo": "/assets/films/photos/the-fate-of-the-furious-2017.svg",
       "photoSource": null,
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "The Fate of the Furious"
     },
     {
       "id": "iron-man-3-2013",
-      "title": "Iron Man 3",
-      "name": "Iron Man 3",
+      "title": "Homem de Ferro 3",
+      "name": "Homem de Ferro 3",
       "wikipediaTitle": "Iron_Man_3",
       "boxOffice": 1215000000,
       "releaseYear": 2013,
       "photo": "/assets/films/photos/iron-man-3-2013.svg",
       "photoSource": null,
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "Iron Man 3"
     },
     {
       "id": "minions-2015",
@@ -291,18 +318,20 @@
       "releaseYear": 2015,
       "photo": "/assets/films/photos/minions-2015.jpg",
       "photoSource": "https://upload.wikimedia.org/wikipedia/en/1/19/Minions_%282015_film%29.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "originalTitle": "Minions"
     },
     {
       "id": "captain-america-civil-war-2016",
-      "title": "Captain America: Civil War",
-      "name": "Captain America: Civil War",
+      "title": "Capitão América: Guerra Civil",
+      "name": "Capitão América: Guerra Civil",
       "wikipediaTitle": "Captain_America:_Civil_War",
       "boxOffice": 1153000000,
       "releaseYear": 2016,
       "photo": "/assets/films/photos/captain-america-civil-war-2016.svg",
       "photoSource": "https://upload.wikimedia.org/wikipedia/en/5/53/Captain_America_Civil_War_poster.jpg",
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "Captain America: Civil War"
     },
     {
       "id": "aquaman-2018",
@@ -313,216 +342,236 @@
       "releaseYear": 2018,
       "photo": "/assets/films/photos/aquaman-2018.svg",
       "photoSource": null,
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "Aquaman"
     },
     {
       "id": "the-lord-of-the-rings-the-return-of-the-king-2003",
-      "title": "The Lord of the Rings: The Return of the King",
-      "name": "The Lord of the Rings: The Return of the King",
+      "title": "O Senhor dos Anéis: O Retorno do Rei",
+      "name": "O Senhor dos Anéis: O Retorno do Rei",
       "wikipediaTitle": "The_Lord_of_the_Rings:_The_Return_of_the_King",
       "boxOffice": 1147000000,
       "releaseYear": 2003,
       "photo": "/assets/films/photos/the-lord-of-the-rings-the-return-of-the-king-2003.svg",
       "photoSource": null,
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "The Lord of the Rings: The Return of the King"
     },
     {
       "id": "spider-man-far-from-home-2019",
-      "title": "Spider-Man: Far From Home",
-      "name": "Spider-Man: Far From Home",
+      "title": "Homem-Aranha: Longe de Casa",
+      "name": "Homem-Aranha: Longe de Casa",
       "wikipediaTitle": "Spider-Man:_Far_From_Home",
       "boxOffice": 1132000000,
       "releaseYear": 2019,
       "photo": "/assets/films/photos/spider-man-far-from-home-2019.jpg",
       "photoSource": "https://upload.wikimedia.org/wikipedia/en/b/bd/Spider-Man_Far_From_Home_poster.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "originalTitle": "Spider-Man: Far From Home"
     },
     {
       "id": "captain-marvel-2019",
-      "title": "Captain Marvel",
-      "name": "Captain Marvel",
+      "title": "Capitã Marvel",
+      "name": "Capitã Marvel",
       "wikipediaTitle": "Captain_Marvel_(film)",
       "boxOffice": 1131000000,
       "releaseYear": 2019,
       "photo": "/assets/films/photos/captain-marvel-2019.jpg",
       "photoSource": "https://upload.wikimedia.org/wikipedia/en/4/4e/Captain_Marvel_%28film%29_poster.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "originalTitle": "Captain Marvel"
     },
     {
       "id": "transformers-dark-of-the-moon-2011",
-      "title": "Transformers: Dark of the Moon",
-      "name": "Transformers: Dark of the Moon",
+      "title": "Transformers: O Lado Oculto da Lua",
+      "name": "Transformers: O Lado Oculto da Lua",
       "wikipediaTitle": "Transformers:_Dark_of_the_Moon",
       "boxOffice": 1124000000,
       "releaseYear": 2011,
       "photo": "/assets/films/photos/transformers-dark-of-the-moon-2011.svg",
       "photoSource": "https://upload.wikimedia.org/wikipedia/en/b/bf/Transformers_dark_of_the_moon_ver5.jpg",
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "Transformers: Dark of the Moon"
     },
     {
       "id": "skyfall-2012",
-      "title": "Skyfall",
-      "name": "Skyfall",
+      "title": "007 - Operação Skyfall",
+      "name": "007 - Operação Skyfall",
       "wikipediaTitle": "Skyfall",
       "boxOffice": 1109000000,
       "releaseYear": 2012,
       "photo": "/assets/films/photos/skyfall-2012.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/en/thumb/a/a7/Skyfall_poster.jpg/330px-Skyfall_poster.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "originalTitle": "Skyfall"
     },
     {
       "id": "transformers-age-of-extinction-2014",
-      "title": "Transformers: Age of Extinction",
-      "name": "Transformers: Age of Extinction",
+      "title": "Transformers: A Era da Extinção",
+      "name": "Transformers: A Era da Extinção",
       "wikipediaTitle": "Transformers:_Age_of_Extinction",
       "boxOffice": 1104000000,
       "releaseYear": 2014,
       "photo": "/assets/films/photos/transformers-age-of-extinction-2014.jpg",
       "photoSource": "https://upload.wikimedia.org/wikipedia/en/0/0f/Transformers_Age_of_Extinction_poster.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "originalTitle": "Transformers: Age of Extinction"
     },
     {
       "id": "the-dark-knight-rises-2012",
-      "title": "The Dark Knight Rises",
-      "name": "The Dark Knight Rises",
+      "title": "Batman: O Cavaleiro das Trevas Ressurge",
+      "name": "Batman: O Cavaleiro das Trevas Ressurge",
       "wikipediaTitle": "The_Dark_Knight_Rises",
       "boxOffice": 1085000000,
       "releaseYear": 2012,
       "photo": "/assets/films/photos/the-dark-knight-rises-2012.svg",
       "photoSource": "https://upload.wikimedia.org/wikipedia/en/8/83/Dark_knight_rises_poster.jpg",
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "The Dark Knight Rises"
     },
     {
       "id": "joker-2019",
-      "title": "Joker",
-      "name": "Joker",
+      "title": "Coringa",
+      "name": "Coringa",
       "wikipediaTitle": "Joker_(2019_film)",
       "boxOffice": 1079000000,
       "releaseYear": 2019,
       "photo": "/assets/films/photos/joker-2019.svg",
       "photoSource": "https://upload.wikimedia.org/wikipedia/en/e/e1/Joker_%282019_film%29_poster.jpg",
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "Joker"
     },
     {
       "id": "star-wars-episode-i-the-phantom-menace-1999",
-      "title": "Star Wars: Episode I – The Phantom Menace",
-      "name": "Star Wars: Episode I – The Phantom Menace",
+      "title": "Star Wars: Episódio I - A Ameaça Fantasma",
+      "name": "Star Wars: Episódio I - A Ameaça Fantasma",
       "wikipediaTitle": "Star_Wars:_Episode_I_–_The_Phantom_Menace",
       "boxOffice": 1027000000,
       "releaseYear": 1999,
       "photo": "/assets/films/photos/star-wars-episode-i-the-phantom-menace-1999.jpg",
       "photoSource": "https://upload.wikimedia.org/wikipedia/en/4/40/Star_Wars_Phantom_Menace_poster.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "originalTitle": "Star Wars: Episode I – The Phantom Menace"
     },
     {
       "id": "pirates-of-the-caribbean-dead-mans-chest-2006",
-      "title": "Pirates of the Caribbean: Dead Man's Chest",
-      "name": "Pirates of the Caribbean: Dead Man's Chest",
+      "title": "Piratas do Caribe: O Baú da Morte",
+      "name": "Piratas do Caribe: O Baú da Morte",
       "wikipediaTitle": "Pirates_of_the_Caribbean:_Dead_Man's_Chest",
       "boxOffice": 1066000000,
       "releaseYear": 2006,
       "photo": "/assets/films/photos/pirates-of-the-caribbean-dead-mans-chest-2006.jpg",
       "photoSource": "https://upload.wikimedia.org/wikipedia/en/2/2d/Pirates_of_the_caribbean_2_poster_b.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "originalTitle": "Pirates of the Caribbean: Dead Man's Chest"
     },
     {
       "id": "despicable-me-3-2017",
-      "title": "Despicable Me 3",
-      "name": "Despicable Me 3",
+      "title": "Meu Malvado Favorito 3",
+      "name": "Meu Malvado Favorito 3",
       "wikipediaTitle": "Despicable_Me_3",
       "boxOffice": 1035000000,
       "releaseYear": 2017,
       "photo": "/assets/films/photos/despicable-me-3-2017.svg",
       "photoSource": "https://upload.wikimedia.org/wikipedia/en/8/80/Despicable_Me_3_theatrical_release_poster.jpg",
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "Despicable Me 3"
     },
     {
       "id": "rogue-one-2016",
-      "title": "Rogue One",
-      "name": "Rogue One",
+      "title": "Rogue One: Uma História Star Wars",
+      "name": "Rogue One: Uma História Star Wars",
       "wikipediaTitle": "Rogue_One",
       "boxOffice": 1058000000,
       "releaseYear": 2016,
       "photo": "/assets/films/photos/rogue-one-2016.jpg",
       "photoSource": "https://upload.wikimedia.org/wikipedia/en/d/d4/Rogue_One%2C_A_Star_Wars_Story_poster.png",
-      "photoOk": true
+      "photoOk": true,
+      "originalTitle": "Rogue One"
     },
     {
       "id": "finding-dory-2016",
-      "title": "Finding Dory",
-      "name": "Finding Dory",
+      "title": "Procurando Dory",
+      "name": "Procurando Dory",
       "wikipediaTitle": "Finding_Dory",
       "boxOffice": 1029000000,
       "releaseYear": 2016,
       "photo": "/assets/films/photos/finding-dory-2016.svg",
       "photoSource": "https://upload.wikimedia.org/wikipedia/en/3/3e/Finding_Dory.jpg",
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "Finding Dory"
     },
     {
       "id": "zootopia-2016",
-      "title": "Zootopia",
-      "name": "Zootopia",
+      "title": "Zootopia: Essa Cidade é o Bicho",
+      "name": "Zootopia: Essa Cidade é o Bicho",
       "wikipediaTitle": "Zootopia",
       "boxOffice": 1025000000,
       "releaseYear": 2016,
       "photo": "/assets/films/photos/zootopia-2016.svg",
       "photoSource": "https://upload.wikimedia.org/wikipedia/en/9/96/Zootopia_%28movie_poster%29.jpg",
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "Zootopia"
     },
     {
       "id": "the-dark-knight-2008",
-      "title": "The Dark Knight",
-      "name": "The Dark Knight",
+      "title": "Batman: O Cavaleiro das Trevas",
+      "name": "Batman: O Cavaleiro das Trevas",
       "wikipediaTitle": "The_Dark_Knight",
       "boxOffice": 1006000000,
       "releaseYear": 2008,
       "photo": "/assets/films/photos/the-dark-knight-2008.svg",
       "photoSource": "https://upload.wikimedia.org/wikipedia/en/1/1c/The_Dark_Knight_%282008_film%29.jpg",
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "The Dark Knight"
     },
     {
       "id": "the-jungle-book-2016",
-      "title": "The Jungle Book",
-      "name": "The Jungle Book",
+      "title": "O Livro da Selva",
+      "name": "O Livro da Selva",
       "wikipediaTitle": "The_Jungle_Book_(2016_film)",
       "boxOffice": 967000000,
       "releaseYear": 2016,
       "photo": "/assets/films/photos/the-jungle-book-2016.jpg",
       "photoSource": "https://upload.wikimedia.org/wikipedia/en/a/a4/The_Jungle_Book_%282016%29.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "originalTitle": "The Jungle Book"
     },
     {
       "id": "the-hunger-games-catching-fire-2013",
-      "title": "The Hunger Games: Catching Fire",
-      "name": "The Hunger Games: Catching Fire",
+      "title": "Jogos Vorazes: Em Chamas",
+      "name": "Jogos Vorazes: Em Chamas",
       "wikipediaTitle": "The_Hunger_Games:_Catching_Fire",
       "boxOffice": 865000000,
       "releaseYear": 2013,
       "photo": "/assets/films/photos/the-hunger-games-catching-fire-2013.svg",
       "photoSource": "https://upload.wikimedia.org/wikipedia/en/1/12/Catching-Fire_poster.jpg",
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "The Hunger Games: Catching Fire"
     },
     {
       "id": "inside-out-2015",
-      "title": "Inside Out",
-      "name": "Inside Out",
+      "title": "Divertida Mente",
+      "name": "Divertida Mente",
       "wikipediaTitle": "Inside_Out_(2015_film)",
       "boxOffice": 859000000,
       "releaseYear": 2015,
       "photo": "/assets/films/photos/inside-out-2015.svg",
       "photoSource": "https://upload.wikimedia.org/wikipedia/en/0/0a/Inside_Out_%282015_film%29_poster.jpg",
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "Inside Out"
     },
     {
       "id": "inside-out-2-2024",
-      "title": "Inside Out 2",
-      "name": "Inside Out 2",
+      "title": "Divertida Mente 2",
+      "name": "Divertida Mente 2",
       "wikipediaTitle": "Inside_Out_2",
       "boxOffice": 1699000000,
       "releaseYear": 2024,
       "photo": "/assets/films/photos/inside-out-2-2024.jpg",
       "photoSource": "https://upload.wikimedia.org/wikipedia/en/f/f7/Inside_Out_2_poster.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "originalTitle": "Inside Out 2"
     },
     {
       "id": "deadpool-and-wolverine-2024",
@@ -533,7 +582,8 @@
       "releaseYear": 2024,
       "photo": "/assets/films/photos/deadpool-and-wolverine-2024.jpg",
       "photoSource": "https://upload.wikimedia.org/wikipedia/en/4/4c/Deadpool_%26_Wolverine_poster.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "originalTitle": "Deadpool & Wolverine"
     },
     {
       "id": "oppenheimer-2023",
@@ -544,150 +594,164 @@
       "releaseYear": 2023,
       "photo": "/assets/films/photos/oppenheimer-2023.svg",
       "photoSource": "https://upload.wikimedia.org/wikipedia/en/4/4a/Oppenheimer_%28film%29.jpg",
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "Oppenheimer"
     },
     {
       "id": "dune-part-two-2024",
-      "title": "Dune: Part Two",
-      "name": "Dune: Part Two",
+      "title": "Duna: Parte Dois",
+      "name": "Duna: Parte Dois",
       "wikipediaTitle": "Dune:_Part_Two",
       "boxOffice": 715000000,
       "releaseYear": 2024,
       "photo": "/assets/films/photos/dune-part-two-2024.svg",
       "photoSource": "https://upload.wikimedia.org/wikipedia/en/5/52/Dune_Part_Two_poster.jpeg",
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "Dune: Part Two"
     },
     {
       "id": "guardians-of-the-galaxy-vol-3-2023",
-      "title": "Guardians of the Galaxy Vol. 3",
-      "name": "Guardians of the Galaxy Vol. 3",
+      "title": "Guardiões da Galáxia Vol. 3",
+      "name": "Guardiões da Galáxia Vol. 3",
       "wikipediaTitle": "Guardians_of_the_Galaxy_Vol._3",
       "boxOffice": 845000000,
       "releaseYear": 2023,
       "photo": "/assets/films/photos/guardians-of-the-galaxy-vol-3-2023.svg",
       "photoSource": null,
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "Guardians of the Galaxy Vol. 3"
     },
     {
       "id": "the-batman-2022",
-      "title": "The Batman",
-      "name": "The Batman",
+      "title": "Batman",
+      "name": "Batman",
       "wikipediaTitle": "The_Batman_(film)",
       "boxOffice": 772000000,
       "releaseYear": 2022,
       "photo": "/assets/films/photos/the-batman-2022.jpg",
       "photoSource": "https://upload.wikimedia.org/wikipedia/en/f/ff/The_Batman_%28film%29_poster.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "originalTitle": "The Batman"
     },
     {
       "id": "no-time-to-die-2021",
-      "title": "No Time to Die",
-      "name": "No Time to Die",
+      "title": "007 - Sem Tempo para Morrer",
+      "name": "007 - Sem Tempo para Morrer",
       "wikipediaTitle": "No_Time_to_Die",
       "boxOffice": 774000000,
       "releaseYear": 2021,
       "photo": "/assets/films/photos/no-time-to-die-2021.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/en/thumb/f/fe/No_Time_to_Die_poster.jpg/330px-No_Time_to_Die_poster.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "originalTitle": "No Time to Die"
     },
     {
       "id": "doctor-strange-in-the-multiverse-of-madness-2022",
-      "title": "Doctor Strange in the Multiverse of Madness",
-      "name": "Doctor Strange in the Multiverse of Madness",
+      "title": "Doutor Estranho no Multiverso da Loucura",
+      "name": "Doutor Estranho no Multiverso da Loucura",
       "wikipediaTitle": "Doctor_Strange_in_the_Multiverse_of_Madness",
       "boxOffice": 956000000,
       "releaseYear": 2022,
       "photo": "/assets/films/photos/doctor-strange-in-the-multiverse-of-madness-2022.svg",
       "photoSource": "https://upload.wikimedia.org/wikipedia/en/1/17/Doctor_Strange_in_the_Multiverse_of_Madness_poster.jpg",
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "Doctor Strange in the Multiverse of Madness"
     },
     {
       "id": "thor-love-and-thunder-2022",
-      "title": "Thor: Love and Thunder",
-      "name": "Thor: Love and Thunder",
+      "title": "Thor: Amor e Trovão",
+      "name": "Thor: Amor e Trovão",
       "wikipediaTitle": "Thor:_Love_and_Thunder",
       "boxOffice": 761000000,
       "releaseYear": 2022,
       "photo": "/assets/films/photos/thor-love-and-thunder-2022.svg",
       "photoSource": null,
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "Thor: Love and Thunder"
     },
     {
       "id": "black-panther-wakanda-forever-2022",
-      "title": "Black Panther: Wakanda Forever",
-      "name": "Black Panther: Wakanda Forever",
+      "title": "Pantera Negra: Wakanda para Sempre",
+      "name": "Pantera Negra: Wakanda para Sempre",
       "wikipediaTitle": "Black_Panther:_Wakanda_Forever",
       "boxOffice": 859000000,
       "releaseYear": 2022,
       "photo": "/assets/films/photos/black-panther-wakanda-forever-2022.svg",
       "photoSource": null,
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "Black Panther: Wakanda Forever"
     },
     {
       "id": "spider-man-2002",
-      "title": "Spider-Man",
-      "name": "Spider-Man",
+      "title": "Homem-Aranha",
+      "name": "Homem-Aranha",
       "wikipediaTitle": "Spider-Man_(2002_film)",
       "boxOffice": 825000000,
       "releaseYear": 2002,
       "photo": "/assets/films/photos/spider-man-2002.svg",
       "photoSource": null,
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "Spider-Man"
     },
     {
       "id": "spider-man-2-2004",
-      "title": "Spider-Man 2",
-      "name": "Spider-Man 2",
+      "title": "Homem-Aranha 2",
+      "name": "Homem-Aranha 2",
       "wikipediaTitle": "Spider-Man_2",
       "boxOffice": 789000000,
       "releaseYear": 2004,
       "photo": "/assets/films/photos/spider-man-2-2004.svg",
       "photoSource": null,
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "Spider-Man 2"
     },
     {
       "id": "spider-man-3-2007",
-      "title": "Spider-Man 3",
-      "name": "Spider-Man 3",
+      "title": "Homem-Aranha 3",
+      "name": "Homem-Aranha 3",
       "wikipediaTitle": "Spider-Man_3",
       "boxOffice": 895000000,
       "releaseYear": 2007,
       "photo": "/assets/films/photos/spider-man-3-2007.svg",
       "photoSource": null,
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "Spider-Man 3"
     },
     {
       "id": "the-amazing-spider-man-2012",
-      "title": "The Amazing Spider-Man",
-      "name": "The Amazing Spider-Man",
+      "title": "O Espetacular Homem-Aranha",
+      "name": "O Espetacular Homem-Aranha",
       "wikipediaTitle": "The_Amazing_Spider-Man_(film)",
       "boxOffice": 758000000,
       "releaseYear": 2012,
       "photo": "/assets/films/photos/the-amazing-spider-man-2012.svg",
       "photoSource": null,
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "The Amazing Spider-Man"
     },
     {
       "id": "iron-man-2008",
-      "title": "Iron Man",
-      "name": "Iron Man",
+      "title": "Homem de Ferro",
+      "name": "Homem de Ferro",
       "wikipediaTitle": "Iron_Man_(2008_film)",
       "boxOffice": 585000000,
       "releaseYear": 2008,
       "photo": "/assets/films/photos/iron-man-2008.jpg",
       "photoSource": "https://upload.wikimedia.org/wikipedia/en/0/02/Iron_Man_%282008_film%29_poster.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "originalTitle": "Iron Man"
     },
     {
       "id": "iron-man-2-2010",
-      "title": "Iron Man 2",
-      "name": "Iron Man 2",
+      "title": "Homem de Ferro 2",
+      "name": "Homem de Ferro 2",
       "wikipediaTitle": "Iron_Man_2",
       "boxOffice": 624000000,
       "releaseYear": 2010,
       "photo": "/assets/films/photos/iron-man-2-2010.svg",
       "photoSource": null,
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "Iron Man 2"
     },
     {
       "id": "thor-2011",
@@ -698,7 +762,8 @@
       "releaseYear": 2011,
       "photo": "/assets/films/photos/thor-2011.svg",
       "photoSource": null,
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "Thor"
     },
     {
       "id": "thor-ragnarok-2017",
@@ -709,139 +774,152 @@
       "releaseYear": 2017,
       "photo": "/assets/films/photos/thor-ragnarok-2017.jpg",
       "photoSource": "https://upload.wikimedia.org/wikipedia/en/7/7d/Thor_Ragnarok_poster.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "originalTitle": "Thor: Ragnarok"
     },
     {
       "id": "guardians-of-the-galaxy-2014",
-      "title": "Guardians of the Galaxy",
-      "name": "Guardians of the Galaxy",
+      "title": "Guardiões da Galáxia",
+      "name": "Guardiões da Galáxia",
       "wikipediaTitle": "Guardians_of_the_Galaxy_(film)",
       "boxOffice": 773000000,
       "releaseYear": 2014,
       "photo": "/assets/films/photos/guardians-of-the-galaxy-2014.svg",
       "photoSource": null,
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "Guardians of the Galaxy"
     },
     {
       "id": "guardians-of-the-galaxy-vol-2-2017",
-      "title": "Guardians of the Galaxy Vol. 2",
-      "name": "Guardians of the Galaxy Vol. 2",
+      "title": "Guardiões da Galáxia Vol. 2",
+      "name": "Guardiões da Galáxia Vol. 2",
       "wikipediaTitle": "Guardians_of_the_Galaxy_Vol._2",
       "boxOffice": 864000000,
       "releaseYear": 2017,
       "photo": "/assets/films/photos/guardians-of-the-galaxy-vol-2-2017.svg",
       "photoSource": null,
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "Guardians of the Galaxy Vol. 2"
     },
     {
       "id": "doctor-strange-2016",
-      "title": "Doctor Strange",
-      "name": "Doctor Strange",
+      "title": "Doutor Estranho",
+      "name": "Doutor Estranho",
       "wikipediaTitle": "Doctor_Strange_(2016_film)",
       "boxOffice": 678000000,
       "releaseYear": 2016,
       "photo": "/assets/films/photos/doctor-strange-2016.svg",
       "photoSource": null,
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "Doctor Strange"
     },
     {
       "id": "ant-man-2015",
-      "title": "Ant-Man",
-      "name": "Ant-Man",
+      "title": "Homem-Formiga",
+      "name": "Homem-Formiga",
       "wikipediaTitle": "Ant-Man_(film)",
       "boxOffice": 519000000,
       "releaseYear": 2015,
       "photo": "/assets/films/photos/ant-man-2015.jpg",
       "photoSource": "https://upload.wikimedia.org/wikipedia/en/1/12/Ant-Man_%28film%29_poster.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "originalTitle": "Ant-Man"
     },
     {
       "id": "black-widow-2021",
-      "title": "Black Widow",
-      "name": "Black Widow",
+      "title": "Viúva Negra",
+      "name": "Viúva Negra",
       "wikipediaTitle": "Black_Widow_(2021_film)",
       "boxOffice": 380000000,
       "releaseYear": 2021,
       "photo": "/assets/films/photos/black-widow-2021.svg",
       "photoSource": "https://upload.wikimedia.org/wikipedia/en/e/e9/Black_Widow_%282021_film%29_poster.jpg",
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "Black Widow"
     },
     {
       "id": "shang-chi-and-the-legend-of-the-ten-rings-2021",
-      "title": "Shang-Chi and the Legend of the Ten Rings",
-      "name": "Shang-Chi and the Legend of the Ten Rings",
+      "title": "Shang-Chi e a Lenda dos Dez Anéis",
+      "name": "Shang-Chi e a Lenda dos Dez Anéis",
       "wikipediaTitle": "Shang-Chi_and_the_Legend_of_the_Ten_Rings",
       "boxOffice": 432000000,
       "releaseYear": 2021,
       "photo": "/assets/films/photos/shang-chi-and-the-legend-of-the-ten-rings-2021.svg",
       "photoSource": null,
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "Shang-Chi and the Legend of the Ten Rings"
     },
     {
       "id": "eternals-2021",
-      "title": "Eternals",
-      "name": "Eternals",
+      "title": "Eternos",
+      "name": "Eternos",
       "wikipediaTitle": "Eternals_(film)",
       "boxOffice": 402000000,
       "releaseYear": 2021,
       "photo": "/assets/films/photos/eternals-2021.svg",
       "photoSource": null,
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "Eternals"
     },
     {
       "id": "the-matrix-1999",
-      "title": "The Matrix",
-      "name": "The Matrix",
+      "title": "Matrix",
+      "name": "Matrix",
       "wikipediaTitle": "The_Matrix",
       "boxOffice": 467000000,
       "releaseYear": 1999,
       "photo": "/assets/films/photos/the-matrix-1999.jpg",
       "photoSource": "https://upload.wikimedia.org/wikipedia/en/d/db/The_Matrix.png",
-      "photoOk": true
+      "photoOk": true,
+      "originalTitle": "The Matrix"
     },
     {
       "id": "the-matrix-reloaded-2003",
-      "title": "The Matrix Reloaded",
-      "name": "The Matrix Reloaded",
+      "title": "Matrix Reloaded",
+      "name": "Matrix Reloaded",
       "wikipediaTitle": "The_Matrix_Reloaded",
       "boxOffice": 742000000,
       "releaseYear": 2003,
       "photo": "/assets/films/photos/the-matrix-reloaded-2003.svg",
       "photoSource": null,
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "The Matrix Reloaded"
     },
     {
       "id": "inception-2010",
-      "title": "Inception",
-      "name": "Inception",
+      "title": "A Origem",
+      "name": "A Origem",
       "wikipediaTitle": "Inception",
       "boxOffice": 839000000,
       "releaseYear": 2010,
       "photo": "/assets/films/photos/inception-2010.svg",
       "photoSource": null,
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "Inception"
     },
     {
       "id": "interstellar-2014",
-      "title": "Interstellar",
-      "name": "Interstellar",
+      "title": "Interestelar",
+      "name": "Interestelar",
       "wikipediaTitle": "Interstellar_(film)",
       "boxOffice": 773000000,
       "releaseYear": 2014,
       "photo": "/assets/films/photos/interstellar-2014.svg",
       "photoSource": null,
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "Interstellar"
     },
     {
       "id": "the-prestige-2006",
-      "title": "The Prestige",
-      "name": "The Prestige",
+      "title": "O Grande Truque",
+      "name": "O Grande Truque",
       "wikipediaTitle": "The_Prestige",
       "boxOffice": 110000000,
       "releaseYear": 2006,
       "photo": "/assets/films/photos/the-prestige-2006.svg",
       "photoSource": null,
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "The Prestige"
     },
     {
       "id": "dunkirk-2017",
@@ -852,7 +930,8 @@
       "releaseYear": 2017,
       "photo": "/assets/films/photos/dunkirk-2017.svg",
       "photoSource": null,
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "Dunkirk"
     },
     {
       "id": "tenet-2020",
@@ -863,40 +942,44 @@
       "releaseYear": 2020,
       "photo": "/assets/films/photos/tenet-2020.svg",
       "photoSource": null,
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "Tenet"
     },
     {
       "id": "gladiator-2000",
-      "title": "Gladiator",
-      "name": "Gladiator",
+      "title": "Gladiador",
+      "name": "Gladiador",
       "wikipediaTitle": "Gladiator_(2000_film)",
       "boxOffice": 465000000,
       "releaseYear": 2000,
       "photo": "/assets/films/photos/gladiator-2000.svg",
       "photoSource": null,
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "Gladiator"
     },
     {
       "id": "gladiator-ii-2024",
-      "title": "Gladiator II",
-      "name": "Gladiator II",
+      "title": "Gladiador II",
+      "name": "Gladiador II",
       "wikipediaTitle": "Gladiator_II",
       "boxOffice": 460000000,
       "releaseYear": 2024,
       "photo": "/assets/films/photos/gladiator-ii-2024.svg",
       "photoSource": null,
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "Gladiator II"
     },
     {
       "id": "braveheart-1995",
-      "title": "Braveheart",
-      "name": "Braveheart",
+      "title": "Coração Valente",
+      "name": "Coração Valente",
       "wikipediaTitle": "Braveheart",
       "boxOffice": 213000000,
       "releaseYear": 1995,
       "photo": "/assets/films/photos/braveheart-1995.jpg",
       "photoSource": "https://upload.wikimedia.org/wikipedia/en/e/e1/Braveheart_film_poster.png",
-      "photoOk": true
+      "photoOk": true,
+      "originalTitle": "Braveheart"
     },
     {
       "id": "forrest-gump-1994",
@@ -907,73 +990,80 @@
       "releaseYear": 1994,
       "photo": "/assets/films/photos/forrest-gump-1994.jpg",
       "photoSource": "https://upload.wikimedia.org/wikipedia/en/6/67/Forrest_Gump_poster.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "originalTitle": "Forrest Gump"
     },
     {
       "id": "the-shawshank-redemption-1994",
-      "title": "The Shawshank Redemption",
-      "name": "The Shawshank Redemption",
+      "title": "Um Sonho de Liberdade",
+      "name": "Um Sonho de Liberdade",
       "wikipediaTitle": "The_Shawshank_Redemption",
       "boxOffice": 29000000,
       "releaseYear": 1994,
       "photo": "/assets/films/photos/the-shawshank-redemption-1994.svg",
       "photoSource": null,
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "The Shawshank Redemption"
     },
     {
       "id": "pulp-fiction-1994",
-      "title": "Pulp Fiction",
-      "name": "Pulp Fiction",
+      "title": "Pulp Fiction: Tempo de Violência",
+      "name": "Pulp Fiction: Tempo de Violência",
       "wikipediaTitle": "Pulp_Fiction",
       "boxOffice": 214000000,
       "releaseYear": 1994,
       "photo": "/assets/films/photos/pulp-fiction-1994.svg",
       "photoSource": "https://upload.wikimedia.org/wikipedia/en/3/3b/Pulp_Fiction_%281994%29_poster.jpg",
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "Pulp Fiction"
     },
     {
       "id": "fight-club-1999",
-      "title": "Fight Club",
-      "name": "Fight Club",
+      "title": "Clube da Luta",
+      "name": "Clube da Luta",
       "wikipediaTitle": "Fight_Club",
       "boxOffice": 101000000,
       "releaseYear": 1999,
       "photo": "/assets/films/photos/fight-club-1999.svg",
       "photoSource": "https://upload.wikimedia.org/wikipedia/en/f/fc/Fight_Club_poster.jpg",
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "Fight Club"
     },
     {
       "id": "the-godfather-1972",
-      "title": "The Godfather",
-      "name": "The Godfather",
+      "title": "O Poderoso Chefão",
+      "name": "O Poderoso Chefão",
       "wikipediaTitle": "The_Godfather",
       "boxOffice": 250000000,
       "releaseYear": 1972,
       "photo": "/assets/films/photos/the-godfather-1972.jpg",
       "photoSource": "https://upload.wikimedia.org/wikipedia/en/1/1c/Godfather_ver1.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "originalTitle": "The Godfather"
     },
     {
       "id": "the-godfather-part-ii-1974",
-      "title": "The Godfather Part II",
-      "name": "The Godfather Part II",
+      "title": "O Poderoso Chefão II",
+      "name": "O Poderoso Chefão II",
       "wikipediaTitle": "The_Godfather_Part_II",
       "boxOffice": 93000000,
       "releaseYear": 1974,
       "photo": "/assets/films/photos/the-godfather-part-ii-1974.svg",
       "photoSource": "https://upload.wikimedia.org/wikipedia/en/0/03/Godfather_part_ii.jpg",
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "The Godfather Part II"
     },
     {
       "id": "goodfellas-1990",
-      "title": "Goodfellas",
-      "name": "Goodfellas",
+      "title": "Os Bons Companheiros",
+      "name": "Os Bons Companheiros",
       "wikipediaTitle": "Goodfellas",
       "boxOffice": 47000000,
       "releaseYear": 1990,
       "photo": "/assets/films/photos/goodfellas-1990.svg",
       "photoSource": "https://upload.wikimedia.org/wikipedia/en/7/7b/Goodfellas.jpg",
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "Goodfellas"
     },
     {
       "id": "scarface-1983",
@@ -984,513 +1074,560 @@
       "releaseYear": 1983,
       "photo": "/assets/films/photos/scarface-1983.svg",
       "photoSource": null,
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "Scarface"
     },
     {
       "id": "casino-1995",
-      "title": "Casino",
-      "name": "Casino",
+      "title": "Cassino",
+      "name": "Cassino",
       "wikipediaTitle": "Casino_(1995_film)",
       "boxOffice": 116000000,
       "releaseYear": 1995,
       "photo": "/assets/films/photos/casino-1995.svg",
       "photoSource": null,
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "Casino"
     },
     {
       "id": "schindlers-list-1993",
-      "title": "Schindler's List",
-      "name": "Schindler's List",
+      "title": "A Lista de Schindler",
+      "name": "A Lista de Schindler",
       "wikipediaTitle": "Schindler's_List",
       "boxOffice": 322000000,
       "releaseYear": 1993,
       "photo": "/assets/films/photos/schindlers-list-1993.jpg",
       "photoSource": "https://upload.wikimedia.org/wikipedia/en/3/38/Schindler%27s_List_movie.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "originalTitle": "Schindler's List"
     },
     {
       "id": "saving-private-ryan-1998",
-      "title": "Saving Private Ryan",
-      "name": "Saving Private Ryan",
+      "title": "O Resgate do Soldado Ryan",
+      "name": "O Resgate do Soldado Ryan",
       "wikipediaTitle": "Saving_Private_Ryan",
       "boxOffice": 482000000,
       "releaseYear": 1998,
       "photo": "/assets/films/photos/saving-private-ryan-1998.svg",
       "photoSource": "https://upload.wikimedia.org/wikipedia/en/a/ac/Saving_Private_Ryan_poster.jpg",
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "Saving Private Ryan"
     },
     {
       "id": "jurassic-park-1993",
-      "title": "Jurassic Park",
-      "name": "Jurassic Park",
+      "title": "Jurassic Park: O Parque dos Dinossauros",
+      "name": "Jurassic Park: O Parque dos Dinossauros",
       "wikipediaTitle": "Jurassic_Park_(film)",
       "boxOffice": 1058000000,
       "releaseYear": 1993,
       "photo": "/assets/films/photos/jurassic-park-1993.svg",
       "photoSource": null,
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "Jurassic Park"
     },
     {
       "id": "et-the-extra-terrestrial-1982",
-      "title": "E.T. the Extra-Terrestrial",
-      "name": "E.T. the Extra-Terrestrial",
+      "title": "E.T. - O Extraterrestre",
+      "name": "E.T. - O Extraterrestre",
       "wikipediaTitle": "E.T._the_Extra-Terrestrial",
       "boxOffice": 793000000,
       "releaseYear": 1982,
       "photo": "/assets/films/photos/et-the-extra-terrestrial-1982.svg",
       "photoSource": "https://upload.wikimedia.org/wikipedia/en/6/66/E_t_the_extra_terrestrial_ver3.jpg",
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "E.T. the Extra-Terrestrial"
     },
     {
       "id": "star-wars-1977",
-      "title": "Star Wars",
-      "name": "Star Wars",
+      "title": "Star Wars: Uma Nova Esperança",
+      "name": "Star Wars: Uma Nova Esperança",
       "wikipediaTitle": "Star_Wars_(film)",
       "boxOffice": 775000000,
       "releaseYear": 1977,
       "photo": "/assets/films/photos/star-wars-1977.svg",
       "photoSource": null,
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "Star Wars"
     },
     {
       "id": "the-empire-strikes-back-1980",
-      "title": "The Empire Strikes Back",
-      "name": "The Empire Strikes Back",
+      "title": "O Império Contra-Ataca",
+      "name": "O Império Contra-Ataca",
       "wikipediaTitle": "The_Empire_Strikes_Back",
       "boxOffice": 538000000,
       "releaseYear": 1980,
       "photo": "/assets/films/photos/the-empire-strikes-back-1980.jpg",
       "photoSource": "https://upload.wikimedia.org/wikipedia/en/3/3f/The_Empire_Strikes_Back_%281980_film%29.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "originalTitle": "The Empire Strikes Back"
     },
     {
       "id": "return-of-the-jedi-1983",
-      "title": "Return of the Jedi",
-      "name": "Return of the Jedi",
+      "title": "O Retorno de Jedi",
+      "name": "O Retorno de Jedi",
       "wikipediaTitle": "Return_of_the_Jedi",
       "boxOffice": 475000000,
       "releaseYear": 1983,
       "photo": "/assets/films/photos/return-of-the-jedi-1983.svg",
       "photoSource": null,
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "Return of the Jedi"
     },
     {
       "id": "raiders-of-the-lost-ark-1981",
-      "title": "Raiders of the Lost Ark",
-      "name": "Raiders of the Lost Ark",
+      "title": "Os Caçadores da Arca Perdida",
+      "name": "Os Caçadores da Arca Perdida",
       "wikipediaTitle": "Raiders_of_the_Lost_Ark",
       "boxOffice": 390000000,
       "releaseYear": 1981,
       "photo": "/assets/films/photos/raiders-of-the-lost-ark-1981.svg",
       "photoSource": "https://upload.wikimedia.org/wikipedia/en/4/4c/Raiders_of_the_Lost_Ark.jpg",
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "Raiders of the Lost Ark"
     },
     {
       "id": "indiana-jones-and-the-last-crusade-1989",
-      "title": "Indiana Jones and the Last Crusade",
-      "name": "Indiana Jones and the Last Crusade",
+      "title": "Indiana Jones e a Última Cruzada",
+      "name": "Indiana Jones e a Última Cruzada",
       "wikipediaTitle": "Indiana_Jones_and_the_Last_Crusade",
       "boxOffice": 474000000,
       "releaseYear": 1989,
       "photo": "/assets/films/photos/indiana-jones-and-the-last-crusade-1989.svg",
       "photoSource": null,
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "Indiana Jones and the Last Crusade"
     },
     {
       "id": "back-to-the-future-1985",
-      "title": "Back to the Future",
-      "name": "Back to the Future",
+      "title": "De Volta para o Futuro",
+      "name": "De Volta para o Futuro",
       "wikipediaTitle": "Back_to_the_Future",
       "boxOffice": 381000000,
       "releaseYear": 1985,
       "photo": "/assets/films/photos/back-to-the-future-1985.jpg",
       "photoSource": "https://upload.wikimedia.org/wikipedia/en/d/d2/Back_to_the_Future.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "originalTitle": "Back to the Future"
     },
     {
       "id": "back-to-the-future-part-ii-1989",
-      "title": "Back to the Future Part II",
-      "name": "Back to the Future Part II",
+      "title": "De Volta para o Futuro II",
+      "name": "De Volta para o Futuro II",
       "wikipediaTitle": "Back_to_the_Future_Part_II",
       "boxOffice": 332000000,
       "releaseYear": 1989,
       "photo": "/assets/films/photos/back-to-the-future-part-ii-1989.svg",
       "photoSource": "https://upload.wikimedia.org/wikipedia/en/c/c2/Back_to_the_Future_Part_II.jpg",
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "Back to the Future Part II"
     },
     {
       "id": "ghostbusters-1984",
-      "title": "Ghostbusters",
-      "name": "Ghostbusters",
+      "title": "Os Caça-Fantasmas",
+      "name": "Os Caça-Fantasmas",
       "wikipediaTitle": "Ghostbusters",
       "boxOffice": 295000000,
       "releaseYear": 1984,
       "photo": "/assets/films/photos/ghostbusters-1984.svg",
       "photoSource": "https://upload.wikimedia.org/wikipedia/en/2/2f/Ghostbusters_%281984%29_theatrical_poster.png",
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "Ghostbusters"
     },
     {
       "id": "ghostbusters-2016",
-      "title": "Ghostbusters",
-      "name": "Ghostbusters",
+      "title": "Os Caça-Fantasmas",
+      "name": "Os Caça-Fantasmas",
       "wikipediaTitle": "Ghostbusters_(2016_film)",
       "boxOffice": 229000000,
       "releaseYear": 2016,
       "photo": "/assets/films/photos/ghostbusters-2016.svg",
       "photoSource": null,
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "Ghostbusters"
     },
     {
       "id": "alien-1979",
-      "title": "Alien",
-      "name": "Alien",
+      "title": "Alien: O Oitavo Passageiro",
+      "name": "Alien: O Oitavo Passageiro",
       "wikipediaTitle": "Alien_(film)",
       "boxOffice": 106000000,
       "releaseYear": 1979,
       "photo": "/assets/films/photos/alien-1979.jpg",
       "photoSource": "https://upload.wikimedia.org/wikipedia/en/c/c3/Alien_movie_poster.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "originalTitle": "Alien"
     },
     {
       "id": "aliens-1986",
-      "title": "Aliens",
-      "name": "Aliens",
+      "title": "Aliens: O Resgate",
+      "name": "Aliens: O Resgate",
       "wikipediaTitle": "Aliens_(film)",
       "boxOffice": 131000000,
       "releaseYear": 1986,
       "photo": "/assets/films/photos/aliens-1986.svg",
       "photoSource": "https://upload.wikimedia.org/wikipedia/en/f/fb/Aliens_poster.jpg",
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "Aliens"
     },
     {
       "id": "terminator-2-judgment-day-1991",
-      "title": "Terminator 2: Judgment Day",
-      "name": "Terminator 2: Judgment Day",
+      "title": "O Exterminador do Futuro 2: O Julgamento Final",
+      "name": "O Exterminador do Futuro 2: O Julgamento Final",
       "wikipediaTitle": "Terminator_2:_Judgment_Day",
       "boxOffice": 520000000,
       "releaseYear": 1991,
       "photo": "/assets/films/photos/terminator-2-judgment-day-1991.svg",
       "photoSource": "https://upload.wikimedia.org/wikipedia/en/5/5e/Terminator_2-Judgment_Day.png",
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "Terminator 2: Judgment Day"
     },
     {
       "id": "the-terminator-1984",
-      "title": "The Terminator",
-      "name": "The Terminator",
+      "title": "O Exterminador do Futuro",
+      "name": "O Exterminador do Futuro",
       "wikipediaTitle": "The_Terminator",
       "boxOffice": 78000000,
       "releaseYear": 1984,
       "photo": "/assets/films/photos/the-terminator-1984.svg",
       "photoSource": "https://upload.wikimedia.org/wikipedia/en/6/6d/The_Terminator.png",
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "The Terminator"
     },
     {
       "id": "die-hard-1988",
-      "title": "Die Hard",
-      "name": "Die Hard",
+      "title": "Duro de Matar",
+      "name": "Duro de Matar",
       "wikipediaTitle": "Die_Hard",
       "boxOffice": 141000000,
       "releaseYear": 1988,
       "photo": "/assets/films/photos/die-hard-1988.jpg",
       "photoSource": "https://upload.wikimedia.org/wikipedia/en/c/ca/Die_Hard_%281988_film%29_poster.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "originalTitle": "Die Hard"
     },
     {
       "id": "die-hard-with-a-vengeance-1995",
-      "title": "Die Hard with a Vengeance",
-      "name": "Die Hard with a Vengeance",
+      "title": "Duro de Matar 3",
+      "name": "Duro de Matar 3",
       "wikipediaTitle": "Die_Hard_with_a_Vengeance",
       "boxOffice": 366000000,
       "releaseYear": 1995,
       "photo": "/assets/films/photos/die-hard-with-a-vengeance-1995.svg",
       "photoSource": "https://upload.wikimedia.org/wikipedia/en/4/4c/Die_Hard_With_A_Vengance.jpg",
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "Die Hard with a Vengeance"
     },
     {
       "id": "mad-max-fury-road-2015",
-      "title": "Mad Max: Fury Road",
-      "name": "Mad Max: Fury Road",
+      "title": "Mad Max: Estrada da Fúria",
+      "name": "Mad Max: Estrada da Fúria",
       "wikipediaTitle": "Mad_Max:_Fury_Road",
       "boxOffice": 380000000,
       "releaseYear": 2015,
       "photo": "/assets/films/photos/mad-max-fury-road-2015.svg",
       "photoSource": "https://upload.wikimedia.org/wikipedia/en/6/6e/Mad_Max_Fury_Road.jpg",
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "Mad Max: Fury Road"
     },
     {
       "id": "john-wick-2014",
-      "title": "John Wick",
-      "name": "John Wick",
+      "title": "John Wick: De Volta ao Jogo",
+      "name": "John Wick: De Volta ao Jogo",
       "wikipediaTitle": "John_Wick_(film)",
       "boxOffice": 86000000,
       "releaseYear": 2014,
       "photo": "/assets/films/photos/john-wick-2014.svg",
       "photoSource": "https://upload.wikimedia.org/wikipedia/en/9/98/John_Wick_TeaserPoster.jpg",
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "John Wick"
     },
     {
       "id": "john-wick-chapter-4-2023",
-      "title": "John Wick: Chapter 4",
-      "name": "John Wick: Chapter 4",
+      "title": "John Wick 4: Baba Yaga",
+      "name": "John Wick 4: Baba Yaga",
       "wikipediaTitle": "John_Wick:_Chapter_4",
       "boxOffice": 440000000,
       "releaseYear": 2023,
       "photo": "/assets/films/photos/john-wick-chapter-4-2023.jpg",
       "photoSource": "https://upload.wikimedia.org/wikipedia/en/d/d0/John_Wick_-_Chapter_4_promotional_poster.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "originalTitle": "John Wick: Chapter 4"
     },
     {
       "id": "mission-impossible-fallout-2018",
-      "title": "Mission: Impossible – Fallout",
-      "name": "Mission: Impossible – Fallout",
+      "title": "Missão Impossível - Efeito Fallout",
+      "name": "Missão Impossível - Efeito Fallout",
       "wikipediaTitle": "Mission:_Impossible_–_Fallout",
       "boxOffice": 791000000,
       "releaseYear": 2018,
       "photo": "/assets/films/photos/mission-impossible-fallout-2018.svg",
       "photoSource": "https://upload.wikimedia.org/wikipedia/en/f/ff/MI_%E2%80%93_Fallout.jpg",
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "Mission: Impossible – Fallout"
     },
     {
       "id": "mission-impossible-dead-reckoning-part-one-2023",
-      "title": "Mission: Impossible – Dead Reckoning Part One",
-      "name": "Mission: Impossible – Dead Reckoning Part One",
+      "title": "Missão Impossível - Acerto de Contas Parte 1",
+      "name": "Missão Impossível - Acerto de Contas Parte 1",
       "wikipediaTitle": "Mission:_Impossible_–_Dead_Reckoning_Part_One",
       "boxOffice": 568000000,
       "releaseYear": 2023,
       "photo": "/assets/films/photos/mission-impossible-dead-reckoning-part-one-2023.svg",
       "photoSource": "https://upload.wikimedia.org/wikipedia/en/e/ed/Mission-_Impossible_%E2%80%93_Dead_Reckoning_Part_One_poster.jpg",
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "Mission: Impossible – Dead Reckoning Part One"
     },
     {
       "id": "casino-royale-2006",
-      "title": "Casino Royale",
-      "name": "Casino Royale",
+      "title": "007 - Cassino Royale",
+      "name": "007 - Cassino Royale",
       "wikipediaTitle": "Casino_Royale_(2006_film)",
       "boxOffice": 599000000,
       "releaseYear": 2006,
       "photo": "/assets/films/photos/casino-royale-2006.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/en/thumb/8/82/Casino_Royale_%282006_film_poster%29.jpg/330px-Casino_Royale_%282006_film_poster%29.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "originalTitle": "Casino Royale"
     },
     {
       "id": "spectre-2015",
-      "title": "Spectre",
-      "name": "Spectre",
+      "title": "007 Contra Spectre",
+      "name": "007 Contra Spectre",
       "wikipediaTitle": "Spectre_(2015_film)",
       "boxOffice": 881000000,
       "releaseYear": 2015,
       "photo": "/assets/films/photos/spectre-2015.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/en/thumb/b/b9/Spectre_2015_poster.jpg/330px-Spectre_2015_poster.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "originalTitle": "Spectre"
     },
     {
       "id": "goldeneye-1995",
-      "title": "GoldenEye",
-      "name": "GoldenEye",
+      "title": "007 Contra GoldenEye",
+      "name": "007 Contra GoldenEye",
       "wikipediaTitle": "GoldenEye",
       "boxOffice": 352000000,
       "releaseYear": 1995,
       "photo": "/assets/films/photos/goldeneye-1995.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/en/thumb/2/24/GoldenEye_-_UK_cinema_poster.jpg/330px-GoldenEye_-_UK_cinema_poster.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "originalTitle": "GoldenEye"
     },
     {
       "id": "the-lord-of-the-rings-the-fellowship-of-the-ring-2001",
-      "title": "The Lord of the Rings: The Fellowship of the Ring",
-      "name": "The Lord of the Rings: The Fellowship of the Ring",
+      "title": "O Senhor dos Anéis: A Sociedade do Anel",
+      "name": "O Senhor dos Anéis: A Sociedade do Anel",
       "wikipediaTitle": "The_Lord_of_the_Rings:_The_Fellowship_of_the_Ring",
       "boxOffice": 888000000,
       "releaseYear": 2001,
       "photo": "/assets/films/photos/the-lord-of-the-rings-the-fellowship-of-the-ring-2001.jpg",
       "photoSource": "https://upload.wikimedia.org/wikipedia/en/f/fb/Lord_Rings_Fellowship_Ring.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "originalTitle": "The Lord of the Rings: The Fellowship of the Ring"
     },
     {
       "id": "the-lord-of-the-rings-the-two-towers-2002",
-      "title": "The Lord of the Rings: The Two Towers",
-      "name": "The Lord of the Rings: The Two Towers",
+      "title": "O Senhor dos Anéis: As Duas Torres",
+      "name": "O Senhor dos Anéis: As Duas Torres",
       "wikipediaTitle": "The_Lord_of_the_Rings:_The_Two_Towers",
       "boxOffice": 948000000,
       "releaseYear": 2002,
       "photo": "/assets/films/photos/the-lord-of-the-rings-the-two-towers-2002.jpg",
       "photoSource": "https://upload.wikimedia.org/wikipedia/en/a/a1/Lord_Rings_Two_Towers.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "originalTitle": "The Lord of the Rings: The Two Towers"
     },
     {
       "id": "the-hobbit-an-unexpected-journey-2012",
-      "title": "The Hobbit: An Unexpected Journey",
-      "name": "The Hobbit: An Unexpected Journey",
+      "title": "O Hobbit: Uma Jornada Inesperada",
+      "name": "O Hobbit: Uma Jornada Inesperada",
       "wikipediaTitle": "The_Hobbit:_An_Unexpected_Journey",
       "boxOffice": 1017000000,
       "releaseYear": 2012,
       "photo": "/assets/films/photos/the-hobbit-an-unexpected-journey-2012.svg",
       "photoSource": "https://upload.wikimedia.org/wikipedia/en/b/b3/The_Hobbit-_An_Unexpected_Journey.jpeg",
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "The Hobbit: An Unexpected Journey"
     },
     {
       "id": "harry-potter-and-the-philosophers-stone-2001",
-      "title": "Harry Potter and the Philosopher's Stone",
-      "name": "Harry Potter and the Philosopher's Stone",
+      "title": "Harry Potter e a Pedra Filosofal",
+      "name": "Harry Potter e a Pedra Filosofal",
       "wikipediaTitle": "Harry_Potter_and_the_Philosopher's_Stone_(film)",
       "boxOffice": 1024000000,
       "releaseYear": 2001,
       "photo": "/assets/films/photos/harry-potter-and-the-philosophers-stone-2001.svg",
       "photoSource": null,
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "Harry Potter and the Philosopher's Stone"
     },
     {
       "id": "harry-potter-and-the-chamber-of-secrets-2002",
-      "title": "Harry Potter and the Chamber of Secrets",
-      "name": "Harry Potter and the Chamber of Secrets",
+      "title": "Harry Potter e a Câmara Secreta",
+      "name": "Harry Potter e a Câmara Secreta",
       "wikipediaTitle": "Harry_Potter_and_the_Chamber_of_Secrets_(film)",
       "boxOffice": 882000000,
       "releaseYear": 2002,
       "photo": "/assets/films/photos/harry-potter-and-the-chamber-of-secrets-2002.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/en/thumb/c/c0/Harry_Potter_and_the_Chamber_of_Secrets_movie.jpg/330px-Harry_Potter_and_the_Chamber_of_Secrets_movie.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "originalTitle": "Harry Potter and the Chamber of Secrets"
     },
     {
       "id": "harry-potter-and-the-prisoner-of-azkaban-2004",
-      "title": "Harry Potter and the Prisoner of Azkaban",
-      "name": "Harry Potter and the Prisoner of Azkaban",
+      "title": "Harry Potter e o Prisioneiro de Azkaban",
+      "name": "Harry Potter e o Prisioneiro de Azkaban",
       "wikipediaTitle": "Harry_Potter_and_the_Prisoner_of_Azkaban_(film)",
       "boxOffice": 797000000,
       "releaseYear": 2004,
       "photo": "/assets/films/photos/harry-potter-and-the-prisoner-of-azkaban-2004.svg",
       "photoSource": null,
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "Harry Potter and the Prisoner of Azkaban"
     },
     {
       "id": "harry-potter-and-the-goblet-of-fire-2005",
-      "title": "Harry Potter and the Goblet of Fire",
-      "name": "Harry Potter and the Goblet of Fire",
+      "title": "Harry Potter e o Cálice de Fogo",
+      "name": "Harry Potter e o Cálice de Fogo",
       "wikipediaTitle": "Harry_Potter_and_the_Goblet_of_Fire_(film)",
       "boxOffice": 897000000,
       "releaseYear": 2005,
       "photo": "/assets/films/photos/harry-potter-and-the-goblet-of-fire-2005.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/en/thumb/c/c9/Harry_Potter_and_the_Goblet_of_Fire_Poster.jpg/330px-Harry_Potter_and_the_Goblet_of_Fire_Poster.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "originalTitle": "Harry Potter and the Goblet of Fire"
     },
     {
       "id": "harry-potter-and-the-order-of-the-phoenix-2007",
-      "title": "Harry Potter and the Order of the Phoenix",
-      "name": "Harry Potter and the Order of the Phoenix",
+      "title": "Harry Potter e a Ordem da Fênix",
+      "name": "Harry Potter e a Ordem da Fênix",
       "wikipediaTitle": "Harry_Potter_and_the_Order_of_the_Phoenix_(film)",
       "boxOffice": 942000000,
       "releaseYear": 2007,
       "photo": "/assets/films/photos/harry-potter-and-the-order-of-the-phoenix-2007.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/en/thumb/e/e7/Harry_Potter_and_the_Order_of_the_Phoenix_poster.jpg/330px-Harry_Potter_and_the_Order_of_the_Phoenix_poster.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "originalTitle": "Harry Potter and the Order of the Phoenix"
     },
     {
       "id": "harry-potter-and-the-half-blood-prince-2009",
-      "title": "Harry Potter and the Half-Blood Prince",
-      "name": "Harry Potter and the Half-Blood Prince",
+      "title": "Harry Potter e o Enigma do Príncipe",
+      "name": "Harry Potter e o Enigma do Príncipe",
       "wikipediaTitle": "Harry_Potter_and_the_Half-Blood_Prince_(film)",
       "boxOffice": 935000000,
       "releaseYear": 2009,
       "photo": "/assets/films/photos/harry-potter-and-the-half-blood-prince-2009.svg",
       "photoSource": null,
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "Harry Potter and the Half-Blood Prince"
     },
     {
       "id": "harry-potter-and-the-deathly-hallows-part-1-2010",
-      "title": "Harry Potter and the Deathly Hallows – Part 1",
-      "name": "Harry Potter and the Deathly Hallows – Part 1",
+      "title": "Harry Potter e as Relíquias da Morte: Parte 1",
+      "name": "Harry Potter e as Relíquias da Morte: Parte 1",
       "wikipediaTitle": "Harry_Potter_and_the_Deathly_Hallows_–_Part_1",
       "boxOffice": 977000000,
       "releaseYear": 2010,
       "photo": "/assets/films/photos/harry-potter-and-the-deathly-hallows-part-1-2010.svg",
       "photoSource": null,
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "Harry Potter and the Deathly Hallows – Part 1"
     },
     {
       "id": "fantastic-beasts-and-where-to-find-them-2016",
-      "title": "Fantastic Beasts and Where to Find Them",
-      "name": "Fantastic Beasts and Where to Find Them",
+      "title": "Animais Fantásticos e Onde Habitam",
+      "name": "Animais Fantásticos e Onde Habitam",
       "wikipediaTitle": "Fantastic_Beasts_and_Where_to_Find_Them_(film)",
       "boxOffice": 814000000,
       "releaseYear": 2016,
       "photo": "/assets/films/photos/fantastic-beasts-and-where-to-find-them-2016.svg",
       "photoSource": null,
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "Fantastic Beasts and Where to Find Them"
     },
     {
       "id": "the-hunger-games-2012",
-      "title": "The Hunger Games",
-      "name": "The Hunger Games",
+      "title": "Jogos Vorazes",
+      "name": "Jogos Vorazes",
       "wikipediaTitle": "The_Hunger_Games_(film)",
       "boxOffice": 694000000,
       "releaseYear": 2012,
       "photo": "/assets/films/photos/the-hunger-games-2012.svg",
       "photoSource": null,
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "The Hunger Games"
     },
     {
       "id": "the-hunger-games-mockingjay-part-1-2014",
-      "title": "The Hunger Games: Mockingjay – Part 1",
-      "name": "The Hunger Games: Mockingjay – Part 1",
+      "title": "Jogos Vorazes: A Esperança - Parte 1",
+      "name": "Jogos Vorazes: A Esperança - Parte 1",
       "wikipediaTitle": "The_Hunger_Games:_Mockingjay_–_Part_1",
       "boxOffice": 755000000,
       "releaseYear": 2014,
       "photo": "/assets/films/photos/the-hunger-games-mockingjay-part-1-2014.svg",
       "photoSource": null,
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "The Hunger Games: Mockingjay – Part 1"
     },
     {
       "id": "twilight-2008",
-      "title": "Twilight",
-      "name": "Twilight",
+      "title": "Crepúsculo",
+      "name": "Crepúsculo",
       "wikipediaTitle": "Twilight_(2008_film)",
       "boxOffice": 393000000,
       "releaseYear": 2008,
       "photo": "/assets/films/photos/twilight-2008.svg",
       "photoSource": null,
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "Twilight"
     },
     {
       "id": "the-twilight-saga-new-moon-2009",
-      "title": "The Twilight Saga: New Moon",
-      "name": "The Twilight Saga: New Moon",
+      "title": "A Saga Crepúsculo: Lua Nova",
+      "name": "A Saga Crepúsculo: Lua Nova",
       "wikipediaTitle": "The_Twilight_Saga:_New_Moon",
       "boxOffice": 711000000,
       "releaseYear": 2009,
       "photo": "/assets/films/photos/the-twilight-saga-new-moon-2009.jpg",
       "photoSource": "https://upload.wikimedia.org/wikipedia/en/9/93/The_Twilight_Saga-_New_Moon_poster.JPG",
-      "photoOk": true
+      "photoOk": true,
+      "originalTitle": "The Twilight Saga: New Moon"
     },
     {
       "id": "the-twilight-saga-eclipse-2010",
-      "title": "The Twilight Saga: Eclipse",
-      "name": "The Twilight Saga: Eclipse",
+      "title": "A Saga Crepúsculo: Eclipse",
+      "name": "A Saga Crepúsculo: Eclipse",
       "wikipediaTitle": "The_Twilight_Saga:_Eclipse",
       "boxOffice": 698000000,
       "releaseYear": 2010,
       "photo": "/assets/films/photos/the-twilight-saga-eclipse-2010.svg",
       "photoSource": null,
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "The Twilight Saga: Eclipse"
     },
     {
       "id": "the-twilight-saga-breaking-dawn-part-2-2012",
-      "title": "The Twilight Saga: Breaking Dawn – Part 2",
-      "name": "The Twilight Saga: Breaking Dawn – Part 2",
+      "title": "A Saga Crepúsculo: Amanhecer - Parte 2",
+      "name": "A Saga Crepúsculo: Amanhecer - Parte 2",
       "wikipediaTitle": "The_Twilight_Saga:_Breaking_Dawn_–_Part_2",
       "boxOffice": 830000000,
       "releaseYear": 2012,
       "photo": "/assets/films/photos/the-twilight-saga-breaking-dawn-part-2-2012.svg",
       "photoSource": null,
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "The Twilight Saga: Breaking Dawn – Part 2"
     },
     {
       "id": "moana-2016",
-      "title": "Moana",
-      "name": "Moana",
+      "title": "Moana: Um Mar de Aventuras",
+      "name": "Moana: Um Mar de Aventuras",
       "wikipediaTitle": "Moana_(2016_film)",
       "boxOffice": 643000000,
       "releaseYear": 2016,
       "photo": "/assets/films/photos/moana-2016.jpg",
       "photoSource": "https://upload.wikimedia.org/wikipedia/en/2/26/Moana_Teaser_Poster.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "originalTitle": "Moana"
     },
     {
       "id": "moana-2-2024",
@@ -1501,7 +1638,8 @@
       "releaseYear": 2024,
       "photo": "/assets/films/photos/moana-2-2024.jpg",
       "photoSource": "https://upload.wikimedia.org/wikipedia/en/7/73/Moana_2_poster.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "originalTitle": "Moana 2"
     },
     {
       "id": "encanto-2021",
@@ -1512,18 +1650,20 @@
       "releaseYear": 2021,
       "photo": "/assets/films/photos/encanto-2021.svg",
       "photoSource": null,
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "Encanto"
     },
     {
       "id": "coco-2017",
-      "title": "Coco",
-      "name": "Coco",
+      "title": "Viva: A Vida é uma Festa",
+      "name": "Viva: A Vida é uma Festa",
       "wikipediaTitle": "Coco_(2017_film)",
       "boxOffice": 814000000,
       "releaseYear": 2017,
       "photo": "/assets/films/photos/coco-2017.jpg",
       "photoSource": "https://upload.wikimedia.org/wikipedia/en/9/98/Coco_%282017_film%29_poster.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "originalTitle": "Coco"
     },
     {
       "id": "toy-story-1995",
@@ -1534,7 +1674,8 @@
       "releaseYear": 1995,
       "photo": "/assets/films/photos/toy-story-1995.svg",
       "photoSource": "https://upload.wikimedia.org/wikipedia/en/1/13/Toy_Story.jpg",
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "Toy Story"
     },
     {
       "id": "toy-story-2-1999",
@@ -1545,7 +1686,8 @@
       "releaseYear": 1999,
       "photo": "/assets/films/photos/toy-story-2-1999.svg",
       "photoSource": "https://upload.wikimedia.org/wikipedia/en/c/c0/Toy_Story_2.jpg",
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "Toy Story 2"
     },
     {
       "id": "toy-story-3-2010",
@@ -1556,7 +1698,8 @@
       "releaseYear": 2010,
       "photo": "/assets/films/photos/toy-story-3-2010.svg",
       "photoSource": "https://upload.wikimedia.org/wikipedia/en/6/69/Toy_Story_3_poster.jpg",
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "Toy Story 3"
     },
     {
       "id": "toy-story-4-2019",
@@ -1567,40 +1710,44 @@
       "releaseYear": 2019,
       "photo": "/assets/films/photos/toy-story-4-2019.jpg",
       "photoSource": "https://upload.wikimedia.org/wikipedia/en/4/4c/Toy_Story_4_poster.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "originalTitle": "Toy Story 4"
     },
     {
       "id": "finding-nemo-2003",
-      "title": "Finding Nemo",
-      "name": "Finding Nemo",
+      "title": "Procurando Nemo",
+      "name": "Procurando Nemo",
       "wikipediaTitle": "Finding_Nemo",
       "boxOffice": 941000000,
       "releaseYear": 2003,
       "photo": "/assets/films/photos/finding-nemo-2003.svg",
       "photoSource": "https://upload.wikimedia.org/wikipedia/en/2/29/Finding_Nemo.jpg",
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "Finding Nemo"
     },
     {
       "id": "up-2009",
-      "title": "Up",
-      "name": "Up",
+      "title": "Up: Altas Aventuras",
+      "name": "Up: Altas Aventuras",
       "wikipediaTitle": "Up_(2009_film)",
       "boxOffice": 735000000,
       "releaseYear": 2009,
       "photo": "/assets/films/photos/up-2009.svg",
       "photoSource": "https://upload.wikimedia.org/wikipedia/en/0/05/Up_%282009_film%29.jpg",
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "Up"
     },
     {
       "id": "wall-e-2008",
-      "title": "Wall-E",
-      "name": "Wall-E",
+      "title": "WALL-E",
+      "name": "WALL-E",
       "wikipediaTitle": "WALL-E",
       "boxOffice": 521000000,
       "releaseYear": 2008,
       "photo": "/assets/films/photos/wall-e-2008.svg",
       "photoSource": "https://upload.wikimedia.org/wikipedia/en/4/4c/WALL-E_poster.jpg",
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "Wall-E"
     },
     {
       "id": "ratatouille-2007",
@@ -1611,18 +1758,20 @@
       "releaseYear": 2007,
       "photo": "/assets/films/photos/ratatouille-2007.svg",
       "photoSource": null,
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "Ratatouille"
     },
     {
       "id": "the-incredibles-2004",
-      "title": "The Incredibles",
-      "name": "The Incredibles",
+      "title": "Os Incríveis",
+      "name": "Os Incríveis",
       "wikipediaTitle": "The_Incredibles",
       "boxOffice": 632000000,
       "releaseYear": 2004,
       "photo": "/assets/films/photos/the-incredibles-2004.jpg",
       "photoSource": "https://upload.wikimedia.org/wikipedia/en/2/27/The_Incredibles_%282004_animated_feature_film%29.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "originalTitle": "The Incredibles"
     },
     {
       "id": "shrek-2001",
@@ -1633,7 +1782,8 @@
       "releaseYear": 2001,
       "photo": "/assets/films/photos/shrek-2001.svg",
       "photoSource": "https://upload.wikimedia.org/wikipedia/en/7/7b/Shrek_%282001_animated_feature_film%29.jpg",
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "Shrek"
     },
     {
       "id": "shrek-2-2004",
@@ -1644,106 +1794,116 @@
       "releaseYear": 2004,
       "photo": "/assets/films/photos/shrek-2-2004.svg",
       "photoSource": null,
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "Shrek 2"
     },
     {
       "id": "shrek-the-third-2007",
-      "title": "Shrek the Third",
-      "name": "Shrek the Third",
+      "title": "Shrek Terceiro",
+      "name": "Shrek Terceiro",
       "wikipediaTitle": "Shrek_the_Third",
       "boxOffice": 813000000,
       "releaseYear": 2007,
       "photo": "/assets/films/photos/shrek-the-third-2007.svg",
       "photoSource": null,
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "Shrek the Third"
     },
     {
       "id": "shrek-forever-after-2010",
-      "title": "Shrek Forever After",
-      "name": "Shrek Forever After",
+      "title": "Shrek para Sempre",
+      "name": "Shrek para Sempre",
       "wikipediaTitle": "Shrek_Forever_After",
       "boxOffice": 753000000,
       "releaseYear": 2010,
       "photo": "/assets/films/photos/shrek-forever-after-2010.jpg",
       "photoSource": "https://upload.wikimedia.org/wikipedia/en/7/70/Shrek_Forever_After_%282010_animated_feature_film%29.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "originalTitle": "Shrek Forever After"
     },
     {
       "id": "despicable-me-2010",
-      "title": "Despicable Me",
-      "name": "Despicable Me",
+      "title": "Meu Malvado Favorito",
+      "name": "Meu Malvado Favorito",
       "wikipediaTitle": "Despicable_Me",
       "boxOffice": 543000000,
       "releaseYear": 2010,
       "photo": "/assets/films/photos/despicable-me-2010.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Despicable_Me_logo_2.svg/330px-Despicable_Me_logo_2.svg.png",
-      "photoOk": true
+      "photoOk": true,
+      "originalTitle": "Despicable Me"
     },
     {
       "id": "despicable-me-2-2013",
-      "title": "Despicable Me 2",
-      "name": "Despicable Me 2",
+      "title": "Meu Malvado Favorito 2",
+      "name": "Meu Malvado Favorito 2",
       "wikipediaTitle": "Despicable_Me_2",
       "boxOffice": 971000000,
       "releaseYear": 2013,
       "photo": "/assets/films/photos/despicable-me-2-2013.svg",
       "photoSource": "https://upload.wikimedia.org/wikipedia/en/2/29/Despicable_Me_2_poster.jpg",
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "Despicable Me 2"
     },
     {
       "id": "minions-the-rise-of-gru-2022",
-      "title": "Minions: The Rise of Gru",
-      "name": "Minions: The Rise of Gru",
+      "title": "Minions 2: A Origem de Gru",
+      "name": "Minions 2: A Origem de Gru",
       "wikipediaTitle": "Minions:_The_Rise_of_Gru",
       "boxOffice": 940000000,
       "releaseYear": 2022,
       "photo": "/assets/films/photos/minions-the-rise-of-gru-2022.svg",
       "photoSource": "https://upload.wikimedia.org/wikipedia/en/4/45/Minions_The_Rise_of_Gru_poster.jpg",
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "Minions: The Rise of Gru"
     },
     {
       "id": "ice-age-2002",
-      "title": "Ice Age",
-      "name": "Ice Age",
+      "title": "A Era do Gelo",
+      "name": "A Era do Gelo",
       "wikipediaTitle": "Ice_Age_(2002_film)",
       "boxOffice": 383000000,
       "releaseYear": 2002,
       "photo": "/assets/films/photos/ice-age-2002.svg",
       "photoSource": null,
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "Ice Age"
     },
     {
       "id": "ice-age-dawn-of-the-dinosaurs-2009",
-      "title": "Ice Age: Dawn of the Dinosaurs",
-      "name": "Ice Age: Dawn of the Dinosaurs",
+      "title": "A Era do Gelo 3",
+      "name": "A Era do Gelo 3",
       "wikipediaTitle": "Ice_Age:_Dawn_of_the_Dinosaurs",
       "boxOffice": 887000000,
       "releaseYear": 2009,
       "photo": "/assets/films/photos/ice-age-dawn-of-the-dinosaurs-2009.svg",
       "photoSource": null,
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "Ice Age: Dawn of the Dinosaurs"
     },
     {
       "id": "how-to-train-your-dragon-2010",
-      "title": "How to Train Your Dragon",
-      "name": "How to Train Your Dragon",
+      "title": "Como Treinar o Seu Dragão",
+      "name": "Como Treinar o Seu Dragão",
       "wikipediaTitle": "How_to_Train_Your_Dragon_(2010_film)",
       "boxOffice": 495000000,
       "releaseYear": 2010,
       "photo": "/assets/films/photos/how-to-train-your-dragon-2010.jpg",
       "photoSource": "https://upload.wikimedia.org/wikipedia/en/9/99/How_to_Train_Your_Dragon_Poster.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "originalTitle": "How to Train Your Dragon"
     },
     {
       "id": "how-to-train-your-dragon-2-2014",
-      "title": "How to Train Your Dragon 2",
-      "name": "How to Train Your Dragon 2",
+      "title": "Como Treinar o Seu Dragão 2",
+      "name": "Como Treinar o Seu Dragão 2",
       "wikipediaTitle": "How_to_Train_Your_Dragon_2",
       "boxOffice": 622000000,
       "releaseYear": 2014,
       "photo": "/assets/films/photos/how-to-train-your-dragon-2-2014.svg",
       "photoSource": null,
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "How to Train Your Dragon 2"
     },
     {
       "id": "kung-fu-panda-2008",
@@ -1754,7 +1914,8 @@
       "releaseYear": 2008,
       "photo": "/assets/films/photos/kung-fu-panda-2008.svg",
       "photoSource": null,
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "Kung Fu Panda"
     },
     {
       "id": "kung-fu-panda-2-2011",
@@ -1765,7 +1926,8 @@
       "releaseYear": 2011,
       "photo": "/assets/films/photos/kung-fu-panda-2-2011.svg",
       "photoSource": null,
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "Kung Fu Panda 2"
     },
     {
       "id": "madagascar-2005",
@@ -1776,18 +1938,20 @@
       "releaseYear": 2005,
       "photo": "/assets/films/photos/madagascar-2005.svg",
       "photoSource": null,
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "Madagascar"
     },
     {
       "id": "the-secret-life-of-pets-2016",
-      "title": "The Secret Life of Pets",
-      "name": "The Secret Life of Pets",
+      "title": "Pets: A Vida Secreta dos Bichos",
+      "name": "Pets: A Vida Secreta dos Bichos",
       "wikipediaTitle": "The_Secret_Life_of_Pets",
       "boxOffice": 875000000,
       "releaseYear": 2016,
       "photo": "/assets/films/photos/the-secret-life-of-pets-2016.svg",
       "photoSource": null,
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "The Secret Life of Pets"
     },
     {
       "id": "aladdin-2019",
@@ -1798,106 +1962,116 @@
       "releaseYear": 2019,
       "photo": "/assets/films/photos/aladdin-2019.jpg",
       "photoSource": "https://upload.wikimedia.org/wikipedia/en/9/9a/Aladdin_%28Official_2019_Film_Poster%29.png",
-      "photoOk": true
+      "photoOk": true,
+      "originalTitle": "Aladdin"
     },
     {
       "id": "the-little-mermaid-2023",
-      "title": "The Little Mermaid",
-      "name": "The Little Mermaid",
+      "title": "A Pequena Sereia",
+      "name": "A Pequena Sereia",
       "wikipediaTitle": "The_Little_Mermaid_(2023_film)",
       "boxOffice": 570000000,
       "releaseYear": 2023,
       "photo": "/assets/films/photos/the-little-mermaid-2023.jpg",
       "photoSource": "https://upload.wikimedia.org/wikipedia/en/f/f4/The_Little_Mermaid_%282023_film%29.png",
-      "photoOk": true
+      "photoOk": true,
+      "originalTitle": "The Little Mermaid"
     },
     {
       "id": "pirates-of-the-caribbean-the-curse-of-the-black-pearl-2003",
-      "title": "Pirates of the Caribbean: The Curse of the Black Pearl",
-      "name": "Pirates of the Caribbean: The Curse of the Black Pearl",
+      "title": "Piratas do Caribe: A Maldição do Pérola Negra",
+      "name": "Piratas do Caribe: A Maldição do Pérola Negra",
       "wikipediaTitle": "Pirates_of_the_Caribbean:_The_Curse_of_the_Black_Pearl",
       "boxOffice": 654000000,
       "releaseYear": 2003,
       "photo": "/assets/films/photos/pirates-of-the-caribbean-the-curse-of-the-black-pearl-2003.svg",
       "photoSource": null,
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "Pirates of the Caribbean: The Curse of the Black Pearl"
     },
     {
       "id": "pirates-of-the-caribbean-at-worlds-end-2007",
-      "title": "Pirates of the Caribbean: At World's End",
-      "name": "Pirates of the Caribbean: At World's End",
+      "title": "Piratas do Caribe: No Fim do Mundo",
+      "name": "Piratas do Caribe: No Fim do Mundo",
       "wikipediaTitle": "Pirates_of_the_Caribbean:_At_World's_End",
       "boxOffice": 961000000,
       "releaseYear": 2007,
       "photo": "/assets/films/photos/pirates-of-the-caribbean-at-worlds-end-2007.svg",
       "photoSource": null,
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "Pirates of the Caribbean: At World's End"
     },
     {
       "id": "pirates-of-the-caribbean-on-stranger-tides-2011",
-      "title": "Pirates of the Caribbean: On Stranger Tides",
-      "name": "Pirates of the Caribbean: On Stranger Tides",
+      "title": "Piratas do Caribe: Navegando em Águas Misteriosas",
+      "name": "Piratas do Caribe: Navegando em Águas Misteriosas",
       "wikipediaTitle": "Pirates_of_the_Caribbean:_On_Stranger_Tides",
       "boxOffice": 1046000000,
       "releaseYear": 2011,
       "photo": "/assets/films/photos/pirates-of-the-caribbean-on-stranger-tides-2011.svg",
       "photoSource": null,
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "Pirates of the Caribbean: On Stranger Tides"
     },
     {
       "id": "alice-in-wonderland-2010",
-      "title": "Alice in Wonderland",
-      "name": "Alice in Wonderland",
+      "title": "Alice no País das Maravilhas",
+      "name": "Alice no País das Maravilhas",
       "wikipediaTitle": "Alice_in_Wonderland_(2010_film)",
       "boxOffice": 1025000000,
       "releaseYear": 2010,
       "photo": "/assets/films/photos/alice-in-wonderland-2010.svg",
       "photoSource": null,
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "Alice in Wonderland"
     },
     {
       "id": "maleficent-2014",
-      "title": "Maleficent",
-      "name": "Maleficent",
+      "title": "Malévola",
+      "name": "Malévola",
       "wikipediaTitle": "Maleficent_(film)",
       "boxOffice": 758000000,
       "releaseYear": 2014,
       "photo": "/assets/films/photos/maleficent-2014.svg",
       "photoSource": null,
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "Maleficent"
     },
     {
       "id": "the-chronicles-of-narnia-the-lion-the-witch-and-the-wardrobe-2005",
-      "title": "The Chronicles of Narnia: The Lion, the Witch and the Wardrobe",
-      "name": "The Chronicles of Narnia: The Lion, the Witch and the Wardrobe",
+      "title": "As Crônicas de Nárnia: O Leão, a Feiticeira e o Guarda-Roupa",
+      "name": "As Crônicas de Nárnia: O Leão, a Feiticeira e o Guarda-Roupa",
       "wikipediaTitle": "The_Chronicles_of_Narnia:_The_Lion,_the_Witch_and_the_Wardrobe",
       "boxOffice": 745000000,
       "releaseYear": 2005,
       "photo": "/assets/films/photos/the-chronicles-of-narnia-the-lion-the-witch-and-the-wardrobe-2005.svg",
       "photoSource": null,
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "The Chronicles of Narnia: The Lion, the Witch and the Wardrobe"
     },
     {
       "id": "la-la-land-2016",
-      "title": "La La Land",
-      "name": "La La Land",
+      "title": "La La Land: Cantando Estações",
+      "name": "La La Land: Cantando Estações",
       "wikipediaTitle": "La_La_Land_(film)",
       "boxOffice": 447000000,
       "releaseYear": 2016,
       "photo": "/assets/films/photos/la-la-land-2016.svg",
       "photoSource": null,
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "La La Land"
     },
     {
       "id": "a-star-is-born-2018",
-      "title": "A Star Is Born",
-      "name": "A Star Is Born",
+      "title": "Nasce uma Estrela",
+      "name": "Nasce uma Estrela",
       "wikipediaTitle": "A_Star_Is_Born_(2018_film)",
       "boxOffice": 436000000,
       "releaseYear": 2018,
       "photo": "/assets/films/photos/a-star-is-born-2018.jpg",
       "photoSource": "https://upload.wikimedia.org/wikipedia/en/3/39/A_Star_is_Born.png",
-      "photoOk": true
+      "photoOk": true,
+      "originalTitle": "A Star Is Born"
     },
     {
       "id": "bohemian-rhapsody-2018",
@@ -1908,7 +2082,8 @@
       "releaseYear": 2018,
       "photo": "/assets/films/photos/bohemian-rhapsody-2018.svg",
       "photoSource": null,
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "Bohemian Rhapsody"
     },
     {
       "id": "elvis-2022",
@@ -1919,18 +2094,20 @@
       "releaseYear": 2022,
       "photo": "/assets/films/photos/elvis-2022.jpg",
       "photoSource": "https://upload.wikimedia.org/wikipedia/en/7/79/Elvis_2022_poster.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "originalTitle": "Elvis"
     },
     {
       "id": "the-greatest-showman-2017",
-      "title": "The Greatest Showman",
-      "name": "The Greatest Showman",
+      "title": "O Rei do Show",
+      "name": "O Rei do Show",
       "wikipediaTitle": "The_Greatest_Showman",
       "boxOffice": 435000000,
       "releaseYear": 2017,
       "photo": "/assets/films/photos/the-greatest-showman-2017.svg",
       "photoSource": null,
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "The Greatest Showman"
     },
     {
       "id": "wicked-2024",
@@ -1941,7 +2118,8 @@
       "releaseYear": 2024,
       "photo": "/assets/films/photos/wicked-2024.jpg",
       "photoSource": "https://upload.wikimedia.org/wikipedia/en/3/3c/Wicked_%282024_film%29_poster.png",
-      "photoOk": true
+      "photoOk": true,
+      "originalTitle": "Wicked"
     },
     {
       "id": "wonka-2023",
@@ -1952,18 +2130,20 @@
       "releaseYear": 2023,
       "photo": "/assets/films/photos/wonka-2023.jpg",
       "photoSource": "https://upload.wikimedia.org/wikipedia/en/9/90/Wonka_2023_film_poster.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "originalTitle": "Wonka"
     },
     {
       "id": "dune-2021",
-      "title": "Dune",
-      "name": "Dune",
+      "title": "Duna",
+      "name": "Duna",
       "wikipediaTitle": "Dune_(2021_film)",
       "boxOffice": 402000000,
       "releaseYear": 2021,
       "photo": "/assets/films/photos/dune-2021.jpg",
       "photoSource": "https://upload.wikimedia.org/wikipedia/en/8/8e/Dune_%282021_film%29.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "originalTitle": "Dune"
     },
     {
       "id": "blade-runner-2049-2017",
@@ -1974,183 +2154,200 @@
       "releaseYear": 2017,
       "photo": "/assets/films/photos/blade-runner-2049-2017.jpg",
       "photoSource": "https://upload.wikimedia.org/wikipedia/en/9/9b/Blade_Runner_2049_poster.png",
-      "photoOk": true
+      "photoOk": true,
+      "originalTitle": "Blade Runner 2049"
     },
     {
       "id": "arrival-2016",
-      "title": "Arrival",
-      "name": "Arrival",
+      "title": "A Chegada",
+      "name": "A Chegada",
       "wikipediaTitle": "Arrival_(film)",
       "boxOffice": 203000000,
       "releaseYear": 2016,
       "photo": "/assets/films/photos/arrival-2016.svg",
       "photoSource": "https://upload.wikimedia.org/wikipedia/en/d/df/Arrival%2C_Movie_Poster.jpg",
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "Arrival"
     },
     {
       "id": "gravity-2013",
-      "title": "Gravity",
-      "name": "Gravity",
+      "title": "Gravidade",
+      "name": "Gravidade",
       "wikipediaTitle": "Gravity_(film)",
       "boxOffice": 723000000,
       "releaseYear": 2013,
       "photo": "/assets/films/photos/gravity-2013.svg",
       "photoSource": null,
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "Gravity"
     },
     {
       "id": "the-martian-2015",
-      "title": "The Martian",
-      "name": "The Martian",
+      "title": "Perdido em Marte",
+      "name": "Perdido em Marte",
       "wikipediaTitle": "The_Martian_(film)",
       "boxOffice": 630000000,
       "releaseYear": 2015,
       "photo": "/assets/films/photos/the-martian-2015.svg",
       "photoSource": "https://upload.wikimedia.org/wikipedia/en/c/cd/The_Martian_film_poster.jpg",
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "The Martian"
     },
     {
       "id": "life-of-pi-2012",
-      "title": "Life of Pi",
-      "name": "Life of Pi",
+      "title": "As Aventuras de Pi",
+      "name": "As Aventuras de Pi",
       "wikipediaTitle": "Life_of_Pi_(film)",
       "boxOffice": 609000000,
       "releaseYear": 2012,
       "photo": "/assets/films/photos/life-of-pi-2012.jpg",
       "photoSource": "https://upload.wikimedia.org/wikipedia/en/5/57/Life_of_Pi_2012_Poster.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "originalTitle": "Life of Pi"
     },
     {
       "id": "slumdog-millionaire-2008",
-      "title": "Slumdog Millionaire",
-      "name": "Slumdog Millionaire",
+      "title": "Quem Quer Ser um Milionário?",
+      "name": "Quem Quer Ser um Milionário?",
       "wikipediaTitle": "Slumdog_Millionaire",
       "boxOffice": 378000000,
       "releaseYear": 2008,
       "photo": "/assets/films/photos/slumdog-millionaire-2008.jpg",
       "photoSource": "https://upload.wikimedia.org/wikipedia/en/9/92/Slumdog_Millionaire_poster.png",
-      "photoOk": true
+      "photoOk": true,
+      "originalTitle": "Slumdog Millionaire"
     },
     {
       "id": "parasite-2019",
-      "title": "Parasite",
-      "name": "Parasite",
+      "title": "Parasita",
+      "name": "Parasita",
       "wikipediaTitle": "Parasite_(2019_film)",
       "boxOffice": 263000000,
       "releaseYear": 2019,
       "photo": "/assets/films/photos/parasite-2019.svg",
       "photoSource": "https://upload.wikimedia.org/wikipedia/en/5/53/Parasite_%282019_film%29.png",
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "Parasite"
     },
     {
       "id": "everything-everywhere-all-at-once-2022",
-      "title": "Everything Everywhere All at Once",
-      "name": "Everything Everywhere All at Once",
+      "title": "Tudo em Todo Lugar ao Mesmo Tempo",
+      "name": "Tudo em Todo Lugar ao Mesmo Tempo",
       "wikipediaTitle": "Everything_Everywhere_All_at_Once",
       "boxOffice": 143000000,
       "releaseYear": 2022,
       "photo": "/assets/films/photos/everything-everywhere-all-at-once-2022.jpg",
       "photoSource": "https://upload.wikimedia.org/wikipedia/en/1/1e/Everything_Everywhere_All_at_Once.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "originalTitle": "Everything Everywhere All at Once"
     },
     {
       "id": "get-out-2017",
-      "title": "Get Out",
-      "name": "Get Out",
+      "title": "Corra!",
+      "name": "Corra!",
       "wikipediaTitle": "Get_Out_(film)",
       "boxOffice": 255000000,
       "releaseYear": 2017,
       "photo": "/assets/films/photos/get-out-2017.jpg",
       "photoSource": "https://upload.wikimedia.org/wikipedia/en/a/a3/Get_Out_poster.png",
-      "photoOk": true
+      "photoOk": true,
+      "originalTitle": "Get Out"
     },
     {
       "id": "a-quiet-place-2018",
-      "title": "A Quiet Place",
-      "name": "A Quiet Place",
+      "title": "Um Lugar Silencioso",
+      "name": "Um Lugar Silencioso",
       "wikipediaTitle": "A_Quiet_Place_(film)",
       "boxOffice": 341000000,
       "releaseYear": 2018,
       "photo": "/assets/films/photos/a-quiet-place-2018.svg",
       "photoSource": "https://upload.wikimedia.org/wikipedia/en/a/a0/A_Quiet_Place_film_poster.png",
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "A Quiet Place"
     },
     {
       "id": "it-2017",
-      "title": "It",
-      "name": "It",
+      "title": "It: A Coisa",
+      "name": "It: A Coisa",
       "wikipediaTitle": "It_(2017_film)",
       "boxOffice": 701000000,
       "releaseYear": 2017,
       "photo": "/assets/films/photos/it-2017.svg",
       "photoSource": "https://upload.wikimedia.org/wikipedia/en/5/5a/It_%282017%29_poster.jpg",
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "It"
     },
     {
       "id": "it-chapter-two-2019",
-      "title": "It Chapter Two",
-      "name": "It Chapter Two",
+      "title": "It: Capítulo Dois",
+      "name": "It: Capítulo Dois",
       "wikipediaTitle": "It_Chapter_Two",
       "boxOffice": 473000000,
       "releaseYear": 2019,
       "photo": "/assets/films/photos/it-chapter-two-2019.jpg",
       "photoSource": "https://upload.wikimedia.org/wikipedia/en/d/d8/It_Chapter_Two_Poster.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "originalTitle": "It Chapter Two"
     },
     {
       "id": "the-conjuring-2013",
-      "title": "The Conjuring",
-      "name": "The Conjuring",
+      "title": "Invocação do Mal",
+      "name": "Invocação do Mal",
       "wikipediaTitle": "The_Conjuring",
       "boxOffice": 320000000,
       "releaseYear": 2013,
       "photo": "/assets/films/photos/the-conjuring-2013.svg",
       "photoSource": "https://upload.wikimedia.org/wikipedia/en/8/8c/The_Conjuring_poster.jpg",
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "The Conjuring"
     },
     {
       "id": "jaws-1975",
-      "title": "Jaws",
-      "name": "Jaws",
+      "title": "Tubarão",
+      "name": "Tubarão",
       "wikipediaTitle": "Jaws_(film)",
       "boxOffice": 476000000,
       "releaseYear": 1975,
       "photo": "/assets/films/photos/jaws-1975.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Jaws_movie_poster.jpg/330px-Jaws_movie_poster.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "originalTitle": "Jaws"
     },
     {
       "id": "the-exorcist-1973",
-      "title": "The Exorcist",
-      "name": "The Exorcist",
+      "title": "O Exorcista",
+      "name": "O Exorcista",
       "wikipediaTitle": "The_Exorcist",
       "boxOffice": 441000000,
       "releaseYear": 1973,
       "photo": "/assets/films/photos/the-exorcist-1973.jpg",
       "photoSource": "https://upload.wikimedia.org/wikipedia/en/7/7b/Exorcist_ver2.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "originalTitle": "The Exorcist"
     },
     {
       "id": "psycho-1960",
-      "title": "Psycho",
-      "name": "Psycho",
+      "title": "Psicose",
+      "name": "Psicose",
       "wikipediaTitle": "Psycho_(1960_film)",
       "boxOffice": 50000000,
       "releaseYear": 1960,
       "photo": "/assets/films/photos/psycho-1960.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Psycho_%281960%29_theatrical_poster_%28retouched%29.jpg/330px-Psycho_%281960%29_theatrical_poster_%28retouched%29.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "originalTitle": "Psycho"
     },
     {
       "id": "gone-with-the-wind-1939",
-      "title": "Gone with the Wind",
-      "name": "Gone with the Wind",
+      "title": "...E o Vento Levou",
+      "name": "...E o Vento Levou",
       "wikipediaTitle": "Gone_with_the_Wind_(film)",
       "boxOffice": 402000000,
       "releaseYear": 1939,
       "photo": "/assets/films/photos/gone-with-the-wind-1939.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Poster_-_Gone_With_the_Wind_01.jpg/330px-Poster_-_Gone_With_the_Wind_01.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "originalTitle": "Gone with the Wind"
     },
     {
       "id": "casablanca-1942",
@@ -2161,40 +2358,44 @@
       "releaseYear": 1942,
       "photo": "/assets/films/photos/casablanca-1942.svg",
       "photoSource": null,
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "Casablanca"
     },
     {
       "id": "citizen-kane-1941",
-      "title": "Citizen Kane",
-      "name": "Citizen Kane",
+      "title": "Cidadão Kane",
+      "name": "Cidadão Kane",
       "wikipediaTitle": "Citizen_Kane",
       "boxOffice": 2000000,
       "releaseYear": 1941,
       "photo": "/assets/films/photos/citizen-kane-1941.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Citizen_Kane_poster%2C_1941_%28Style_B%2C_unrestored%29.jpg/330px-Citizen_Kane_poster%2C_1941_%28Style_B%2C_unrestored%29.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "originalTitle": "Citizen Kane"
     },
     {
       "id": "2001-a-space-odyssey-1968",
-      "title": "2001: A Space Odyssey",
-      "name": "2001: A Space Odyssey",
+      "title": "2001: Uma Odisseia no Espaço",
+      "name": "2001: Uma Odisseia no Espaço",
       "wikipediaTitle": "2001:_A_Space_Odyssey",
       "boxOffice": 146000000,
       "releaseYear": 1968,
       "photo": "/assets/films/photos/2001-a-space-odyssey-1968.jpg",
       "photoSource": "https://upload.wikimedia.org/wikipedia/en/1/11/2001_A_Space_Odyssey_%281968%29.png",
-      "photoOk": true
+      "photoOk": true,
+      "originalTitle": "2001: A Space Odyssey"
     },
     {
       "id": "the-sound-of-music-1965",
-      "title": "The Sound of Music",
-      "name": "The Sound of Music",
+      "title": "A Noviça Rebelde",
+      "name": "A Noviça Rebelde",
       "wikipediaTitle": "The_Sound_of_Music_(film)",
       "boxOffice": 286000000,
       "releaseYear": 1965,
       "photo": "/assets/films/photos/the-sound-of-music-1965.svg",
       "photoSource": null,
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "The Sound of Music"
     },
     {
       "id": "ben-hur-1959",
@@ -2205,7 +2406,8 @@
       "releaseYear": 1959,
       "photo": "/assets/films/photos/ben-hur-1959.svg",
       "photoSource": null,
-      "photoOk": false
+      "photoOk": false,
+      "originalTitle": "Ben-Hur"
     }
   ]
 }

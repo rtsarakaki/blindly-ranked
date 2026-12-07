@@ -45,8 +45,11 @@ export type PersonItem = {
 
 export type FilmItem = {
   id: string;
+  /** Brazilian Portuguese display title. */
   title: string;
   name: string;
+  /** English original title (reference; photo ids stay English-based). */
+  originalTitle?: string;
   boxOffice: number;
   releaseYear: number;
   photo: string;
