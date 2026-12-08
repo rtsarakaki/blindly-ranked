@@ -33,6 +33,23 @@ export const SLOT_COUNT_OPTIONS = [6, 8, 10] as const;
 export type SlotCount = (typeof SLOT_COUNT_OPTIONS)[number];
 export const DEFAULT_SLOT_COUNT: SlotCount = 6;
 
+/** Seconds to fill the board before the order freezes. */
+export const FILL_LIMIT_SECONDS: Record<SlotCount, number> = {
+  6: 60,
+  8: 75,
+  10: 90,
+};
+
+/** Last seconds of the fill clock, shown in the warning color. */
+export const FILL_CLOCK_URGENT_SECONDS = 20;
+
+export function formatClockSeconds(totalSeconds: number): string {
+  const safe = Math.max(0, Math.floor(totalSeconds));
+  const minutes = Math.floor(safe / 60);
+  const seconds = safe % 60;
+  return `${String(minutes)}:${String(seconds).padStart(2, "0")}`;
+}
+
 export type PersonItem = {
   id: string;
   name: string;

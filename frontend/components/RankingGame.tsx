@@ -12,7 +12,10 @@ import { useRouter } from "next/navigation";
 import {
   CATEGORY_META,
   DEFAULT_SLOT_COUNT,
+  FILL_CLOCK_URGENT_SECONDS,
+  FILL_LIMIT_SECONDS,
   SLOT_COUNT_OPTIONS,
+  formatClockSeconds,
   countFilled,
   criteriaForCategory,
   displayName,
@@ -204,6 +207,9 @@ export function RankingGame({
   const [setupError, setSetupError] = useState<string | null>(null);
   const [revealCount, setRevealCount] = useState(0);
   const [celebrationActive, setCelebrationActive] = useState(false);
+  const [secondsLeft, setSecondsLeft] = useState<number | null>(null);
+  const [timeExpired, setTimeExpired] = useState(false);
+  const fillDeadlineRef = useRef<number | null>(null);
 
   const meta = CATEGORY_META[category];
   const isBoard = phase === "playing";
@@ -358,6 +364,37 @@ export function RankingGame({
   }, [phase, revealCount]);
 
   const celebrateVisible = perfectScore && celebrationActive;
+  const clockUrgent =
+    phase === "playing" &&
+    !timeExpired &&
+    secondsLeft !== null &&
+    secondsLeft > 0 &&
+    secondsLeft <= FILL_CLOCK_URGENT_SECONDS;
+
+  useEffect(() => {
+    if (phase !== "playing" || timeExpired) {
+      return;
+    }
+    const deadline = fillDeadlineRef.current;
+    if (deadline === null) {
+      return;
+    }
+
+    const tick = () => {
+      const remaining = Math.max(0, Math.ceil((deadline - Date.now()) / 1000));
+      setSecondsLeft((current) => (current === remaining ? current : remaining));
+      if (remaining > 0) {
+        return;
+      }
+      setTimeExpired(true);
+      setSelectedId(null);
+      setMessage(null);
+    };
+
+    tick();
+    const id = window.setInterval(tick, 250);
+    return () => window.clearInterval(id);
+  }, [phase, timeExpired]);
 
   useEffect(() => {
     if (!perfectScore) {
@@ -469,6 +506,10 @@ export function RankingGame({
         ? `Só há ${drawn.length} elegíveis — a partida usará todos eles.`
         : null;
 
+    const limit = FILL_LIMIT_SECONDS[slotCountChoice];
+    fillDeadlineRef.current = Date.now() + limit * 1000;
+    setSecondsLeft(limit);
+    setTimeExpired(false);
     setDeck(drawn);
     setSlots(emptySlots(slotCountChoice));
     setSelectedId(null);
@@ -478,8 +519,14 @@ export function RankingGame({
     setPhase("playing");
   }
 
+  function clearFillClock() {
+    fillDeadlineRef.current = null;
+    setSecondsLeft(null);
+    setTimeExpired(false);
+  }
+
   function selectTrayItem(item: CatalogItem) {
-    if (phase !== "playing") {
+    if (phase !== "playing" || timeExpired) {
       return;
     }
     setSelectedId((prev) => (prev === item.id ? null : item.id));
@@ -487,7 +534,7 @@ export function RankingGame({
   }
 
   function handleBoardSlotClick(slotIndex: number) {
-    if (phase !== "playing") {
+    if (phase !== "playing" || timeExpired) {
       return;
     }
     const occupant = slots[slotIndex];
@@ -543,7 +590,7 @@ export function RankingGame({
   }
 
   function confirmBoardOrder() {
-    if (phase !== "playing") {
+    if (phase !== "playing" || timeExpired) {
       return;
     }
     if (filled !== slotCount) {
@@ -570,6 +617,7 @@ export function RankingGame({
     setMessage(null);
     setSetupError(null);
     setRevealCount(0);
+    clearFillClock();
   }
 
   function returnToModeSetup() {
@@ -582,6 +630,7 @@ export function RankingGame({
     setMessage(null);
     setSetupError(null);
     setRevealCount(0);
+    clearFillClock();
   }
 
   function playAgain() {
@@ -693,7 +742,9 @@ export function RankingGame({
                   }}
                 >
                   <strong>{choice}</strong>
-                  <small>top {choice}</small>
+                  <small>
+                    top {choice} · {formatClockSeconds(FILL_LIMIT_SECONDS[choice])}
+                  </small>
                 </button>
               );
             })}
@@ -780,7 +831,9 @@ export function RankingGame({
 
   return (
     <div
-      className={`game-shell match-shell phase-${phase}`}
+      className={`game-shell match-shell phase-${phase}${
+        clockUrgent ? " is-clock-urgent" : ""
+      }${timeExpired ? " is-time-up" : ""}`}
       data-category={category}
     >
       <div className="theme-atmosphere" aria-hidden />
@@ -799,11 +852,37 @@ export function RankingGame({
         <div className="meta-row">
           <span>{progressLabel}</span>
           {remainingLabel ? <span>{remainingLabel}</span> : null}
+          {phase === "playing" && secondsLeft !== null ? (
+            <div
+              className={`match-clock${clockUrgent ? " is-urgent" : ""}${
+                timeExpired ? " is-expired" : ""
+              }`}
+              role="timer"
+              aria-atomic="true"
+              aria-label={
+                timeExpired
+                  ? "Desafio encerrado"
+                  : `${formatClockSeconds(secondsLeft)} restantes para preencher`
+              }
+            >
+              <span className="match-clock-label">
+                {timeExpired ? "Esgotado" : "Tempo"}
+              </span>
+              <span className="match-clock-digits">
+                {formatClockSeconds(secondsLeft)}
+              </span>
+            </div>
+          ) : null}
           <span className="meta-count">
             {filled}/{slotCount}
           </span>
           <span>{formatCriterionLabel(category, criterion)}</span>
         </div>
+        {timeExpired ? (
+          <p className="time-up-flag" role="alert">
+            Desafio encerrado.
+          </p>
+        ) : null}
       </header>
 
       <section
@@ -812,11 +891,12 @@ export function RankingGame({
           phase === "reveal" ? "revealing" : ""
         } ${isBoard ? "board-slots" : ""}`}
         aria-label={`Ranking de ${slotCount}`}
+        inert={timeExpired}
       >
         {slots.map((slot, index) => {
           const tone = tones[index] ?? tones[0];
           const isFilled = slot !== null;
-          const canInteractBoard = phase === "playing";
+          const canInteractBoard = phase === "playing" && !timeExpired;
           const revealed = phase === "reveal" && index < revealCount;
           const revealingNow =
             phase === "reveal" && revealCount > 0 && index === revealCount - 1;
@@ -848,7 +928,7 @@ export function RankingGame({
                 } as CSSProperties
               }
               onClick={() => handleBoardSlotClick(index)}
-              disabled={phase === "reveal"}
+              disabled={phase === "reveal" || timeExpired}
             >
               <span className="slot-rank">{tone?.label}</span>
               {slot && revealed ? (
@@ -875,7 +955,7 @@ export function RankingGame({
                     {itemSubtitle(slot, category) && category === "football" ? (
                       <em className="slot-pos">{itemSubtitle(slot, category)}</em>
                     ) : null}
-                    {phase !== "reveal" ? (
+                    {phase !== "reveal" && !timeExpired ? (
                       <small className="slot-stat is-hidden">
                         Toque para devolver
                       </small>
@@ -896,11 +976,13 @@ export function RankingGame({
                   <div className="slot-placeholder" />
                   <span className="slot-identity">
                     <strong>Vazio</strong>
-                    <small>
-                      {selectedId
-                        ? "Toque para colocar"
-                        : "Selecione na bandeja"}
-                    </small>
+                    {timeExpired ? null : (
+                      <small>
+                        {selectedId
+                          ? "Toque para colocar"
+                          : "Selecione na bandeja"}
+                      </small>
+                    )}
                   </span>
                 </>
               )}
@@ -924,19 +1006,24 @@ export function RankingGame({
             ) : null}
 
             <div className="play-dock">
-            <section className="candidate-tray" aria-label="Candidatos sorteados">
+            <section
+              className="candidate-tray"
+              aria-label="Candidatos sorteados"
+              inert={timeExpired}
+            >
               <div className="tray-header">
                 <p className="eyebrow">Bandeja</p>
                 <h2>Ordenar vendo a lista</h2>
                 <p className="hint">
-                  Toque num candidato, depois num slot. Toque num slot
-                  preenchido para devolver ou reposicionar. Números continuam
-                  ocultos.
+                  {timeExpired
+                    ? "Desafio encerrado."
+                    : "Toque num candidato, depois num slot. Toque num slot preenchido para devolver ou reposicionar. Números continuam ocultos."}
                 </p>
                 <p className="carousel-hint tray-hint" aria-hidden="true">
                   Deslize a bandeja →
                 </p>
               </div>
+              {timeExpired ? null : (
               <p className="dock-holding">
                 {message
                   ? message
@@ -950,6 +1037,7 @@ export function RankingGame({
                       ? "Toque um elemento, depois a linha."
                       : "Toque um rosto, depois a linha."}
               </p>
+              )}
               {tray.length === 0 ? (
                 <p className="tray-empty">
                   Todos nos slots — ajuste a ordem ou confirme.
@@ -1005,17 +1093,23 @@ export function RankingGame({
               <button
                 type="button"
                 className="ghost"
-                onClick={returnToModeSetup}
+                onClick={returnToCategory}
               >
-                Sair
+                Trocar categoria
               </button>
-              <button
-                type="button"
-                onClick={confirmBoardOrder}
-                disabled={!boardReady}
-              >
-                Confirmar ordem
-              </button>
+              {timeExpired ? (
+                <button type="button" onClick={playAgain}>
+                  Jogar de novo
+                </button>
+              ) : (
+                <button
+                  type="button"
+                  onClick={confirmBoardOrder}
+                  disabled={!boardReady}
+                >
+                  Confirmar ordem
+                </button>
+              )}
             </div>
             </div>
           </div>

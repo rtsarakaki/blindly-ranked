@@ -518,6 +518,101 @@ a,
   font-size: 0.88rem;
 }
 
+.match-clock {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.35rem;
+  margin-right: auto;
+  font-variant-numeric: tabular-nums;
+}
+
+.match-clock-label {
+  font-size: 0.68rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+  font-weight: 700;
+}
+
+.match-clock-digits {
+  font-family: var(--font-display);
+  font-size: clamp(1.45rem, 3vh, 2rem);
+  line-height: 0.85;
+  letter-spacing: 0.04em;
+  color: var(--foreground);
+}
+
+.match-clock.is-urgent .match-clock-label,
+.match-clock.is-urgent .match-clock-digits,
+.match-clock.is-expired .match-clock-label,
+.match-clock.is-expired .match-clock-digits {
+  color: var(--warn);
+}
+
+.match-clock.is-urgent .match-clock-digits {
+  animation: clock-pulse 1s steps(2, end) infinite;
+}
+
+.game-shell.is-clock-urgent .theme-atmosphere,
+.game-shell.is-time-up .theme-atmosphere {
+  background:
+    radial-gradient(ellipse at 50% 0%, rgba(193, 18, 31, 0.22), transparent 64%),
+    linear-gradient(180deg, rgba(120, 18, 24, 0.28) 0%, rgba(64, 8, 12, 0.36) 100%),
+    var(--atmosphere);
+}
+
+.game-shell.is-clock-urgent .theme-atmosphere {
+  animation: clock-wash 1.4s ease-in-out infinite alternate;
+}
+
+.game-shell.is-time-up .theme-atmosphere {
+  animation: none;
+  filter: saturate(1.05) brightness(0.92);
+}
+
+@keyframes clock-wash {
+  from {
+    filter: saturate(1.04) brightness(0.98);
+  }
+  to {
+    filter: saturate(1.12) brightness(1.02);
+  }
+}
+
+@keyframes clock-pulse {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0.35;
+  }
+}
+
+.time-up-flag {
+  margin: 0.2rem 0 0;
+  padding-top: 0.35rem;
+  border-top: 3px solid var(--warn);
+  font-family: var(--font-display);
+  font-size: clamp(1.2rem, 2.6vh, 1.65rem);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  line-height: 0.95;
+  color: var(--warn);
+}
+
+.is-time-up .slots-grid,
+.is-time-up .candidate-tray {
+  filter: grayscale(0.72);
+  opacity: 0.78;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .match-clock.is-urgent .match-clock-digits,
+  .game-shell.is-clock-urgent .theme-atmosphere {
+    animation: none;
+  }
+}
+
 .category-grid {
   display: grid;
   grid-template-columns: repeat(5, minmax(0, 1fr));
@@ -2301,6 +2396,15 @@ a,
     font-size: 0.78rem;
   }
 
+  .phase-playing .meta-row {
+    align-items: baseline;
+    justify-content: flex-end;
+  }
+
+  .phase-playing .match-clock-digits {
+    font-size: 1.7rem;
+  }
+
   .carousel-hint {
     display: block;
   }
@@ -2613,7 +2717,7 @@ a,
   }
 
   .match-header .legal-link,
-  .match-header .meta-row span:not(.meta-count) {
+  .match-header .meta-row > span:not(.meta-count) {
     display: none;
   }
 
@@ -2935,9 +3039,15 @@ body:has(.lobby-picker) {
   .phase-reveal .match-lede,
   .phase-playing .legal-link,
   .phase-reveal .legal-link,
-  .phase-playing .meta-row span:not(.meta-count),
-  .phase-reveal .meta-row span:not(.meta-count) {
+  .phase-playing .meta-row > span:not(.meta-count),
+  .phase-reveal .meta-row > span:not(.meta-count) {
     display: none;
+  }
+
+  .phase-playing .meta-row {
+    align-items: baseline;
+    justify-content: flex-end;
+    gap: 0.85rem;
   }
 
   .phase-playing .game-header,
