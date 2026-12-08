@@ -657,7 +657,6 @@ export function RankingGame({
           <p className="eyebrow brand-mark">Blindly Ranked</p>
           <h1>{homeHeadline()}</h1>
           <p className="lede">{homeStatement()}</p>
-          <LegalLink />
         </header>
         <section className="running-order" aria-label="Categorias">
           {LOBBY_COLUMN_ROWS.map((column) => (
@@ -707,6 +706,7 @@ export function RankingGame({
             </div>
           ))}
         </section>
+        <LegalLink />
       </div>
     );
   }
@@ -722,7 +722,6 @@ export function RankingGame({
           <p className="lede setup-lede">
             {meta.tagline} · {setupEligibleCount} elegíveis
           </p>
-          <LegalLink />
         </header>
 
         <section className="setup-card" aria-label="Quantidade de espaços">
@@ -831,6 +830,7 @@ export function RankingGame({
             Começar partida
           </button>
         </div>
+        <LegalLink />
       </div>
     );
   }
@@ -849,7 +849,6 @@ export function RankingGame({
           <p className="category-signal">{meta.label}</p>
         </div>
         <h1>{matchHeadline(category, criterion)}</h1>
-        <LegalLink />
         <p className="lede match-lede">
           <strong>{formatCriterionObjective(category, criterion)}</strong>
           . Top {slotCount} — veja todos, monte a ordem — números só na
@@ -1229,6 +1228,8 @@ export function RankingGame({
           <p className="banner">{message}</p>
         ) : null}
       </section>
+
+      <LegalLink />
 
       {celebrateVisible ? (
         <div className="celebration" aria-live="polite" aria-atomic="true">

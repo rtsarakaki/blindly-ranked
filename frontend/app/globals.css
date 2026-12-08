@@ -2835,7 +2835,6 @@ a,
     font-size: 1.45rem;
   }
 
-  .match-header .legal-link,
   .match-header .meta-row > span:not(.meta-count) {
     display: none;
   }
@@ -2859,14 +2858,26 @@ a,
   }
 }
 
-.legal-link {
-  margin: 0.45rem 0 0;
-  font-size: 0.78rem;
+.legal-footer {
+  margin: 0;
+  padding-top: 0.45rem;
+  border-top: 1px solid var(--line);
+  font-family: var(--font-body);
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
   line-height: 1.3;
+  text-transform: uppercase;
 }
 
-.legal-link a {
+.legal-footer a {
   color: var(--ink-soft);
+  text-decoration: none;
+}
+
+.legal-footer a:hover,
+.legal-footer a:focus-visible {
+  color: var(--foreground);
   text-decoration: underline;
   text-underline-offset: 0.18em;
 }
@@ -2967,9 +2978,10 @@ a,
 .lobby-picker,
 .lobby-picker.game-shell {
   width: min(68rem, calc(100% - 2 * var(--app-gutter)));
-  min-height: auto;
+  min-height: 100dvh;
   align-content: start;
   justify-items: stretch;
+  grid-template-rows: auto 1fr auto;
   padding-top: calc(1.15rem + var(--safe-top));
   gap: 1.1rem;
 }
@@ -3160,8 +3172,6 @@ body:has(.lobby-picker) {
 
   .phase-playing .match-lede,
   .phase-reveal .match-lede,
-  .phase-playing .legal-link,
-  .phase-reveal .legal-link,
   .phase-playing .meta-row > span:not(.meta-count),
   .phase-reveal .meta-row > span:not(.meta-count) {
     display: none;
@@ -3177,6 +3187,12 @@ body:has(.lobby-picker) {
   .phase-reveal .game-header {
     gap: 0.12rem;
     flex: none;
+  }
+
+  .match-shell .legal-footer,
+  .setup-shell:not(.lobby-picker) .legal-footer {
+    flex: none;
+    margin-top: auto;
   }
 
   .phase-playing .game-header h1,
@@ -3286,6 +3302,8 @@ body:has(.lobby-picker) {
   }
 
   .setup-shell.game-shell:not(.lobby-picker) {
+    display: flex;
+    flex-direction: column;
     height: 100dvh;
     max-height: 100dvh;
     overflow: hidden;

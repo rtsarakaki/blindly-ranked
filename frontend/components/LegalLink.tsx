@@ -2,8 +2,8 @@ import Link from "next/link";
 
 export function LegalLink() {
   return (
-    <p className="legal-link">
+    <footer className="legal-footer">
       <Link href="/privacidade">Política de privacidade</Link>
-    </p>
+    </footer>
   );
 }
