@@ -5,7 +5,7 @@ export default function manifest(): MetadataRoute.Manifest {
     name: "Blindly Ranked",
     short_name: "Blindly",
     description:
-      "Rankings às cegas — jogadores de futebol, Hollywood, cinema, músicas, países, bandas e times. Métricas ocultas ou favoritos.",
+      "Rankings às cegas — jogadores de futebol, Hollywood, cinema, músicas, países, bandas, times e a tabela periódica. Métricas ocultas ou favoritos.",
     start_url: "/",
     scope: "/",
     display: "standalone",

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate films catalog (200) with posters, boxOffice USD, releaseYear."""
+"""Generate films catalog with posters, boxOffice USD, releaseYear."""
 
 from __future__ import annotations
 
@@ -16,7 +16,8 @@ OUT_DIR = ROOT / "frontend" / "public" / "assets" / "films"
 PHOTOS_DIR = OUT_DIR / "photos"
 META_PATH = OUT_DIR / "films.json"
 README_PATH = OUT_DIR / "README.md"
-TARGET_COUNT = 200
+# 200 classics already published, plus 79 box-office titles that were missing.
+TARGET_COUNT = 279
 ASSET_PREFIX = "/assets/films/photos"
 
 # original English title (stable id source), wikipediaTitle, boxOfficeUSD, releaseYear
@@ -225,6 +226,86 @@ FILMS: list[tuple[str, str, int, int]] = [
     ("2001: A Space Odyssey", "2001:_A_Space_Odyssey", 146_000_000, 1968),
     ("The Sound of Music", "The_Sound_of_Music_(film)", 286_000_000, 1965),
     ("Ben-Hur", "Ben-Hur_(1959_film)", 147_000_000, 1959),
+    # Missing from the published catalog (worldwide box office, USD).
+    ("Spider-Man: Brand New Day", "Spider-Man:_Brand_New_Day", 2_533_100_000, 2026),
+    ("Ne Zha 2", "Ne_Zha_2", 2_270_700_000, 2025),
+    ("Zootopia 2", "Zootopia_2", 1_870_300_000, 2025),
+    ("The Odyssey", "The_Odyssey_(2026_film)", 1_807_000_000, 2026),
+    ("Avatar: Fire and Ash", "Avatar:_Fire_and_Ash", 1_486_000_000, 2025),
+    ("Toy Story 5", "Toy_Story_5", 1_149_300_000, 2026),
+    ("Star Wars: The Rise of Skywalker", "Star_Wars:_The_Rise_of_Skywalker", 1_077_000_000, 2019),
+    ("Lilo & Stitch", "Lilo_&_Stitch_(2025_film)", 1_038_000_000, 2025),
+    ("Michael", "Michael_(2026_film)", 1_028_700_000, 2026),
+    ("The Super Mario Galaxy Movie", "The_Super_Mario_Galaxy_Movie", 1_012_600_000, 2026),
+    ("Jurassic World: Dominion", "Jurassic_World_Dominion", 1_002_000_000, 2022),
+    ("The Lion King", "The_Lion_King_(1994_film)", 979_200_000, 1994),
+    ("Despicable Me 4", "Despicable_Me_4", 972_000_000, 2024),
+    ("The Hobbit: The Battle of the Five Armies", "The_Hobbit:_The_Battle_of_the_Five_Armies", 962_700_000, 2014),
+    ("Jumanji: Welcome to the Jungle", "Jumanji:_Welcome_to_the_Jungle", 962_500_000, 2017),
+    ("A Minecraft Movie", "A_Minecraft_Movie", 960_400_000, 2025),
+    ("The Hobbit: The Desolation of Smaug", "The_Hobbit:_The_Desolation_of_Smaug", 959_100_000, 2013),
+    ("Star Wars: Episode III – Revenge of the Sith", "Star_Wars:_Episode_III_–_Revenge_of_the_Sith", 905_600_000, 2005),
+    ("The Battle at Lake Changjin", "The_Battle_at_Lake_Changjin", 902_500_000, 2021),
+    ("Spider-Man: Homecoming", "Spider-Man:_Homecoming", 881_000_000, 2017),
+    ("Ice Age: Continental Drift", "Ice_Age:_Continental_Drift", 877_200_000, 2012),
+    ("Batman v Superman: Dawn of Justice", "Batman_v_Superman:_Dawn_of_Justice", 874_400_000, 2016),
+    ("Wolf Warrior 2", "Wolf_Warrior_2", 870_300_000, 2017),
+    ("Jurassic World Rebirth", "Jurassic_World_Rebirth", 869_100_000, 2025),
+    ("Venom", "Venom_(2018_film)", 856_100_000, 2018),
+    ("Transformers: Revenge of the Fallen", "Transformers:_Revenge_of_the_Fallen", 836_300_000, 2009),
+    ("Wonder Woman", "Wonder_Woman_(2017_film)", 824_000_000, 2017),
+    ("Hi, Mom", "Hi,_Mom_(2021_film)", 822_000_000, 2021),
+    ("Independence Day", "Independence_Day_(1996_film)", 817_400_000, 1996),
+    ("Jumanji: The Next Level", "Jumanji:_The_Next_Level", 801_700_000, 2019),
+    ("The Da Vinci Code", "The_Da_Vinci_Code_(film)", 801_300_000, 2006),
+    ("Pirates of the Caribbean: Dead Men Tell No Tales", "Pirates_of_the_Caribbean:_Dead_Men_Tell_No_Tales", 795_900_000, 2017),
+    ("Demon Slayer: Infinity Castle", "Demon_Slayer:_Kimetsu_no_Yaiba_–_The_Movie:_Infinity_Castle", 793_600_000, 2025),
+    ("2012", "2012_(film)", 791_200_000, 2009),
+    ("Fast & Furious 6", "Fast_&_Furious_6", 788_700_000, 2013),
+    ("Indiana Jones and the Kingdom of the Crystal Skull", "Indiana_Jones_and_the_Kingdom_of_the_Crystal_Skull", 786_600_000, 2008),
+    ("Deadpool 2", "Deadpool_2", 785_900_000, 2018),
+    ("Deadpool", "Deadpool_(film)", 782_800_000, 2016),
+    ("Fast & Furious Presents: Hobbs & Shaw", "Hobbs_&_Shaw", 760_700_000, 2019),
+    ("Suicide Squad", "Suicide_Squad_(2016_film)", 749_200_000, 2016),
+    ("Madagascar 3: Europe's Most Wanted", "Madagascar_3:_Europe's_Most_Wanted", 746_900_000, 2012),
+    ("X-Men: Days of Future Past", "X-Men:_Days_of_Future_Past", 746_000_000, 2014),
+    ("Monsters University", "Monsters_University", 743_600_000, 2013),
+    ("The Twilight Saga: Breaking Dawn – Part 1", "The_Twilight_Saga:_Breaking_Dawn_–_Part_1", 732_000_000, 2011),
+    ("The Amazing Spider-Man 2", "The_Amazing_Spider-Man_2", 728_200_000, 2014),
+    ("F9: The Fast Saga", "F9_(film)", 726_200_000, 2021),
+    ("Ne Zha", "Ne_Zha_(2019_film)", 726_100_000, 2019),
+    ("Mufasa: The Lion King", "Mufasa:_The_Lion_King", 722_600_000, 2024),
+    ("Captain America: The Winter Soldier", "Captain_America:_The_Winter_Soldier", 714_400_000, 2014),
+    ("Mission: Impossible – Rogue Nation", "Mission:_Impossible_–_Rogue_Nation", 710_900_000, 2015),
+    ("Dawn of the Planet of the Apes", "Dawn_of_the_Planet_of_the_Apes", 710_600_000, 2014),
+    ("Transformers", "Transformers_(film)", 709_700_000, 2007),
+    ("Mamma Mia!", "Mamma_Mia!_(film)", 708_200_000, 2008),
+    ("Fast X", "Fast_X", 704_900_000, 2023),
+    ("The Wandering Earth", "The_Wandering_Earth", 700_000_000, 2019),
+    ("Mission: Impossible – Ghost Protocol", "Mission:_Impossible_–_Ghost_Protocol", 694_700_000, 2011),
+    ("The Devil Wears Prada 2", "The_Devil_Wears_Prada_2", 693_500_000, 2026),
+    ("Spider-Man: Across the Spider-Verse", "Spider-Man:_Across_the_Spider-Verse", 690_800_000, 2023),
+    ("Detective Chinatown 3", "Detective_Chinatown_3", 686_300_000, 2021),
+    ("Project Hail Mary", "Project_Hail_Mary_(film)", 685_200_000, 2026),
+    ("The Hunger Games: Mockingjay – Part 2", "The_Hunger_Games:_Mockingjay_–_Part_2", 684_500_000, 2015),
+    ("The Sixth Sense", "The_Sixth_Sense", 672_800_000, 1999),
+    ("Big Hero 6", "Big_Hero_6_(film)", 672_100_000, 2014),
+    ("Full River Red", "Full_River_Red", 670_500_000, 2023),
+    ("Man of Steel", "Man_of_Steel_(film)", 670_100_000, 2013),
+    ("Ice Age: The Meltdown", "Ice_Age:_The_Meltdown", 667_300_000, 2006),
+    ("Justice League", "Justice_League_(film)", 661_300_000, 2017),
+    ("Pegasus 3", "Pegasus_3_(film)", 656_500_000, 2026),
+    ("Fantastic Beasts: The Crimes of Grindelwald", "Fantastic_Beasts:_The_Crimes_of_Grindelwald", 655_800_000, 2018),
+    ("Sing", "Sing_(2016_American_film)", 654_500_000, 2016),
+    ("Men in Black 3", "Men_in_Black_3", 654_200_000, 2012),
+    ("Star Wars: Episode II – Attack of the Clones", "Star_Wars:_Episode_II_–_Attack_of_the_Clones", 653_800_000, 2002),
+    ("Thor: The Dark World", "Thor:_The_Dark_World", 644_800_000, 2013),
+    ("Fast Five", "Fast_Five", 644_400_000, 2011),
+    ("How to Train Your Dragon", "How_to_Train_Your_Dragon_(2025_film)", 636_900_000, 2025),
+    ("F1: The Movie", "F1_(film)", 634_100_000, 2025),
+    ("Hancock", "Hancock_(film)", 629_400_000, 2008),
+    ("Water Gate Bridge", "The_Battle_at_Lake_Changjin_II", 626_600_000, 2022),
+    ("Ant-Man and the Wasp", "Ant-Man_and_the_Wasp", 622_700_000, 2018),
     ("Lawrence of Arabia", "Lawrence_of_Arabia_(film)", 70_000_000, 1962),
     ("The Wizard of Oz", "The_Wizard_of_Oz", 30_000_000, 1939),
     ("Singin' in the Rain", "Singin'_in_the_Rain", 7_000_000, 1952),
@@ -282,7 +363,7 @@ def build_films() -> list[dict]:
             continue
         seen.add(key)
         seen.add(wiki_key)
-        display = pt_title(original)
+        display = pt_title(original, year)
         out.append(
             {
                 "id": key,

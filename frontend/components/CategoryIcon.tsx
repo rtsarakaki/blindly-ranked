@@ -196,6 +196,75 @@ export function CategoryIcon({ category, className }: CategoryIconProps) {
     );
   }
 
+  if (category === "games") {
+    return (
+      <svg {...common}>
+        <path
+          d="M22 23h20c7.5 0 12 6.3 12 14.5S49.8 51 44.5 51c-4.2 0-5.8-5.5-12.5-5.5S23.7 51 19.5 51C14.2 51 10 45.7 10 37.5S14.5 23 22 23Z"
+          stroke="currentColor"
+          strokeWidth="2.4"
+          strokeLinejoin="round"
+        />
+        <path
+          d="M22 31v10M17 36h10"
+          stroke="currentColor"
+          strokeWidth="2.4"
+          strokeLinecap="round"
+        />
+        <circle cx="42" cy="33" r="2.2" fill="currentColor" />
+        <circle cx="47" cy="39" r="2.2" fill="currentColor" />
+        <path
+          d="M25 23 28 15h8l3 8"
+          stroke="currentColor"
+          strokeWidth="2.1"
+          strokeLinecap="round"
+          strokeLinejoin="round"
+        />
+      </svg>
+    );
+  }
+
+  if (category === "heroes") {
+    return (
+      <svg {...common}>
+        <path
+          d="M32 7 47 15.5v17L32 57 17 32.5v-17L32 7Z"
+          stroke="currentColor"
+          strokeWidth="2.4"
+          strokeLinejoin="round"
+        />
+        <path
+          d="m32 16 4.2 9.2 10 .9-7.5 6.7 2.2 9.8L32 37.5l-8.9 5.1 2.2-9.8-7.5-6.7 10-.9L32 16Z"
+          stroke="currentColor"
+          strokeWidth="2.1"
+          strokeLinejoin="round"
+        />
+      </svg>
+    );
+  }
+
+  if (category === "elements") {
+    return (
+      <svg {...common}>
+        <rect x="8" y="10" width="15" height="18" stroke="currentColor" strokeWidth="2.1" />
+        <rect x="25" y="10" width="15" height="18" stroke="currentColor" strokeWidth="2.1" />
+        <rect x="42" y="10" width="15" height="18" stroke="currentColor" strokeWidth="2.1" />
+        <rect x="8" y="30" width="15" height="18" stroke="currentColor" strokeWidth="2.1" />
+        <rect
+          x="25"
+          y="30"
+          width="15"
+          height="18"
+          stroke="currentColor"
+          strokeWidth="2.5"
+          fill="currentColor"
+          fillOpacity="0.22"
+        />
+        <rect x="42" y="30" width="15" height="18" stroke="currentColor" strokeWidth="2.1" />
+      </svg>
+    );
+  }
+
   // clubs — stadium crest / shield
   return (
     <svg {...common}>

@@ -10,7 +10,6 @@ import {
 import {
   CATEGORY_META,
   DEFAULT_SLOT_COUNT,
-  GAME_CATEGORIES,
   SLOT_COUNT_OPTIONS,
   countFilled,
   criteriaForCategory,
@@ -34,10 +33,12 @@ import {
   type AnyCriterion,
   type CatalogItem,
   type CatalogPools,
+  type ElementItem,
   type GameCategory,
   type SlotCount,
 } from "@/lib/catalog";
 import { CategoryIcon } from "@/components/CategoryIcon";
+import { LegalLink } from "@/components/LegalLink";
 import {
   PLAYER_POSITIONS,
   filterMatchPool,
@@ -79,7 +80,81 @@ function tonesForCount(count: number): SlotTone[] {
 
 const FILTER_CHOICES: PositionFilter[] = ["ALL", ...PLAYER_POSITIONS];
 
+/** Lobby rundown: related universes sit together and share one index color. */
+const LOBBY_GROUPS: ReadonlyArray<{
+  label: string;
+  accent: string;
+  mixed: boolean;
+  ids: readonly GameCategory[];
+}> = [
+  {
+    label: "Futebol",
+    accent: "#3ddc97",
+    mixed: false,
+    ids: ["football", "clubs"],
+  },
+  {
+    label: "Cinema",
+    accent: "#c9a227",
+    mixed: false,
+    ids: ["actors", "actresses", "films"],
+  },
+  {
+    label: "Música",
+    accent: "#ff2e63",
+    mixed: false,
+    ids: ["songs", "bands"],
+  },
+  {
+    label: "Ciência",
+    accent: "#d4654a",
+    mixed: false,
+    ids: ["elements"],
+  },
+  {
+    label: "Mais",
+    accent: "#a8a29a",
+    mixed: true,
+    ids: ["countries", "games", "heroes"],
+  },
+];
+
+/** Two columns so a short family sits flush on the next one, not on a grid hole. */
+const LOBBY_COLUMN_LABELS = [
+  ["Futebol", "Música", "Ciência"],
+  ["Cinema", "Mais"],
+] as const;
+
+const LOBBY_COLUMNS = LOBBY_COLUMN_LABELS.map((labels) => {
+  const groups = labels.map(
+    (label) => LOBBY_GROUPS.find((group) => group.label === label)!,
+  );
+  return groups;
+});
+
+const LOBBY_COLUMN_ROWS = (() => {
+  const flat = LOBBY_COLUMNS.flat();
+  return LOBBY_COLUMNS.map((column) =>
+    column.map((group) => {
+      const start = flat
+        .slice(0, flat.indexOf(group))
+        .reduce((sum, item) => sum + item.ids.length, 0);
+      return {
+        ...group,
+        rows: group.ids.map((id, index) => ({
+          id,
+          index: start + index + 1,
+        })),
+      };
+    }),
+  );
+})();
+
 /** Ambient card subtitle only — never ranking metrics (year, streams, etc.). */
+function isElementCard(item: CatalogItem): item is ElementItem {
+  return "symbol" in item && "atomicNumber" in item;
+}
+
 function itemSubtitle(
   item: CatalogItem,
   category: GameCategory,
@@ -113,7 +188,6 @@ export function RankingGame({ pools }: RankingGameProps) {
   const slotCount = slotCountChoice;
   const matchTarget = slotCountChoice;
   const tones = tonesForCount(slotCount);
-  const matchSize = deck.length;
   const filled = countFilled(slots);
 
   const placedIds = useMemo(() => {
@@ -147,10 +221,6 @@ export function RankingGame({ pools }: RankingGameProps) {
     () => criteriaForCategory(category),
     [category],
   );
-
-  const photoReadyPool = useMemo(() => {
-    return photoReadyCount(poolForCategory(pools, category));
-  }, [category, pools]);
 
   const positionLockedToGk =
     category === "football" && criterion === "cleanSheets";
@@ -256,8 +326,8 @@ export function RankingGame({ pools }: RankingGameProps) {
     }
     card.scrollIntoView({
       behavior: "smooth",
-      inline: "center",
-      block: "nearest",
+      inline: "nearest",
+      block: "center",
     });
   }, [phase, revealCount]);
 
@@ -380,7 +450,7 @@ export function RankingGame({ pools }: RankingGameProps) {
     const note =
       drawn.length < matchTarget
         ? `Só há ${drawn.length} elegíveis — a partida usará todos eles.`
-        : "Números ocultos. Monte a ordem vendo todos, depois confirme.";
+        : null;
 
     setDeck(drawn);
     setSlots(emptySlots(slotCountChoice));
@@ -408,14 +478,14 @@ export function RankingGame({ pools }: RankingGameProps) {
     // No selection: clicking a filled slot returns it to the tray.
     if (!selectedId) {
       if (!occupant) {
-        setMessage("Selecione um candidato na bandeja primeiro.");
+        setMessage("Toque um rosto primeiro.");
         return;
       }
       const nextSlots = [...slots];
       nextSlots[slotIndex] = null;
       setSlots(nextSlots);
       setSelectedId(occupant.id);
-      setMessage("Devolvido à seleção — coloque em outro slot ou deixe na bandeja.");
+      setMessage(null);
       return;
     }
 
@@ -500,40 +570,60 @@ export function RankingGame({ pools }: RankingGameProps) {
         className="game-shell setup-shell lobby-picker theme-lobby"
         data-category="lobby"
       >
-        <header className="game-header hero-brand">
+        <header className="game-header hero-brand score-bug">
           <p className="eyebrow brand-mark">Blindly Ranked</p>
           <h1>{homeHeadline()}</h1>
-          <p className="lede">
-            Desafio por métrica — oito universos.
-          </p>
+          <p className="lede">Desafio por métrica — onze universos.</p>
+          <LegalLink />
         </header>
-        <section className="category-grid" aria-label="Categorias">
-          {GAME_CATEGORIES.map((id) => {
-            const item = CATEGORY_META[id];
-            const ready = photoReadyCount(poolForCategory(pools, id));
-            return (
-              <button
-                key={id}
-                type="button"
-                className={`category-card cat-${id}`}
-                data-category={id}
-                onClick={() => selectCategory(id)}
-              >
-                <span className="category-wash" aria-hidden />
-                <span className="category-head">
-                  <span className="category-icon-wrap" aria-hidden>
-                    <CategoryIcon category={id} />
-                  </span>
-                  <span className="category-copy">
-                    <span className="eyebrow">{item.eyebrow}</span>
-                    <strong>{item.label}</strong>
-                  </span>
-                </span>
-                <small className="category-blurb">{item.tagline}</small>
-                <span className="category-meta">{ready}</span>
-              </button>
-            );
-          })}
+        <section className="running-order" aria-label="Categorias">
+          {LOBBY_COLUMN_ROWS.map((column) => (
+            <div key={column[0]?.label} className="running-column">
+              {column.map((group) => (
+                <div
+                  key={group.label}
+                  className={`running-group${group.mixed ? " is-mixed" : ""}`}
+                  style={
+                    {
+                      ["--group-accent" as string]: group.accent,
+                    } as CSSProperties
+                  }
+                >
+                  <p className="running-group-label">{group.label}</p>
+                  {group.rows.map(({ id, index }) => {
+                    const item = CATEGORY_META[id];
+                    const ready = photoReadyCount(poolForCategory(pools, id));
+                    return (
+                      <button
+                        key={id}
+                        type="button"
+                        className={`running-row cat-${id}`}
+                        data-category={id}
+                        onClick={() => selectCategory(id)}
+                      >
+                        <span className="running-index" aria-hidden="true">
+                          {String(index).padStart(2, "0")}
+                        </span>
+                        <span className="running-icon" aria-hidden="true">
+                          <CategoryIcon category={id} />
+                        </span>
+                        <span className="running-copy">
+                          <strong>{item.label}</strong>
+                          <small>{item.tagline}</small>
+                        </span>
+                        <span className="running-count">
+                          {ready}
+                          <span className="running-count-label">
+                            {id === "elements" ? "elementos" : "itens"}
+                          </span>
+                        </span>
+                      </button>
+                    );
+                  })}
+                </div>
+              ))}
+            </div>
+          ))}
         </section>
       </div>
     );
@@ -550,6 +640,7 @@ export function RankingGame({ pools }: RankingGameProps) {
           <p className="lede setup-lede">
             {meta.tagline} · {setupEligibleCount} elegíveis
           </p>
+          <LegalLink />
         </header>
 
         <section className="setup-card" aria-label="Quantidade de espaços">
@@ -672,6 +763,7 @@ export function RankingGame({ pools }: RankingGameProps) {
           <p className="category-signal">{meta.label}</p>
         </div>
         <h1>{matchHeadline(category, criterion)}</h1>
+        <LegalLink />
         <p className="lede match-lede">
           <strong>{formatCriterionObjective(category, criterion)}</strong>
           . Top {slotCount} — veja todos, monte a ordem — números só na
@@ -680,16 +772,13 @@ export function RankingGame({ pools }: RankingGameProps) {
         <div className="meta-row">
           <span>{progressLabel}</span>
           {remainingLabel ? <span>{remainingLabel}</span> : null}
-          <span>
-            {filled}/{slotCount} slots
+          <span className="meta-count">
+            {filled}/{slotCount}
           </span>
           <span>{formatCriterionLabel(category, criterion)}</span>
         </div>
       </header>
 
-      <p className="carousel-hint" aria-hidden="true">
-        Deslize os slots →
-      </p>
       <section
         ref={slotsRailRef}
         className={`slots-grid carousel-rail slots-${slotCount} ${
@@ -745,12 +834,26 @@ export function RankingGame({ pools }: RankingGameProps) {
               ) : null}
               {slot ? (
                 <>
-                  <img
-                    src={slot.photo}
-                    alt={displayName(slot)}
-                    className="slot-photo"
-                  />
-                  <strong>{displayName(slot)}</strong>
+                  {category === "elements" && isElementCard(slot) ? (
+                    <span className="element-cell">{slot.symbol}</span>
+                  ) : (
+                    <img
+                      src={slot.photo}
+                      alt={displayName(slot)}
+                      className="slot-photo"
+                    />
+                  )}
+                  <span className="slot-identity">
+                    <strong>{displayName(slot)}</strong>
+                    {itemSubtitle(slot, category) && category === "football" ? (
+                      <em className="slot-pos">{itemSubtitle(slot, category)}</em>
+                    ) : null}
+                    {phase !== "reveal" ? (
+                      <small className="slot-stat is-hidden">
+                        Toque para devolver
+                      </small>
+                    ) : null}
+                  </span>
                   {phase === "reveal" ? (
                     <small
                       className={`slot-stat ${revealed ? "is-visible" : "is-hidden"}`}
@@ -759,21 +862,19 @@ export function RankingGame({ pools }: RankingGameProps) {
                         ? formatMetricValue(slot, category, criterion)
                         : "???"}
                     </small>
-                  ) : (
-                    <small className="slot-stat is-hidden">
-                      Toque para devolver
-                    </small>
-                  )}
+                  ) : null}
                 </>
               ) : (
                 <>
                   <div className="slot-placeholder" />
-                  <strong>Vazio</strong>
-                  <small>
-                    {selectedId
-                      ? "Toque para colocar"
-                      : "Selecione na bandeja"}
-                  </small>
+                  <span className="slot-identity">
+                    <strong>Vazio</strong>
+                    <small>
+                      {selectedId
+                        ? "Toque para colocar"
+                        : "Selecione na bandeja"}
+                    </small>
+                  </span>
                 </>
               )}
             </button>
@@ -784,6 +885,18 @@ export function RankingGame({ pools }: RankingGameProps) {
       <section className="stage">
         {isBoard ? (
           <div className="board-stage">
+            {focusItem && category === "songs" && focusYt ? (
+              <div className="yt-embed board-yt">
+                <iframe
+                  title={`YouTube ${displayName(focusItem)}`}
+                  src={`https://www.youtube.com/embed/${focusYt}`}
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                  allowFullScreen
+                />
+              </div>
+            ) : null}
+
+            <div className="play-dock">
             <section className="candidate-tray" aria-label="Candidatos sorteados">
               <div className="tray-header">
                 <p className="eyebrow">Bandeja</p>
@@ -797,6 +910,24 @@ export function RankingGame({ pools }: RankingGameProps) {
                   Deslize a bandeja →
                 </p>
               </div>
+              <p className="dock-holding">
+                {message
+                  ? message
+                  : selectedItem
+                    ? `Na mão: ${displayName(selectedItem)}${
+                        category === "football" && itemSubtitle(selectedItem, category)
+                          ? `, ${itemSubtitle(selectedItem, category)}`
+                          : ""
+                      }. Toque a linha.`
+                    : category === "elements"
+                      ? "Toque um elemento, depois a linha."
+                      : "Toque um rosto, depois a linha."}
+              </p>
+              {tray.length === 0 ? (
+                <p className="tray-empty">
+                  Todos nos slots — ajuste a ordem ou confirme.
+                </p>
+              ) : (
               <div
                 className={`tray-grid carousel-rail tray-${slotCount}`}
                 style={
@@ -814,11 +945,15 @@ export function RankingGame({ pools }: RankingGameProps) {
                       className={`tray-card ${selected ? "selected" : ""}`}
                       onClick={() => selectTrayItem(item)}
                     >
-                      <img
-                        src={item.photo}
-                        alt={displayName(item)}
-                        className="tray-photo"
-                      />
+                      {category === "elements" && isElementCard(item) ? (
+                        <span className="element-cell">{item.symbol}</span>
+                      ) : (
+                        <img
+                          src={item.photo}
+                          alt={displayName(item)}
+                          className="tray-photo"
+                        />
+                      )}
                       <strong>{displayName(item)}</strong>
                       {itemSubtitle(item, category) ? (
                         <small>{itemSubtitle(item, category)}</small>
@@ -826,24 +961,9 @@ export function RankingGame({ pools }: RankingGameProps) {
                     </button>
                   );
                 })}
-                {tray.length === 0 ? (
-                  <p className="tray-empty">
-                    Todos nos slots — ajuste a ordem ou confirme.
-                  </p>
-                ) : null}
               </div>
+              )}
             </section>
-
-            {focusItem && category === "songs" && focusYt ? (
-              <div className="yt-embed board-yt">
-                <iframe
-                  title={`YouTube ${displayName(focusItem)}`}
-                  src={`https://www.youtube.com/embed/${focusYt}`}
-                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                  allowFullScreen
-                />
-              </div>
-            ) : null}
 
             <div className="actions board-actions sticky-actions">
               {selectedId ? (
@@ -852,7 +972,7 @@ export function RankingGame({ pools }: RankingGameProps) {
                   className="ghost"
                   onClick={clearBoardSelection}
                 >
-                  Limpar seleção
+                  Soltar
                 </button>
               ) : null}
               <button
@@ -870,87 +990,6 @@ export function RankingGame({ pools }: RankingGameProps) {
                 Confirmar ordem
               </button>
             </div>
-          </div>
-        ) : null}
-
-        {phase === "playing" && !isBoard && current ? (
-          <div className="current-card">
-            <div className="current-media">
-              <img
-                src={current.photo}
-                alt={displayName(current)}
-                className="current-photo"
-              />
-              {category === "songs" && focusYt ? (
-                <div className="yt-embed">
-                  <iframe
-                    title={`YouTube ${displayName(current)}`}
-                    src={`https://www.youtube.com/embed/${focusYt}`}
-                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                    allowFullScreen
-                  />
-                </div>
-              ) : null}
-            </div>
-            <div className="current-copy">
-              <p className="eyebrow">Agora em cena</p>
-              <h2>{displayName(current)}</h2>
-              {itemSubtitle(current, category) ? (
-                <p className="position-label">
-                  {itemSubtitle(current, category)}
-                </p>
-              ) : null}
-              {mode === "metric" ? (
-                <p className="objective-chip">
-                  {formatCriterionObjective(category, criterion)}
-                </p>
-              ) : (
-                <p className="objective-chip">
-                  Top {FAVORITES_SLOTS} · item {cursor + 1}/{matchSize}
-                </p>
-              )}
-              <p className="hint">
-                {mode === "favorites"
-                  ? emptySlotCount === 0
-                    ? "Top 10 cheio — troque um slot, ou pule. A lista segue até o fim."
-                    : `Opcional: coloque em um dos ${emptySlotCount} espaços, troque depois, ou pule.`
-                  : emptySlotCount === 1
-                    ? "Obrigatório: clique no espaço vazio acima."
-                    : `Obrigatório: clique em um dos ${emptySlotCount} espaços vazios.`}
-              </p>
-              <div className="actions sticky-actions">
-                {mode === "favorites" ? (
-                  <button type="button" className="ghost" onClick={skipCurrent}>
-                    Pular
-                  </button>
-                ) : null}
-                <button
-                  type="button"
-                  className="ghost"
-                  onClick={returnToModeSetup}
-                >
-                  Sair
-                </button>
-              </div>
-            </div>
-          </div>
-        ) : null}
-
-        {phase === "favoritesDone" ? (
-          <div className="finish-card success">
-            <h2>
-              {filled === FAVORITES_SLOTS
-                ? "Top 10 montado"
-                : `Lista concluída · ${filled}/${FAVORITES_SLOTS}`}
-            </h2>
-            <p>
-              Você viu os {matchSize} sorteados. Sem placar por estatística —
-              este ranking é só o seu critério de favoritos.
-            </p>
-            <div className="actions sticky-actions">
-              <button type="button" onClick={returnToModeSetup}>
-                Nova partida
-              </button>
             </div>
           </div>
         ) : null}
@@ -970,14 +1009,18 @@ export function RankingGame({ pools }: RankingGameProps) {
             </h2>
             <p>
               {rankingCorrect
-                ? criterion === "firstFilmYear"
+                ? category === "elements"
+                  ? `Você ordenou do menor para o maior ${formatCriterionLabel(category, criterion).toLowerCase()}.`
+                  : criterion === "firstFilmYear"
                   ? "Você ordenou de quem estreou antes para quem estreou depois."
                   : isAscendingCriterion(category, criterion)
                     ? "Você ordenou do mais antigo / mais velho para o mais novo."
                     : criterion === "heightCm"
                       ? "Você ordenou do mais alto para o mais baixo."
                       : `Você ordenou do maior para o menor em ${formatCriterionLabel(category, criterion).toLowerCase()}.`
-                : criterion === "firstFilmYear"
+                : category === "elements"
+                  ? `O 1º deveria ter o menor ${formatCriterionLabel(category, criterion).toLowerCase()}.`
+                  : criterion === "firstFilmYear"
                   ? "O 1º deveria ser quem estreou antes (menor ano)."
                   : isAscendingCriterion(category, criterion)
                     ? "O 1º deveria ser o mais antigo / mais velho."
@@ -1003,7 +1046,9 @@ export function RankingGame({ pools }: RankingGameProps) {
           </div>
         ) : null}
 
-        {message ? <p className="banner">{message}</p> : null}
+        {message && phase !== "playing" ? (
+          <p className="banner">{message}</p>
+        ) : null}
       </section>
 
       {celebrateVisible ? (

@@ -29,16 +29,26 @@ def slugify(name: str) -> str:
     return s
 
 
-def fetch_thumbnail(title: str) -> str | None:
+def fetch_thumbnail(title: str, lang: str = "en") -> str | None:
     url = (
-        "https://en.wikipedia.org/api/rest_v1/page/summary/"
+        f"https://{lang}.wikipedia.org/api/rest_v1/page/summary/"
         + urllib.parse.quote(title)
     )
-    req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
-    try:
-        with urllib.request.urlopen(req, timeout=20) as resp:
-            payload = json.loads(resp.read().decode("utf-8"))
-    except (urllib.error.HTTPError, urllib.error.URLError, TimeoutError, json.JSONDecodeError):
+    payload: dict | None = None
+    for attempt in range(3):
+        req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
+        try:
+            with urllib.request.urlopen(req, timeout=20) as resp:
+                payload = json.loads(resp.read().decode("utf-8"))
+            break
+        except urllib.error.HTTPError as err:
+            if err.code == 429 and attempt < 2:
+                time.sleep(2.0 * (attempt + 1))
+                continue
+            return None
+        except (urllib.error.URLError, TimeoutError, json.JSONDecodeError):
+            return None
+    if not isinstance(payload, dict):
         return None
     thumb = payload.get("thumbnail") or {}
     source = thumb.get("source")
@@ -123,18 +133,36 @@ def enrich_photos(
             item["photoSource"] = item.get("photoSource") or "cached"
             item["photoOk"] = True
         else:
+            candidates: list[tuple[str, str]] = []
             wiki = item.get(wiki_key)
             if isinstance(wiki, str) and wiki:
-                source = fetch_thumbnail(wiki)
+                candidates.append(("en", wiki))
+            for fallback in item.get("wikiFallbacks") or []:
+                if (
+                    isinstance(fallback, (list, tuple))
+                    and len(fallback) == 2
+                    and isinstance(fallback[0], str)
+                    and isinstance(fallback[1], str)
+                    and fallback[1]
+                ):
+                    pair = (fallback[0], fallback[1])
+                    if pair not in candidates:
+                        candidates.append(pair)
+            downloaded = False
+            source = None
+            for lang, wiki_title in candidates:
+                source = fetch_thumbnail(wiki_title, lang)
                 time.sleep(sleep_summary)
-            if source and download_photo(source, photo_path):
-                item["photo"] = f"{asset_prefix}/{item_id}.jpg"
-                item["photoSource"] = source
-                item["photoOk"] = True
-                if svg_path.exists():
-                    svg_path.unlink()
-                time.sleep(sleep_download)
-            else:
+                if source and download_photo(source, photo_path):
+                    item["photo"] = f"{asset_prefix}/{item_id}.jpg"
+                    item["photoSource"] = source
+                    item["photoOk"] = True
+                    if svg_path.exists():
+                        svg_path.unlink()
+                    time.sleep(sleep_download)
+                    downloaded = True
+                    break
+            if not downloaded:
                 write_placeholder(svg_path, str(item.get(label_key, item_id)), **colors)
                 item["photo"] = f"{asset_prefix}/{item_id}.svg"
                 item["photoSource"] = source

@@ -1,0 +1,1011 @@
+{
+  "version": 1,
+  "count": 100,
+  "photoReadyCount": 100,
+  "fields": {
+    "releaseYear": "Original release year",
+    "photoOk": "True only when a usable local image exists"
+  },
+  "games": [
+    {
+      "id": "pong-1972",
+      "title": "Pong",
+      "name": "Pong",
+      "releaseYear": 1972,
+      "photo": "/assets/games/photos/pong-1972.jpg",
+      "photoOk": true,
+      "wikipediaTitle": "Pong",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Signed_Pong_Cabinet.jpg/960px-Signed_Pong_Cabinet.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "id": "space-invaders-1978",
+      "title": "Space Invaders",
+      "name": "Space Invaders",
+      "releaseYear": 1978,
+      "photo": "/assets/games/photos/space-invaders-1978.jpg",
+      "photoOk": true,
+      "wikipediaTitle": "List of Space Invaders video games",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Epoch-TV-Vader.jpg/960px-Epoch-TV-Vader.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "id": "asteroids-1979",
+      "title": "Asteroids",
+      "name": "Asteroids",
+      "releaseYear": 1979,
+      "photo": "/assets/games/photos/asteroids-1979.jpg",
+      "photoOk": true,
+      "wikipediaTitle": null,
+      "photoSource": "wikipedia-en-summary:https://upload.wikimedia.org/wikipedia/en/8/81/Asteroids-arcadegame.jpg"
+    },
+    {
+      "id": "pac-man-1980",
+      "title": "Pac-Man",
+      "name": "Pac-Man",
+      "releaseYear": 1980,
+      "photo": "/assets/games/photos/pac-man-1980.jpg",
+      "photoOk": true,
+      "wikipediaTitle": null,
+      "photoSource": null
+    },
+    {
+      "id": "donkey-kong-1981",
+      "title": "Donkey Kong",
+      "name": "Donkey Kong",
+      "releaseYear": 1981,
+      "photo": "/assets/games/photos/donkey-kong-1981.jpg",
+      "photoOk": true,
+      "wikipediaTitle": "Donkey Kong, Video Games Live (2794779140)",
+      "photoSource": "wikipedia-en-summary:https://upload.wikimedia.org/wikipedia/en/1/14/Donkey_Kong_flier.jpg"
+    },
+    {
+      "id": "frogger-1981",
+      "title": "Frogger",
+      "name": "Frogger",
+      "releaseYear": 1981,
+      "photo": "/assets/games/photos/frogger-1981.jpg",
+      "photoOk": true,
+      "wikipediaTitle": "Frogger",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Sega_-_Gremlin_-_Frogger_-_December_1st_1981_Play_Meter_advert.jpg/960px-Sega_-_Gremlin_-_Frogger_-_December_1st_1981_Play_Meter_advert.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "id": "ms-pac-man-1982",
+      "title": "Ms. Pac-Man",
+      "name": "Ms. Pac-Man",
+      "releaseYear": 1982,
+      "photo": "/assets/games/photos/ms-pac-man-1982.jpg",
+      "photoOk": true,
+      "wikipediaTitle": null,
+      "photoSource": "wikipedia-exact:Ms. Pac-Man:https://upload.wikimedia.org/wikipedia/en/4/42/Ms._Pac-Man_flyer.png"
+    },
+    {
+      "id": "mario-bros-1983",
+      "title": "Mario Bros.",
+      "name": "Mario Bros.",
+      "releaseYear": 1983,
+      "photo": "/assets/games/photos/mario-bros-1983.jpg",
+      "photoOk": true,
+      "wikipediaTitle": null,
+      "photoSource": "wikipedia-exact:Mario Bros.:https://upload.wikimedia.org/wikipedia/en/4/4e/Mariobrothers.png"
+    },
+    {
+      "id": "tetris-1984",
+      "title": "Tetris",
+      "name": "Tetris",
+      "releaseYear": 1984,
+      "photo": "/assets/games/photos/tetris-1984.jpg",
+      "photoOk": true,
+      "wikipediaTitle": "Tetris",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Tetris_logo_2019.svg/960px-Tetris_logo_2019.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "id": "duck-hunt-1984",
+      "title": "Duck Hunt",
+      "name": "Duck Hunt",
+      "releaseYear": 1984,
+      "photo": "/assets/games/photos/duck-hunt-1984.jpg",
+      "photoOk": true,
+      "wikipediaTitle": "NES Zapper",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Nintendo-Entertainment-System-NES-Zapper-Gray-L.jpg/960px-Nintendo-Entertainment-System-NES-Zapper-Gray-L.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "id": "super-mario-bros-1985",
+      "title": "Super Mario Bros.",
+      "name": "Super Mario Bros.",
+      "releaseYear": 1985,
+      "photo": "/assets/games/photos/super-mario-bros-1985.jpg",
+      "photoOk": true,
+      "wikipediaTitle": null,
+      "photoSource": "wikipedia-en-summary:https://upload.wikimedia.org/wikipedia/en/0/03/Super_Mario_Bros._box.png"
+    },
+    {
+      "id": "the-legend-of-zelda-1986",
+      "title": "The Legend of Zelda",
+      "name": "The Legend of Zelda",
+      "releaseYear": 1986,
+      "photo": "/assets/games/photos/the-legend-of-zelda-1986.jpg",
+      "photoOk": true,
+      "wikipediaTitle": "The Legend of Zelda",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Zelda_2017.svg/960px-Zelda_2017.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "id": "metroid-1986",
+      "title": "Metroid",
+      "name": "Metroid",
+      "releaseYear": 1986,
+      "photo": "/assets/games/photos/metroid-1986.jpg",
+      "photoOk": true,
+      "wikipediaTitle": null,
+      "photoSource": "wikipedia-en-summary:https://upload.wikimedia.org/wikipedia/en/5/5d/Metroid_boxart.jpg"
+    },
+    {
+      "id": "castlevania-1986",
+      "title": "Castlevania",
+      "name": "Castlevania",
+      "releaseYear": 1986,
+      "photo": "/assets/games/photos/castlevania-1986.jpg",
+      "photoOk": true,
+      "wikipediaTitle": "Castlevania",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Castlevania_logo.png/960px-Castlevania_logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "id": "contra-1987",
+      "title": "Contra",
+      "name": "Contra",
+      "releaseYear": 1987,
+      "photo": "/assets/games/photos/contra-1987.jpg",
+      "photoOk": true,
+      "wikipediaTitle": null,
+      "photoSource": "wikipedia-en-summary:https://upload.wikimedia.org/wikipedia/en/6/65/Contra_cover.jpg"
+    },
+    {
+      "id": "mega-man-1987",
+      "title": "Mega Man",
+      "name": "Mega Man",
+      "releaseYear": 1987,
+      "photo": "/assets/games/photos/mega-man-1987.jpg",
+      "photoOk": true,
+      "wikipediaTitle": "Mega Man Dual Override gameplay",
+      "photoSource": "wikipedia-en-summary:https://thumb.wikimedia.org/wikipedia/en/thumb/9/9b/Rockman_1987.jpg/330px-Rockman_1987.jpg"
+    },
+    {
+      "id": "final-fantasy-1987",
+      "title": "Final Fantasy",
+      "name": "Final Fantasy",
+      "releaseYear": 1987,
+      "photo": "/assets/games/photos/final-fantasy-1987.jpg",
+      "photoOk": true,
+      "wikipediaTitle": "File:Troy baker taiyoucon 2011 cropped.jpg",
+      "photoSource": "wikipedia-en-summary:https://upload.wikimedia.org/wikipedia/en/d/d8/FF1_USA_boxart.jpg"
+    },
+    {
+      "id": "street-fighter-1987",
+      "title": "Street Fighter",
+      "name": "Street Fighter",
+      "releaseYear": 1987,
+      "photo": "/assets/games/photos/street-fighter-1987.jpg",
+      "photoOk": true,
+      "wikipediaTitle": "Street Fighter",
+      "photoSource": "https://upload.wikimedia.org/wikipedia/en/e/e9/Street_Fighter_Logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    },
+    {
+      "id": "double-dragon-1987",
+      "title": "Double Dragon",
+      "name": "Double Dragon",
+      "releaseYear": 1987,
+      "photo": "/assets/games/photos/double-dragon-1987.jpg",
+      "photoOk": true,
+      "wikipediaTitle": "File:Comikaze 2014 - NES Double Dragon (15585969108).jpg",
+      "photoSource": "wikipedia-en-summary:https://upload.wikimedia.org/wikipedia/en/e/e6/Ddragon_chirashi.jpg"
+    },
+    {
+      "id": "super-mario-bros-3-1988",
+      "title": "Super Mario Bros. 3",
+      "name": "Super Mario Bros. 3",
+      "releaseYear": 1988,
+      "photo": "/assets/games/photos/super-mario-bros-3-1988.jpg",
+      "photoOk": true,
+      "wikipediaTitle": null,
+      "photoSource": "wikipedia-en-summary:https://upload.wikimedia.org/wikipedia/en/a/a5/Super_Mario_Bros._3_coverart.png"
+    },
+    {
+      "id": "prince-of-persia-1989",
+      "title": "Prince of Persia",
+      "name": "Prince of Persia",
+      "releaseYear": 1989,
+      "photo": "/assets/games/photos/prince-of-persia-1989.jpg",
+      "photoOk": true,
+      "wikipediaTitle": null,
+      "photoSource": "wikipedia-en-summary:https://upload.wikimedia.org/wikipedia/en/8/80/Prince_of_Persia_1989_cover.jpg"
+    },
+    {
+      "id": "simcity-1989",
+      "title": "SimCity",
+      "name": "SimCity",
+      "releaseYear": 1989,
+      "photo": "/assets/games/photos/simcity-1989.jpg",
+      "photoOk": true,
+      "wikipediaTitle": null,
+      "photoSource": "wikipedia-exact:SimCity (1989 video game):https://upload.wikimedia.org/wikipedia/en/7/7b/SimCity_Classic_cover_art.jpg"
+    },
+    {
+      "id": "dr-mario-1990",
+      "title": "Dr. Mario",
+      "name": "Dr. Mario",
+      "releaseYear": 1990,
+      "photo": "/assets/games/photos/dr-mario-1990.jpg",
+      "photoOk": true,
+      "wikipediaTitle": null,
+      "photoSource": "wikipedia-exact:Dr. Mario:https://upload.wikimedia.org/wikipedia/en/f/f8/Dr._Mario_box_art.jpg"
+    },
+    {
+      "id": "sonic-the-hedgehog-1991",
+      "title": "Sonic the Hedgehog",
+      "name": "Sonic the Hedgehog",
+      "releaseYear": 1991,
+      "photo": "/assets/games/photos/sonic-the-hedgehog-1991.jpg",
+      "photoOk": true,
+      "wikipediaTitle": "Sonic the Hedgehog, Video Games Live (2793960739)",
+      "photoSource": "wikipedia-search:Sonic the Hedgehog:https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Sonic_The_Hedgehog.svg/960px-Sonic_The_Hedgehog.svg.png"
+    },
+    {
+      "id": "street-fighter-ii-1991",
+      "title": "Street Fighter II",
+      "name": "Street Fighter II",
+      "releaseYear": 1991,
+      "photo": "/assets/games/photos/street-fighter-ii-1991.jpg",
+      "photoOk": true,
+      "wikipediaTitle": "Ground Kontrol, Portland (8038241734)",
+      "photoSource": "wikipedia-en-summary:https://upload.wikimedia.org/wikipedia/en/1/1d/SF2_JPN_flyer.jpg"
+    },
+    {
+      "id": "the-legend-of-zelda-a-link-to-the-past-1991",
+      "title": "The Legend of Zelda: A Link to the Past",
+      "name": "The Legend of Zelda: A Link to the Past",
+      "releaseYear": 1991,
+      "photo": "/assets/games/photos/the-legend-of-zelda-a-link-to-the-past-1991.jpg",
+      "photoOk": true,
+      "wikipediaTitle": null,
+      "photoSource": "wikipedia-en-summary:https://thumb.wikimedia.org/wikipedia/en/thumb/2/21/The_Legend_of_Zelda_A_Link_to_the_Past_SNES_Game_Cover.jpg/330px-The_Legend_of_Zelda_A_Link_to_the_Past_SNES_Game_Cover.jpg"
+    },
+    {
+      "id": "super-mario-world-1990",
+      "title": "Super Mario World",
+      "name": "Super Mario World",
+      "releaseYear": 1990,
+      "photo": "/assets/games/photos/super-mario-world-1990.jpg",
+      "photoOk": true,
+      "wikipediaTitle": null,
+      "photoSource": "wikipedia-exact:Super Mario World:https://thumb.wikimedia.org/wikipedia/en/thumb/3/32/Super_Mario_World_Coverart.png/330px-Super_Mario_World_Coverart.png"
+    },
+    {
+      "id": "mortal-kombat-1992",
+      "title": "Mortal Kombat",
+      "name": "Mortal Kombat",
+      "releaseYear": 1992,
+      "photo": "/assets/games/photos/mortal-kombat-1992.jpg",
+      "photoOk": true,
+      "wikipediaTitle": "Megan Fox in 2023 01",
+      "photoSource": "wikipedia-search:Mortal Kombat:https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Mortal_Kombat_franchise_logo.svg/960px-Mortal_Kombat_franchise_logo.svg.png"
+    },
+    {
+      "id": "wolfenstein-3d-1992",
+      "title": "Wolfenstein 3D",
+      "name": "Wolfenstein 3D",
+      "releaseYear": 1992,
+      "photo": "/assets/games/photos/wolfenstein-3d-1992.jpg",
+      "photoOk": true,
+      "wikipediaTitle": null,
+      "photoSource": "wikipedia-exact:Wolfenstein 3D:https://upload.wikimedia.org/wikipedia/en/0/05/Wolfenstein-3d.jpg"
+    },
+    {
+      "id": "super-mario-kart-1992",
+      "title": "Super Mario Kart",
+      "name": "Super Mario Kart",
+      "releaseYear": 1992,
+      "photo": "/assets/games/photos/super-mario-kart-1992.jpg",
+      "photoOk": true,
+      "wikipediaTitle": null,
+      "photoSource": "wikipedia-en-summary:https://thumb.wikimedia.org/wikipedia/en/thumb/3/38/Supermariokart_box.JPG/330px-Supermariokart_box.JPG"
+    },
+    {
+      "id": "doom-1993",
+      "title": "Doom",
+      "name": "Doom",
+      "releaseYear": 1993,
+      "photo": "/assets/games/photos/doom-1993.jpg",
+      "photoOk": true,
+      "wikipediaTitle": null,
+      "photoSource": "wikipedia-exact:Doom (1993 video game):https://upload.wikimedia.org/wikipedia/en/5/57/Doom_cover_art.jpg"
+    },
+    {
+      "id": "fifa-international-soccer-1993",
+      "title": "FIFA International Soccer",
+      "name": "FIFA International Soccer",
+      "releaseYear": 1993,
+      "photo": "/assets/games/photos/fifa-international-soccer-1993.jpg",
+      "photoOk": true,
+      "wikipediaTitle": null,
+      "photoSource": null
+    },
+    {
+      "id": "myst-1993",
+      "title": "Myst",
+      "name": "Myst",
+      "releaseYear": 1993,
+      "photo": "/assets/games/photos/myst-1993.jpg",
+      "photoOk": true,
+      "wikipediaTitle": "Robyn Miller GDC 2013 (8604248684) CROPPED",
+      "photoSource": "wikipedia-en-summary:https://upload.wikimedia.org/wikipedia/en/6/6a/MystCover.png"
+    },
+    {
+      "id": "nba-jam-1993",
+      "title": "NBA Jam",
+      "name": "NBA Jam",
+      "releaseYear": 1993,
+      "photo": "/assets/games/photos/nba-jam-1993.jpg",
+      "photoOk": true,
+      "wikipediaTitle": "Ground Kontrol, Portland (8038241734)",
+      "photoSource": "wikipedia-en-summary:https://upload.wikimedia.org/wikipedia/en/a/a0/Nbajam.jpg"
+    },
+    {
+      "id": "warcraft-orcs-humans-1994",
+      "title": "Warcraft: Orcs & Humans",
+      "name": "Warcraft: Orcs & Humans",
+      "releaseYear": 1994,
+      "photo": "/assets/games/photos/warcraft-orcs-humans-1994.jpg",
+      "photoOk": true,
+      "wikipediaTitle": null,
+      "photoSource": "wikipedia-en-summary:https://upload.wikimedia.org/wikipedia/en/9/9c/Warcraft_-_Orcs_%26_Humans_Coverart.png"
+    },
+    {
+      "id": "donkey-kong-country-1994",
+      "title": "Donkey Kong Country",
+      "name": "Donkey Kong Country",
+      "releaseYear": 1994,
+      "photo": "/assets/games/photos/donkey-kong-country-1994.jpg",
+      "photoOk": true,
+      "wikipediaTitle": null,
+      "photoSource": "wikipedia-en-summary:https://upload.wikimedia.org/wikipedia/en/1/1a/Donkey_Kong_Country_SNES_cover.png"
+    },
+    {
+      "id": "tekken-1994",
+      "title": "Tekken",
+      "name": "Tekken",
+      "releaseYear": 1994,
+      "photo": "/assets/games/photos/tekken-1994.jpg",
+      "photoOk": true,
+      "wikipediaTitle": "Tekken 2 logo",
+      "photoSource": "wikipedia-en-summary:https://upload.wikimedia.org/wikipedia/en/0/0e/Tekken_1_game_cover.jpg"
+    },
+    {
+      "id": "the-need-for-speed-1994",
+      "title": "The Need for Speed",
+      "name": "The Need for Speed",
+      "releaseYear": 1994,
+      "photo": "/assets/games/photos/the-need-for-speed-1994.jpg",
+      "photoOk": true,
+      "wikipediaTitle": null,
+      "photoSource": "wikipedia-en-summary:https://upload.wikimedia.org/wikipedia/en/8/85/The_NFS_Video_cover.jpg"
+    },
+    {
+      "id": "chrono-trigger-1995",
+      "title": "Chrono Trigger",
+      "name": "Chrono Trigger",
+      "releaseYear": 1995,
+      "photo": "/assets/games/photos/chrono-trigger-1995.jpg",
+      "photoOk": true,
+      "wikipediaTitle": null,
+      "photoSource": "wikipedia-exact:Chrono Trigger:https://thumb.wikimedia.org/wikipedia/en/thumb/a/a7/Chrono_Trigger.jpg/330px-Chrono_Trigger.jpg"
+    },
+    {
+      "id": "command-conquer-1995",
+      "title": "Command & Conquer",
+      "name": "Command & Conquer",
+      "releaseYear": 1995,
+      "photo": "/assets/games/photos/command-conquer-1995.jpg",
+      "photoOk": true,
+      "wikipediaTitle": "Festival du jeu video 20080926 013",
+      "photoSource": "wikipedia-en-summary:https://upload.wikimedia.org/wikipedia/en/3/34/Command_%26_Conquer_1995_cover.jpg"
+    },
+    {
+      "id": "rayman-1995",
+      "title": "Rayman",
+      "name": "Rayman",
+      "releaseYear": 1995,
+      "photo": "/assets/games/photos/rayman-1995.jpg",
+      "photoOk": true,
+      "wikipediaTitle": "Rayman 2 - The Great Escape logo",
+      "photoSource": "wikipedia-en-summary:https://upload.wikimedia.org/wikipedia/en/4/45/Rayman_1_cover.png"
+    },
+    {
+      "id": "quake-1996",
+      "title": "Quake",
+      "name": "Quake",
+      "releaseYear": 1996,
+      "photo": "/assets/games/photos/quake-1996.jpg",
+      "photoOk": true,
+      "wikipediaTitle": null,
+      "photoSource": "wikipedia-exact:Quake (video game):https://upload.wikimedia.org/wikipedia/en/4/4c/Quake1cover.jpg"
+    },
+    {
+      "id": "pokemon-red-green-1996",
+      "title": "Pokémon Red/Green",
+      "name": "Pokémon Red/Green",
+      "releaseYear": 1996,
+      "photo": "/assets/games/photos/pokemon-red-green-1996.jpg",
+      "photoOk": true,
+      "wikipediaTitle": null,
+      "photoSource": "wikipedia-exact:Pokémon Red, Blue, and Yellow:https://thumb.wikimedia.org/wikipedia/en/thumb/a/af/Pok%C3%A9mon_Red_and_Blue_cover_art.webp/330px-Pok%C3%A9mon_Red_and_Blue_cover_art.webp"
+    },
+    {
+      "id": "resident-evil-1996",
+      "title": "Resident Evil",
+      "name": "Resident Evil",
+      "releaseYear": 1996,
+      "photo": "/assets/games/photos/resident-evil-1996.jpg",
+      "photoOk": true,
+      "wikipediaTitle": "RE4 vs RE4R graphics",
+      "photoSource": "wikipedia-en-summary:https://upload.wikimedia.org/wikipedia/en/a/a6/Resident_Evil_1_cover.png"
+    },
+    {
+      "id": "tomb-raider-1996",
+      "title": "Tomb Raider",
+      "name": "Tomb Raider",
+      "releaseYear": 1996,
+      "photo": "/assets/games/photos/tomb-raider-1996.jpg",
+      "photoOk": true,
+      "wikipediaTitle": "Tomb Raider Legend Interface (en)",
+      "photoSource": "wikipedia-en-summary:https://upload.wikimedia.org/wikipedia/en/6/69/Tomb_Raider_%281996%29.png"
+    },
+    {
+      "id": "super-mario-64-1996",
+      "title": "Super Mario 64",
+      "name": "Super Mario 64",
+      "releaseYear": 1996,
+      "photo": "/assets/games/photos/super-mario-64-1996.jpg",
+      "photoOk": true,
+      "wikipediaTitle": "File:PseudoSkull's 2011 bedroom (1).png",
+      "photoSource": "wikipedia-en-summary:https://thumb.wikimedia.org/wikipedia/en/thumb/e/e9/Super_Mario_64.png/330px-Super_Mario_64.png"
+    },
+    {
+      "id": "crash-bandicoot-1996",
+      "title": "Crash Bandicoot",
+      "name": "Crash Bandicoot",
+      "releaseYear": 1996,
+      "photo": "/assets/games/photos/crash-bandicoot-1996.jpg",
+      "photoOk": true,
+      "wikipediaTitle": null,
+      "photoSource": "wikipedia-exact:Crash Bandicoot (video game):https://upload.wikimedia.org/wikipedia/en/4/44/Crash_Bandicoot_Cover.png"
+    },
+    {
+      "id": "diablo-1996",
+      "title": "Diablo",
+      "name": "Diablo",
+      "releaseYear": 1996,
+      "photo": "/assets/games/photos/diablo-1996.jpg",
+      "photoOk": true,
+      "wikipediaTitle": null,
+      "photoSource": "wikipedia-exact:Diablo (video game):https://upload.wikimedia.org/wikipedia/en/3/3a/Diablo_Coverart.png"
+    },
+    {
+      "id": "final-fantasy-vii-1997",
+      "title": "Final Fantasy VII",
+      "name": "Final Fantasy VII",
+      "releaseYear": 1997,
+      "photo": "/assets/games/photos/final-fantasy-vii-1997.jpg",
+      "photoOk": true,
+      "wikipediaTitle": "Video Games Live 2009 FFVII",
+      "photoSource": "wikipedia-en-summary:https://upload.wikimedia.org/wikipedia/en/c/c2/Final_Fantasy_VII_Box_Art.jpg"
+    },
+    {
+      "id": "gran-turismo-1997",
+      "title": "Gran Turismo",
+      "name": "Gran Turismo",
+      "releaseYear": 1997,
+      "photo": "/assets/games/photos/gran-turismo-1997.jpg",
+      "photoOk": true,
+      "wikipediaTitle": null,
+      "photoSource": "wikipedia-exact:Gran Turismo (1997 video game):https://upload.wikimedia.org/wikipedia/en/c/c8/Gran_Turismo_-_Cover_-_JP.jpg"
+    },
+    {
+      "id": "age-of-empires-1997",
+      "title": "Age of Empires",
+      "name": "Age of Empires",
+      "releaseYear": 1997,
+      "photo": "/assets/games/photos/age-of-empires-1997.jpg",
+      "photoOk": true,
+      "wikipediaTitle": "The Viking wonder building in Age of Empires II, namely Borgund stave church from Norway",
+      "photoSource": "wikipedia-en-summary:https://upload.wikimedia.org/wikipedia/en/1/18/Age_of_Empires_Coverart.jpg"
+    },
+    {
+      "id": "goldeneye-007-1997",
+      "title": "GoldenEye 007",
+      "name": "GoldenEye 007",
+      "releaseYear": 1997,
+      "photo": "/assets/games/photos/goldeneye-007-1997.jpg",
+      "photoOk": true,
+      "wikipediaTitle": "File:GoldenEyeQC.JPG",
+      "photoSource": "wikipedia-en-summary:https://thumb.wikimedia.org/wikipedia/en/thumb/1/13/GoldenEye_007_N64_cover.jpg/330px-GoldenEye_007_N64_cover.jpg"
+    },
+    {
+      "id": "starcraft-1998",
+      "title": "StarCraft",
+      "name": "StarCraft",
+      "releaseYear": 1998,
+      "photo": "/assets/games/photos/starcraft-1998.jpg",
+      "photoOk": true,
+      "wikipediaTitle": null,
+      "photoSource": "wikipedia-en-summary:https://upload.wikimedia.org/wikipedia/en/9/93/StarCraft_box_art.jpg"
+    },
+    {
+      "id": "half-life-1998",
+      "title": "Half-Life",
+      "name": "Half-Life",
+      "releaseYear": 1998,
+      "photo": "/assets/games/photos/half-life-1998.jpg",
+      "photoOk": true,
+      "wikipediaTitle": null,
+      "photoSource": "wikipedia-exact:Half-Life (video game):https://upload.wikimedia.org/wikipedia/en/f/fa/Half-Life_Cover_Art.jpg"
+    },
+    {
+      "id": "metal-gear-solid-1998",
+      "title": "Metal Gear Solid",
+      "name": "Metal Gear Solid",
+      "releaseYear": 1998,
+      "photo": "/assets/games/photos/metal-gear-solid-1998.jpg",
+      "photoOk": true,
+      "wikipediaTitle": null,
+      "photoSource": "wikipedia-en-summary:https://thumb.wikimedia.org/wikipedia/en/thumb/3/33/Metal_Gear_Solid_cover_art.png/330px-Metal_Gear_Solid_cover_art.png"
+    },
+    {
+      "id": "the-legend-of-zelda-ocarina-of-time-1998",
+      "title": "The Legend of Zelda: Ocarina of Time",
+      "name": "The Legend of Zelda: Ocarina of Time",
+      "releaseYear": 1998,
+      "photo": "/assets/games/photos/the-legend-of-zelda-ocarina-of-time-1998.jpg",
+      "photoOk": true,
+      "wikipediaTitle": "Hyrule Ocarina of Time",
+      "photoSource": "wikipedia-en-summary:https://thumb.wikimedia.org/wikipedia/en/thumb/5/57/The_Legend_of_Zelda_Ocarina_of_Time.jpg/330px-The_Legend_of_Zelda_Ocarina_of_Time.jpg"
+    },
+    {
+      "id": "resident-evil-2-1998",
+      "title": "Resident Evil 2",
+      "name": "Resident Evil 2",
+      "releaseYear": 1998,
+      "photo": "/assets/games/photos/resident-evil-2-1998.jpg",
+      "photoOk": true,
+      "wikipediaTitle": null,
+      "photoSource": "wikipedia-en-summary:https://upload.wikimedia.org/wikipedia/en/4/40/NTSC_Resident_Evil_2_Cover.png"
+    },
+    {
+      "id": "pokemon-yellow-1998",
+      "title": "Pokémon Yellow",
+      "name": "Pokémon Yellow",
+      "releaseYear": 1998,
+      "photo": "/assets/games/photos/pokemon-yellow-1998.jpg",
+      "photoOk": true,
+      "wikipediaTitle": null,
+      "photoSource": "wikipedia-exact:Pokémon Red, Blue, and Yellow:https://thumb.wikimedia.org/wikipedia/en/thumb/a/af/Pok%C3%A9mon_Red_and_Blue_cover_art.webp/330px-Pok%C3%A9mon_Red_and_Blue_cover_art.webp"
+    },
+    {
+      "id": "super-smash-bros-1999",
+      "title": "Super Smash Bros.",
+      "name": "Super Smash Bros.",
+      "releaseYear": 1999,
+      "photo": "/assets/games/photos/super-smash-bros-1999.jpg",
+      "photoOk": true,
+      "wikipediaTitle": "71u5IC+Ln7L",
+      "photoSource": "wikipedia-en-summary:https://thumb.wikimedia.org/wikipedia/en/thumb/4/42/Supersmashbox.jpg/330px-Supersmashbox.jpg"
+    },
+    {
+      "id": "silent-hill-1999",
+      "title": "Silent Hill",
+      "name": "Silent Hill",
+      "releaseYear": 1999,
+      "photo": "/assets/games/photos/silent-hill-1999.jpg",
+      "photoOk": true,
+      "wikipediaTitle": null,
+      "photoSource": "wikipedia-en-summary:https://upload.wikimedia.org/wikipedia/en/9/96/Silent_Hill_video_game_cover.png"
+    },
+    {
+      "id": "tony-hawk-s-pro-skater-1999",
+      "title": "Tony Hawk's Pro Skater",
+      "name": "Tony Hawk's Pro Skater",
+      "releaseYear": 1999,
+      "photo": "/assets/games/photos/tony-hawk-s-pro-skater-1999.jpg",
+      "photoOk": true,
+      "wikipediaTitle": null,
+      "photoSource": "wikipedia-exact:Tony Hawk's Pro Skater:https://upload.wikimedia.org/wikipedia/en/5/58/TonyHawksProSkaterPlayStation1.jpg"
+    },
+    {
+      "id": "counter-strike-2000",
+      "title": "Counter-Strike",
+      "name": "Counter-Strike",
+      "releaseYear": 2000,
+      "photo": "/assets/games/photos/counter-strike-2000.jpg",
+      "photoOk": true,
+      "wikipediaTitle": null,
+      "photoSource": "wikipedia-exact:Counter-Strike (video game):https://upload.wikimedia.org/wikipedia/en/6/67/Counter-Strike_Box.jpg"
+    },
+    {
+      "id": "the-sims-2000",
+      "title": "The Sims",
+      "name": "The Sims",
+      "releaseYear": 2000,
+      "photo": "/assets/games/photos/the-sims-2000.jpg",
+      "photoOk": true,
+      "wikipediaTitle": "Wikisims",
+      "photoSource": "wikipedia-search:The Sims:https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/The_Sims_series_logo.svg/960px-The_Sims_series_logo.svg.png"
+    },
+    {
+      "id": "diablo-ii-2000",
+      "title": "Diablo II",
+      "name": "Diablo II",
+      "releaseYear": 2000,
+      "photo": "/assets/games/photos/diablo-ii-2000.jpg",
+      "photoOk": true,
+      "wikipediaTitle": null,
+      "photoSource": "wikipedia-exact:Diablo II:https://upload.wikimedia.org/wikipedia/en/d/d5/Diablo_II_Coverart.png"
+    },
+    {
+      "id": "the-legend-of-zelda-majora-s-mask-2000",
+      "title": "The Legend of Zelda: Majora's Mask",
+      "name": "The Legend of Zelda: Majora's Mask",
+      "releaseYear": 2000,
+      "photo": "/assets/games/photos/the-legend-of-zelda-majora-s-mask-2000.jpg",
+      "photoOk": true,
+      "wikipediaTitle": null,
+      "photoSource": "wikipedia-exact:The Legend of Zelda: Majora's Mask:https://thumb.wikimedia.org/wikipedia/en/thumb/6/60/The_Legend_of_Zelda_-_Majora%27s_Mask_Box_Art.jpg/330px-The_Legend_of_Zelda_-_Majora%27s_Mask_Box_Art.jpg"
+    },
+    {
+      "id": "grand-theft-auto-iii-2001",
+      "title": "Grand Theft Auto III",
+      "name": "Grand Theft Auto III",
+      "releaseYear": 2001,
+      "photo": "/assets/games/photos/grand-theft-auto-iii-2001.jpg",
+      "photoOk": true,
+      "wikipediaTitle": null,
+      "photoSource": "wikipedia-exact:Grand Theft Auto III:https://upload.wikimedia.org/wikipedia/en/b/be/GTA3boxcover.jpg"
+    },
+    {
+      "id": "halo-combat-evolved-2001",
+      "title": "Halo: Combat Evolved",
+      "name": "Halo: Combat Evolved",
+      "releaseYear": 2001,
+      "photo": "/assets/games/photos/halo-combat-evolved-2001.jpg",
+      "photoOk": true,
+      "wikipediaTitle": null,
+      "photoSource": "wikipedia-exact:Halo: Combat Evolved:https://upload.wikimedia.org/wikipedia/en/8/80/Halo_-_Combat_Evolved_%28XBox_version_-_box_art%29.jpg"
+    },
+    {
+      "id": "max-payne-2001",
+      "title": "Max Payne",
+      "name": "Max Payne",
+      "releaseYear": 2001,
+      "photo": "/assets/games/photos/max-payne-2001.jpg",
+      "photoOk": true,
+      "wikipediaTitle": "Max Payne clothes",
+      "photoSource": "wikipedia-en-summary:https://upload.wikimedia.org/wikipedia/en/4/4c/Maxpaynebox.jpg"
+    },
+    {
+      "id": "metal-gear-solid-2-2001",
+      "title": "Metal Gear Solid 2",
+      "name": "Metal Gear Solid 2",
+      "releaseYear": 2001,
+      "photo": "/assets/games/photos/metal-gear-solid-2-2001.jpg",
+      "photoOk": true,
+      "wikipediaTitle": null,
+      "photoSource": "wikipedia-en-summary:https://upload.wikimedia.org/wikipedia/en/6/6a/Metalgear2boxart.jpg"
+    },
+    {
+      "id": "gta-vice-city-2002",
+      "title": "GTA: Vice City",
+      "name": "GTA: Vice City",
+      "releaseYear": 2002,
+      "photo": "/assets/games/photos/gta-vice-city-2002.jpg",
+      "photoOk": true,
+      "wikipediaTitle": null,
+      "photoSource": "wikipedia-en-summary:https://upload.wikimedia.org/wikipedia/en/c/ce/Vice-city-cover.jpg"
+    },
+    {
+      "id": "warcraft-iii-2002",
+      "title": "Warcraft III",
+      "name": "Warcraft III",
+      "releaseYear": 2002,
+      "photo": "/assets/games/photos/warcraft-iii-2002.jpg",
+      "photoOk": true,
+      "wikipediaTitle": null,
+      "photoSource": "wikipedia-en-summary:https://upload.wikimedia.org/wikipedia/en/6/66/WarcraftIII.jpg"
+    },
+    {
+      "id": "the-sims-online-2002",
+      "title": "The Sims Online",
+      "name": "The Sims Online",
+      "releaseYear": 2002,
+      "photo": "/assets/games/photos/the-sims-online-2002.jpg",
+      "photoOk": true,
+      "wikipediaTitle": null,
+      "photoSource": "wikipedia-exact:The Sims Online:https://upload.wikimedia.org/wikipedia/en/d/db/The_Sims_Online_Cover.jpg"
+    },
+    {
+      "id": "need-for-speed-underground-2003",
+      "title": "Need for Speed: Underground",
+      "name": "Need for Speed: Underground",
+      "releaseYear": 2003,
+      "photo": "/assets/games/photos/need-for-speed-underground-2003.jpg",
+      "photoOk": true,
+      "wikipediaTitle": null,
+      "photoSource": "wikipedia-en-summary:https://upload.wikimedia.org/wikipedia/en/5/52/Need_for_Speed_Underground_cover.jpg"
+    },
+    {
+      "id": "call-of-duty-2003",
+      "title": "Call of Duty",
+      "name": "Call of Duty",
+      "releaseYear": 2003,
+      "photo": "/assets/games/photos/call-of-duty-2003.jpg",
+      "photoOk": true,
+      "wikipediaTitle": null,
+      "photoSource": "wikipedia-exact:Call of Duty (video game):https://upload.wikimedia.org/wikipedia/en/7/7c/Call_Of_Duty_%282003%29%2CCover%2CUpdated.jpg"
+    },
+    {
+      "id": "gta-san-andreas-2004",
+      "title": "GTA: San Andreas",
+      "name": "GTA: San Andreas",
+      "releaseYear": 2004,
+      "photo": "/assets/games/photos/gta-san-andreas-2004.jpg",
+      "photoOk": true,
+      "wikipediaTitle": null,
+      "photoSource": "wikipedia-en-summary:https://upload.wikimedia.org/wikipedia/en/c/c4/GTASABOX.jpg"
+    },
+    {
+      "id": "world-of-warcraft-2004",
+      "title": "World of Warcraft",
+      "name": "World of Warcraft",
+      "releaseYear": 2004,
+      "photo": "/assets/games/photos/world-of-warcraft-2004.jpg",
+      "photoOk": true,
+      "wikipediaTitle": "Blood Elf female sketch",
+      "photoSource": "wikipedia-en-summary:https://upload.wikimedia.org/wikipedia/en/6/65/World_of_Warcraft.png"
+    },
+    {
+      "id": "half-life-2-2004",
+      "title": "Half-Life 2",
+      "name": "Half-Life 2",
+      "releaseYear": 2004,
+      "photo": "/assets/games/photos/half-life-2-2004.jpg",
+      "photoOk": true,
+      "wikipediaTitle": "Novint Falcon (7973440152)",
+      "photoSource": "wikipedia-en-summary:https://upload.wikimedia.org/wikipedia/en/2/25/Half-Life_2_cover.jpg"
+    },
+    {
+      "id": "god-of-war-2005",
+      "title": "God of War",
+      "name": "God of War",
+      "releaseYear": 2005,
+      "photo": "/assets/games/photos/god-of-war-2005.jpg",
+      "photoOk": true,
+      "wikipediaTitle": "Kratos (God of War)",
+      "photoSource": "wikipedia-en-summary:https://upload.wikimedia.org/wikipedia/en/b/b5/God_of_War_%282005%29_cover.jpg"
+    },
+    {
+      "id": "resident-evil-4-2005",
+      "title": "Resident Evil 4",
+      "name": "Resident Evil 4",
+      "releaseYear": 2005,
+      "photo": "/assets/games/photos/resident-evil-4-2005.jpg",
+      "photoOk": true,
+      "wikipediaTitle": "RE4 vs RE4R graphics",
+      "photoSource": "wikipedia-en-summary:https://upload.wikimedia.org/wikipedia/en/d/d9/Resi4-gc-cover.jpg"
+    },
+    {
+      "id": "guitar-hero-2005",
+      "title": "Guitar Hero",
+      "name": "Guitar Hero",
+      "releaseYear": 2005,
+      "photo": "/assets/games/photos/guitar-hero-2005.jpg",
+      "photoOk": true,
+      "wikipediaTitle": "GuitarHero DSInterface",
+      "photoSource": "wikipedia-en-summary:https://upload.wikimedia.org/wikipedia/en/2/2d/Guitarhero-cover.jpg"
+    },
+    {
+      "id": "wii-sports-2006",
+      "title": "Wii Sports",
+      "name": "Wii Sports",
+      "releaseYear": 2006,
+      "photo": "/assets/games/photos/wii-sports-2006.jpg",
+      "photoOk": true,
+      "wikipediaTitle": null,
+      "photoSource": "wikipedia-exact:Wii Sports:https://upload.wikimedia.org/wikipedia/en/5/54/Wii_Sports_Sleeve_Cover_Art.jpg"
+    },
+    {
+      "id": "gears-of-war-2006",
+      "title": "Gears of War",
+      "name": "Gears of War",
+      "releaseYear": 2006,
+      "photo": "/assets/games/photos/gears-of-war-2006.jpg",
+      "photoOk": true,
+      "wikipediaTitle": "Gears of War logo",
+      "photoSource": "wikipedia-search:Gears of War:https://upload.wikimedia.org/wikipedia/commons/1/1c/Gears_of_War_logo.png"
+    },
+    {
+      "id": "assassin-s-creed-2007",
+      "title": "Assassin's Creed",
+      "name": "Assassin's Creed",
+      "releaseYear": 2007,
+      "photo": "/assets/games/photos/assassin-s-creed-2007.jpg",
+      "photoOk": true,
+      "wikipediaTitle": "Philip Shahbaz",
+      "photoSource": "wikipedia-en-summary:https://upload.wikimedia.org/wikipedia/en/5/52/Assassin%27s_Creed.jpg"
+    },
+    {
+      "id": "call-of-duty-4-modern-warfare-2007",
+      "title": "Call of Duty 4: Modern Warfare",
+      "name": "Call of Duty 4: Modern Warfare",
+      "releaseYear": 2007,
+      "photo": "/assets/games/photos/call-of-duty-4-modern-warfare-2007.jpg",
+      "photoOk": true,
+      "wikipediaTitle": null,
+      "photoSource": "wikipedia-en-summary:https://upload.wikimedia.org/wikipedia/en/5/5f/Call_of_Duty_4_Modern_Warfare.jpg"
+    },
+    {
+      "id": "gta-iv-2008",
+      "title": "GTA IV",
+      "name": "GTA IV",
+      "releaseYear": 2008,
+      "photo": "/assets/games/photos/gta-iv-2008.jpg",
+      "photoOk": true,
+      "wikipediaTitle": null,
+      "photoSource": "wikipedia-en-summary:https://upload.wikimedia.org/wikipedia/en/b/b7/Grand_Theft_Auto_IV_cover.jpg"
+    },
+    {
+      "id": "minecraft-2009",
+      "title": "Minecraft",
+      "name": "Minecraft",
+      "releaseYear": 2009,
+      "photo": "/assets/games/photos/minecraft-2009.jpg",
+      "photoOk": true,
+      "wikipediaTitle": null,
+      "photoSource": "wikipedia-file:Minecraft:https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Minecraft_Logo_%28higher_quality%29.png/960px-Minecraft_Logo_%28higher_quality%29.png"
+    },
+    {
+      "id": "angry-birds-2009",
+      "title": "Angry Birds",
+      "name": "Angry Birds",
+      "releaseYear": 2009,
+      "photo": "/assets/games/photos/angry-birds-2009.jpg",
+      "photoOk": true,
+      "wikipediaTitle": "File:JA01JJ (30148321126).jpg",
+      "photoSource": "wikipedia-en-summary:https://upload.wikimedia.org/wikipedia/en/2/2d/Angry_Birds_promo_art.png"
+    },
+    {
+      "id": "red-dead-redemption-2010",
+      "title": "Red Dead Redemption",
+      "name": "Red Dead Redemption",
+      "releaseYear": 2010,
+      "photo": "/assets/games/photos/red-dead-redemption-2010.jpg",
+      "photoOk": true,
+      "wikipediaTitle": null,
+      "photoSource": "wikipedia-exact:Red Dead Redemption:https://upload.wikimedia.org/wikipedia/en/a/a7/Red_Dead_Redemption.jpg"
+    },
+    {
+      "id": "the-elder-scrolls-v-skyrim-2011",
+      "title": "The Elder Scrolls V: Skyrim",
+      "name": "The Elder Scrolls V: Skyrim",
+      "releaseYear": 2011,
+      "photo": "/assets/games/photos/the-elder-scrolls-v-skyrim-2011.jpg",
+      "photoOk": true,
+      "wikipediaTitle": "The Elder Scrolls V Skyrim cover",
+      "photoSource": "wikipedia-en-summary:https://upload.wikimedia.org/wikipedia/en/1/15/The_Elder_Scrolls_V_Skyrim_cover.png"
+    },
+    {
+      "id": "the-last-of-us-2013",
+      "title": "The Last of Us",
+      "name": "The Last of Us",
+      "releaseYear": 2013,
+      "photo": "/assets/games/photos/the-last-of-us-2013.jpg",
+      "photoOk": true,
+      "wikipediaTitle": null,
+      "photoSource": "wikipedia-exact:The Last of Us (video game):https://upload.wikimedia.org/wikipedia/en/4/46/Video_Game_Cover_-_The_Last_of_Us.jpg"
+    },
+    {
+      "id": "grand-theft-auto-v-2013",
+      "title": "Grand Theft Auto V",
+      "name": "Grand Theft Auto V",
+      "releaseYear": 2013,
+      "photo": "/assets/games/photos/grand-theft-auto-v-2013.jpg",
+      "photoOk": true,
+      "wikipediaTitle": null,
+      "photoSource": "wikipedia-en-summary:https://upload.wikimedia.org/wikipedia/en/a/a5/Grand_Theft_Auto_V.png"
+    },
+    {
+      "id": "the-witcher-3-wild-hunt-2015",
+      "title": "The Witcher 3: Wild Hunt",
+      "name": "The Witcher 3: Wild Hunt",
+      "releaseYear": 2015,
+      "photo": "/assets/games/photos/the-witcher-3-wild-hunt-2015.jpg",
+      "photoOk": true,
+      "wikipediaTitle": null,
+      "photoSource": "wikipedia-search:The Witcher 3: Wild Hunt:https://upload.wikimedia.org/wikipedia/commons/0/0b/The_Witcher_3_-_Standard_Edition_Unboxing_%28Official_Trailer%29_cover.jpg"
+    },
+    {
+      "id": "overwatch-2016",
+      "title": "Overwatch",
+      "name": "Overwatch",
+      "releaseYear": 2016,
+      "photo": "/assets/games/photos/overwatch-2016.jpg",
+      "photoOk": true,
+      "wikipediaTitle": null,
+      "photoSource": "wikipedia-exact:Overwatch (2016 video game):https://upload.wikimedia.org/wikipedia/en/5/51/Overwatch_cover_art.jpg"
+    },
+    {
+      "id": "pokemon-go-2016",
+      "title": "Pokémon GO",
+      "name": "Pokémon GO",
+      "releaseYear": 2016,
+      "photo": "/assets/games/photos/pokemon-go-2016.jpg",
+      "photoOk": true,
+      "wikipediaTitle": null,
+      "photoSource": "wikipedia-exact:Pokémon Go:https://thumb.wikimedia.org/wikipedia/en/thumb/0/0f/Pokemon_Go.svg/330px-Pokemon_Go.svg.png"
+    },
+    {
+      "id": "fortnite-2017",
+      "title": "Fortnite",
+      "name": "Fortnite",
+      "releaseYear": 2017,
+      "photo": "/assets/games/photos/fortnite-2017.jpg",
+      "photoOk": true,
+      "wikipediaTitle": null,
+      "photoSource": "wikipedia-file:Fortnite:https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/FortniteLogo.svg/960px-FortniteLogo.svg.png"
+    },
+    {
+      "id": "pubg-battlegrounds-2017",
+      "title": "PUBG: Battlegrounds",
+      "name": "PUBG: Battlegrounds",
+      "releaseYear": 2017,
+      "photo": "/assets/games/photos/pubg-battlegrounds-2017.jpg",
+      "photoOk": true,
+      "wikipediaTitle": null,
+      "photoSource": "wikipedia-exact:PUBG: Battlegrounds:https://upload.wikimedia.org/wikipedia/en/9/9f/Pubgbattlegrounds.png"
+    },
+    {
+      "id": "red-dead-redemption-2-2018",
+      "title": "Red Dead Redemption 2",
+      "name": "Red Dead Redemption 2",
+      "releaseYear": 2018,
+      "photo": "/assets/games/photos/red-dead-redemption-2-2018.jpg",
+      "photoOk": true,
+      "wikipediaTitle": null,
+      "photoSource": "wikipedia-exact:Red Dead Redemption 2:https://upload.wikimedia.org/wikipedia/en/4/44/Red_Dead_Redemption_II.jpg"
+    },
+    {
+      "id": "sekiro-shadows-die-twice-2019",
+      "title": "Sekiro: Shadows Die Twice",
+      "name": "Sekiro: Shadows Die Twice",
+      "releaseYear": 2019,
+      "photo": "/assets/games/photos/sekiro-shadows-die-twice-2019.jpg",
+      "photoOk": true,
+      "wikipediaTitle": null,
+      "photoSource": "wikipedia-exact:Sekiro: Shadows Die Twice:https://upload.wikimedia.org/wikipedia/en/6/6e/Sekiro_art.jpg"
+    },
+    {
+      "id": "elden-ring-2022",
+      "title": "Elden Ring",
+      "name": "Elden Ring",
+      "releaseYear": 2022,
+      "photo": "/assets/games/photos/elden-ring-2022.jpg",
+      "photoOk": true,
+      "wikipediaTitle": null,
+      "photoSource": "wikipedia-en-summary:https://upload.wikimedia.org/wikipedia/en/b/b9/Elden_Ring_Box_art.jpg"
+    },
+    {
+      "id": "baldur-s-gate-3-2023",
+      "title": "Baldur's Gate 3",
+      "name": "Baldur's Gate 3",
+      "releaseYear": 2023,
+      "photo": "/assets/games/photos/baldur-s-gate-3-2023.jpg",
+      "photoOk": true,
+      "wikipediaTitle": null,
+      "photoSource": "wikipedia-exact:Baldur's Gate 3:https://upload.wikimedia.org/wikipedia/en/1/12/Baldur%27s_Gate_3_cover_art.jpg"
+    }
+  ]
+}

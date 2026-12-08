@@ -17,7 +17,7 @@ const barlow = Barlow({
 export const metadata: Metadata = {
   title: "Blindly Ranked",
   description:
-    "Rankings às cegas — jogadores de futebol, Hollywood, cinema, músicas, países, bandas e times. Métricas ocultas ou favoritos.",
+    "Rankings às cegas — jogadores de futebol, Hollywood, cinema, músicas, países, bandas, times e a tabela periódica. Métricas ocultas ou favoritos.",
   applicationName: "Blindly Ranked",
   appleWebApp: {
     capable: true,

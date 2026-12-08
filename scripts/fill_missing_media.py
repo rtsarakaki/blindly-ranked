@@ -19,6 +19,7 @@ import json
 import re
 import sys
 import time
+import unicodedata
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -115,7 +116,34 @@ CATALOGS: list[dict] = [
         "kind": "club",
         "extra_query": "football club",
     },
+    {
+        "id": "games",
+        "meta": ROOT / "frontend/public/assets/games/games.json",
+        "photos": ROOT / "frontend/public/assets/games/photos",
+        "prefix": "/assets/games/photos",
+        "key": "games",
+        "label": "title",
+        "kind": "game",
+        "extra_query": "video game",
+    },
 ]
+
+# Wikipedia page titles that do not match the catalog label.
+GAME_WIKI_ALIASES = {
+    "Pokémon Red/Green": "Pokémon Red, Blue, and Yellow",
+    "GTA: Vice City": "Grand Theft Auto: Vice City",
+    "GTA: San Andreas": "Grand Theft Auto: San Andreas",
+    "GTA IV": "Grand Theft Auto IV",
+    "PUBG: Battlegrounds": "PUBG: Battlegrounds",
+    "Warcraft III": "Warcraft III: Reign of Chaos",
+    "The Need for Speed": "The Need for Speed",
+}
+
+# Resolved article titles that still depict the catalog entry.
+GAME_ACCEPTED_PAGES = {
+    "Pokémon Red/Green": {"Pokémon Red, Blue, and Yellow"},
+    "Pokémon Yellow": {"Pokémon Yellow", "Pokémon Red, Blue, and Yellow"},
+}
 
 
 def http_json(url: str, *, referer: str | None = None) -> dict | list | None:
@@ -133,6 +161,11 @@ def http_json(url: str, *, referer: str | None = None) -> dict | list | None:
         if exc.code == 429:
             print("  rate-limited 429 — sleeping")
             time.sleep(BACKOFF_429)
+            try:
+                with urllib.request.urlopen(req, timeout=25) as resp:
+                    return json.loads(resp.read().decode("utf-8"))
+            except (urllib.error.URLError, TimeoutError, json.JSONDecodeError):
+                return None
         return None
     except (urllib.error.URLError, TimeoutError, json.JSONDecodeError):
         return None
@@ -245,6 +278,218 @@ def commons_search_thumb(query: str) -> str | None:
     return None
 
 
+def norm_title(value: str) -> str:
+    text = unicodedata.normalize("NFKD", value)
+    text = text.encode("ascii", "ignore").decode("ascii").lower()
+    text = text.replace("&", " and ")
+    return re.sub(r"[^a-z0-9]+", " ", text).strip()
+
+
+_REJECT_PAGE_MARKERS = (
+    "list of",
+    "history of",
+    "music of",
+    "development of",
+    "esports",
+    "pornography",
+    "seasonal",
+    "game award",
+    "best-selling",
+    "(character)",
+    "(tv series)",
+    "(film)",
+    "(series)",
+    "(franchise)",
+    "(engine)",
+    "city-building",
+    "studios",
+)
+
+
+def game_page_matches(page_title: str, alias: str, raw: str = "") -> bool:
+    """True when a Wikipedia page is the game itself, not a list, series, or other topic."""
+    if raw and page_title in GAME_ACCEPTED_PAGES.get(raw, set()):
+        return True
+    page = norm_title(page_title)
+    game = norm_title(alias)
+    if not page or not game:
+        return False
+    low = page_title.lower()
+    if any(marker in low for marker in _REJECT_PAGE_MARKERS):
+        return False
+    if page == game:
+        return True
+    if not page.startswith(game + " "):
+        return False
+    rest = page[len(game) + 1 :]
+    return rest == "video game" or rest.startswith("video game") or rest[:4].isdigit()
+
+
+def raster_image_url(url: str | None) -> str | None:
+    if not isinstance(url, str) or not url:
+        return None
+    cleaned = url.split("?")[0]
+    low = cleaned.lower()
+    if low.endswith(".svg") or low.endswith(".pdf"):
+        return None
+    return cleaned
+
+
+def score_game_file(filename: str, alias: str) -> int:
+    """Prefer a cover or logo file whose name is the game, skip portraits and UI icons."""
+    low = filename.lower()
+    if low.endswith((".ogg", ".ogv", ".pdf", ".mid", ".webm")):
+        return 0
+    if any(
+        marker in low
+        for marker in (
+            "flag of",
+            "commons-logo",
+            "oojs",
+            "gnome-mime",
+            "cscr-featured",
+            "ambox",
+            "question book",
+        )
+    ):
+        return 0
+    if any(marker in low for marker in ("cropped", "sdcc", "sxsw", "minecon", "pride")):
+        return 0
+    file_norm = norm_title(filename.split(":", 1)[-1])
+    game = norm_title(alias)
+    tokens = [token for token in game.split() if len(token) > 3]
+    if game in file_norm:
+        score = 12
+    elif tokens and all(token in file_norm for token in tokens[:2]):
+        score = 6
+    elif tokens and any(token in file_norm for token in tokens):
+        score = 2
+    else:
+        return 0
+    for word, bonus in (
+        ("cover", 8),
+        ("box", 7),
+        ("logo", 7),
+        ("poster", 6),
+        ("art", 4),
+    ):
+        if word in file_norm:
+            score += bonus
+    if low.endswith(".svg") and "logo" not in file_norm and "cover" not in file_norm:
+        return 0
+    return score
+
+
+def wiki_file_thumb(page_title: str, alias: str) -> str | None:
+    """Raster thumb of the best cover or logo file used on a Wikipedia page."""
+    if not page_title:
+        return None
+    params = {
+        "action": "query",
+        "format": "json",
+        "prop": "images",
+        "titles": page_title,
+        "imlimit": "50",
+        "redirects": "1",
+    }
+    url = "https://en.wikipedia.org/w/api.php?" + urllib.parse.urlencode(params)
+    payload = http_json(url, referer="https://en.wikipedia.org/")
+    time.sleep(SLEEP)
+    if not isinstance(payload, dict):
+        return None
+    pages = (payload.get("query") or {}).get("pages") or {}
+    best_name = ""
+    best_score = 0
+    for page in pages.values():
+        for image in (page or {}).get("images") or []:
+            name = str(image.get("title") or "")
+            score = score_game_file(name, alias)
+            if score > best_score:
+                best_score = score
+                best_name = name
+    if not best_name or best_score < 14:
+        return None
+    info_params = {
+        "action": "query",
+        "format": "json",
+        "prop": "imageinfo",
+        "titles": best_name,
+        "iiprop": "url",
+        "iiurlwidth": "800",
+    }
+    info_url = "https://en.wikipedia.org/w/api.php?" + urllib.parse.urlencode(info_params)
+    info_payload = http_json(info_url, referer="https://en.wikipedia.org/")
+    time.sleep(SLEEP)
+    if not isinstance(info_payload, dict):
+        return None
+    info_pages = (info_payload.get("query") or {}).get("pages") or {}
+    for page in info_pages.values():
+        infos = (page or {}).get("imageinfo") or []
+        if not infos:
+            continue
+        thumb = infos[0].get("thumburl") or infos[0].get("url")
+        if isinstance(thumb, str):
+            return raster_image_url(thumb)
+    return None
+
+
+def wiki_search_thumb(
+    query: str,
+    accept_title=None,
+) -> tuple[str | None, str | None]:
+    """First Wikipedia search hit with a raster thumbnail that passes accept_title."""
+    if not query:
+        return None, None
+    params = {
+        "action": "query",
+        "format": "json",
+        "formatversion": "2",
+        "generator": "search",
+        "gsrsearch": query,
+        "gsrlimit": "6",
+        "prop": "pageimages",
+        "piprop": "thumbnail",
+        "pithumbsize": "720",
+    }
+    url = "https://en.wikipedia.org/w/api.php?" + urllib.parse.urlencode(params)
+    payload = http_json(url, referer="https://en.wikipedia.org/")
+    time.sleep(SLEEP)
+    if not isinstance(payload, dict):
+        return None, None
+    pages = (payload.get("query") or {}).get("pages") or []
+    if isinstance(pages, dict):
+        pages = list(pages.values())
+    for page in pages:
+        title = str((page or {}).get("title") or "")
+        if accept_title and not accept_title(title):
+            continue
+        thumb = (page or {}).get("thumbnail") or {}
+        source = raster_image_url(thumb.get("source"))
+        if source:
+            return source, title
+    return None, None
+
+
+def wiki_exact_thumb(title: str) -> tuple[str | None, str | None]:
+    """Thumbnail from an exact Wikipedia title, plus the resolved page title."""
+    if not title:
+        return None, None
+    url = (
+        "https://en.wikipedia.org/api/rest_v1/page/summary/"
+        + urllib.parse.quote(title.replace(" ", "_"))
+    )
+    payload = http_json(url, referer="https://en.wikipedia.org/")
+    time.sleep(SLEEP)
+    if not isinstance(payload, dict) or payload.get("type") == "disambiguation":
+        return None, None
+    resolved = str(payload.get("title") or title)
+    thumb = raster_image_url((payload.get("thumbnail") or {}).get("source"))
+    if thumb:
+        return thumb, resolved
+    image = wiki_pageimage("en", resolved)
+    return raster_image_url(image), resolved
+
+
 def itunes_artwork(term: str, entity: str) -> str | None:
     if not term:
         return None
@@ -310,8 +555,93 @@ def candidate_titles(item: dict, cfg: dict) -> list[str]:
     return out
 
 
+def game_alias(item: dict) -> str:
+    raw = str(item.get("title") or item.get("name") or "").strip()
+    return GAME_WIKI_ALIASES.get(raw, raw)
+
+
+def find_game_image_url(item: dict) -> tuple[str | None, str | None]:
+    raw = str(item.get("title") or item.get("name") or "").strip()
+    alias = game_alias(item)
+    if not alias:
+        return None, None
+    year = item.get("releaseYear")
+    exact: list[str] = []
+    if year:
+        exact.append(f"{alias} ({year} video game)")
+    exact.extend([f"{alias} (video game)", alias])
+    seen: set[str] = set()
+    resolved_page = ""
+    for title in exact:
+        if title in seen:
+            continue
+        seen.add(title)
+        url, resolved = wiki_exact_thumb(title)
+        page = resolved or title
+        if page:
+            resolved_page = page
+        if url and game_page_matches(page, alias, raw):
+            return url, f"wikipedia-exact:{page}"
+
+    if resolved_page and game_page_matches(resolved_page, alias, raw):
+        file_url = wiki_file_thumb(resolved_page, alias)
+        if file_url:
+            return file_url, f"wikipedia-file:{resolved_page}"
+
+    url, page = wiki_search_thumb(
+        f'"{alias}" video game',
+        accept_title=lambda page_title: game_page_matches(page_title, alias, raw),
+    )
+    if url and page:
+        return url, f"wikipedia-search:{page}"
+    return None, None
+
+
+def stored_page_title(source: object) -> str | None:
+    if not isinstance(source, str):
+        return None
+    for prefix in ("wikipedia-search:", "wikipedia-exact:", "wikipedia-file:"):
+        if not source.startswith(prefix):
+            continue
+        rest = source[len(prefix) :]
+        for marker in ("https://", "http://"):
+            idx = rest.find(marker)
+            if idx != -1:
+                return rest[:idx].rstrip(":")
+        return rest
+    return None
+
+
+def drop_weak_game_photos(items: list[dict], photos: Path) -> int:
+    """Remove covers taken from a page that is not the game."""
+    dropped = 0
+    for item in items:
+        source = item.get("photoSource")
+        if not isinstance(source, str):
+            continue
+        raw = str(item.get("title") or item.get("name") or "")
+        alias = game_alias(item)
+        page = stored_page_title(source)
+        weak = source.startswith("commons-search") or (
+            page is not None and not game_page_matches(page, alias, raw)
+        )
+        if not weak:
+            continue
+        jpg = photos / f"{item['id']}.jpg"
+        jpg.unlink(missing_ok=True)
+        item["photoOk"] = False
+        item["photoSource"] = None
+        item["wikipediaTitle"] = None
+        dropped += 1
+        print(f"  drop {item.get('title')} ({page or 'commons'})")
+    return dropped
+
+
 def find_image_url(item: dict, cfg: dict) -> tuple[str | None, str | None]:
     """Return (url, source_label)."""
+    if cfg["kind"] == "game":
+        return find_game_image_url(item)
+
     titles = candidate_titles(item, cfg)
     label = str(item.get(cfg["label"]) or item.get("name") or "")
 
@@ -402,6 +732,11 @@ def process_catalog(cfg: dict, *, limit: int | None = None) -> dict:
     photos: Path = cfg["photos"]
     photos.mkdir(parents=True, exist_ok=True)
 
+    if cfg["id"] == "games":
+        dropped = drop_weak_game_photos(items, photos)
+        if dropped:
+            print(f"[{cfg['id']}] dropped {dropped} mismatched covers")
+
     ok_before = sum(1 for i in items if i.get("photoOk"))
     missing = [i for i in items if not i.get("photoOk")]
     if limit is not None:
@@ -474,6 +809,8 @@ def process_catalog(cfg: dict, *, limit: int | None = None) -> dict:
             )
 
     data["count"] = len(items)
+    if "photoReadyCount" in data:
+        data["photoReadyCount"] = ok_after
     write_dataset(meta_path, data)
     print(
         f"[{cfg['id']}] DONE photoOk {ok_before} → {ok_after} "

@@ -23,6 +23,4 @@ Stream counts and years are approximate for ranking gameplay. YouTube IDs prefer
 ```bash
 python3 scripts/generate_songs_dataset.py
 python3 scripts/generate_songs_dataset.py --sync-photos
-python3 scripts/enrich_catalog_photos.py --only=songs
-python3 scripts/fill_missing_media.py --only=songs
 ```

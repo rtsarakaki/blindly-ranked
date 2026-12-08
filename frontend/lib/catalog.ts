@@ -23,7 +23,10 @@ export type GameCategory =
   | "songs"
   | "countries"
   | "bands"
-  | "clubs";
+  | "clubs"
+  | "games"
+  | "heroes"
+  | "elements";
 
 /** Selectable ranking length for metric challenges (draw size = slot count). */
 export const SLOT_COUNT_OPTIONS = [6, 8, 10] as const;
@@ -112,6 +115,45 @@ export type ClubItem = {
   photoSource?: string | null;
 };
 
+export type GameItem = {
+  id: string;
+  title: string;
+  name: string;
+  releaseYear: number;
+  photo: string;
+  photoOk?: boolean;
+  wikipediaTitle?: string | null;
+  photoSource?: string | null;
+};
+
+export type HeroItem = {
+  id: string;
+  name: string;
+  publisher: "DC" | "Marvel" | "Image";
+  /** Character or team debut year. */
+  year: number;
+  /** Canonical height in centimeters; null for missing or variable heights. */
+  heightCm: number | null;
+  photo: string;
+  photoOk?: boolean;
+  photoSource?: string | null;
+};
+
+export type ElementItem = {
+  id: string;
+  name: string;
+  symbol: string;
+  /** Atomic number Z. Hidden until reveal. */
+  atomicNumber: number;
+  /** Mass number A of the principal isotope. Hidden until reveal. */
+  massNumber: number;
+  /** Chemical family label. Safe to show during play. */
+  family: string;
+  photo: string;
+  photoOk?: boolean;
+  photoSource?: string | null;
+};
+
 export type CatalogItem =
   | Player
   | PersonItem
@@ -119,7 +161,10 @@ export type CatalogItem =
   | SongItem
   | CountryItem
   | BandItem
-  | ClubItem;
+  | ClubItem
+  | GameItem
+  | HeroItem
+  | ElementItem;
 
 export type ActorCriterion = "birthYear" | "heightCm" | "firstFilmYear";
 export type ActressCriterion = "birthYear" | "heightCm" | "firstFilmYear";
@@ -128,6 +173,8 @@ export type SongCriterion = "spotifyStreams" | "releaseYear";
 export type CountryCriterion = "population" | "foundingYear";
 export type BandCriterion = "formedYear" | "longevityYears";
 export type ClubCriterion = "foundedYear" | "majorTitles" | "lastTitleYear";
+export type HeroCriterion = "year" | "heightCm";
+export type ElementCriterion = "atomicNumber" | "massNumber";
 
 export type AnyCriterion =
   | FootballCriterion
@@ -137,7 +184,9 @@ export type AnyCriterion =
   | SongCriterion
   | CountryCriterion
   | BandCriterion
-  | ClubCriterion;
+  | ClubCriterion
+  | HeroCriterion
+  | ElementCriterion;
 
 /** @deprecated Prefer SlotCount / DEFAULT_SLOT_COUNT — kept as default draw size. */
 export const METRIC_DRAW = FOOTBALL_MATCH;
@@ -153,6 +202,9 @@ export const GAME_CATEGORIES: readonly GameCategory[] = [
   "countries",
   "bands",
   "clubs",
+  "games",
+  "heroes",
+  "elements",
 ] as const;
 
 export type CategoryMeta = {
@@ -221,6 +273,27 @@ export const CATEGORY_META: Record<GameCategory, CategoryMeta> = {
     tagline: "Crestes e taças — fundação, títulos e último troféu.",
     perfectTitle: "Hexa mental",
   },
+  games: {
+    id: "games",
+    label: "Jogos de videogame",
+    eyebrow: "Fliperama noturno",
+    tagline: "Clássicos e mundos digitais — ordene pelo ano de lançamento.",
+    perfectTitle: "High score perfeito",
+  },
+  heroes: {
+    id: "heroes",
+    label: "Heróis e vilões",
+    eyebrow: "Universo dos quadrinhos",
+    tagline: "Máscaras e poderes — ordene pela estreia ou pela altura.",
+    perfectTitle: "Liga perfeita",
+  },
+  elements: {
+    id: "elements",
+    label: "Tabela periódica",
+    eyebrow: "Lousa",
+    tagline: "Símbolo à vista — número atômico e número de massa ocultos.",
+    perfectTitle: "Tabela fechada",
+  },
 };
 
 export function criteriaForCategory(category: GameCategory): AnyCriterion[] {
@@ -241,6 +314,15 @@ export function criteriaForCategory(category: GameCategory): AnyCriterion[] {
   }
   if (category === "bands") {
     return ["formedYear", "longevityYears"];
+  }
+  if (category === "games") {
+    return ["releaseYear"];
+  }
+  if (category === "heroes") {
+    return ["year", "heightCm"];
+  }
+  if (category === "elements") {
+    return ["atomicNumber", "massNumber"];
   }
   return ["foundedYear", "majorTitles", "lastTitleYear"];
 }
@@ -280,6 +362,12 @@ export function displaySubtitle(
   }
   if (category === "clubs" && "country" in item && item.country) {
     return item.country;
+  }
+  if (category === "heroes" && "publisher" in item) {
+    return item.publisher;
+  }
+  if (category === "elements" && "family" in item && item.family) {
+    return item.family;
   }
   // Never leak ranking metrics (years, titles, population, streams, etc.) until reveal.
   return null;
@@ -409,6 +497,48 @@ function clubEligible(pool: ClubItem[], criterion: AnyCriterion): ClubItem[] {
   });
 }
 
+function gameEligible(pool: GameItem[], criterion: AnyCriterion): GameItem[] {
+  return pool.filter(
+    (item) =>
+      isPhotoOk(item) &&
+      criterion === "releaseYear" &&
+      hasValidYear(item.releaseYear),
+  );
+}
+
+function elementEligible(
+  pool: ElementItem[],
+  criterion: AnyCriterion,
+): ElementItem[] {
+  return pool.filter((item) => {
+    if (!isPhotoOk(item)) {
+      return false;
+    }
+    if (criterion === "atomicNumber") {
+      return Number.isInteger(item.atomicNumber) && item.atomicNumber >= 1;
+    }
+    if (criterion === "massNumber") {
+      return Number.isInteger(item.massNumber) && item.massNumber >= 1;
+    }
+    return false;
+  });
+}
+
+function heroEligible(pool: HeroItem[], criterion: AnyCriterion): HeroItem[] {
+  return pool.filter((item) => {
+    if (!isPhotoOk(item)) {
+      return false;
+    }
+    if (criterion === "year") {
+      return hasValidYear(item.year);
+    }
+    if (criterion === "heightCm") {
+      return typeof item.heightCm === "number" && item.heightCm >= 1;
+    }
+    return false;
+  });
+}
+
 export function shuffleFisherYates<T>(items: T[]): T[] {
   const copy = [...items];
   for (let i = copy.length - 1; i > 0; i -= 1) {
@@ -429,6 +559,9 @@ export type CatalogPools = {
   countries: CountryItem[];
   bands: BandItem[];
   clubs: ClubItem[];
+  games: GameItem[];
+  heroes: HeroItem[];
+  elements: ElementItem[];
 };
 
 export function poolForCategory(
@@ -469,6 +602,15 @@ export function filterEligible(
   if (category === "bands") {
     return bandEligible(pools.bands, criterion);
   }
+  if (category === "games") {
+    return gameEligible(pools.games, criterion);
+  }
+  if (category === "heroes") {
+    return heroEligible(pools.heroes, criterion);
+  }
+  if (category === "elements") {
+    return elementEligible(pools.elements, criterion);
+  }
   return clubEligible(pools.clubs, criterion);
 }
 
@@ -508,12 +650,15 @@ export function isAscendingCriterion(
   }
   return (
     criterion === "birthYear" ||
+    criterion === "year" ||
     criterion === "releaseYear" ||
     criterion === "firstFilmYear" ||
     criterion === "foundingYear" ||
     criterion === "formedYear" ||
     criterion === "foundedYear" ||
-    criterion === "lastTitleYear"
+    criterion === "lastTitleYear" ||
+    criterion === "atomicNumber" ||
+    criterion === "massNumber"
   );
 }
 
@@ -527,6 +672,9 @@ export function getMetricValue(
   }
   if (criterion === "birthYear" && "birthYear" in item) {
     return item.birthYear ?? 0;
+  }
+  if (criterion === "year" && "year" in item) {
+    return item.year;
   }
   if (criterion === "heightCm" && "heightCm" in item) {
     return item.heightCm ?? 0;
@@ -564,6 +712,12 @@ export function getMetricValue(
   if (criterion === "lastTitleYear" && "lastTitleYear" in item) {
     return item.lastTitleYear;
   }
+  if (criterion === "atomicNumber" && "atomicNumber" in item) {
+    return item.atomicNumber;
+  }
+  if (criterion === "massNumber" && "massNumber" in item) {
+    return item.massNumber;
+  }
   return 0;
 }
 
@@ -573,6 +727,12 @@ export function formatCriterionLabel(
 ): string {
   if (category === "football") {
     return formatFootballCriterionLabel(criterion as FootballCriterion);
+  }
+  if (category === "games" && criterion === "releaseYear") {
+    return "Ano";
+  }
+  if (category === "heroes" && criterion === "year") {
+    return "Ano";
   }
   if (criterion === "birthYear") {
     return "Ano de nascimento";
@@ -613,6 +773,12 @@ export function formatCriterionLabel(
   if (criterion === "lastTitleYear") {
     return "Ano do último título";
   }
+  if (criterion === "atomicNumber") {
+    return "Número atômico";
+  }
+  if (criterion === "massNumber") {
+    return "Número de massa";
+  }
   return String(criterion);
 }
 
@@ -644,6 +810,12 @@ export function matchHeadline(
     if (criterion === "birthYear") {
       return "Ordene pela idade";
     }
+  }
+  if (category === "games" && criterion === "releaseYear") {
+    return "Ordene os lançamentos";
+  }
+  if (category === "heroes" && criterion === "year") {
+    return "Ordene as estreias";
   }
   if (criterion === "birthYear") {
     return "Ordene pela idade";
@@ -681,6 +853,12 @@ export function matchHeadline(
   if (criterion === "lastTitleYear") {
     return "Ordene o último título";
   }
+  if (criterion === "atomicNumber") {
+    return "Ordene pelo número atômico";
+  }
+  if (criterion === "massNumber") {
+    return "Ordene pelo número de massa";
+  }
   return "Acerte a ordem";
 }
 
@@ -693,6 +871,9 @@ export function formatCriterionObjective(
   }
   if (criterion === "birthYear") {
     return "Ordene do mais velho para o mais novo";
+  }
+  if (criterion === "year") {
+    return "Ordene da estreia mais antiga para a mais recente";
   }
   if (criterion === "heightCm") {
     return "Ordene do mais alto para o mais baixo";
@@ -727,6 +908,12 @@ export function formatCriterionObjective(
   if (criterion === "lastTitleYear") {
     return "Ordene do título mais antigo para o mais recente";
   }
+  if (criterion === "atomicNumber") {
+    return "Ordene do menor para o maior número atômico";
+  }
+  if (criterion === "massNumber") {
+    return "Ordene do menor para o maior número de massa";
+  }
   return "";
 }
 
@@ -741,6 +928,9 @@ export function formatMetricValue(
   const value = getMetricValue(item, category, criterion);
   if (criterion === "birthYear") {
     return `Nasc. ${value}`;
+  }
+  if (criterion === "year") {
+    return `Estreia ${value}`;
   }
   if (criterion === "heightCm") {
     const meters = value / 100;
@@ -790,6 +980,12 @@ export function formatMetricValue(
   }
   if (criterion === "lastTitleYear") {
     return `Último título ${value}`;
+  }
+  if (criterion === "atomicNumber") {
+    return `Z ${value}`;
+  }
+  if (criterion === "massNumber") {
+    return `A ${value}`;
   }
   return String(value);
 }

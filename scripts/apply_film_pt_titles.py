@@ -42,7 +42,8 @@ def main() -> None:
                     original = candidate
                     break
 
-        display = pt_title(original)
+        year = film.get("releaseYear")
+        display = pt_title(original, year if isinstance(year, int) else None)
         if original not in FILM_PT_TITLES:
             missing.append(f"{film.get('id')}: {original}")
 

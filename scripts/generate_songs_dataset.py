@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-"""Generate famous songs catalog (300) with streams, year, YouTube id, optional cover."""
+"""Generate the songs catalog with streams, year, YouTube id, optional cover."""
 
 from __future__ import annotations
 
+import json
 import sys
 from pathlib import Path
 
@@ -10,12 +11,14 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 
 from asset_utils import enrich_photos, slugify, sync_photo_ok, write_dataset  # noqa: E402
+from songs_additions import EXTRA_SONGS  # noqa: E402
 
 OUT_DIR = ROOT / "frontend" / "public" / "assets" / "songs"
 PHOTOS_DIR = OUT_DIR / "photos"
 META_PATH = OUT_DIR / "songs.json"
 README_PATH = OUT_DIR / "README.md"
-TARGET_COUNT = 300
+YOUTUBE_CACHE_PATH = ROOT / "scripts" / "song_youtube_cache.json"
+TARGET_COUNT = 2000
 ASSET_PREFIX = "/assets/songs/photos"
 
 # title, artist, wikipediaTitle (song or album page), releaseYear, spotifyStreams (approx), youtubeVideoId|None
@@ -414,29 +417,55 @@ SONGS: list[tuple[str, str, str, int, int, str | None]] = [
 ]
 
 
+def load_youtube_cache() -> dict[str, str]:
+    if not YOUTUBE_CACHE_PATH.exists():
+        return {}
+    loaded = json.loads(YOUTUBE_CACHE_PATH.read_text(encoding="utf-8"))
+    if not isinstance(loaded, dict):
+        return {}
+    return {str(key): str(value) for key, value in loaded.items() if isinstance(value, str) and value}
+
+
+def song_rows() -> list[tuple[str, str, str, int, int, str | None, list[tuple[str, str]]]]:
+    rows: list[tuple[str, str, str, int, int, str | None, list[tuple[str, str]]]] = []
+    for title, artist, wiki, year, streams, yt in SONGS:
+        rows.append((title, artist, wiki, year, streams, yt, []))
+    cache = load_youtube_cache()
+    for title, artist, year, streams, wiki, artist_wiki, pt_wiki in EXTRA_SONGS:
+        fallbacks: list[tuple[str, str]] = []
+        if pt_wiki:
+            fallbacks.append(("pt", pt_wiki))
+        if artist_wiki:
+            fallbacks.append(("en", artist_wiki))
+        key = slugify(f"{title}-{artist}")
+        rows.append((title, artist, wiki, year, streams, cache.get(key), fallbacks))
+    return rows
+
+
 def build_songs() -> list[dict]:
     seen: set[str] = set()
     out: list[dict] = []
-    for title, artist, wiki, year, streams, yt in SONGS:
+    for title, artist, wiki, year, streams, yt, fallbacks in song_rows():
         key = slugify(f"{title}-{artist}")
         if key in seen:
             continue
         seen.add(key)
-        out.append(
-            {
-                "id": key,
-                "title": title,
-                "name": title,
-                "artist": artist,
-                "wikipediaTitle": wiki,
-                "releaseYear": year,
-                "spotifyStreams": streams,
-                "youtubeVideoId": yt,
-                "photo": f"{ASSET_PREFIX}/{key}.jpg",
-                "photoSource": None,
-                "photoOk": False,
-            }
-        )
+        item = {
+            "id": key,
+            "title": title,
+            "name": title,
+            "artist": artist,
+            "wikipediaTitle": wiki,
+            "releaseYear": year,
+            "spotifyStreams": streams,
+            "youtubeVideoId": yt,
+            "photo": f"{ASSET_PREFIX}/{key}.jpg",
+            "photoSource": None,
+            "photoOk": False,
+        }
+        if fallbacks:
+            item["wikiFallbacks"] = fallbacks
+        out.append(item)
         if len(out) >= TARGET_COUNT:
             break
     return out
@@ -478,9 +507,17 @@ python3 scripts/generate_songs_dataset.py --sync-photos
 def main() -> None:
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     items = build_songs()
-    print(f"Building {len(items)} songs")
-    enriched = enrich_photos(
-        items,
+    existing: list[dict] = []
+    if META_PATH.exists() and "--refresh" not in sys.argv:
+        payload = json.loads(META_PATH.read_text(encoding="utf-8"))
+        songs = payload.get("songs", [])
+        if isinstance(songs, list):
+            existing = [song for song in songs if isinstance(song, dict) and isinstance(song.get("id"), str)]
+    existing_ids = {song["id"] for song in existing}
+    fresh = [item for item in items if item["id"] not in existing_ids]
+    print(f"Building {len(existing) + len(fresh)} songs; reusing {len(existing)}; fetching {len(fresh)}")
+    enriched_fresh = enrich_photos(
+        fresh,
         photos_dir=PHOTOS_DIR,
         asset_prefix=ASSET_PREFIX,
         label_key="title",
@@ -491,8 +528,10 @@ def main() -> None:
             "text": "#eaeaea",
         },
     )
-    for song in enriched:
+    for song in enriched_fresh:
+        song.pop("wikiFallbacks", None)
         song["mediaOk"] = bool(song.get("youtubeVideoId")) and song["photoOk"]
+    enriched = existing + enriched_fresh
     ok = sum(1 for s in enriched if s["photoOk"])
     media_ok = sum(1 for s in enriched if s.get("mediaOk"))
     write_dataset(
