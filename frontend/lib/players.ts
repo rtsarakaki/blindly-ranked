@@ -25,8 +25,9 @@ export type PlayersDataset = {
   players: Player[];
 };
 
-export const MATCH_CANDIDATES = 5;
-export const RANK_SLOTS = 5;
+/** Default draw / slot size when callers omit an explicit count. */
+export const MATCH_CANDIDATES = 6;
+export const RANK_SLOTS = 6;
 
 export type PositionFilter = PlayerPosition | "ALL";
 
@@ -117,14 +118,16 @@ export function drawMatchCandidates(
   pool: Player[],
   filter: PositionFilter = "ALL",
   criterion: RankingCriterion = "goals",
+  count: number = MATCH_CANDIDATES,
 ): Player[] {
   const filtered = filterMatchPool(pool, filter, criterion);
   if (filtered.length === 0) {
     return [];
   }
+  const size = Math.max(1, Math.floor(count));
   return shuffleFisherYates(filtered).slice(
     0,
-    Math.min(MATCH_CANDIDATES, filtered.length),
+    Math.min(size, filtered.length),
   );
 }
 
@@ -239,8 +242,8 @@ export function getSlotCorrectness(
   );
 }
 
-export function emptyRankSlots(): Array<Player | null> {
-  return Array.from({ length: RANK_SLOTS }, () => null);
+export function emptyRankSlots(count: number = RANK_SLOTS): Array<Player | null> {
+  return Array.from({ length: Math.max(1, Math.floor(count)) }, () => null);
 }
 
 export function countFilledSlots(slots: Array<Player | null>): number {

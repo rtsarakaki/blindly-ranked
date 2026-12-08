@@ -9,11 +9,9 @@ import {
 } from "react";
 import {
   CATEGORY_META,
-  FAVORITES_DRAW,
-  FAVORITES_SLOTS,
+  DEFAULT_SLOT_COUNT,
   GAME_CATEGORIES,
-  METRIC_DRAW,
-  METRIC_SLOTS,
+  SLOT_COUNT_OPTIONS,
   countFilled,
   criteriaForCategory,
   displayName,
@@ -37,7 +35,7 @@ import {
   type CatalogItem,
   type CatalogPools,
   type GameCategory,
-  type GameMode,
+  type SlotCount,
 } from "@/lib/catalog";
 import { CategoryIcon } from "@/components/CategoryIcon";
 import {
@@ -55,35 +53,29 @@ type RankingGameProps = {
 };
 
 type SetupStep = "category" | "mode";
-type GamePhase = "setup" | "playing" | "reveal" | "favoritesDone";
+type GamePhase = "setup" | "playing" | "reveal";
 
 type SlotTone = { accent: string; label: string };
 
-const METRIC_TONES: SlotTone[] = [
-  { accent: "#c1121f", label: "1º" },
-  { accent: "#f4a261", label: "2º" },
-  { accent: "#2a9d8f", label: "3º" },
-  { accent: "#264653", label: "4º" },
-  { accent: "#7b2cbf", label: "5º" },
-];
-
-const FAVORITE_ACCENTS = [
-  "#e63946",
-  "#f77f00",
-  "#fcbf49",
+const SLOT_ACCENTS = [
+  "#c1121f",
+  "#f4a261",
   "#2a9d8f",
+  "#264653",
+  "#7b2cbf",
+  "#e63946",
   "#457b9d",
-  "#1d3557",
-  "#bc6c25",
   "#6a994e",
+  "#bc6c25",
   "#9b2226",
-  "#6d597a",
 ] as const;
 
-const FAVORITE_TONES: SlotTone[] = FAVORITE_ACCENTS.map((accent, index) => ({
-  accent,
-  label: `${index + 1}º`,
-}));
+function tonesForCount(count: number): SlotTone[] {
+  return Array.from({ length: count }, (_, index) => ({
+    accent: SLOT_ACCENTS[index % SLOT_ACCENTS.length] ?? "#2a9d8f",
+    label: `${index + 1}º`,
+  }));
+}
 
 const FILTER_CHOICES: PositionFilter[] = ["ALL", ...PLAYER_POSITIONS];
 
@@ -98,33 +90,17 @@ function itemSubtitle(
   return displaySubtitle(item, category);
 }
 
-/** Keep “top 10” unbroken when the headline includes it. */
-function HeadlineTitle({ text }: { text: string }) {
-  const match = /^(.*?)(top 10)(.*)$/i.exec(text);
-  if (!match) {
-    return <>{text}</>;
-  }
-  const [, before = "", keep = "", after = ""] = match;
-  return (
-    <>
-      {before}
-      <span className="title-keep">{keep}</span>
-      {after}
-    </>
-  );
-}
-
 export function RankingGame({ pools }: RankingGameProps) {
   const [setupStep, setSetupStep] = useState<SetupStep>("category");
   const [category, setCategory] = useState<GameCategory>("football");
-  const [mode, setMode] = useState<GameMode>("metric");
   const [criterion, setCriterion] = useState<AnyCriterion>("goals");
+  const [slotCountChoice, setSlotCountChoice] =
+    useState<SlotCount>(DEFAULT_SLOT_COUNT);
   const [filter, setFilter] = useState<PositionFilter>("ALL");
   const [phase, setPhase] = useState<GamePhase>("setup");
   const [deck, setDeck] = useState<CatalogItem[]>([]);
-  const [cursor, setCursor] = useState(0);
   const [slots, setSlots] = useState<Array<CatalogItem | null>>(() =>
-    emptySlots("metric"),
+    emptySlots(DEFAULT_SLOT_COUNT),
   );
   const [selectedId, setSelectedId] = useState<string | null>(null);
   const [message, setMessage] = useState<string | null>(null);
@@ -133,16 +109,12 @@ export function RankingGame({ pools }: RankingGameProps) {
   const [celebrationActive, setCelebrationActive] = useState(false);
 
   const meta = CATEGORY_META[category];
-  /** Metric challenges always use ver-todos (board). Favorites stay sequential. */
-  const isBoard = mode === "metric" && phase === "playing";
-  const slotCount = mode === "favorites" ? FAVORITES_SLOTS : METRIC_SLOTS;
-  const matchTarget = mode === "favorites" ? FAVORITES_DRAW : METRIC_DRAW;
-  const tones = mode === "favorites" ? FAVORITE_TONES : METRIC_TONES;
+  const isBoard = phase === "playing";
+  const slotCount = slotCountChoice;
+  const matchTarget = slotCountChoice;
+  const tones = tonesForCount(slotCount);
   const matchSize = deck.length;
-  const current = !isBoard ? (deck[cursor] ?? null) : null;
   const filled = countFilled(slots);
-  const remaining = matchSize - cursor;
-  const emptySlotCount = slotCount - filled;
 
   const placedIds = useMemo(() => {
     const ids = new Set<string>();
@@ -181,46 +153,31 @@ export function RankingGame({ pools }: RankingGameProps) {
   }, [category, pools]);
 
   const positionLockedToGk =
-    category === "football" &&
-    mode === "metric" &&
-    criterion === "cleanSheets";
+    category === "football" && criterion === "cleanSheets";
   const effectiveFilter = resolvePositionFilter(
     filter,
     (criterion === "cleanSheets" ? "cleanSheets" : "goals") as RankingCriterion,
   );
 
   const setupEligibleCount = useMemo(() => {
-    if (mode === "favorites") {
-      return filterEligible(pools, category, "favorites", "favorites").length;
-    }
     return filterEligible(
       pools,
       category,
       criterion,
-      "metric",
       category === "football" ? effectiveFilter : "ALL",
     ).length;
-  }, [category, criterion, effectiveFilter, mode, pools]);
+  }, [category, criterion, effectiveFilter, pools]);
 
   const criterionCounts = useMemo(() => {
-    if (mode !== "metric") {
-      return null;
-    }
     const counts: Partial<Record<AnyCriterion, number>> = {};
     for (const choice of categoryCriteria) {
-      counts[choice] = filterEligible(
-        pools,
-        category,
-        choice,
-        "metric",
-        "ALL",
-      ).length;
+      counts[choice] = filterEligible(pools, category, choice, "ALL").length;
     }
     return counts;
-  }, [category, categoryCriteria, mode, pools]);
+  }, [category, categoryCriteria, pools]);
 
   const filterCounts = useMemo(() => {
-    if (category !== "football" || mode !== "metric") {
+    if (category !== "football") {
       return null;
     }
     const footballCriterion = criterion as RankingCriterion;
@@ -242,26 +199,25 @@ export function RankingGame({ pools }: RankingGameProps) {
       counts.FW = 0;
     }
     return counts;
-  }, [category, criterion, mode, pools.football, positionLockedToGk]);
+  }, [category, criterion, pools.football, positionLockedToGk]);
 
   const rankingCorrect = useMemo(() => {
-    if (mode === "favorites" || placedItems.length !== slotCount) {
+    if (placedItems.length !== slotCount) {
       return false;
     }
     return isOrderedByMetric(placedItems, category, criterion);
-  }, [category, criterion, mode, placedItems, slotCount]);
+  }, [category, criterion, placedItems, slotCount]);
 
   const slotCorrectness = useMemo(() => {
-    if (mode === "favorites" || placedItems.length !== slotCount) {
+    if (placedItems.length !== slotCount) {
       return Array.from({ length: slotCount }, () => false);
     }
     return getSlotCorrectness(placedItems, category, criterion);
-  }, [category, criterion, mode, placedItems, slotCount]);
+  }, [category, criterion, placedItems, slotCount]);
 
   const revealDone = phase === "reveal" && revealCount >= slotCount;
   const boardReady = isBoard && filled === slotCount;
-  const perfectScore =
-    revealDone && mode === "metric" && rankingCorrect;
+  const perfectScore = revealDone && rankingCorrect;
 
   const slotsRailRef = useRef<HTMLElement | null>(null);
 
@@ -327,12 +283,7 @@ export function RankingGame({ pools }: RankingGameProps) {
     if (phase === "setup") {
       return setupStep === "category"
         ? "Escolha a categoria"
-        : mode === "favorites"
-          ? "Favoritos — top 10"
-          : "Escolha o critério";
-    }
-    if (phase === "favoritesDone") {
-      return "Top 10 completo";
+        : "Escolha o critério";
     }
     if (phase === "reveal") {
       return revealDone
@@ -341,19 +292,12 @@ export function RankingGame({ pools }: RankingGameProps) {
           : "Ordem incorreta"
         : "Revelando números…";
     }
-    if (isBoard) {
-      return boardReady
-        ? "Ordem pronta — confirme"
-        : `Monte o ranking · ${filled}/${slotCount}`;
-    }
-    return `Item ${cursor + 1} de ${matchSize}`;
+    return boardReady
+      ? "Ordem pronta — confirme"
+      : `Monte o ranking · ${filled}/${slotCount}`;
   }, [
     boardReady,
-    cursor,
     filled,
-    isBoard,
-    matchSize,
-    mode,
     phase,
     rankingCorrect,
     revealDone,
@@ -365,26 +309,10 @@ export function RankingGame({ pools }: RankingGameProps) {
     if (phase !== "playing") {
       return null;
     }
-    if (isBoard) {
-      return tray.length === 1
-        ? "1 na bandeja"
-        : `${tray.length} na bandeja`;
-    }
-    if (mode === "favorites") {
-      return `${remaining} restantes · ${filled}/${slotCount} no top`;
-    }
-    return remaining === 1
-      ? "1 rodada restante"
-      : `${remaining} rodadas restantes`;
-  }, [
-    filled,
-    isBoard,
-    mode,
-    phase,
-    remaining,
-    slotCount,
-    tray.length,
-  ]);
+    return tray.length === 1
+      ? "1 na bandeja"
+      : `${tray.length} na bandeja`;
+  }, [phase, tray.length]);
 
   function selectCategory(next: GameCategory) {
     setCategory(next);
@@ -392,71 +320,52 @@ export function RankingGame({ pools }: RankingGameProps) {
     const nextCriteria = criteriaForCategory(next);
     setCriterion(nextCriteria[0] ?? "birthYear");
     setFilter("ALL");
-    setMode("metric");
     setSetupStep("mode");
   }
 
   function selectCriterion(next: AnyCriterion) {
     setCriterion(next);
-    setMode("metric");
     setSetupError(null);
     if (next === "cleanSheets") {
       setFilter("GK");
     }
   }
 
-  function selectFavorites() {
-    setMode("favorites");
-    setCriterion("favorites");
-    setSetupError(null);
-  }
-
   function beginMatch() {
-    const activeMode = mode;
-    const activeCriterion =
-      activeMode === "favorites" ? "favorites" : criterion;
     const nextFilter =
-      category === "football" && activeMode === "metric"
-        ? resolvePositionFilter(filter, activeCriterion as RankingCriterion)
+      category === "football"
+        ? resolvePositionFilter(filter, criterion as RankingCriterion)
         : "ALL";
 
-    if (category === "football" && activeMode === "metric") {
+    if (category === "football") {
       const available = filterMatchPool(
         pools.football,
         nextFilter,
-        activeCriterion as RankingCriterion,
+        criterion as RankingCriterion,
       );
       if (available.length === 0) {
         setSetupError(
-          `Não há itens disponíveis para ${formatCriterionLabel(category, activeCriterion)}.`,
+          `Não há itens disponíveis para ${formatCriterionLabel(category, criterion)}.`,
         );
         return;
       }
-      if (available.length < METRIC_SLOTS) {
+      if (available.length < slotCountChoice) {
         setSetupError(
-          `Só há ${available.length} elegíveis. É preciso ao menos ${METRIC_SLOTS}.`,
+          `Só há ${available.length} elegíveis. É preciso ao menos ${slotCountChoice}.`,
         );
         return;
       }
       setFilter(nextFilter);
     }
 
-    const eligible = filterEligible(
-      pools,
-      category,
-      activeCriterion,
-      activeMode,
-      nextFilter,
-    );
-    const need =
-      activeMode === "favorites" ? FAVORITES_SLOTS : METRIC_SLOTS;
+    const eligible = filterEligible(pools, category, criterion, nextFilter);
     if (eligible.length === 0) {
       setSetupError("Não há itens disponíveis para esta combinação.");
       return;
     }
-    if (eligible.length < need) {
+    if (eligible.length < slotCountChoice) {
       setSetupError(
-        `Só há ${eligible.length} elegíveis. É preciso ao menos ${need}.`,
+        `Só há ${eligible.length} elegíveis. É preciso ao menos ${slotCountChoice}.`,
       );
       return;
     }
@@ -464,20 +373,17 @@ export function RankingGame({ pools }: RankingGameProps) {
     const drawn = drawForMatch(
       pools,
       category,
-      activeCriterion,
-      activeMode,
+      criterion,
+      slotCountChoice,
       nextFilter,
     );
     const note =
       drawn.length < matchTarget
         ? `Só há ${drawn.length} elegíveis — a partida usará todos eles.`
-        : activeMode === "metric"
-          ? "Números ocultos. Monte a ordem vendo todos, depois confirme."
-          : null;
+        : "Números ocultos. Monte a ordem vendo todos, depois confirme.";
 
     setDeck(drawn);
-    setCursor(0);
-    setSlots(emptySlots(activeMode));
+    setSlots(emptySlots(slotCountChoice));
     setSelectedId(null);
     setMessage(note);
     setSetupError(null);
@@ -485,59 +391,8 @@ export function RankingGame({ pools }: RankingGameProps) {
     setPhase("playing");
   }
 
-  function finishIfReady(
-    nextSlots: Array<CatalogItem | null>,
-    nextCursor: number,
-  ) {
-    const nextFilled = countFilled(nextSlots);
-    if (mode === "favorites") {
-      // Never end early when Top 10 fills — present the full drawn list first.
-      if (nextCursor < matchSize) {
-        return;
-      }
-      if (nextFilled === FAVORITES_SLOTS) {
-        setPhase("favoritesDone");
-        return;
-      }
-      setMessage(
-        `Lista completa (${matchSize}). Top com ${nextFilled}/${FAVORITES_SLOTS} — reinicie ou aceite com Nova partida.`,
-      );
-      setPhase("favoritesDone");
-      return;
-    }
-    // Metric uses board confirm — sequential auto-finish only for favorites path above.
-    if (mode === "metric") {
-      return;
-    }
-  }
-
-  function advanceAfterPlace(nextSlots: Array<CatalogItem | null>) {
-    const nextCursor = cursor + 1;
-    setCursor(nextCursor);
-    setMessage(null);
-    finishIfReady(nextSlots, nextCursor);
-  }
-
-  function placeInEmptySlot(slotIndex: number) {
-    if (!current || phase !== "playing" || isBoard) {
-      return;
-    }
-    const occupant = slots[slotIndex];
-    if (occupant !== null && mode !== "favorites") {
-      setMessage("Coloque em um espaço vazio.");
-      return;
-    }
-    const nextSlots = [...slots];
-    nextSlots[slotIndex] = current;
-    setSlots(nextSlots);
-    if (mode === "favorites" && occupant) {
-      setMessage(`Trocou ${displayName(occupant)} por ${displayName(current)}.`);
-    }
-    advanceAfterPlace(nextSlots);
-  }
-
   function selectTrayItem(item: CatalogItem) {
-    if (phase !== "playing" || !isBoard) {
+    if (phase !== "playing") {
       return;
     }
     setSelectedId((prev) => (prev === item.id ? null : item.id));
@@ -545,7 +400,7 @@ export function RankingGame({ pools }: RankingGameProps) {
   }
 
   function handleBoardSlotClick(slotIndex: number) {
-    if (phase !== "playing" || !isBoard) {
+    if (phase !== "playing") {
       return;
     }
     const occupant = slots[slotIndex];
@@ -601,7 +456,7 @@ export function RankingGame({ pools }: RankingGameProps) {
   }
 
   function confirmBoardOrder() {
-    if (!isBoard) {
+    if (phase !== "playing") {
       return;
     }
     if (filled !== slotCount) {
@@ -614,22 +469,11 @@ export function RankingGame({ pools }: RankingGameProps) {
     setPhase("reveal");
   }
 
-  function skipCurrent() {
-    if (mode !== "favorites" || phase !== "playing" || !current) {
-      return;
-    }
-    const nextCursor = cursor + 1;
-    setCursor(nextCursor);
-    setMessage("Pulado — escolha outro para o top 10.");
-    finishIfReady(slots, nextCursor);
-  }
-
   function returnToCategory() {
     setPhase("setup");
     setSetupStep("category");
     setDeck([]);
-    setCursor(0);
-    setSlots(emptySlots("metric"));
+    setSlots(emptySlots(slotCountChoice));
     setSelectedId(null);
     setMessage(null);
     setSetupError(null);
@@ -640,15 +484,14 @@ export function RankingGame({ pools }: RankingGameProps) {
     setPhase("setup");
     setSetupStep("mode");
     setDeck([]);
-    setCursor(0);
-    setSlots(emptySlots(mode));
+    setSlots(emptySlots(slotCountChoice));
     setSelectedId(null);
     setMessage(null);
     setSetupError(null);
     setRevealCount(0);
   }
 
-  const focusItem = isBoard ? selectedItem : current;
+  const focusItem = selectedItem;
   const focusYt = focusItem ? youtubeId(focusItem) : null;
 
   if (phase === "setup" && setupStep === "category") {
@@ -661,7 +504,7 @@ export function RankingGame({ pools }: RankingGameProps) {
           <p className="eyebrow brand-mark">Blindly Ranked</p>
           <h1>{homeHeadline()}</h1>
           <p className="lede">
-            Desafio por métrica ou favoritos — oito universos.
+            Desafio por métrica — oito universos.
           </p>
         </header>
         <section className="category-grid" aria-label="Categorias">
@@ -703,98 +546,74 @@ export function RankingGame({ pools }: RankingGameProps) {
         <header className="game-header hero-brand">
           <p className="eyebrow brand-mark">Blindly Ranked</p>
           <p className="category-signal">{meta.label}</p>
-          <h1>
-            <HeadlineTitle text={setupModeHeadline(mode)} />
-          </h1>
+          <h1>{setupModeHeadline()}</h1>
           <p className="lede setup-lede">
             {meta.tagline} · {setupEligibleCount} elegíveis
-            {mode === "favorites" ? ` · ${photoReadyPool} com foto` : ""}
           </p>
         </header>
 
-        <section className="setup-card" aria-label="Modo da partida">
+        <section className="setup-card" aria-label="Quantidade de espaços">
           <div className="setup-card-head">
-            <p className="eyebrow">Modo</p>
-            <h2>Como quer jogar?</h2>
+            <p className="eyebrow">Espaços</p>
+            <h2>Quantidade de espaços</h2>
           </div>
-          <div className="filter-grid criterion-grid" role="group">
-            <button
-              type="button"
-              className={`filter-option ${mode === "metric" ? "selected" : ""}`}
-              onClick={() => {
-                setMode("metric");
-                const first = categoryCriteria[0];
-                if (first) {
-                  setCriterion(first);
-                }
-                setSetupError(null);
-              }}
-            >
-              <strong>Desafio por métrica</strong>
-              <small>
-                Sorteio de {METRIC_DRAW} · top {METRIC_SLOTS} · veja todos ·
-                números ocultos
-              </small>
-            </button>
-            <button
-              type="button"
-              className={`filter-option ${mode === "favorites" ? "selected" : ""}`}
-              onClick={selectFavorites}
-            >
-              <strong>Escolher favoritos</strong>
-              <small>
-                Sorteio de {FAVORITES_DRAW} · top {FAVORITES_SLOTS} · vê todos ·
-                pode trocar e pular
-              </small>
-            </button>
+          <div
+            className="filter-grid slot-count-grid"
+            role="group"
+            aria-label="Quantidade de espaços do ranking"
+          >
+            {SLOT_COUNT_OPTIONS.map((choice) => {
+              const selected = slotCountChoice === choice;
+              return (
+                <button
+                  key={choice}
+                  type="button"
+                  className={`filter-option ${selected ? "selected" : ""}`}
+                  onClick={() => {
+                    setSlotCountChoice(choice);
+                    setSetupError(null);
+                  }}
+                >
+                  <strong>{choice}</strong>
+                  <small>top {choice}</small>
+                </button>
+              );
+            })}
           </div>
         </section>
 
-        {mode === "metric" ? (
-          <section className="setup-card" aria-label="Critério do ranking">
-            <div className="setup-card-head">
-              <p className="eyebrow">Critério</p>
-              <h2>O que ordenar?</h2>
-            </div>
-            <div
-              className="filter-grid criterion-grid"
-              role="group"
-              aria-label="Escolher critério"
-            >
-              {categoryCriteria.map((choice) => {
-                const selected = criterion === choice && mode === "metric";
-                const count = criterionCounts?.[choice];
-                return (
-                  <button
-                    key={choice}
-                    type="button"
-                    className={`filter-option ${selected ? "selected" : ""}`}
-                    onClick={() => selectCriterion(choice)}
-                  >
-                    <strong>{formatCriterionLabel(category, choice)}</strong>
-                    <small>
-                      {formatCriterionObjective(category, choice)}
-                      {typeof count === "number" ? ` · ${count}` : ""}
-                    </small>
-                  </button>
-                );
-              })}
-            </div>
-          </section>
-        ) : (
-          <section className="setup-card" aria-label="Regras de favoritos">
-            <div className="setup-card-head">
-              <p className="eyebrow">Favoritos</p>
-              <h2>Sem placar certo</h2>
-            </div>
-            <p className="lede setup-lede">
-              {FAVORITES_DRAW} itens · top {FAVORITES_SLOTS} · coloque, troque ou
-              pule · termina no item {FAVORITES_DRAW}.
-            </p>
-          </section>
-        )}
+        <section className="setup-card" aria-label="Critério do ranking">
+          <div className="setup-card-head">
+            <p className="eyebrow">Critério</p>
+            <h2>O que ordenar?</h2>
+          </div>
+          <div
+            className="filter-grid criterion-grid"
+            role="group"
+            aria-label="Escolher critério"
+          >
+            {categoryCriteria.map((choice) => {
+              const selected = criterion === choice;
+              const count = criterionCounts[choice];
+              return (
+                <button
+                  key={choice}
+                  type="button"
+                  className={`filter-option ${selected ? "selected" : ""}`}
+                  onClick={() => selectCriterion(choice)}
+                >
+                  <strong>{formatCriterionLabel(category, choice)}</strong>
+                  <small>
+                    {formatCriterionObjective(category, choice)}
+                    {typeof count === "number" ? ` · ${count}` : ""}
+                  </small>
+                </button>
+              );
+            })}
+          </div>
+        </section>
 
-        {category === "football" && mode === "metric" && filterCounts ? (
+        {category === "football" && filterCounts ? (
           <section className="setup-card" aria-label="Filtro de posição">
             <div className="setup-card-head">
               <p className="eyebrow">Posição</p>
@@ -852,20 +671,11 @@ export function RankingGame({ pools }: RankingGameProps) {
           <p className="eyebrow brand-mark">Blindly Ranked</p>
           <p className="category-signal">{meta.label}</p>
         </div>
-        <h1>
-          <HeadlineTitle text={matchHeadline(mode, category, criterion)} />
-        </h1>
+        <h1>{matchHeadline(category, criterion)}</h1>
         <p className="lede match-lede">
-          {mode === "favorites" ? (
-            "Subjetivo: sem nota por números. Pule o que não for favorito."
-          ) : (
-            <>
-              <strong>
-                {formatCriterionObjective(category, criterion)}
-              </strong>
-              . Veja todos, monte a ordem — números só na revelação.
-            </>
-          )}
+          <strong>{formatCriterionObjective(category, criterion)}</strong>
+          . Top {slotCount} — veja todos, monte a ordem — números só na
+          revelação.
         </p>
         <div className="meta-row">
           <span>{progressLabel}</span>
@@ -873,11 +683,7 @@ export function RankingGame({ pools }: RankingGameProps) {
           <span>
             {filled}/{slotCount} slots
           </span>
-          <span>
-            {mode === "favorites"
-              ? "Favoritos"
-              : formatCriterionLabel(category, criterion)}
-          </span>
+          <span>{formatCriterionLabel(category, criterion)}</span>
         </div>
       </header>
 
@@ -886,7 +692,7 @@ export function RankingGame({ pools }: RankingGameProps) {
       </p>
       <section
         ref={slotsRailRef}
-        className={`slots-grid carousel-rail ${mode === "favorites" ? "slots-10" : ""} ${
+        className={`slots-grid carousel-rail slots-${slotCount} ${
           phase === "reveal" ? "revealing" : ""
         } ${isBoard ? "board-slots" : ""}`}
         aria-label={`Ranking de ${slotCount}`}
@@ -894,12 +700,7 @@ export function RankingGame({ pools }: RankingGameProps) {
         {slots.map((slot, index) => {
           const tone = tones[index] ?? tones[0];
           const isFilled = slot !== null;
-          const canPlaceSequential =
-            phase === "playing" &&
-            !isBoard &&
-            Boolean(current) &&
-            (mode === "favorites" || !isFilled);
-          const canInteractBoard = phase === "playing" && isBoard;
+          const canInteractBoard = phase === "playing";
           const revealed = phase === "reveal" && index < revealCount;
           const revealingNow =
             phase === "reveal" && revealCount > 0 && index === revealCount - 1;
@@ -930,21 +731,11 @@ export function RankingGame({ pools }: RankingGameProps) {
                   ["--reveal-delay" as string]: `${index * 80}ms`,
                 } as CSSProperties
               }
-              onClick={() => {
-                if (isBoard) {
-                  handleBoardSlotClick(index);
-                  return;
-                }
-                placeInEmptySlot(index);
-              }}
-              disabled={
-                phase === "reveal" ||
-                phase === "favoritesDone" ||
-                (!isBoard && !canPlaceSequential)
-              }
+              onClick={() => handleBoardSlotClick(index)}
+              disabled={phase === "reveal"}
             >
               <span className="slot-rank">{tone?.label}</span>
-              {slot && revealed && mode !== "favorites" ? (
+              {slot && revealed ? (
                 <span
                   className={`slot-mark ${correctness ? "is-correct" : "is-wrong"}`}
                   aria-label={correctness ? "Posição correta" : "Posição incorreta"}
@@ -968,13 +759,9 @@ export function RankingGame({ pools }: RankingGameProps) {
                         ? formatMetricValue(slot, category, criterion)
                         : "???"}
                     </small>
-                  ) : mode === "favorites" ? (
-                    <small className="slot-stat is-hidden">
-                      {current ? "Toque para trocar" : "Favorito"}
-                    </small>
                   ) : (
                     <small className="slot-stat is-hidden">
-                      {isBoard ? "Toque para devolver" : "Número oculto"}
+                      Toque para devolver
                     </small>
                   )}
                 </>
@@ -983,11 +770,9 @@ export function RankingGame({ pools }: RankingGameProps) {
                   <div className="slot-placeholder" />
                   <strong>Vazio</strong>
                   <small>
-                    {isBoard
-                      ? selectedId
-                        ? "Toque para colocar"
-                        : "Selecione na bandeja"
-                      : "Toque para colocar"}
+                    {selectedId
+                      ? "Toque para colocar"
+                      : "Selecione na bandeja"}
                   </small>
                 </>
               )}

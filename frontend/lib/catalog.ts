@@ -1,10 +1,8 @@
 import {
   MATCH_CANDIDATES as FOOTBALL_MATCH,
-  RANK_SLOTS as FOOTBALL_SLOTS,
   RANKING_CRITERIA as FOOTBALL_CRITERIA,
   drawMatchCandidates as drawFootballCandidates,
   filterMatchPool as filterFootballPool,
-  filterPhotoReady as filterFootballPhotoReady,
   formatCriterionLabel as formatFootballCriterionLabel,
   formatCriterionObjective as formatFootballCriterionObjective,
   formatCriterionValue as formatFootballCriterionValue,
@@ -27,7 +25,10 @@ export type GameCategory =
   | "bands"
   | "clubs";
 
-export type GameMode = "metric" | "favorites";
+/** Selectable ranking length for metric challenges (draw size = slot count). */
+export const SLOT_COUNT_OPTIONS = [6, 8, 10] as const;
+export type SlotCount = (typeof SLOT_COUNT_OPTIONS)[number];
+export const DEFAULT_SLOT_COUNT: SlotCount = 6;
 
 export type PersonItem = {
   id: string;
@@ -136,13 +137,12 @@ export type AnyCriterion =
   | SongCriterion
   | CountryCriterion
   | BandCriterion
-  | ClubCriterion
-  | "favorites";
+  | ClubCriterion;
 
-export const FAVORITES_DRAW = 20;
-export const FAVORITES_SLOTS = 10;
+/** @deprecated Prefer SlotCount / DEFAULT_SLOT_COUNT — kept as default draw size. */
 export const METRIC_DRAW = FOOTBALL_MATCH;
-export const METRIC_SLOTS = FOOTBALL_SLOTS;
+/** @deprecated Prefer SlotCount / DEFAULT_SLOT_COUNT. */
+export const METRIC_SLOTS = FOOTBALL_MATCH;
 
 export const GAME_CATEGORIES: readonly GameCategory[] = [
   "football",
@@ -442,13 +442,9 @@ export function filterEligible(
   pools: CatalogPools,
   category: GameCategory,
   criterion: AnyCriterion,
-  mode: GameMode,
   positionFilter: PositionFilter = "ALL",
 ): CatalogItem[] {
   if (category === "football") {
-    if (mode === "favorites") {
-      return filterFootballPhotoReady(pools.football);
-    }
     return filterFootballPool(
       pools.football,
       positionFilter,
@@ -456,91 +452,57 @@ export function filterEligible(
     );
   }
   if (category === "actors") {
-    return personEligible(
-      pools.actors,
-      mode === "favorites" ? "favorites" : criterion,
-    );
+    return personEligible(pools.actors, criterion);
   }
   if (category === "actresses") {
-    return personEligible(
-      pools.actresses,
-      mode === "favorites" ? "favorites" : criterion,
-    );
+    return personEligible(pools.actresses, criterion);
   }
   if (category === "films") {
-    return filmEligible(
-      pools.films,
-      mode === "favorites" ? "favorites" : criterion,
-    );
+    return filmEligible(pools.films, criterion);
   }
   if (category === "songs") {
-    return songEligible(
-      pools.songs,
-      mode === "favorites" ? "favorites" : criterion,
-      mode === "metric",
-    );
+    return songEligible(pools.songs, criterion, true);
   }
   if (category === "countries") {
-    return countryEligible(
-      pools.countries,
-      mode === "favorites" ? "favorites" : criterion,
-    );
+    return countryEligible(pools.countries, criterion);
   }
   if (category === "bands") {
-    return bandEligible(
-      pools.bands,
-      mode === "favorites" ? "favorites" : criterion,
-    );
+    return bandEligible(pools.bands, criterion);
   }
-  return clubEligible(
-    pools.clubs,
-    mode === "favorites" ? "favorites" : criterion,
-  );
+  return clubEligible(pools.clubs, criterion);
 }
 
 export function drawForMatch(
   pools: CatalogPools,
   category: GameCategory,
   criterion: AnyCriterion,
-  mode: GameMode,
+  drawCount: number = DEFAULT_SLOT_COUNT,
   positionFilter: PositionFilter = "ALL",
 ): CatalogItem[] {
-  const size = mode === "favorites" ? FAVORITES_DRAW : METRIC_DRAW;
-  if (category === "football" && mode === "metric") {
+  const size = Math.max(1, Math.floor(drawCount));
+  if (category === "football") {
     return drawFootballCandidates(
       pools.football,
       positionFilter,
       criterion as FootballCriterion,
+      size,
     );
   }
-  const eligible = filterEligible(
-    pools,
-    category,
-    criterion,
-    mode,
-    positionFilter,
-  );
+  const eligible = filterEligible(pools, category, criterion, positionFilter);
   if (eligible.length === 0) {
     return [];
   }
   return shuffleFisherYates(eligible).slice(0, Math.min(size, eligible.length));
 }
 
-export function rankSlotsForMode(mode: GameMode): number {
-  return mode === "favorites" ? FAVORITES_SLOTS : METRIC_SLOTS;
-}
-
-export function emptySlots(mode: GameMode): Array<CatalogItem | null> {
-  return Array.from({ length: rankSlotsForMode(mode) }, () => null);
+export function emptySlots(count: number = DEFAULT_SLOT_COUNT): Array<CatalogItem | null> {
+  return Array.from({ length: Math.max(1, Math.floor(count)) }, () => null);
 }
 
 export function isAscendingCriterion(
   category: GameCategory,
   criterion: AnyCriterion,
 ): boolean {
-  if (criterion === "favorites") {
-    return false;
-  }
   if (category === "football") {
     return isFootballAscending(criterion as FootballCriterion);
   }
@@ -609,9 +571,6 @@ export function formatCriterionLabel(
   category: GameCategory,
   criterion: AnyCriterion,
 ): string {
-  if (criterion === "favorites") {
-    return "Favoritos";
-  }
   if (category === "football") {
     return formatFootballCriterionLabel(criterion as FootballCriterion);
   }
@@ -663,25 +622,15 @@ export function homeHeadline(): string {
 }
 
 /** Mode/config setup title after a category is chosen. */
-export function setupModeHeadline(mode: GameMode): string {
-  if (mode === "favorites") {
-    return "Monte seu top 10";
-  }
+export function setupModeHeadline(): string {
   return "Escolha seu desafio";
 }
 
-/**
- * In-match header title. Metric challenges use criterion-specific copy;
- * favorites is always a personal top 10.
- */
+/** In-match header title — criterion-specific Portuguese copy. */
 export function matchHeadline(
-  mode: GameMode,
   category: GameCategory,
   criterion: AnyCriterion,
 ): string {
-  if (mode === "favorites" || criterion === "favorites") {
-    return "Monte seu top 10";
-  }
   if (category === "football") {
     if (criterion === "goals") {
       return "Ordene pelos gols";
@@ -739,9 +688,6 @@ export function formatCriterionObjective(
   category: GameCategory,
   criterion: AnyCriterion,
 ): string {
-  if (criterion === "favorites") {
-    return "Monte seu top 10 pessoal (sem ordem certa por números)";
-  }
   if (category === "football") {
     return formatFootballCriterionObjective(criterion as FootballCriterion);
   }

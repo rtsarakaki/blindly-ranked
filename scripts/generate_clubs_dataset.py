@@ -21,11 +21,11 @@ ASSET_PREFIX = "/assets/clubs/photos"
 # majorTitles ≈ league + domestic cups + continental + Club World Cup (approx totals)
 CLUBS: list[tuple[str, str, int, int, int, str]] = [
     # Brazil
-    ("Flamengo", "Clube_de_Regatas_do_Flamengo", 1895, 50, 2020, "Brasil"),
-    ("Palmeiras", "Sociedade_Esportiva_Palmeiras", 1914, 52, 2023, "Brasil"),
+    ("Flamengo", "Clube_de_Regatas_do_Flamengo", 1895, 51, 2026, "Brasil"),
+    ("Palmeiras", "Sociedade_Esportiva_Palmeiras", 1914, 54, 2026, "Brasil"),
     ("Santos", "Santos_FC", 1912, 34, 2011, "Brasil"),
     ("São Paulo", "São_Paulo_FC", 1930, 32, 2023, "Brasil"),
-    ("Corinthians", "Sport_Club_Corinthians_Paulista", 1910, 38, 2019, "Brasil"),
+    ("Corinthians", "Sport_Club_Corinthians_Paulista", 1910, 39, 2026, "Brasil"),
     ("Grêmio", "Grêmio_Foot-Ball_Porto_Alegrense", 1903, 42, 2023, "Brasil"),
     ("Internacional", "Sport_Club_Internacional", 1909, 40, 2011, "Brasil"),
     ("Cruzeiro", "Cruzeiro_Esporte_Clube", 1921, 38, 2018, "Brasil"),
@@ -57,7 +57,7 @@ CLUBS: list[tuple[str, str, int, int, int, str]] = [
     # Europe — England
     ("Manchester United", "Manchester_United_F.C.", 1878, 68, 2024, "Inglaterra"),
     ("Liverpool", "Liverpool_F.C.", 1892, 70, 2024, "Inglaterra"),
-    ("Arsenal", "Arsenal_F.C.", 1886, 48, 2020, "Inglaterra"),
+    ("Arsenal", "Arsenal_F.C.", 1886, 49, 2026, "Inglaterra"),
     ("Chelsea", "Chelsea_F.C.", 1905, 36, 2025, "Inglaterra"),
     ("Manchester City", "Manchester_City_F.C.", 1880, 36, 2024, "Inglaterra"),
     ("Tottenham Hotspur", "Tottenham_Hotspur_F.C.", 1882, 26, 2008, "Inglaterra"),
@@ -113,7 +113,7 @@ CLUBS: list[tuple[str, str, int, int, int, str]] = [
     ("Zenit", "FC_Zenit_Saint_Petersburg", 1925, 30, 2024, "Rússia"),
     ("CSKA Moscou", "PFC_CSKA_Moscow", 1911, 28, 2016, "Rússia"),
     # Americas / world
-    ("Boca Juniors", "Club_Atlético_Boca_Juniors", 1905, 74, 2022, "Argentina"),
+    ("Boca Juniors", "Club_Atlético_Boca_Juniors", 1905, 75, 2026, "Argentina"),
     ("River Plate", "Club_Atlético_River_Plate", 1901, 70, 2023, "Argentina"),
     ("Independiente", "Club_Atlético_Independiente", 1905, 45, 2017, "Argentina"),
     ("Racing Club", "Racing_Club_de_Avellaneda", 1903, 35, 2019, "Argentina"),

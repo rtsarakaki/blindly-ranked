@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "count": 520,
+  "count": 541,
   "fields": {
     "goals": "Official career goals: senior club (all competitions) + senior national team; see assets README",
     "appearances": "Approximate career matches played",
@@ -2569,7 +2569,7 @@
       "appearances": 887,
       "cleanSheets": null,
       "photo": "/assets/players/photos/rivaldo.jpg",
-      "photoSource": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Rivaldo.jpg",
+      "photoSource": "commons-cropped:https://upload.wikimedia.org/wikipedia/commons/b/b4/Rivaldo_bunyodkor_2010.jpg",
       "photoOk": true,
       "birthYear": 1972,
       "nationalTeams": [
@@ -3861,7 +3861,7 @@
       "appearances": 633,
       "cleanSheets": null,
       "photo": "/assets/players/photos/arda-turan.jpg",
-      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/%D0%90%D1%80%D0%B4%D0%B0_%D0%A2%D1%83%D1%80%D0%B0%D0%BD_%28cropped%29.webp/330px-%D0%90%D1%80%D0%B4%D0%B0_%D0%A2%D1%83%D1%80%D0%B0%D0%BD_%28cropped%29.webp",
+      "photoSource": "user-provided:Arda Turan Turkey #10 jersey (attached image)",
       "photoOk": true,
       "birthYear": 1987,
       "nationalTeams": [
@@ -4432,14 +4432,14 @@
     {
       "id": "adriano",
       "name": "Adriano",
-      "wikipediaTitle": "Adriano_(footballer,_born_1982)",
+      "wikipediaTitle": "Adriano_Leite_Ribeiro",
       "position": "FW",
       "nationality": "Brazil",
       "goals": 200,
       "appearances": 400,
       "cleanSheets": null,
       "photo": "/assets/players/photos/adriano.jpg",
-      "photoSource": "wikipedia-pt-summary:https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Bust_of_Hadrian_from_Tivoli_125-130_AD_%2851234150494%29_%28cropped%29.jpg/330px-Bust_of_Hadrian_from_Tivoli_125-130_AD_%2851234150494%29_%28cropped%29.jpg",
+      "photoSource": "wikipedia-pt-summary:https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Adriano_2009_%28cropped%29.jpg/330px-Adriano_2009_%28cropped%29.jpg",
       "photoOk": true,
       "birthYear": 1982,
       "nationalTeams": [
@@ -8794,9 +8794,9 @@
       "nationalTeams": [
         "Brazil"
       ],
-      "photo": "/assets/players/photos/mazinho.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/players/photos/mazinho.jpg",
+      "photoSource": "wikipedia-en-summary:https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Iomar_do_Nascimento_Melo%2C_Barcelona_2019_%28cropped%29.jpg/330px-Iomar_do_Nascimento_Melo%2C_Barcelona_2019_%28cropped%29.jpg",
+      "photoOk": true
     },
     {
       "id": "zinho",
@@ -8811,14 +8811,14 @@
       "nationalTeams": [
         "Brazil"
       ],
-      "photo": "/assets/players/photos/zinho.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/players/photos/zinho.jpg",
+      "photoSource": "wikipedia-en-summary:https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Zinho-%28footballer%29.jpg/330px-Zinho-%28footballer%29.jpg",
+      "photoOk": true
     },
     {
       "id": "muller",
       "name": "Müller",
-      "wikipediaTitle": "Müller_(footballer)",
+      "wikipediaTitle": "Müller_(footballer,_born_1966)",
       "position": "FW",
       "nationality": "Brazil",
       "goals": 180,
@@ -8828,9 +8828,9 @@
       "nationalTeams": [
         "Brazil"
       ],
-      "photo": "/assets/players/photos/muller.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/players/photos/muller.jpg",
+      "photoSource": "wikipedia-en-summary:https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Muller_futbrasil.jpg/330px-Muller_futbrasil.jpg",
+      "photoOk": true
     },
     {
       "id": "diego-alves",
@@ -8848,6 +8848,363 @@
       "photo": "/assets/players/photos/diego-alves.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/DiegoAlvesFlamengo.jpg/330px-DiegoAlvesFlamengo.jpg",
       "photoOk": true
+    },
+    {
+      "id": "fernando-prass",
+      "name": "Fernando Prass",
+      "wikipediaTitle": "Fernando_Prass",
+      "position": "GK",
+      "nationality": "Brazil",
+      "goals": 12,
+      "appearances": 550,
+      "cleanSheets": 160,
+      "photo": "/assets/players/photos/fernando-prass.jpg",
+      "photoSource": "wikipedia-en:https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Fernando_Prass%2C_2017.jpg/330px-Fernando_Prass%2C_2017.jpg",
+      "photoOk": true,
+      "birthYear": 1978,
+      "nationalTeams": [
+        "Brazil"
+      ]
+    },
+    {
+      "id": "jorge-campos",
+      "name": "Jorge Campos",
+      "wikipediaTitle": "Jorge_Campos",
+      "position": "GK",
+      "nationality": "Mexico",
+      "goals": 46,
+      "appearances": 450,
+      "cleanSheets": 120,
+      "photo": "/assets/players/photos/jorge-campos.jpg",
+      "photoSource": "wikipedia-en:https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Jorge_Campos_in_2016.jpg/330px-Jorge_Campos_in_2016.jpg",
+      "photoOk": true,
+      "birthYear": 1966,
+      "nationalTeams": [
+        "Mexico"
+      ]
+    },
+    {
+      "id": "johnny-vegas",
+      "name": "Johnny Vegas Fernández",
+      "wikipediaTitle": "Johnny_Vegas_(footballer)",
+      "position": "GK",
+      "nationality": "Peru",
+      "goals": 45,
+      "appearances": 400,
+      "cleanSheets": 100,
+      "photo": "/assets/players/photos/johnny-vegas.jpg",
+      "photoSource": "commons:https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Aurora_%28IA_aurora1988nort%29.pdf/page1-960px-Aurora_%28IA_aurora1988nort%29.pdf.jpg",
+      "photoOk": true,
+      "birthYear": 1976,
+      "nationalTeams": [
+        "Peru"
+      ]
+    },
+    {
+      "id": "marcio-gk",
+      "name": "Márcio",
+      "wikipediaTitle": "Márcio_(footballer,_born_1971)",
+      "position": "GK",
+      "nationality": "Brazil",
+      "goals": 43,
+      "appearances": 500,
+      "cleanSheets": 140,
+      "photo": "/assets/players/photos/marcio-gk.jpg",
+      "photoSource": "commons:https://upload.wikimedia.org/wikipedia/commons/e/e6/2016_M%C3%81RCIO_BOTELHO_CANDIDATO_VICE-PREFEITO_PE_OLINDA_TSE_%28170000020885%29.jpg",
+      "photoOk": true,
+      "birthYear": 1971,
+      "nationalTeams": [
+        "Brazil"
+      ]
+    },
+    {
+      "id": "dimitar-ivankov",
+      "name": "Dimitar Ivankov",
+      "wikipediaTitle": "Dimitar_Ivankov",
+      "position": "GK",
+      "nationality": "Bulgaria",
+      "goals": 42,
+      "appearances": 450,
+      "cleanSheets": 130,
+      "photo": "/assets/players/photos/dimitar-ivankov.jpg",
+      "photoSource": "wikipedia-en:https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/D._ivankov.jpg/330px-D._ivankov.jpg",
+      "photoOk": true,
+      "birthYear": 1975,
+      "nationalTeams": [
+        "Bulgaria"
+      ]
+    },
+    {
+      "id": "fabio-rampi",
+      "name": "Fábio Rampi",
+      "wikipediaTitle": "Fábio_Rampi",
+      "position": "GK",
+      "nationality": "Brazil",
+      "goals": 35,
+      "appearances": 350,
+      "cleanSheets": 100,
+      "photo": "/assets/players/photos/fabio-rampi.jpg",
+      "photoSource": "commons:https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Aida_-_opera_in_quattro_atti_%28IA_aidaoperainquatt00ghis_1%29.pdf/page1-960px-Aida_-_opera_in_quattro_atti_%28IA_aidaoperainquatt00ghis_1%29.pdf.jpg",
+      "photoOk": true,
+      "birthYear": 1989,
+      "nationalTeams": [
+        "Brazil"
+      ]
+    },
+    {
+      "id": "hans-jorg-butt",
+      "name": "Hans-Jörg Butt",
+      "wikipediaTitle": "Hans-Jörg_Butt",
+      "position": "GK",
+      "nationality": "Germany",
+      "goals": 33,
+      "appearances": 550,
+      "cleanSheets": 160,
+      "photo": "/assets/players/photos/hans-jorg-butt.jpg",
+      "photoSource": "wikipedia-en:https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/J%C3%B6rg_Butt_%E2%80%93_Tag_der_Legenden_2016_04.jpg/330px-J%C3%B6rg_Butt_%E2%80%93_Tag_der_Legenden_2016_04.jpg",
+      "photoOk": true,
+      "birthYear": 1974,
+      "nationalTeams": [
+        "Germany"
+      ]
+    },
+    {
+      "id": "dragan-pantelic",
+      "name": "Dragan Pantelić",
+      "wikipediaTitle": "Dragan_Pantelić",
+      "position": "GK",
+      "nationality": "Yugoslavia",
+      "goals": 28,
+      "appearances": 400,
+      "cleanSheets": 120,
+      "photo": "/assets/players/photos/dragan-pantelic.jpg",
+      "photoSource": "wikipedia-en:https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Dragan_Panteli%C4%87.jpg/330px-Dragan_Panteli%C4%87.jpg",
+      "photoOk": true,
+      "birthYear": 1951,
+      "nationalTeams": [
+        "Yugoslavia"
+      ]
+    },
+    {
+      "id": "exar-rosales",
+      "name": "Exar Rosales",
+      "wikipediaTitle": "Exar_Rosales",
+      "position": "GK",
+      "nationality": "Peru",
+      "goals": 26,
+      "appearances": 300,
+      "cleanSheets": 80,
+      "photo": "/assets/players/photos/exar-rosales.jpg",
+      "photoSource": "commons:https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Libro_0042._Cuentas_de_la_administraci%C3%B3n_de_los_bienes_del_Real_Seminario_de_San_Telmo._A%C3%B1o_1744_%28IA_AHUSLibro0042%29.pdf/page1-960px-Libro_0042._Cuentas_de_la_administraci%C3%B3n_de_los_bienes_del_Real_Seminario_de_San_Telmo._A%C3%B1o_1744_%28IA_AHUSLibro0042%29.pdf.jpg",
+      "photoOk": true,
+      "birthYear": 1984,
+      "nationalTeams": [
+        "Peru"
+      ]
+    },
+    {
+      "id": "cristian-lucchetti",
+      "name": "Cristian Lucchetti",
+      "wikipediaTitle": "Cristian_Lucchetti",
+      "position": "GK",
+      "nationality": "Argentina",
+      "goals": 25,
+      "appearances": 550,
+      "cleanSheets": 150,
+      "photo": "/assets/players/photos/cristian-lucchetti.jpg",
+      "photoSource": "wikipedia-en:https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Cristian_Lucchetti_2017.jpg/330px-Cristian_Lucchetti_2017.jpg",
+      "photoOk": true,
+      "birthYear": 1978,
+      "nationalTeams": [
+        "Argentina"
+      ]
+    },
+    {
+      "id": "sebastian-saja",
+      "name": "Sebastián Saja",
+      "wikipediaTitle": "Sebastián_Saja",
+      "position": "GK",
+      "nationality": "Argentina",
+      "goals": 25,
+      "appearances": 500,
+      "cleanSheets": 140,
+      "photo": "/assets/players/photos/sebastian-saja.jpg",
+      "photoSource": "wikipedia-pt:https://upload.wikimedia.org/wikipedia/commons/7/75/Chino_Saja_%28cropped%29.jpg",
+      "photoOk": true,
+      "birthYear": 1979,
+      "nationalTeams": [
+        "Argentina"
+      ]
+    },
+    {
+      "id": "marco-cornez",
+      "name": "Marco Antonio Cornez",
+      "wikipediaTitle": "Marco_Cornez",
+      "position": "GK",
+      "nationality": "Chile",
+      "goals": 24,
+      "appearances": 400,
+      "cleanSheets": 110,
+      "photo": "/assets/players/photos/marco-cornez.jpg",
+      "photoSource": "user-provided:Marco Antonio Cornez Chile jersey (attached image)",
+      "photoOk": true,
+      "birthYear": 1958,
+      "nationalTeams": [
+        "Chile"
+      ]
+    },
+    {
+      "id": "gaspar-servio",
+      "name": "Gaspar Servio",
+      "wikipediaTitle": "Gaspar_Servio",
+      "position": "GK",
+      "nationality": "Argentina",
+      "goals": 24,
+      "appearances": 280,
+      "cleanSheets": 80,
+      "photo": "/assets/players/photos/gaspar-servio.jpg",
+      "photoSource": "commons:https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Anales_dram%C3%A1ticos_del_crimen%2C_1858_1034035_%286817792372%29.jpg/960px-Anales_dram%C3%A1ticos_del_crimen%2C_1858_1034035_%286817792372%29.jpg",
+      "photoOk": true,
+      "birthYear": 1992,
+      "nationalTeams": [
+        "Paraguay"
+      ]
+    },
+    {
+      "id": "vincent-enyeama",
+      "name": "Vincent Enyeama",
+      "wikipediaTitle": "Vincent_Enyeama",
+      "position": "GK",
+      "nationality": "Nigeria",
+      "goals": 20,
+      "appearances": 550,
+      "cleanSheets": 180,
+      "photo": "/assets/players/photos/vincent-enyeama.jpg",
+      "photoSource": "wikipedia-en:https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Krasnodar-Lille_%2821%29.jpg/330px-Krasnodar-Lille_%2821%29.jpg",
+      "photoOk": true,
+      "birthYear": 1982,
+      "nationalTeams": [
+        "Nigeria"
+      ]
+    },
+    {
+      "id": "wilson-gk",
+      "name": "Wilson",
+      "wikipediaTitle": "Wilson_(footballer,_born_1984)",
+      "position": "GK",
+      "nationality": "Brazil",
+      "goals": 19,
+      "appearances": 400,
+      "cleanSheets": 120,
+      "photo": "/assets/players/photos/wilson-gk.jpg",
+      "photoSource": "wikipedia-en:https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Wilsonfigueira.png/330px-Wilsonfigueira.png",
+      "photoOk": true,
+      "birthYear": 1984,
+      "nationalTeams": [
+        "Brazil"
+      ]
+    },
+    {
+      "id": "tiago-volpi",
+      "name": "Tiago Volpi",
+      "wikipediaTitle": "Tiago_Volpi",
+      "position": "GK",
+      "nationality": "Brazil",
+      "goals": 18,
+      "appearances": 450,
+      "cleanSheets": 130,
+      "photo": "/assets/players/photos/tiago-volpi.jpg",
+      "photoSource": "commons:https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/An%C3%A1lise_quantitativa_dos_jogos_de_uma_equipe_profissional_da_elite_do_futebol_mineiro%2C_Journal_of_Physical_Education_%285840%29.pdf/page1-960px-An%C3%A1lise_quantitativa_dos_jogos_de_uma_equipe_profissional_da_elite_do_futebol_mineiro%2C_Journal_of_Physical_Education_%285840%29.pdf.jpg",
+      "photoOk": true,
+      "birthYear": 1990,
+      "nationalTeams": [
+        "Brazil"
+      ]
+    },
+    {
+      "id": "rafael-dudamel",
+      "name": "Rafael Dudamel",
+      "wikipediaTitle": "Rafael_Dudamel",
+      "position": "GK",
+      "nationality": "Venezuela",
+      "goals": 16,
+      "appearances": 400,
+      "cleanSheets": 110,
+      "photo": "/assets/players/photos/rafael-dudamel.jpg",
+      "photoSource": "wikipedia-en:https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/RAFAEL_DUDAMEL_%2835368702414%29_%28cropped%29.jpg/330px-RAFAEL_DUDAMEL_%2835368702414%29_%28cropped%29.jpg",
+      "photoOk": true,
+      "birthYear": 1973,
+      "nationalTeams": [
+        "Venezuela"
+      ]
+    },
+    {
+      "id": "fabio-dos-santos",
+      "name": "Fábio dos Santos",
+      "wikipediaTitle": "Fábio_dos_Santos_(footballer,_born_1976)",
+      "position": "GK",
+      "nationality": "Brazil",
+      "goals": 15,
+      "appearances": 300,
+      "cleanSheets": 90,
+      "photo": "/assets/players/photos/fabio-dos-santos.jpg",
+      "photoSource": "commons:https://upload.wikimedia.org/wikipedia/commons/f/ff/F%C3%A1bio_Lopes_dos_Santos_Luz.jpg",
+      "photoOk": true,
+      "birthYear": 1976,
+      "nationalTeams": [
+        "Vietnam"
+      ]
+    },
+    {
+      "id": "nacho-gonzalez-gk",
+      "name": "Nacho González",
+      "wikipediaTitle": "Ignacio_González_(footballer,_born_1971)",
+      "position": "GK",
+      "nationality": "Argentina",
+      "goals": 14,
+      "appearances": 350,
+      "cleanSheets": 100,
+      "photo": "/assets/players/photos/nacho-gonzalez-gk.jpg",
+      "photoSource": "commons:https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Nacho_Gonzalez_Garigoles.jpg/960px-Nacho_Gonzalez_Garigoles.jpg",
+      "photoOk": true,
+      "birthYear": 1971,
+      "nationalTeams": [
+        "Argentina"
+      ]
+    },
+    {
+      "id": "philippe-vande-walle",
+      "name": "Philippe Vande Walle",
+      "wikipediaTitle": "Philippe_Vande_Walle",
+      "position": "GK",
+      "nationality": "Belgium",
+      "goals": 13,
+      "appearances": 450,
+      "cleanSheets": 140,
+      "photo": "/assets/players/photos/philippe-vande-walle.jpg",
+      "photoSource": "wikipedia-en:https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Philippe_Vande_Walle_-_Sporting_Charleroi.JPG/330px-Philippe_Vande_Walle_-_Sporting_Charleroi.JPG",
+      "photoOk": true,
+      "birthYear": 1961,
+      "nationalTeams": [
+        "Belgium"
+      ]
+    },
+    {
+      "id": "estevao",
+      "name": "Estêvão",
+      "wikipediaTitle": "Estêvão_Willian",
+      "position": "FW",
+      "nationality": "Brazil",
+      "goals": 25,
+      "appearances": 80,
+      "cleanSheets": null,
+      "photo": "/assets/players/photos/estevao.jpg",
+      "photoSource": "wikipedia-en-summary:https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Estevao-Palmeiras-Liverpool-abr24_%28cropped%29.jpg/330px-Estevao-Palmeiras-Liverpool-abr24_%28cropped%29.jpg",
+      "photoOk": true,
+      "birthYear": 2007,
+      "nationalTeams": [
+        "Brazil"
+      ]
     }
   ]
 }
