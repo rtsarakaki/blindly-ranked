@@ -1794,6 +1794,68 @@ a,
   border-left-color: var(--warn);
 }
 
+.finish-actions {
+  display: grid;
+  width: 100%;
+  margin-top: 0.35rem;
+}
+
+.game-shell .finish-card .finish-actions button {
+  display: grid;
+  grid-template-columns: 2.4rem minmax(0, 1fr);
+  gap: 0.65rem;
+  align-items: center;
+  width: 100%;
+  min-height: var(--touch-min);
+  padding: 0.55rem 0.15rem;
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  border-radius: 0;
+  background: transparent;
+  color: var(--foreground);
+  text-align: left;
+  cursor: pointer;
+}
+
+.game-shell .finish-card .finish-actions button:first-child {
+  box-shadow: inset 3px 0 0 var(--accent);
+}
+
+.game-shell .finish-card .finish-actions button:hover,
+.game-shell .finish-card .finish-actions button:focus-visible {
+  background: color-mix(in srgb, var(--accent) 12%, transparent);
+  box-shadow: inset 3px 0 0 var(--accent);
+  outline: none;
+}
+
+.finish-index {
+  font-family: var(--font-bebas), "Arial Narrow", sans-serif;
+  font-size: 1.7rem;
+  line-height: 0.8;
+  color: var(--accent);
+}
+
+.finish-action-copy {
+  display: grid;
+  gap: 0.08rem;
+  min-width: 0;
+}
+
+.finish-action-copy strong {
+  font-family: var(--font-bebas), "Arial Narrow", sans-serif;
+  font-size: 1.35rem;
+  font-weight: 400;
+  letter-spacing: 0.03em;
+  line-height: 0.95;
+}
+
+.finish-action-copy small {
+  color: var(--ink-soft);
+  font-size: 0.75rem;
+  font-weight: 500;
+  line-height: 1.2;
+}
+
 .finish-card.reveal-pending {
   background: transparent;
   border-left-color: var(--accent);
@@ -2182,6 +2244,10 @@ a,
     padding-bottom: calc(5.5rem + var(--safe-bottom));
   }
 
+  .match-shell.phase-reveal {
+    padding-bottom: calc(12.5rem + var(--safe-bottom));
+  }
+
   .setup-shell {
     padding-bottom: calc(5.75rem + var(--safe-bottom));
   }
@@ -2288,6 +2354,19 @@ a,
   .celebration-banner {
     margin-inline: 1rem;
     padding: 1rem 1.25rem;
+  }
+
+  .finish-actions {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 35;
+    margin: 0;
+    padding: 0.15rem var(--app-gutter) calc(0.35rem + var(--safe-bottom));
+    background: color-mix(in srgb, var(--background) 92%, transparent);
+    backdrop-filter: blur(16px) saturate(1.1);
+    border-top: 1px solid var(--line);
   }
 
   .sticky-actions {
@@ -2988,5 +3067,21 @@ body:has(.lobby-picker) {
 
   .lobby-picker.game-shell {
     padding-bottom: calc(0.75rem + var(--safe-bottom));
+  }
+
+  .match-shell.phase-reveal {
+    padding-bottom: calc(13rem + var(--safe-bottom));
+  }
+
+  .match-shell.phase-reveal .finish-actions {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 35;
+    margin: 0;
+    padding: 0.15rem 0 calc(0.35rem + var(--safe-bottom));
+    background: color-mix(in srgb, var(--background) 92%, transparent);
+    border-top: 1px solid var(--line);
   }
 }

@@ -548,6 +548,7 @@ export function RankingGame({ pools, initialCategory }: RankingGameProps) {
   }
 
   function returnToCategory() {
+    setCelebrationActive(false);
     if (initialCategory) {
       router.push("/");
       return;
@@ -563,6 +564,7 @@ export function RankingGame({ pools, initialCategory }: RankingGameProps) {
   }
 
   function returnToModeSetup() {
+    setCelebrationActive(false);
     setPhase("setup");
     setSetupStep("mode");
     setDeck([]);
@@ -571,6 +573,11 @@ export function RankingGame({ pools, initialCategory }: RankingGameProps) {
     setMessage(null);
     setSetupError(null);
     setRevealCount(0);
+  }
+
+  function playAgain() {
+    setCelebrationActive(false);
+    beginMatch();
   }
 
   const focusItem = selectedItem;
@@ -1043,9 +1050,33 @@ export function RankingGame({ pools, initialCategory }: RankingGameProps) {
                         ? "O 1º deveria ser o mais alto."
                         : `O 1º deveria ter o maior valor de ${formatCriterionLabel(category, criterion).toLowerCase()}.`}
             </p>
-            <div className="actions sticky-actions">
+            <div className="finish-actions" role="group" aria-label="Depois do placar">
+              <button type="button" onClick={playAgain}>
+                <span className="finish-index" aria-hidden="true">
+                  01
+                </span>
+                <span className="finish-action-copy">
+                  <strong>Jogar de novo</strong>
+                  <small>Mesmas regras</small>
+                </span>
+              </button>
               <button type="button" onClick={returnToModeSetup}>
-                Nova partida
+                <span className="finish-index" aria-hidden="true">
+                  02
+                </span>
+                <span className="finish-action-copy">
+                  <strong>Configurações</strong>
+                  <small>Espaços e critério</small>
+                </span>
+              </button>
+              <button type="button" onClick={returnToCategory}>
+                <span className="finish-index" aria-hidden="true">
+                  03
+                </span>
+                <span className="finish-action-copy">
+                  <strong>Início</strong>
+                  <small>Escolher outro universo</small>
+                </span>
               </button>
             </div>
           </div>
