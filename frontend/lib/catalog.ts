@@ -610,72 +610,48 @@ export function shuffleFisherYates<T>(items: T[]): T[] {
   return copy;
 }
 
-export type CatalogPools = {
-  football: Player[];
-  actors: PersonItem[];
-  actresses: PersonItem[];
-  films: FilmItem[];
-  songs: SongItem[];
-  countries: CountryItem[];
-  bands: BandItem[];
-  clubs: ClubItem[];
-  games: GameItem[];
-  heroes: HeroItem[];
-  elements: ElementItem[];
-};
-
-export function poolForCategory(
-  pools: CatalogPools,
-  category: GameCategory,
-): CatalogItem[] {
-  return pools[category];
-}
-
 export function filterEligible(
-  pools: CatalogPools,
+  items: CatalogItem[],
   category: GameCategory,
   criterion: AnyCriterion,
   positionFilter: PositionFilter = "ALL",
 ): CatalogItem[] {
   if (category === "football") {
     return filterFootballPool(
-      pools.football,
+      items as Player[],
       positionFilter,
       criterion as FootballCriterion,
     );
   }
-  if (category === "actors") {
-    return personEligible(pools.actors, criterion);
-  }
-  if (category === "actresses") {
-    return personEligible(pools.actresses, criterion);
+  if (category === "actors" || category === "actresses") {
+    return personEligible(items as PersonItem[], criterion);
   }
   if (category === "films") {
-    return filmEligible(pools.films, criterion);
+    return filmEligible(items as FilmItem[], criterion);
   }
   if (category === "songs") {
-    return songEligible(pools.songs, criterion, true);
+    return songEligible(items as SongItem[], criterion, true);
   }
   if (category === "countries") {
-    return countryEligible(pools.countries, criterion);
+    return countryEligible(items as CountryItem[], criterion);
   }
   if (category === "bands") {
-    return bandEligible(pools.bands, criterion);
+    return bandEligible(items as BandItem[], criterion);
   }
   if (category === "games") {
-    return gameEligible(pools.games, criterion);
+    return gameEligible(items as GameItem[], criterion);
   }
   if (category === "heroes") {
-    return heroEligible(pools.heroes, criterion);
+    return heroEligible(items as HeroItem[], criterion);
   }
   if (category === "elements") {
-    return elementEligible(pools.elements, criterion);
+    return elementEligible(items as ElementItem[], criterion);
   }
-  return clubEligible(pools.clubs, criterion);
+  return clubEligible(items as ClubItem[], criterion);
 }
 
 export function drawForMatch(
-  pools: CatalogPools,
+  items: CatalogItem[],
   category: GameCategory,
   criterion: AnyCriterion,
   drawCount: number = DEFAULT_SLOT_COUNT,
@@ -684,13 +660,13 @@ export function drawForMatch(
   const size = Math.max(1, Math.floor(drawCount));
   if (category === "football") {
     return drawFootballCandidates(
-      pools.football,
+      items as Player[],
       positionFilter,
       criterion as FootballCriterion,
       size,
     );
   }
-  const eligible = filterEligible(pools, category, criterion, positionFilter);
+  const eligible = filterEligible(items, category, criterion, positionFilter);
   if (eligible.length === 0) {
     return [];
   }

@@ -8,7 +8,7 @@ import {
   categoryPageTitle,
   categoryPath,
 } from "@/lib/catalog";
-import { loadPools } from "@/lib/load-pools";
+import { loadCategory } from "@/lib/load-pools";
 
 type CategoryPageProps = {
   params: Promise<{ slug: string }>;
@@ -50,8 +50,8 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
   if (!category) {
     notFound();
   }
-  const pools = loadPools();
+  const items = await loadCategory(category);
   return (
-    <RankingGame key={category} pools={pools} initialCategory={category} />
+    <RankingGame key={category} items={items} initialCategory={category} />
   );
 }

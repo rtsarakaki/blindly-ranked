@@ -29,13 +29,10 @@ import {
   isAscendingCriterion,
   isOrderedByMetric,
   matchHeadline,
-  photoReadyCount,
-  poolForCategory,
   setupModeHeadline,
   youtubeId,
   type AnyCriterion,
   type CatalogItem,
-  type CatalogPools,
   type ElementItem,
   type GameCategory,
   type SlotCount,
@@ -48,12 +45,16 @@ import {
   formatFilterLabel,
   formatPositionLabel,
   resolvePositionFilter,
+  type Player,
   type PositionFilter,
   type RankingCriterion,
 } from "@/lib/players";
 
 type RankingGameProps = {
-  pools: CatalogPools;
+  /** Playable cards for the open category. The lobby does not receive them. */
+  items?: CatalogItem[];
+  /** Photo-ready totals for the lobby rundown. */
+  counts?: Partial<Record<GameCategory, number>>;
   /** When set, the page is that category's URL and setup starts on the challenge. */
   initialCategory?: GameCategory;
 };
@@ -177,7 +178,11 @@ function itemSubtitle(
   return displaySubtitle(item, category);
 }
 
-export function RankingGame({ pools, initialCategory }: RankingGameProps) {
+export function RankingGame({
+  items = [],
+  counts,
+  initialCategory,
+}: RankingGameProps) {
   const router = useRouter();
   const [setupStep, setSetupStep] = useState<SetupStep>(
     initialCategory ? "mode" : "category",
@@ -248,27 +253,31 @@ export function RankingGame({ pools, initialCategory }: RankingGameProps) {
 
   const setupEligibleCount = useMemo(() => {
     return filterEligible(
-      pools,
+      items,
       category,
       criterion,
       category === "football" ? effectiveFilter : "ALL",
     ).length;
-  }, [category, criterion, effectiveFilter, pools]);
+  }, [category, criterion, effectiveFilter, items]);
 
   const criterionCounts = useMemo(() => {
-    const counts: Partial<Record<AnyCriterion, number>> = {};
+    const totals: Partial<Record<AnyCriterion, number>> = {};
     for (const choice of categoryCriteria) {
-      counts[choice] = filterEligible(pools, category, choice, "ALL").length;
+      totals[choice] = filterEligible(items, category, choice, "ALL").length;
     }
-    return counts;
-  }, [category, categoryCriteria, pools]);
+    return totals;
+  }, [category, categoryCriteria, items]);
 
   const filterCounts = useMemo(() => {
     if (category !== "football") {
       return null;
     }
     const footballCriterion = criterion as RankingCriterion;
-    const base = filterMatchPool(pools.football, "ALL", footballCriterion);
+    const base = filterMatchPool(
+      items as Player[],
+      "ALL",
+      footballCriterion,
+    );
     const counts: Record<PositionFilter, number> = {
       ALL: base.length,
       GK: 0,
@@ -286,7 +295,7 @@ export function RankingGame({ pools, initialCategory }: RankingGameProps) {
       counts.FW = 0;
     }
     return counts;
-  }, [category, criterion, pools.football, positionLockedToGk]);
+  }, [category, criterion, items, positionLockedToGk]);
 
   const rankingCorrect = useMemo(() => {
     if (placedItems.length !== slotCount) {
@@ -417,7 +426,7 @@ export function RankingGame({ pools, initialCategory }: RankingGameProps) {
 
     if (category === "football") {
       const available = filterMatchPool(
-        pools.football,
+        items as Player[],
         nextFilter,
         criterion as RankingCriterion,
       );
@@ -436,7 +445,7 @@ export function RankingGame({ pools, initialCategory }: RankingGameProps) {
       setFilter(nextFilter);
     }
 
-    const eligible = filterEligible(pools, category, criterion, nextFilter);
+    const eligible = filterEligible(items, category, criterion, nextFilter);
     if (eligible.length === 0) {
       setSetupError("Não há itens disponíveis para esta combinação.");
       return;
@@ -449,7 +458,7 @@ export function RankingGame({ pools, initialCategory }: RankingGameProps) {
     }
 
     const drawn = drawForMatch(
-      pools,
+      items,
       category,
       criterion,
       slotCountChoice,
@@ -611,7 +620,7 @@ export function RankingGame({ pools, initialCategory }: RankingGameProps) {
                   <p className="running-group-label">{group.label}</p>
                   {group.rows.map(({ id, index }) => {
                     const item = CATEGORY_META[id];
-                    const ready = photoReadyCount(poolForCategory(pools, id));
+                    const ready = counts?.[id] ?? 0;
                     return (
                       <Link
                         key={id}

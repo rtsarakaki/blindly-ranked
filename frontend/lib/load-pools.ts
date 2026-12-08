@@ -1,27 +1,17 @@
-import type {
-  BandItem,
-  CatalogPools,
-  ClubItem,
-  CountryItem,
-  ElementItem,
-  FilmItem,
-  GameItem,
-  HeroItem,
-  PersonItem,
-  SongItem,
+import {
+  GAME_CATEGORIES,
+  photoReadyCount,
+  type BandItem,
+  type CatalogItem,
+  type ClubItem,
+  type CountryItem,
+  type FilmItem,
+  type GameCategory,
+  type GameItem,
+  type PersonItem,
+  type SongItem,
 } from "@/lib/catalog";
-import { ELEMENTS } from "@/lib/elements";
-import { HEROES } from "@/lib/heroes";
-import type { Player, PlayersDataset } from "@/lib/players";
-import actorsDataset from "@/public/assets/actors/actors.json";
-import actressesDataset from "@/public/assets/actresses/actresses.json";
-import bandsDataset from "@/public/assets/bands/bands.json";
-import clubsDataset from "@/public/assets/clubs/clubs.json";
-import countriesDataset from "@/public/assets/countries/countries.json";
-import filmsDataset from "@/public/assets/films/films.json";
-import gamesDataset from "@/public/assets/games/games.json";
-import playersDataset from "@/public/assets/players/players.json";
-import songsDataset from "@/public/assets/songs/songs.json";
+import type { PlayersDataset } from "@/lib/players";
 
 type ActorsDataset = { actors: PersonItem[] };
 type ActressesDataset = { actresses: PersonItem[] };
@@ -32,28 +22,76 @@ type BandsDataset = { bands: BandItem[] };
 type ClubsDataset = { clubs: ClubItem[] };
 type GamesDataset = { games: GameItem[] };
 
-export function loadPools(): CatalogPools {
-  const players = playersDataset as PlayersDataset;
-  const actors = actorsDataset as ActorsDataset;
-  const actresses = actressesDataset as ActressesDataset;
-  const films = filmsDataset as FilmsDataset;
-  const songs = songsDataset as SongsDataset;
-  const countries = countriesDataset as CountriesDataset;
-  const bands = bandsDataset as BandsDataset;
-  const clubs = clubsDataset as ClubsDataset;
-  const games = gamesDataset as GamesDataset;
+export type LobbyCounts = Record<GameCategory, number>;
 
-  return {
-    football: players.players as Player[],
-    actors: actors.actors ?? [],
-    actresses: actresses.actresses ?? [],
-    films: films.films ?? [],
-    songs: songs.songs ?? [],
-    countries: countries.countries ?? [],
-    bands: bands.bands ?? [],
-    clubs: clubs.clubs ?? [],
-    games: games.games ?? [],
-    heroes: HEROES as HeroItem[],
-    elements: ELEMENTS as ElementItem[],
-  };
+/** One universe. Dynamic import so a category page does not embed the others. */
+export async function loadCategory(
+  category: GameCategory,
+): Promise<CatalogItem[]> {
+  switch (category) {
+    case "football": {
+      const data = (await import("@/public/assets/players/players.json"))
+        .default as PlayersDataset;
+      return data.players;
+    }
+    case "actors": {
+      const data = (await import("@/public/assets/actors/actors.json"))
+        .default as ActorsDataset;
+      return data.actors ?? [];
+    }
+    case "actresses": {
+      const data = (await import("@/public/assets/actresses/actresses.json"))
+        .default as ActressesDataset;
+      return data.actresses ?? [];
+    }
+    case "films": {
+      const data = (await import("@/public/assets/films/films.json"))
+        .default as FilmsDataset;
+      return data.films ?? [];
+    }
+    case "songs": {
+      const data = (await import("@/public/assets/songs/songs.json"))
+        .default as SongsDataset;
+      return data.songs ?? [];
+    }
+    case "countries": {
+      const data = (await import("@/public/assets/countries/countries.json"))
+        .default as CountriesDataset;
+      return data.countries ?? [];
+    }
+    case "bands": {
+      const data = (await import("@/public/assets/bands/bands.json"))
+        .default as BandsDataset;
+      return data.bands ?? [];
+    }
+    case "clubs": {
+      const data = (await import("@/public/assets/clubs/clubs.json"))
+        .default as ClubsDataset;
+      return data.clubs ?? [];
+    }
+    case "games": {
+      const data = (await import("@/public/assets/games/games.json"))
+        .default as GamesDataset;
+      return data.games ?? [];
+    }
+    case "heroes": {
+      const { HEROES } = await import("@/lib/heroes");
+      return HEROES;
+    }
+    case "elements": {
+      const { ELEMENTS } = await import("@/lib/elements");
+      return ELEMENTS;
+    }
+  }
+}
+
+/** Lobby only needs how many playable cards each universe has. */
+export async function loadLobbyCounts(): Promise<LobbyCounts> {
+  const pairs = await Promise.all(
+    GAME_CATEGORIES.map(async (id) => {
+      const items = await loadCategory(id);
+      return [id, photoReadyCount(items)] as const;
+    }),
+  );
+  return Object.fromEntries(pairs) as LobbyCounts;
 }

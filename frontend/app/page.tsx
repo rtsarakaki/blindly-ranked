@@ -1,12 +1,12 @@
 import type { Metadata } from "next";
 import { RankingGame } from "@/components/RankingGame";
-import { loadPools } from "@/lib/load-pools";
+import { loadLobbyCounts } from "@/lib/load-pools";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/" },
 };
 
-export default function Home() {
-  const pools = loadPools();
-  return <RankingGame pools={pools} />;
+export default async function Home() {
+  const counts = await loadLobbyCounts();
+  return <RankingGame counts={counts} />;
 }
