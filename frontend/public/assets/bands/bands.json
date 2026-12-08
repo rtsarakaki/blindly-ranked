@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "count": 115,
+  "count": 186,
   "fields": {
     "formedYear": "Year the band formed",
     "longevityYears": "Years from formation to breakup or 2026",
@@ -387,9 +387,9 @@
       "longevityYears": 59,
       "activeEndYear": null,
       "origin": "Reino Unido",
-      "photo": "/assets/bands/photos/fleetwood-mac.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/bands/photos/fleetwood-mac.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Fleetwood_Mac_Billboard_1977.jpg/330px-Fleetwood_Mac_Billboard_1977.jpg",
+      "photoOk": true
     },
     {
       "id": "abba",
@@ -411,9 +411,9 @@
       "longevityYears": 54,
       "activeEndYear": 2012,
       "origin": "Reino Unido",
-      "photo": "/assets/bands/photos/bee-gees.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/bands/photos/bee-gees.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Bee_Gees_1977.JPG/330px-Bee_Gees_1977.JPG",
+      "photoOk": true
     },
     {
       "id": "the-police",
@@ -483,9 +483,9 @@
       "longevityYears": 16,
       "activeEndYear": 1991,
       "origin": "EUA",
-      "photo": "/assets/bands/photos/talking-heads.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/bands/photos/talking-heads.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Talking_Heads_Remain_In_Light_%281980_Sire_publicity_photo%29_%285-4_cropped%29.jpg/330px-Talking_Heads_Remain_In_Light_%281980_Sire_publicity_photo%29_%285-4_cropped%29.jpg",
+      "photoOk": true
     },
     {
       "id": "joy-division",
@@ -519,9 +519,9 @@
       "longevityYears": 5,
       "activeEndYear": 1987,
       "origin": "Reino Unido",
-      "photo": "/assets/bands/photos/the-smiths.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/bands/photos/the-smiths.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/The_Smiths_%281984_Sire_publicity_photo%29_002.jpg/330px-The_Smiths_%281984_Sire_publicity_photo%29_002.jpg",
+      "photoOk": true
     },
     {
       "id": "arctic-monkeys",
@@ -543,9 +543,9 @@
       "longevityYears": 25,
       "activeEndYear": null,
       "origin": "EUA",
-      "photo": "/assets/bands/photos/the-killers.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/bands/photos/the-killers.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/KillersBST080717-38_%2835742625041%29_%28cropped%29_%28cropped%29.jpg/330px-KillersBST080717-38_%2835742625041%29_%28cropped%29_%28cropped%29.jpg",
+      "photoOk": true
     },
     {
       "id": "muse",
@@ -567,9 +567,9 @@
       "longevityYears": 18,
       "activeEndYear": null,
       "origin": "EUA",
-      "photo": "/assets/bands/photos/imagine-dragons.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/bands/photos/imagine-dragons.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Imagine_Dragons_-_Uncasville_CT_-_November_2017_-_2.jpg/330px-Imagine_Dragons_-_Uncasville_CT_-_November_2017_-_2.jpg",
+      "photoOk": true
     },
     {
       "id": "maroon-5",
@@ -579,9 +579,9 @@
       "longevityYears": 32,
       "activeEndYear": null,
       "origin": "EUA",
-      "photo": "/assets/bands/photos/maroon-5.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/bands/photos/maroon-5.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Maroon_5_Current_Lineup_Collage.jpg/330px-Maroon_5_Current_Lineup_Collage.jpg",
+      "photoOk": true
     },
     {
       "id": "onerepublic",
@@ -591,9 +591,9 @@
       "longevityYears": 24,
       "activeEndYear": null,
       "origin": "EUA",
-      "photo": "/assets/bands/photos/onerepublic.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/bands/photos/onerepublic.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/OneRepublic_performing_in_Toronto%2C_Canada%2C_Aug_2017.jpg/330px-OneRepublic_performing_in_Toronto%2C_Canada%2C_Aug_2017.jpg",
+      "photoOk": true
     },
     {
       "id": "twenty-one-pilots",
@@ -615,9 +615,9 @@
       "longevityYears": 22,
       "activeEndYear": null,
       "origin": "EUA",
-      "photo": "/assets/bands/photos/paramore.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/bands/photos/paramore.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Paramore_2023.jpg/330px-Paramore_2023.jpg",
+      "photoOk": true
     },
     {
       "id": "fall-out-boy",
@@ -663,9 +663,9 @@
       "longevityYears": 34,
       "activeEndYear": null,
       "origin": "EUA",
-      "photo": "/assets/bands/photos/blink-182.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/bands/photos/blink-182.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Blink-182_2025_%28cropped_2%29.jpg/330px-Blink-182_2025_%28cropped_2%29.jpg",
+      "photoOk": true
     },
     {
       "id": "the-offspring",
@@ -675,9 +675,9 @@
       "longevityYears": 42,
       "activeEndYear": null,
       "origin": "EUA",
-      "photo": "/assets/bands/photos/the-offspring.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/bands/photos/the-offspring.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Offspring2025Aichi_Cropped.jpg/330px-Offspring2025Aichi_Cropped.jpg",
+      "photoOk": true
     },
     {
       "id": "rage-against-the-machine",
@@ -711,9 +711,9 @@
       "longevityYears": 31,
       "activeEndYear": null,
       "origin": "EUA",
-      "photo": "/assets/bands/photos/slipknot.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/bands/photos/slipknot.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/SlipKnot.jpg/330px-SlipKnot.jpg",
+      "photoOk": true
     },
     {
       "id": "korn",
@@ -723,9 +723,9 @@
       "longevityYears": 33,
       "activeEndYear": null,
       "origin": "EUA",
-      "photo": "/assets/bands/photos/korn.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/bands/photos/korn.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Korn_-_2022156202911_2022-06-05_Rock_am_Ring_-_Sven_-_1D_X_MK_II_-_2645_-_B70I4504.jpg/330px-Korn_-_2022156202911_2022-06-05_Rock_am_Ring_-_Sven_-_1D_X_MK_II_-_2645_-_B70I4504.jpg",
+      "photoOk": true
     },
     {
       "id": "tool",
@@ -759,9 +759,9 @@
       "longevityYears": 50,
       "activeEndYear": 2023,
       "origin": "EUA",
-      "photo": "/assets/bands/photos/kiss.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/bands/photos/kiss.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Kiss_original_lineup_%281976%29.jpg/330px-Kiss_original_lineup_%281976%29.jpg",
+      "photoOk": true
     },
     {
       "id": "van-halen",
@@ -771,9 +771,9 @@
       "longevityYears": 47,
       "activeEndYear": 2020,
       "origin": "EUA",
-      "photo": "/assets/bands/photos/van-halen.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/bands/photos/van-halen.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Van_Halen_Lineup_1984.jpg/330px-Van_Halen_Lineup_1984.jpg",
+      "photoOk": true
     },
     {
       "id": "def-leppard",
@@ -795,9 +795,9 @@
       "longevityYears": 45,
       "activeEndYear": null,
       "origin": "EUA",
-      "photo": "/assets/bands/photos/motley-crue.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/bands/photos/motley-crue.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/M%C3%B6tley_Cr%C3%BCe%2C_Sweden_Rock_2012.jpg/330px-M%C3%B6tley_Cr%C3%BCe%2C_Sweden_Rock_2012.jpg",
+      "photoOk": true
     },
     {
       "id": "scorpions",
@@ -831,9 +831,9 @@
       "longevityYears": 56,
       "activeEndYear": null,
       "origin": "Alemanha",
-      "photo": "/assets/bands/photos/kraftwerk.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/bands/photos/kraftwerk.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Kraftwerk_1975_%28cropped%29.jpg/330px-Kraftwerk_1975_%28cropped%29.jpg",
+      "photoOk": true
     },
     {
       "id": "daft-punk",
@@ -843,9 +843,9 @@
       "longevityYears": 28,
       "activeEndYear": 2021,
       "origin": "França",
-      "photo": "/assets/bands/photos/daft-punk.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/bands/photos/daft-punk.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Daft_Punk_in_2013_2-_centered.jpg/330px-Daft_Punk_in_2013_2-_centered.jpg",
+      "photoOk": true
     },
     {
       "id": "gorillaz",
@@ -903,9 +903,9 @@
       "longevityYears": 25,
       "activeEndYear": null,
       "origin": "EUA",
-      "photo": "/assets/bands/photos/the-black-keys.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/bands/photos/the-black-keys.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Black-keys-sxsw-montage.jpg/330px-Black-keys-sxsw-montage.jpg",
+      "photoOk": true
     },
     {
       "id": "kings-of-leon",
@@ -915,9 +915,9 @@
       "longevityYears": 27,
       "activeEndYear": null,
       "origin": "EUA",
-      "photo": "/assets/bands/photos/kings-of-leon.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/bands/photos/kings-of-leon.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Kings_Of_Leon_-_Sheffield_Arena_-_Saturday_10th_June_2017_KOLSheffield100617-21_%2834869652730%29.jpg/330px-Kings_Of_Leon_-_Sheffield_Arena_-_Saturday_10th_June_2017_KOLSheffield100617-21_%2834869652730%29.jpg",
+      "photoOk": true
     },
     {
       "id": "florence-and-the-machine",
@@ -939,9 +939,9 @@
       "longevityYears": 25,
       "activeEndYear": null,
       "origin": "Canadá",
-      "photo": "/assets/bands/photos/arcade-fire.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/bands/photos/arcade-fire.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Arcade_Fire_%2827463874647%29.jpg/330px-Arcade_Fire_%2827463874647%29.jpg",
+      "photoOk": true
     },
     {
       "id": "tame-impala",
@@ -951,9 +951,9 @@
       "longevityYears": 19,
       "activeEndYear": null,
       "origin": "Austrália",
-      "photo": "/assets/bands/photos/tame-impala.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/bands/photos/tame-impala.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Tame_Impala_at_Flow_Festival_Helsinki_Aug_10_2019_-24.jpg/330px-Tame_Impala_at_Flow_Festival_Helsinki_Aug_10_2019_-24.jpg",
+      "photoOk": true
     },
     {
       "id": "bts",
@@ -975,9 +975,9 @@
       "longevityYears": 10,
       "activeEndYear": null,
       "origin": "Coreia do Sul",
-      "photo": "/assets/bands/photos/blackpink.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/bands/photos/blackpink.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/20240809_Blackpink_Pink_Carpet_09.png/330px-20240809_Blackpink_Pink_Carpet_09.png",
+      "photoOk": true
     },
     {
       "id": "exo",
@@ -987,9 +987,9 @@
       "longevityYears": 14,
       "activeEndYear": null,
       "origin": "Coreia do Sul",
-      "photo": "/assets/bands/photos/exo.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/bands/photos/exo.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Exo_monster_160618_suwon.png/330px-Exo_monster_160618_suwon.png",
+      "photoOk": true
     },
     {
       "id": "tvxq",
@@ -999,9 +999,9 @@
       "longevityYears": 23,
       "activeEndYear": null,
       "origin": "Coreia do Sul",
-      "photo": "/assets/bands/photos/tvxq.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/bands/photos/tvxq.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/TVXQ_December_2023.jpg/330px-TVXQ_December_2023.jpg",
+      "photoOk": true
     },
     {
       "id": "super-junior",
@@ -1011,9 +1011,9 @@
       "longevityYears": 21,
       "activeEndYear": null,
       "origin": "Coreia do Sul",
-      "photo": "/assets/bands/photos/super-junior.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/bands/photos/super-junior.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/KCON_2015_Super_Junior_DSC02998_%2820357930851%29.jpg/330px-KCON_2015_Super_Junior_DSC02998_%2820357930851%29.jpg",
+      "photoOk": true
     },
     {
       "id": "legiao-urbana",
@@ -1023,33 +1023,51 @@
       "longevityYears": 14,
       "activeEndYear": 1996,
       "origin": "Brasil",
-      "photo": "/assets/bands/photos/legiao-urbana.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/bands/photos/legiao-urbana.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/en/thumb/b/b2/Legi%C3%A3o_Urbana.jpeg/330px-Legi%C3%A3o_Urbana.jpeg",
+      "photoOk": true,
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Legião_Urbana"
+        ]
+      ]
     },
     {
       "id": "titas",
       "name": "Titãs",
-      "wikipediaTitle": "Titãs",
+      "wikipediaTitle": "Titãs_(banda)",
       "formedYear": 1982,
       "longevityYears": 44,
       "activeEndYear": null,
       "origin": "Brasil",
-      "photo": "/assets/bands/photos/titas.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/bands/photos/titas.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Tit%C3%A3s_2019.png/330px-Tit%C3%A3s_2019.png",
+      "photoOk": true,
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Titãs_(banda)"
+        ]
+      ]
     },
     {
       "id": "os-paralamas-do-sucesso",
       "name": "Os Paralamas do Sucesso",
       "wikipediaTitle": "Os_Paralamas_do_Sucesso",
-      "formedYear": 1977,
-      "longevityYears": 49,
+      "formedYear": 1982,
+      "longevityYears": 44,
       "activeEndYear": null,
       "origin": "Brasil",
-      "photo": "/assets/bands/photos/os-paralamas-do-sucesso.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/bands/photos/os-paralamas-do-sucesso.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Paralamas.jpg/330px-Paralamas.jpg",
+      "photoOk": true,
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Os_Paralamas_do_Sucesso"
+        ]
+      ]
     },
     {
       "id": "barao-vermelho",
@@ -1059,9 +1077,15 @@
       "longevityYears": 45,
       "activeEndYear": null,
       "origin": "Brasil",
-      "photo": "/assets/bands/photos/barao-vermelho.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/bands/photos/barao-vermelho.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Bar%C3%A3o_Vermelho_2017.jpg/330px-Bar%C3%A3o_Vermelho_2017.jpg",
+      "photoOk": true,
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Barão_Vermelho"
+        ]
+      ]
     },
     {
       "id": "capital-inicial",
@@ -1071,33 +1095,51 @@
       "longevityYears": 44,
       "activeEndYear": null,
       "origin": "Brasil",
-      "photo": "/assets/bands/photos/capital-inicial.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/bands/photos/capital-inicial.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Capital_Inicial.jpg/330px-Capital_Inicial.jpg",
+      "photoOk": true,
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Capital_Inicial"
+        ]
+      ]
     },
     {
       "id": "engenheiros-do-hawaii",
       "name": "Engenheiros do Hawaii",
       "wikipediaTitle": "Engenheiros_do_Hawaii",
       "formedYear": 1985,
-      "longevityYears": 41,
-      "activeEndYear": null,
+      "longevityYears": 23,
+      "activeEndYear": 2008,
       "origin": "Brasil",
-      "photo": "/assets/bands/photos/engenheiros-do-hawaii.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/bands/photos/engenheiros-do-hawaii.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Humberto_Gessinger.JPG/330px-Humberto_Gessinger.JPG",
+      "photoOk": true,
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Engenheiros_do_Hawaii"
+        ]
+      ]
     },
     {
       "id": "rpm",
       "name": "RPM",
-      "wikipediaTitle": "RPM_(band)",
-      "formedYear": 1983,
-      "longevityYears": 43,
+      "wikipediaTitle": "RPM_(banda)",
+      "formedYear": 1984,
+      "longevityYears": 42,
       "activeEndYear": null,
       "origin": "Brasil",
-      "photo": "/assets/bands/photos/rpm.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/bands/photos/rpm.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/pt/thumb/5/58/RPM_%28banda%29.jpg/330px-RPM_%28banda%29.jpg",
+      "photoOk": true,
+      "wikiFallbacks": [
+        [
+          "pt",
+          "RPM_(banda)"
+        ]
+      ]
     },
     {
       "id": "sepultura",
@@ -1105,11 +1147,17 @@
       "wikipediaTitle": "Sepultura",
       "formedYear": 1984,
       "longevityYears": 42,
-      "activeEndYear": null,
+      "activeEndYear": 2026,
       "origin": "Brasil",
       "photo": "/assets/bands/photos/sepultura.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Sepultura_Live_at_Olinda_Classic_Hall_2024.jpg/330px-Sepultura_Live_at_Olinda_Classic_Hall_2024.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Sepultura_(banda)"
+        ]
+      ]
     },
     {
       "id": "charlie-brown-jr",
@@ -1119,9 +1167,15 @@
       "longevityYears": 21,
       "activeEndYear": 2013,
       "origin": "Brasil",
-      "photo": "/assets/bands/photos/charlie-brown-jr.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/bands/photos/charlie-brown-jr.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/CBJr_Bras%C3%ADlia_2012_Champignon_e_Chor%C3%A3o.png/330px-CBJr_Bras%C3%ADlia_2012_Champignon_e_Chor%C3%A3o.png",
+      "photoOk": true,
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Charlie_Brown_Jr."
+        ]
+      ]
     },
     {
       "id": "skank",
@@ -1131,9 +1185,15 @@
       "longevityYears": 32,
       "activeEndYear": 2023,
       "origin": "Brasil",
-      "photo": "/assets/bands/photos/skank.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/bands/photos/skank.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Skank_Divulgacao.jpg/330px-Skank_Divulgacao.jpg",
+      "photoOk": true,
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Skank"
+        ]
+      ]
     },
     {
       "id": "jota-quest",
@@ -1145,7 +1205,13 @@
       "origin": "Brasil",
       "photo": "/assets/bands/photos/jota-quest.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Jota_Quest.jpg/330px-Jota_Quest.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Jota_Quest"
+        ]
+      ]
     },
     {
       "id": "nx-zero",
@@ -1157,7 +1223,13 @@
       "origin": "Brasil",
       "photo": "/assets/bands/photos/nx-zero.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/NX_Zero_%282007%29.jpg/330px-NX_Zero_%282007%29.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "wikiFallbacks": [
+        [
+          "pt",
+          "NX_Zero"
+        ]
+      ]
     },
     {
       "id": "fresno",
@@ -1169,31 +1241,895 @@
       "origin": "Brasil",
       "photo": "/assets/bands/photos/fresno.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/FresnoBanda.jpg/330px-FresnoBanda.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Fresno_(banda)"
+        ]
+      ]
     },
     {
       "id": "detonautas",
       "name": "Detonautas",
-      "wikipediaTitle": "Detonautas_Roque_Clube",
+      "wikipediaTitle": "Detonautas",
       "formedYear": 1997,
       "longevityYears": 29,
       "activeEndYear": null,
       "origin": "Brasil",
       "photo": "/assets/bands/photos/detonautas.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Detonautas_Roque_Clube_ao_vivo_em_Aracaju_em_2016.jpg/330px-Detonautas_Roque_Clube_ao_vivo_em_Aracaju_em_2016.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Detonautas"
+        ]
+      ]
     },
     {
       "id": "los-hermanos",
       "name": "Los Hermanos",
       "wikipediaTitle": "Los_Hermanos",
       "formedYear": 1997,
-      "longevityYears": 29,
-      "activeEndYear": null,
+      "longevityYears": 10,
+      "activeEndYear": 2007,
       "origin": "Brasil",
       "photo": "/assets/bands/photos/los-hermanos.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Los_Hermanos.jpg/330px-Los_Hermanos.jpg",
-      "photoOk": true
+      "photoOk": true,
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Los_Hermanos"
+        ]
+      ]
+    },
+    {
+      "id": "os-mutantes",
+      "name": "Os Mutantes",
+      "wikipediaTitle": "Os_Mutantes",
+      "formedYear": 1966,
+      "longevityYears": 60,
+      "activeEndYear": null,
+      "origin": "Brasil",
+      "photo": "/assets/bands/photos/os-mutantes.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Os_Mutantes.jpg/330px-Os_Mutantes.jpg",
+      "photoOk": true,
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Os_Mutantes"
+        ]
+      ]
+    },
+    {
+      "id": "novos-baianos",
+      "name": "Novos Baianos",
+      "wikipediaTitle": "Novos_Baianos",
+      "formedYear": 1969,
+      "longevityYears": 10,
+      "activeEndYear": 1979,
+      "origin": "Brasil",
+      "photo": "/assets/bands/photos/novos-baianos.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Novos_Baianos_2.tif/lossy-page1-330px-Novos_Baianos_2.tif.jpg",
+      "photoOk": true,
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Novos_Baianos"
+        ]
+      ]
+    },
+    {
+      "id": "secos-and-molhados",
+      "name": "Secos & Molhados",
+      "wikipediaTitle": "Secos_&_Molhados",
+      "formedYear": 1971,
+      "longevityYears": 3,
+      "activeEndYear": 1974,
+      "origin": "Brasil",
+      "photo": "/assets/bands/photos/secos-and-molhados.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/pt/thumb/b/b7/Secos_%26_Molhados_-_1974_-_Secos_%26_Molhados.jpg/330px-Secos_%26_Molhados_-_1974_-_Secos_%26_Molhados.jpg",
+      "photoOk": true,
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Secos_&_Molhados"
+        ]
+      ]
+    },
+    {
+      "id": "a-cor-do-som",
+      "name": "A Cor do Som",
+      "wikipediaTitle": "A_Cor_do_Som",
+      "formedYear": 1977,
+      "longevityYears": 49,
+      "activeEndYear": null,
+      "origin": "Brasil",
+      "photo": "/assets/bands/photos/a-cor-do-som.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/A_Cor_do_Som_S%C3%A3o_Paulo_2023.jpg/330px-A_Cor_do_Som_S%C3%A3o_Paulo_2023.jpg",
+      "photoOk": true,
+      "wikiFallbacks": [
+        [
+          "pt",
+          "A_Cor_do_Som"
+        ]
+      ]
+    },
+    {
+      "id": "boca-livre",
+      "name": "Boca Livre",
+      "wikipediaTitle": "Boca_Livre",
+      "formedYear": 1978,
+      "longevityYears": 48,
+      "activeEndYear": null,
+      "origin": "Brasil",
+      "photo": "/assets/bands/photos/boca-livre.jpg",
+      "photoSource": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Boca_Livre.jpg",
+      "photoOk": true,
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Boca_Livre"
+        ]
+      ]
+    },
+    {
+      "id": "fundo-de-quintal",
+      "name": "Fundo de Quintal",
+      "wikipediaTitle": "Fundo_de_Quintal",
+      "formedYear": 1978,
+      "longevityYears": 48,
+      "activeEndYear": null,
+      "origin": "Brasil",
+      "photo": "/assets/bands/photos/fundo-de-quintal.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Fundo_de_quintal_2015.png/330px-Fundo_de_quintal_2015.png",
+      "photoOk": true,
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Fundo_de_Quintal"
+        ]
+      ]
+    },
+    {
+      "id": "azymuth",
+      "name": "Azymuth",
+      "wikipediaTitle": "Azymuth",
+      "formedYear": 1973,
+      "longevityYears": 53,
+      "activeEndYear": null,
+      "origin": "Brasil",
+      "photo": "/assets/bands/photos/azymuth.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Azymuth_-_2019_interview_screenshot.png/330px-Azymuth_-_2019_interview_screenshot.png",
+      "photoOk": true,
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Azymuth"
+        ]
+      ]
+    },
+    {
+      "id": "mpb4",
+      "name": "MPB4",
+      "wikipediaTitle": "MPB4",
+      "formedYear": 1965,
+      "longevityYears": 61,
+      "activeEndYear": null,
+      "origin": "Brasil",
+      "photo": "/assets/bands/photos/mpb4.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/MPB4_Curitiba.JPG/330px-MPB4_Curitiba.JPG",
+      "photoOk": true,
+      "wikiFallbacks": [
+        [
+          "pt",
+          "MPB4"
+        ]
+      ]
+    },
+    {
+      "id": "roupa-nova",
+      "name": "Roupa Nova",
+      "wikipediaTitle": "Roupa_Nova",
+      "formedYear": 1980,
+      "longevityYears": 46,
+      "activeEndYear": null,
+      "origin": "Brasil",
+      "photo": "/assets/bands/photos/roupa-nova.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Show_da_Banda_Roupa_Nova%2C_18_July_2008.jpg/330px-Show_da_Banda_Roupa_Nova%2C_18_July_2008.jpg",
+      "photoOk": true,
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Roupa_Nova"
+        ]
+      ]
+    },
+    {
+      "id": "camisa-de-venus",
+      "name": "Camisa de Vênus",
+      "wikipediaTitle": "Camisa_de_Vênus",
+      "formedYear": 1980,
+      "longevityYears": 46,
+      "activeEndYear": null,
+      "origin": "Brasil",
+      "photo": "/assets/bands/photos/camisa-de-venus.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Cdv_sescjdi_220716.jpg/330px-Cdv_sescjdi_220716.jpg",
+      "photoOk": true,
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Camisa_de_Vênus"
+        ]
+      ]
+    },
+    {
+      "id": "ultraje-a-rigor",
+      "name": "Ultraje a Rigor",
+      "wikipediaTitle": "Ultraje_a_Rigor",
+      "formedYear": 1980,
+      "longevityYears": 46,
+      "activeEndYear": null,
+      "origin": "Brasil",
+      "photo": "/assets/bands/photos/ultraje-a-rigor.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Ultraje-isjdoadja.JPG/330px-Ultraje-isjdoadja.JPG",
+      "photoOk": true,
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Ultraje_a_Rigor"
+        ]
+      ]
+    },
+    {
+      "id": "kid-abelha",
+      "name": "Kid Abelha",
+      "wikipediaTitle": "Kid_Abelha",
+      "formedYear": 1981,
+      "longevityYears": 45,
+      "activeEndYear": null,
+      "origin": "Brasil",
+      "photo": "/assets/bands/photos/kid-abelha.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Kid_Abelha_band_2012.JPG/330px-Kid_Abelha_band_2012.JPG",
+      "photoOk": true,
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Kid_Abelha"
+        ]
+      ]
+    },
+    {
+      "id": "blitz",
+      "name": "Blitz",
+      "wikipediaTitle": "Blitz_(banda)",
+      "formedYear": 1981,
+      "longevityYears": 45,
+      "activeEndYear": null,
+      "origin": "Brasil",
+      "photo": "/assets/bands/photos/blitz.jpg",
+      "photoSource": "https://upload.wikimedia.org/wikipedia/commons/b/b2/20161227-103512-Blitz-Encontro-com-Fatima-Bernardes-Rede-Globo-27Dezembro2016_%28cropped%29.jpg",
+      "photoOk": true,
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Blitz_(banda)"
+        ]
+      ]
+    },
+    {
+      "id": "ira",
+      "name": "Ira!",
+      "wikipediaTitle": "Ira!",
+      "formedYear": 1981,
+      "longevityYears": 45,
+      "activeEndYear": null,
+      "origin": "Brasil",
+      "photo": "/assets/bands/photos/ira.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/en/thumb/3/3d/Ira_brazilian_band.jpg/330px-Ira_brazilian_band.jpg",
+      "photoOk": true,
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Ira!"
+        ]
+      ]
+    },
+    {
+      "id": "plebe-rude",
+      "name": "Plebe Rude",
+      "wikipediaTitle": "Plebe_Rude",
+      "formedYear": 1981,
+      "longevityYears": 45,
+      "activeEndYear": null,
+      "origin": "Brasil",
+      "photo": "/assets/bands/photos/plebe-rude.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Plebe_rude_017.jpg/330px-Plebe_rude_017.jpg",
+      "photoOk": true,
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Plebe_Rude"
+        ]
+      ]
+    },
+    {
+      "id": "ratos-de-porao",
+      "name": "Ratos de Porão",
+      "wikipediaTitle": "Ratos_de_Porão",
+      "formedYear": 1981,
+      "longevityYears": 45,
+      "activeEndYear": null,
+      "origin": "Brasil",
+      "photo": "/assets/bands/photos/ratos-de-porao.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/W2603_Hellfest2016_RatosDePorao_8151.jpg/330px-W2603_Hellfest2016_RatosDePorao_8151.jpg",
+      "photoOk": true,
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Ratos_de_Porão"
+        ]
+      ]
+    },
+    {
+      "id": "exaltasamba",
+      "name": "Exaltasamba",
+      "wikipediaTitle": "Exaltasamba",
+      "formedYear": 1982,
+      "longevityYears": 44,
+      "activeEndYear": null,
+      "origin": "Brasil",
+      "photo": "/assets/bands/photos/exaltasamba.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Exaltasamba_2010.jpg/330px-Exaltasamba_2010.jpg",
+      "photoOk": true,
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Exaltasamba"
+        ]
+      ]
+    },
+    {
+      "id": "raca-negra",
+      "name": "Raça Negra",
+      "wikipediaTitle": "Raça_Negra",
+      "formedYear": 1983,
+      "longevityYears": 43,
+      "activeEndYear": null,
+      "origin": "Brasil",
+      "photo": "/assets/bands/photos/raca-negra.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/00_racanegra_bsb.jpg/330px-00_racanegra_bsb.jpg",
+      "photoOk": true,
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Raça_Negra"
+        ]
+      ]
+    },
+    {
+      "id": "biquini-cavadao",
+      "name": "Biquíni Cavadão",
+      "wikipediaTitle": "Biquini_(banda)",
+      "formedYear": 1985,
+      "longevityYears": 41,
+      "activeEndYear": null,
+      "origin": "Brasil",
+      "photo": "/assets/bands/photos/biquini-cavadao.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/B%C3%ADquini_Cavad%C3%A3o_2009.jpg/330px-B%C3%ADquini_Cavad%C3%A3o_2009.jpg",
+      "photoOk": true,
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Biquini_(banda)"
+        ]
+      ]
+    },
+    {
+      "id": "cidade-negra",
+      "name": "Cidade Negra",
+      "wikipediaTitle": "Cidade_Negra",
+      "formedYear": 1986,
+      "longevityYears": 40,
+      "activeEndYear": null,
+      "origin": "Brasil",
+      "photo": "/assets/bands/photos/cidade-negra.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Cidadenegranovaformacao.jpg/330px-Cidadenegranovaformacao.jpg",
+      "photoOk": true,
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Cidade_Negra"
+        ]
+      ]
+    },
+    {
+      "id": "raimundos",
+      "name": "Raimundos",
+      "wikipediaTitle": "Raimundos",
+      "formedYear": 1987,
+      "longevityYears": 39,
+      "activeEndYear": null,
+      "origin": "Brasil",
+      "photo": "/assets/bands/photos/raimundos.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Raimundos.jpg/330px-Raimundos.jpg",
+      "photoOk": true,
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Raimundos"
+        ]
+      ]
+    },
+    {
+      "id": "oficina-g3",
+      "name": "Oficina G3",
+      "wikipediaTitle": "Oficina_G3",
+      "formedYear": 1987,
+      "longevityYears": 39,
+      "activeEndYear": null,
+      "origin": "Brasil",
+      "photo": "/assets/bands/photos/oficina-g3.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Duca_Tambasco%2C_Jean_Carllos_e_Juninho_Afram_-_2005.jpg/330px-Duca_Tambasco%2C_Jean_Carllos_e_Juninho_Afram_-_2005.jpg",
+      "photoOk": true,
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Oficina_G3"
+        ]
+      ]
+    },
+    {
+      "id": "rosa-de-saron",
+      "name": "Rosa de Saron",
+      "wikipediaTitle": "Rosa_de_Saron",
+      "formedYear": 1988,
+      "longevityYears": 38,
+      "activeEndYear": null,
+      "origin": "Brasil",
+      "photo": "/assets/bands/photos/rosa-de-saron.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/2024-07-13_F%C3%89stival_Guaratinguet%C3%A1%2C_027.jpg/330px-2024-07-13_F%C3%89stival_Guaratinguet%C3%A1%2C_027.jpg",
+      "photoOk": true,
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Rosa_de_Saron"
+        ]
+      ]
+    },
+    {
+      "id": "racionais-mcs",
+      "name": "Racionais MC's",
+      "wikipediaTitle": "Racionais_MC's",
+      "formedYear": 1988,
+      "longevityYears": 38,
+      "activeEndYear": null,
+      "origin": "Brasil",
+      "photo": "/assets/bands/photos/racionais-mcs.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Racionais_MCs_na_Virada_Cultural.jpg/330px-Racionais_MCs_na_Virada_Cultural.jpg",
+      "photoOk": true,
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Racionais_MC's"
+        ]
+      ]
+    },
+    {
+      "id": "so-pra-contrariar",
+      "name": "Só Pra Contrariar",
+      "wikipediaTitle": "Só_Pra_Contrariar",
+      "formedYear": 1989,
+      "longevityYears": 37,
+      "activeEndYear": null,
+      "origin": "Brasil",
+      "photo": "/assets/bands/photos/so-pra-contrariar.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/00_sopracontrariar_bsb.jpg/330px-00_sopracontrariar_bsb.jpg",
+      "photoOk": true,
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Só_Pra_Contrariar"
+        ]
+      ]
+    },
+    {
+      "id": "sandy-and-junior",
+      "name": "Sandy & Junior",
+      "wikipediaTitle": "Sandy_&_Junior",
+      "formedYear": 1990,
+      "longevityYears": 17,
+      "activeEndYear": 2007,
+      "origin": "Brasil",
+      "photo": "/assets/bands/photos/sandy-and-junior.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Sandy_Leah_Lima_e_Durval_de_Lima_J%C3%BAnior.jpg/330px-Sandy_Leah_Lima_e_Durval_de_Lima_J%C3%BAnior.jpg",
+      "photoOk": true,
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Sandy_&_Junior"
+        ]
+      ]
+    },
+    {
+      "id": "angra",
+      "name": "Angra",
+      "wikipediaTitle": "Angra_(banda)",
+      "formedYear": 1991,
+      "longevityYears": 35,
+      "activeEndYear": null,
+      "origin": "Brasil",
+      "photo": "/assets/bands/photos/angra.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Angra_ao_vivo_em_Belo_Horizonte.jpg/330px-Angra_ao_vivo_em_Belo_Horizonte.jpg",
+      "photoOk": true,
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Angra_(banda)"
+        ]
+      ]
+    },
+    {
+      "id": "nacao-zumbi",
+      "name": "Nação Zumbi",
+      "wikipediaTitle": "Nação_Zumbi",
+      "formedYear": 1991,
+      "longevityYears": 35,
+      "activeEndYear": null,
+      "origin": "Brasil",
+      "photo": "/assets/bands/photos/nacao-zumbi.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Na%C3%A7%C3%A3o_Zumbi_%40_Maquin%C3%A1ria_Festival_01.jpg/330px-Na%C3%A7%C3%A3o_Zumbi_%40_Maquin%C3%A1ria_Festival_01.jpg",
+      "photoOk": true,
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Nação_Zumbi"
+        ]
+      ]
+    },
+    {
+      "id": "pato-fu",
+      "name": "Pato Fu",
+      "wikipediaTitle": "Pato_Fu",
+      "formedYear": 1992,
+      "longevityYears": 34,
+      "activeEndYear": null,
+      "origin": "Brasil",
+      "photo": "/assets/bands/photos/pato-fu.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/PatoFu.jpg/330px-PatoFu.jpg",
+      "photoOk": true,
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Pato_Fu"
+        ]
+      ]
+    },
+    {
+      "id": "planet-hemp",
+      "name": "Planet Hemp",
+      "wikipediaTitle": "Planet_Hemp",
+      "formedYear": 1993,
+      "longevityYears": 32,
+      "activeEndYear": 2025,
+      "origin": "Brasil",
+      "photo": "/assets/bands/photos/planet-hemp.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Planet_Hemp.png/330px-Planet_Hemp.png",
+      "photoOk": true,
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Planet_Hemp"
+        ]
+      ]
+    },
+    {
+      "id": "o-rappa",
+      "name": "O Rappa",
+      "wikipediaTitle": "O_Rappa",
+      "formedYear": 1993,
+      "longevityYears": 24,
+      "activeEndYear": 2017,
+      "origin": "Brasil",
+      "photo": "/assets/bands/photos/o-rappa.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/ORappa-show-small.jpg/330px-ORappa-show-small.jpg",
+      "photoOk": true,
+      "wikiFallbacks": [
+        [
+          "pt",
+          "O_Rappa"
+        ]
+      ]
+    },
+    {
+      "id": "mamonas-assassinas",
+      "name": "Mamonas Assassinas",
+      "wikipediaTitle": "Mamonas_Assassinas",
+      "formedYear": 1995,
+      "longevityYears": 1,
+      "activeEndYear": 1996,
+      "origin": "Brasil",
+      "photo": "/assets/bands/photos/mamonas-assassinas.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Mamonas_Assassinas.jpg/330px-Mamonas_Assassinas.jpg",
+      "photoOk": true,
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Mamonas_Assassinas"
+        ]
+      ]
+    },
+    {
+      "id": "cpm-22",
+      "name": "CPM 22",
+      "wikipediaTitle": "CPM_22",
+      "formedYear": 1995,
+      "longevityYears": 31,
+      "activeEndYear": null,
+      "origin": "Brasil",
+      "photo": "/assets/bands/photos/cpm-22.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/CPM_22_%28311693005%29.jpg/330px-CPM_22_%28311693005%29.jpg",
+      "photoOk": true,
+      "wikiFallbacks": [
+        [
+          "pt",
+          "CPM_22"
+        ]
+      ]
+    },
+    {
+      "id": "natiruts",
+      "name": "Natiruts",
+      "wikipediaTitle": "Natiruts",
+      "formedYear": 1996,
+      "longevityYears": 28,
+      "activeEndYear": 2024,
+      "origin": "Brasil",
+      "photo": "/assets/bands/photos/natiruts.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Natiruts_band.jpg/330px-Natiruts_band.jpg",
+      "photoOk": true,
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Natiruts"
+        ]
+      ]
+    },
+    {
+      "id": "sorriso-maroto",
+      "name": "Sorriso Maroto",
+      "wikipediaTitle": "Sorriso_Maroto",
+      "formedYear": 1997,
+      "longevityYears": 29,
+      "activeEndYear": null,
+      "origin": "Brasil",
+      "photo": "/assets/bands/photos/sorriso-maroto.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Expo_012.jpg/330px-Expo_012.jpg",
+      "photoOk": true,
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Sorriso_Maroto"
+        ]
+      ]
+    },
+    {
+      "id": "tihuana",
+      "name": "Tihuana",
+      "wikipediaTitle": "Tihuana",
+      "formedYear": 1999,
+      "longevityYears": 27,
+      "activeEndYear": null,
+      "origin": "Brasil",
+      "photo": "/assets/bands/photos/tihuana.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Tihuana_%28cropped%29.jpg/330px-Tihuana_%28cropped%29.jpg",
+      "photoOk": true,
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Tihuana"
+        ]
+      ]
+    },
+    {
+      "id": "klb",
+      "name": "KLB",
+      "wikipediaTitle": "KLB",
+      "formedYear": 2000,
+      "longevityYears": 26,
+      "activeEndYear": null,
+      "origin": "Brasil",
+      "photo": "/assets/bands/photos/klb.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/KLB-001_%2817867677186%29.jpg/330px-KLB-001_%2817867677186%29.jpg",
+      "photoOk": true,
+      "wikiFallbacks": [
+        [
+          "pt",
+          "KLB"
+        ]
+      ]
+    },
+    {
+      "id": "forfun",
+      "name": "Forfun",
+      "wikipediaTitle": "Forfun",
+      "formedYear": 2001,
+      "longevityYears": 25,
+      "activeEndYear": null,
+      "origin": "Brasil",
+      "photo": "/assets/bands/photos/forfun.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/ForfunInteg.jpg/330px-ForfunInteg.jpg",
+      "photoOk": true,
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Forfun"
+        ]
+      ]
+    },
+    {
+      "id": "vanguart",
+      "name": "Vanguart",
+      "wikipediaTitle": "Vanguart",
+      "formedYear": 2002,
+      "longevityYears": 24,
+      "activeEndYear": null,
+      "origin": "Brasil",
+      "photo": "/assets/bands/photos/vanguart.jpg",
+      "photoSource": "https://upload.wikimedia.org/wikipedia/en/f/f6/Mallu_Magalh%C3%A3es_%28First_Album%29.jpg",
+      "photoOk": true,
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Vanguart"
+        ]
+      ]
+    },
+    {
+      "id": "cansei-de-ser-sexy",
+      "name": "Cansei de Ser Sexy",
+      "wikipediaTitle": "Cansei_de_Ser_Sexy",
+      "formedYear": 2003,
+      "longevityYears": 23,
+      "activeEndYear": null,
+      "origin": "Brasil",
+      "photo": "/assets/bands/photos/cansei-de-ser-sexy.jpg",
+      "photoSource": "https://upload.wikimedia.org/wikipedia/en/d/de/CSS_-_Cansei_de_Ser_Sexy.jpg",
+      "photoOk": true,
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Cansei_de_Ser_Sexy"
+        ]
+      ]
+    },
+    {
+      "id": "restart",
+      "name": "Restart",
+      "wikipediaTitle": "Restart",
+      "formedYear": 2008,
+      "longevityYears": 7,
+      "activeEndYear": 2015,
+      "origin": "Brasil",
+      "photo": "/assets/bands/photos/restart.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Restart_2011.jpg/330px-Restart_2011.jpg",
+      "photoOk": true,
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Restart"
+        ]
+      ]
+    },
+    {
+      "id": "scalene",
+      "name": "Scalene",
+      "wikipediaTitle": "Scalene",
+      "formedYear": 2009,
+      "longevityYears": 17,
+      "activeEndYear": null,
+      "origin": "Brasil",
+      "photo": "/assets/bands/photos/scalene.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Scalene_%28Unsplash%29.jpg/330px-Scalene_%28Unsplash%29.jpg",
+      "photoOk": true,
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Scalene"
+        ]
+      ]
+    },
+    {
+      "id": "boogarins",
+      "name": "Boogarins",
+      "wikipediaTitle": "Boogarins",
+      "formedYear": 2012,
+      "longevityYears": 14,
+      "activeEndYear": null,
+      "origin": "Brasil",
+      "photo": "/assets/bands/photos/boogarins.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Show_Boogarins_CCSP_2015.jpg/330px-Show_Boogarins_CCSP_2015.jpg",
+      "photoOk": true,
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Boogarins"
+        ]
+      ]
+    },
+    {
+      "id": "lagum",
+      "name": "Lagum",
+      "wikipediaTitle": "Lagum",
+      "formedYear": 2014,
+      "longevityYears": 12,
+      "activeEndYear": null,
+      "origin": "Brasil",
+      "photo": "/assets/bands/photos/lagum.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/NAVE_-_Lagum_Espa%C3%A7o_das_Am%C3%A9ricas_%2846839708644%29_%28cropped%29.jpg/330px-NAVE_-_Lagum_Espa%C3%A7o_das_Am%C3%A9ricas_%2846839708644%29_%28cropped%29.jpg",
+      "photoOk": true,
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Lagum"
+        ]
+      ]
+    },
+    {
+      "id": "melim",
+      "name": "Melim",
+      "wikipediaTitle": "Melim",
+      "formedYear": 2015,
+      "longevityYears": 11,
+      "activeEndYear": null,
+      "origin": "Brasil",
+      "photo": "/assets/bands/photos/melim.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/2022-08-21_Melim_na_Virada_SP_Campinas_52.jpg/330px-2022-08-21_Melim_na_Virada_SP_Campinas_52.jpg",
+      "photoOk": true,
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Melim"
+        ]
+      ]
+    },
+    {
+      "id": "jovem-dionisio",
+      "name": "Jovem Dionisio",
+      "wikipediaTitle": "Jovem_Dionisio",
+      "formedYear": 2019,
+      "longevityYears": 7,
+      "activeEndYear": null,
+      "origin": "Brasil",
+      "photo": "/assets/bands/photos/jovem-dionisio.jpg",
+      "photoSource": "https://commons.wikimedia.org/wiki/File:Jovem_Dionisio_Show.jpg",
+      "photoOk": true,
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Jovem_Dionisio"
+        ]
+      ]
+    },
+    {
+      "id": "rouge",
+      "name": "Rouge",
+      "wikipediaTitle": "Rouge",
+      "formedYear": 2002,
+      "longevityYears": 4,
+      "activeEndYear": 2006,
+      "origin": "Brasil",
+      "photo": "/assets/bands/photos/rouge.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Rouge_banda.jpg/330px-Rouge_banda.jpg",
+      "photoOk": true,
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Rouge"
+        ]
+      ]
     },
     {
       "id": "soda-stereo",
@@ -1311,9 +2247,9 @@
       "longevityYears": 6,
       "activeEndYear": 2000,
       "origin": "Reino Unido",
-      "photo": "/assets/bands/photos/spice-girls.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/bands/photos/spice-girls.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Spice_Girls_in_Toronto%2C_Ontario.jpg/330px-Spice_Girls_in_Toronto%2C_Ontario.jpg",
+      "photoOk": true
     },
     {
       "id": "backstreet-boys",
@@ -1335,9 +2271,9 @@
       "longevityYears": 7,
       "activeEndYear": 2002,
       "origin": "EUA",
-      "photo": "/assets/bands/photos/nsync.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/bands/photos/nsync.jpg",
+      "photoSource": "wikipedia-pt-summary:https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/NSYNC.jpg/330px-NSYNC.jpg",
+      "photoOk": true
     },
     {
       "id": "one-direction",
@@ -1359,9 +2295,9 @@
       "longevityYears": 24,
       "activeEndYear": null,
       "origin": "Reino Unido",
-      "photo": "/assets/bands/photos/the-1975.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/bands/photos/the-1975.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Glasto2025-154_-_54645745478.jpg/330px-Glasto2025-154_-_54645745478.jpg",
+      "photoOk": true
     },
     {
       "id": "wolf-alice",
@@ -1371,9 +2307,9 @@
       "longevityYears": 16,
       "activeEndYear": null,
       "origin": "Reino Unido",
-      "photo": "/assets/bands/photos/wolf-alice.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/bands/photos/wolf-alice.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Wolf_Alice_%40_Grammy_Museum_10_27_2021_%2851782701242%29.jpg/330px-Wolf_Alice_%40_Grammy_Museum_10_27_2021_%2851782701242%29.jpg",
+      "photoOk": true
     },
     {
       "id": "the-strokes",
@@ -1385,6 +2321,294 @@
       "origin": "EUA",
       "photo": "/assets/bands/photos/the-strokes.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/The_Strokes_logo.png/330px-The_Strokes_logo.png",
+      "photoOk": true
+    },
+    {
+      "id": "the-kinks",
+      "name": "The Kinks",
+      "wikipediaTitle": "The_Kinks",
+      "formedYear": 1963,
+      "longevityYears": 63,
+      "activeEndYear": null,
+      "origin": "Reino Unido",
+      "photo": "/assets/bands/photos/the-kinks.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Helmfrid-sofa4_Touched.JPG/330px-Helmfrid-sofa4_Touched.JPG",
+      "photoOk": true
+    },
+    {
+      "id": "creedence-clearwater-revival",
+      "name": "Creedence Clearwater Revival",
+      "wikipediaTitle": "Creedence_Clearwater_Revival",
+      "formedYear": 1967,
+      "longevityYears": 5,
+      "activeEndYear": 1972,
+      "origin": "EUA",
+      "photo": "/assets/bands/photos/creedence-clearwater-revival.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Creedence_Clearwater_Revival_1968.jpg/330px-Creedence_Clearwater_Revival_1968.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "genesis",
+      "name": "Genesis",
+      "wikipediaTitle": "Genesis_(band)",
+      "formedYear": 1967,
+      "longevityYears": 55,
+      "activeEndYear": 2022,
+      "origin": "Reino Unido",
+      "photo": "/assets/bands/photos/genesis.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Genesis_%22Duke%22_1980_Atlantic_press_photo.jpg/330px-Genesis_%22Duke%22_1980_Atlantic_press_photo.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "rush",
+      "name": "Rush",
+      "wikipediaTitle": "Rush_(band)",
+      "formedYear": 1968,
+      "longevityYears": 50,
+      "activeEndYear": 2018,
+      "origin": "Canadá",
+      "photo": "/assets/bands/photos/rush.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Rush_band_1970s.jpg/330px-Rush_band_1970s.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "yes",
+      "name": "Yes",
+      "wikipediaTitle": "Yes_(band)",
+      "formedYear": 1968,
+      "longevityYears": 58,
+      "activeEndYear": null,
+      "origin": "Reino Unido",
+      "photo": "/assets/bands/photos/yes.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Yes_live_at_The_Cliffs_Pavillion%2C_Westcliff-on-Sea_%2853757475222%29_%28wide_crop%29.jpg/330px-Yes_live_at_The_Cliffs_Pavillion%2C_Westcliff-on-Sea_%2853757475222%29_%28wide_crop%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "earth-wind-and-fire",
+      "name": "Earth, Wind & Fire",
+      "wikipediaTitle": "Earth,_Wind_&_Fire",
+      "formedYear": 1969,
+      "longevityYears": 57,
+      "activeEndYear": null,
+      "origin": "EUA",
+      "photo": "/assets/bands/photos/earth-wind-and-fire.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Earth%2C_Wind_%26_Fire_%282%29.jpg/330px-Earth%2C_Wind_%26_Fire_%282%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "slayer",
+      "name": "Slayer",
+      "wikipediaTitle": "Slayer",
+      "formedYear": 1981,
+      "longevityYears": 38,
+      "activeEndYear": 2019,
+      "origin": "EUA",
+      "photo": "/assets/bands/photos/slayer.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Slayer%2C_The_Fields_of_Rock%2C_2007.jpg/330px-Slayer%2C_The_Fields_of_Rock%2C_2007.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "megadeth",
+      "name": "Megadeth",
+      "wikipediaTitle": "Megadeth",
+      "formedYear": 1983,
+      "longevityYears": 43,
+      "activeEndYear": null,
+      "origin": "EUA",
+      "photo": "/assets/bands/photos/megadeth.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Megadeth_at_the_O2_Arena%2C_London%2C_26_October_2025.jpg/330px-Megadeth_at_the_O2_Arena%2C_London%2C_26_October_2025.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "dream-theater",
+      "name": "Dream Theater",
+      "wikipediaTitle": "Dream_Theater",
+      "formedYear": 1985,
+      "longevityYears": 41,
+      "activeEndYear": null,
+      "origin": "EUA",
+      "photo": "/assets/bands/photos/dream-theater.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Dream_Theater-30_%2854625184939%29_%28cropped%29.jpg/330px-Dream_Theater-30_%2854625184939%29_%28cropped%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "pixies",
+      "name": "Pixies",
+      "wikipediaTitle": "Pixies_(band)",
+      "formedYear": 1986,
+      "longevityYears": 40,
+      "activeEndYear": null,
+      "origin": "EUA",
+      "photo": "/assets/bands/photos/pixies.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Pixies_KTF_March_2024_%28cropped%29.jpg/330px-Pixies_KTF_March_2024_%28cropped%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "the-smashing-pumpkins",
+      "name": "The Smashing Pumpkins",
+      "wikipediaTitle": "The_Smashing_Pumpkins",
+      "formedYear": 1988,
+      "longevityYears": 38,
+      "activeEndYear": null,
+      "origin": "EUA",
+      "photo": "/assets/bands/photos/the-smashing-pumpkins.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/The_Smashing_Pumpkins_-_2019158213436_2019-06-07_Rock_am_Ring_-_2115_-_AK8I7465.jpg/330px-The_Smashing_Pumpkins_-_2019158213436_2019-06-07_Rock_am_Ring_-_2115_-_AK8I7465.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "the-cranberries",
+      "name": "The Cranberries",
+      "wikipediaTitle": "The_Cranberries",
+      "formedYear": 1989,
+      "longevityYears": 30,
+      "activeEndYear": 2019,
+      "origin": "Irlanda",
+      "photo": "/assets/bands/photos/the-cranberries.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/The-Cramberries-Paris-31-mai-2010_IMG_7726.JPG/330px-The-Cramberries-Paris-31-mai-2010_IMG_7726.JPG",
+      "photoOk": true
+    },
+    {
+      "id": "tlc",
+      "name": "TLC",
+      "wikipediaTitle": "TLC_(group)",
+      "formedYear": 1990,
+      "longevityYears": 36,
+      "activeEndYear": null,
+      "origin": "EUA",
+      "photo": "/assets/bands/photos/tlc.jpg",
+      "photoSource": "https://upload.wikimedia.org/wikipedia/en/0/03/TLCgroup.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "weezer",
+      "name": "Weezer",
+      "wikipediaTitle": "Weezer",
+      "formedYear": 1992,
+      "longevityYears": 34,
+      "activeEndYear": null,
+      "origin": "EUA",
+      "photo": "/assets/bands/photos/weezer.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Weezer2026.jpg/330px-Weezer2026.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "evanescence",
+      "name": "Evanescence",
+      "wikipediaTitle": "Evanescence",
+      "formedYear": 1995,
+      "longevityYears": 31,
+      "activeEndYear": null,
+      "origin": "EUA",
+      "photo": "/assets/bands/photos/evanescence.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Evanescence_-_Rock_am_Ring_2023-7536.jpg/330px-Evanescence_-_Rock_am_Ring_2023-7536.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "nightwish",
+      "name": "Nightwish",
+      "wikipediaTitle": "Nightwish",
+      "formedYear": 1996,
+      "longevityYears": 30,
+      "activeEndYear": null,
+      "origin": "Finlândia",
+      "photo": "/assets/bands/photos/nightwish.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Nightwish_Toronto_concert_2022.jpg/330px-Nightwish_Toronto_concert_2022.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "heroes-del-silencio",
+      "name": "Héroes del Silencio",
+      "wikipediaTitle": "Héroes_del_Silencio",
+      "formedYear": 1984,
+      "longevityYears": 12,
+      "activeEndYear": 1996,
+      "origin": "Espanha",
+      "photo": "/assets/bands/photos/heroes-del-silencio.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Heroes_del_Silencio_Sevilla_Oct_07.jpg/330px-Heroes_del_Silencio_Sevilla_Oct_07.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "mecano",
+      "name": "Mecano",
+      "wikipediaTitle": "Mecano",
+      "formedYear": 1981,
+      "longevityYears": 11,
+      "activeEndYear": 1992,
+      "origin": "Espanha",
+      "photo": "/assets/bands/photos/mecano.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/en/thumb/6/68/Banda_Mecano_1.png/330px-Banda_Mecano_1.png",
+      "photoOk": true
+    },
+    {
+      "id": "la-oreja-de-van-gogh",
+      "name": "La Oreja de Van Gogh",
+      "wikipediaTitle": "La_Oreja_de_Van_Gogh",
+      "formedYear": 1996,
+      "longevityYears": 30,
+      "activeEndYear": null,
+      "origin": "Espanha",
+      "photo": "/assets/bands/photos/la-oreja-de-van-gogh.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/La_oreja_de_Van_Gogh_-_Rock_in_Rio_Madrid_2012_-_41.jpg/330px-La_oreja_de_Van_Gogh_-_Rock_in_Rio_Madrid_2012_-_41.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "molotov",
+      "name": "Molotov",
+      "wikipediaTitle": "Molotov_(band)",
+      "formedYear": 1995,
+      "longevityYears": 31,
+      "activeEndYear": null,
+      "origin": "México",
+      "photo": "/assets/bands/photos/molotov.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Los_cuatro_Molotov.jpg/330px-Los_cuatro_Molotov.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "los-fabulosos-cadillacs",
+      "name": "Los Fabulosos Cadillacs",
+      "wikipediaTitle": "Los_Fabulosos_Cadillacs",
+      "formedYear": 1985,
+      "longevityYears": 41,
+      "activeEndYear": null,
+      "origin": "Argentina",
+      "photo": "/assets/bands/photos/los-fabulosos-cadillacs.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/LFCMedell%C3%ADn.jpg/330px-LFCMedell%C3%ADn.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "rata-blanca",
+      "name": "Rata Blanca",
+      "wikipediaTitle": "Rata_Blanca",
+      "formedYear": 1986,
+      "longevityYears": 40,
+      "activeEndYear": null,
+      "origin": "Argentina",
+      "photo": "/assets/bands/photos/rata-blanca.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Adri%C3%A1n_Barilari_y_Walter_Giardino_%28Rata_Blanca%2C_en_2008%29.jpg/330px-Adri%C3%A1n_Barilari_y_Walter_Giardino_%28Rata_Blanca%2C_en_2008%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "girls-generation",
+      "name": "Girls' Generation",
+      "wikipediaTitle": "Girls'_Generation",
+      "formedYear": 2007,
+      "longevityYears": 19,
+      "activeEndYear": null,
+      "origin": "Coreia do Sul",
+      "photo": "/assets/bands/photos/girls-generation.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/220728_GG_poleposition_266_%2853595169645%29.jpg/330px-220728_GG_poleposition_266_%2853595169645%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "twice",
+      "name": "TWICE",
+      "wikipediaTitle": "Twice_(group)",
+      "formedYear": 2015,
+      "longevityYears": 11,
+      "activeEndYear": null,
+      "origin": "Coreia do Sul",
+      "photo": "/assets/bands/photos/twice.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Twice_260618.jpg/330px-Twice_260618.jpg",
       "photoOk": true
     }
   ]

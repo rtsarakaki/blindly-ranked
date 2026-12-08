@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-"""Generate bands catalog (~100) with formed year + longevity years."""
+"""Generate bands catalog with formed year and longevity."""
 
 from __future__ import annotations
 
+import json
 import sys
 from pathlib import Path
 
@@ -18,8 +19,8 @@ README_PATH = OUT_DIR / "README.md"
 ASSET_PREFIX = "/assets/bands/photos"
 PRESENT_YEAR = 2026
 
-# name, wikipediaTitle, formedYear, endYear|None (None = still active through PRESENT_YEAR), origin
-BANDS: list[tuple[str, str, int, int | None, str]] = [
+# name, wikipediaTitle, formedYear, endYear or None, origin, optional pt.wikipedia title
+BANDS: list[tuple] = [
     ("The Beatles", "The_Beatles", 1960, 1970, "Reino Unido"),
     ("The Rolling Stones", "The_Rolling_Stones", 1962, None, "Reino Unido"),
     ("Queen", "Queen_(band)", 1970, None, "Reino Unido"),
@@ -104,21 +105,68 @@ BANDS: list[tuple[str, str, int, int | None, str]] = [
     ("EXO", "Exo_(group)", 2012, None, "Coreia do Sul"),
     ("TVXQ", "TVXQ", 2003, None, "Coreia do Sul"),
     ("Super Junior", "Super_Junior", 2005, None, "Coreia do Sul"),
-    ("Legião Urbana", "Legião_Urbana", 1982, 1996, "Brasil"),
-    ("Titãs", "Titãs", 1982, None, "Brasil"),
-    ("Os Paralamas do Sucesso", "Os_Paralamas_do_Sucesso", 1977, None, "Brasil"),
-    ("Barão Vermelho", "Barão_Vermelho", 1981, None, "Brasil"),
-    ("Capital Inicial", "Capital_Inicial", 1982, None, "Brasil"),
-    ("Engenheiros do Hawaii", "Engenheiros_do_Hawaii", 1985, None, "Brasil"),
-    ("RPM", "RPM_(band)", 1983, None, "Brasil"),
-    ("Sepultura", "Sepultura", 1984, None, "Brasil"),
-    ("Charlie Brown Jr.", "Charlie_Brown_Jr.", 1992, 2013, "Brasil"),
-    ("Skank", "Skank_(band)", 1991, 2023, "Brasil"),
-    ("Jota Quest", "Jota_Quest", 1993, None, "Brasil"),
-    ("NX Zero", "NX_Zero", 2001, None, "Brasil"),
-    ("Fresno", "Fresno_(band)", 1999, None, "Brasil"),
-    ("Detonautas", "Detonautas_Roque_Clube", 1997, None, "Brasil"),
-    ("Los Hermanos", "Los_Hermanos", 1997, None, "Brasil"),
+    ("Legião Urbana", "Legião_Urbana", 1982, 1996, "Brasil", "Legião_Urbana"),
+    ("Titãs", "Titãs_(banda)", 1982, None, "Brasil", "Titãs_(banda)"),
+    ("Os Paralamas do Sucesso", "Os_Paralamas_do_Sucesso", 1982, None, "Brasil", "Os_Paralamas_do_Sucesso"),
+    ("Barão Vermelho", "Barão_Vermelho", 1981, None, "Brasil", "Barão_Vermelho"),
+    ("Capital Inicial", "Capital_Inicial", 1982, None, "Brasil", "Capital_Inicial"),
+    ("Engenheiros do Hawaii", "Engenheiros_do_Hawaii", 1985, 2008, "Brasil", "Engenheiros_do_Hawaii"),
+    ("RPM", "RPM_(banda)", 1984, None, "Brasil", "RPM_(banda)"),
+    ("Sepultura", "Sepultura", 1984, 2026, "Brasil", "Sepultura_(banda)"),
+    ("Charlie Brown Jr.", "Charlie_Brown_Jr.", 1992, 2013, "Brasil", "Charlie_Brown_Jr."),
+    ("Skank", "Skank_(band)", 1991, 2023, "Brasil", "Skank"),
+    ("Jota Quest", "Jota_Quest", 1993, None, "Brasil", "Jota_Quest"),
+    ("NX Zero", "NX_Zero", 2001, None, "Brasil", "NX_Zero"),
+    ("Fresno", "Fresno_(band)", 1999, None, "Brasil", "Fresno_(banda)"),
+    ("Detonautas", "Detonautas", 1997, None, "Brasil", "Detonautas"),
+    ("Los Hermanos", "Los_Hermanos", 1997, 2007, "Brasil", "Los_Hermanos"),
+    ("Os Mutantes", "Os_Mutantes", 1966, None, "Brasil", "Os_Mutantes"),
+    ("Novos Baianos", "Novos_Baianos", 1969, 1979, "Brasil", "Novos_Baianos"),
+    ("Secos & Molhados", "Secos_&_Molhados", 1971, 1974, "Brasil", "Secos_&_Molhados"),
+    ("A Cor do Som", "A_Cor_do_Som", 1977, None, "Brasil", "A_Cor_do_Som"),
+    ("Boca Livre", "Boca_Livre", 1978, None, "Brasil", "Boca_Livre"),
+    ("Fundo de Quintal", "Fundo_de_Quintal", 1978, None, "Brasil", "Fundo_de_Quintal"),
+    ("Azymuth", "Azymuth", 1973, None, "Brasil", "Azymuth"),
+    ("MPB4", "MPB4", 1965, None, "Brasil", "MPB4"),
+    ("Roupa Nova", "Roupa_Nova", 1980, None, "Brasil", "Roupa_Nova"),
+    ("Camisa de Vênus", "Camisa_de_Vênus", 1980, None, "Brasil", "Camisa_de_Vênus"),
+    ("Ultraje a Rigor", "Ultraje_a_Rigor", 1980, None, "Brasil", "Ultraje_a_Rigor"),
+    ("Kid Abelha", "Kid_Abelha", 1981, None, "Brasil", "Kid_Abelha"),
+    ("Blitz", "Blitz_(banda)", 1981, None, "Brasil", "Blitz_(banda)"),
+    ("Ira!", "Ira!", 1981, None, "Brasil", "Ira!"),
+    ("Plebe Rude", "Plebe_Rude", 1981, None, "Brasil", "Plebe_Rude"),
+    ("Ratos de Porão", "Ratos_de_Porão", 1981, None, "Brasil", "Ratos_de_Porão"),
+    ("Exaltasamba", "Exaltasamba", 1982, None, "Brasil", "Exaltasamba"),
+    ("Raça Negra", "Raça_Negra", 1983, None, "Brasil", "Raça_Negra"),
+    ("Biquíni Cavadão", "Biquini_(banda)", 1985, None, "Brasil", "Biquini_(banda)"),
+    ("Cidade Negra", "Cidade_Negra", 1986, None, "Brasil", "Cidade_Negra"),
+    ("Raimundos", "Raimundos", 1987, None, "Brasil", "Raimundos"),
+    ("Oficina G3", "Oficina_G3", 1987, None, "Brasil", "Oficina_G3"),
+    ("Rosa de Saron", "Rosa_de_Saron", 1988, None, "Brasil", "Rosa_de_Saron"),
+    ("Racionais MC's", "Racionais_MC's", 1988, None, "Brasil", "Racionais_MC's"),
+    ("Só Pra Contrariar", "Só_Pra_Contrariar", 1989, None, "Brasil", "Só_Pra_Contrariar"),
+    ("Sandy & Junior", "Sandy_&_Junior", 1990, 2007, "Brasil", "Sandy_&_Junior"),
+    ("Angra", "Angra_(banda)", 1991, None, "Brasil", "Angra_(banda)"),
+    ("Nação Zumbi", "Nação_Zumbi", 1991, None, "Brasil", "Nação_Zumbi"),
+    ("Pato Fu", "Pato_Fu", 1992, None, "Brasil", "Pato_Fu"),
+    ("Planet Hemp", "Planet_Hemp", 1993, 2025, "Brasil", "Planet_Hemp"),
+    ("O Rappa", "O_Rappa", 1993, 2017, "Brasil", "O_Rappa"),
+    ("Mamonas Assassinas", "Mamonas_Assassinas", 1995, 1996, "Brasil", "Mamonas_Assassinas"),
+    ("CPM 22", "CPM_22", 1995, None, "Brasil", "CPM_22"),
+    ("Natiruts", "Natiruts", 1996, 2024, "Brasil", "Natiruts"),
+    ("Sorriso Maroto", "Sorriso_Maroto", 1997, None, "Brasil", "Sorriso_Maroto"),
+    ("Tihuana", "Tihuana", 1999, None, "Brasil", "Tihuana"),
+    ("KLB", "KLB", 2000, None, "Brasil", "KLB"),
+    ("Forfun", "Forfun", 2001, None, "Brasil", "Forfun"),
+    ("Vanguart", "Vanguart", 2002, None, "Brasil", "Vanguart"),
+    ("Cansei de Ser Sexy", "Cansei_de_Ser_Sexy", 2003, None, "Brasil", "Cansei_de_Ser_Sexy"),
+    ("Restart", "Restart", 2008, 2015, "Brasil", "Restart"),
+    ("Scalene", "Scalene", 2009, None, "Brasil", "Scalene"),
+    ("Boogarins", "Boogarins", 2012, None, "Brasil", "Boogarins"),
+    ("Lagum", "Lagum", 2014, None, "Brasil", "Lagum"),
+    ("Melim", "Melim", 2015, None, "Brasil", "Melim"),
+    ("Jovem Dionisio", "Jovem_Dionisio", 2019, None, "Brasil", "Jovem_Dionisio"),
+    ("Rouge", "Rouge", 2002, 2006, "Brasil", "Rouge"),
     ("Soda Stereo", "Soda_Stereo", 1982, 1997, "Argentina"),
     ("Maná", "Maná", 1986, None, "México"),
     ("Café Tacvba", "Café_Tacvba", 1989, None, "México"),
@@ -135,6 +183,30 @@ BANDS: list[tuple[str, str, int, int | None, str]] = [
     ("The 1975", "The_1975", 2002, None, "Reino Unido"),
     ("Wolf Alice", "Wolf_Alice", 2010, None, "Reino Unido"),
     ("The Strokes", "The_Strokes", 1998, None, "EUA"),
+    ("The Kinks", "The_Kinks", 1963, None, "Reino Unido"),
+    ("Creedence Clearwater Revival", "Creedence_Clearwater_Revival", 1967, 1972, "EUA"),
+    ("Genesis", "Genesis_(band)", 1967, 2022, "Reino Unido"),
+    ("Rush", "Rush_(band)", 1968, 2018, "Canadá"),
+    ("Yes", "Yes_(band)", 1968, None, "Reino Unido"),
+    ("Earth, Wind & Fire", "Earth,_Wind_&_Fire", 1969, None, "EUA"),
+    ("Slayer", "Slayer", 1981, 2019, "EUA"),
+    ("Megadeth", "Megadeth", 1983, None, "EUA"),
+    ("Dream Theater", "Dream_Theater", 1985, None, "EUA"),
+    ("Pixies", "Pixies_(band)", 1986, None, "EUA"),
+    ("The Smashing Pumpkins", "The_Smashing_Pumpkins", 1988, None, "EUA"),
+    ("The Cranberries", "The_Cranberries", 1989, 2019, "Irlanda"),
+    ("TLC", "TLC_(group)", 1990, None, "EUA"),
+    ("Weezer", "Weezer", 1992, None, "EUA"),
+    ("Evanescence", "Evanescence", 1995, None, "EUA"),
+    ("Nightwish", "Nightwish", 1996, None, "Finlândia"),
+    ("Héroes del Silencio", "Héroes_del_Silencio", 1984, 1996, "Espanha"),
+    ("Mecano", "Mecano", 1981, 1992, "Espanha"),
+    ("La Oreja de Van Gogh", "La_Oreja_de_Van_Gogh", 1996, None, "Espanha"),
+    ("Molotov", "Molotov_(band)", 1995, None, "México"),
+    ("Los Fabulosos Cadillacs", "Los_Fabulosos_Cadillacs", 1985, None, "Argentina"),
+    ("Rata Blanca", "Rata_Blanca", 1986, None, "Argentina"),
+    ("Girls' Generation", "Girls'_Generation", 2007, None, "Coreia do Sul"),
+    ("TWICE", "Twice_(group)", 2015, None, "Coreia do Sul"),
 ]
 
 
@@ -143,29 +215,44 @@ def longevity(formed: int, end: int | None) -> int:
     return max(1, end_year - formed)
 
 
+def load_existing() -> dict[str, dict]:
+    if not META_PATH.exists():
+        return {}
+    data = json.loads(META_PATH.read_text(encoding="utf-8"))
+    return {
+        item["id"]: item
+        for item in data.get("bands", [])
+        if isinstance(item, dict) and isinstance(item.get("id"), str)
+    }
+
+
 def build_items() -> list[dict]:
+    existing = load_existing()
     items: list[dict] = []
     seen: set[str] = set()
-    for name, wiki, formed, end, origin in BANDS:
+    for row in BANDS:
+        name, wiki, formed, end, origin = row[:5]
+        pt_wiki = row[5] if len(row) > 5 else None
         item_id = slugify(name)
         if item_id in seen:
             item_id = slugify(f"{name}-{formed}")
         seen.add(item_id)
-        years = longevity(formed, end)
-        items.append(
-            {
-                "id": item_id,
-                "name": name,
-                "wikipediaTitle": wiki,
-                "formedYear": formed,
-                "longevityYears": years,
-                "activeEndYear": end,
-                "origin": origin,
-                "photo": f"{ASSET_PREFIX}/{item_id}.jpg",
-                "photoSource": None,
-                "photoOk": False,
-            }
-        )
+        prev = existing.get(item_id) or {}
+        item: dict = {
+            "id": item_id,
+            "name": name,
+            "wikipediaTitle": wiki,
+            "formedYear": formed,
+            "longevityYears": longevity(formed, end),
+            "activeEndYear": end,
+            "origin": origin,
+            "photo": f"{ASSET_PREFIX}/{item_id}.jpg",
+            "photoSource": prev.get("photoSource"),
+            "photoOk": False,
+        }
+        if isinstance(pt_wiki, str) and pt_wiki:
+            item["wikiFallbacks"] = [["pt", pt_wiki]]
+        items.append(item)
     return items
 
 
