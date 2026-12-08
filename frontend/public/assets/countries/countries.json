@@ -102,9 +102,9 @@
       "population": 144000000,
       "foundingYear": 1991,
       "region": "Europa/Ásia",
-      "photo": "/assets/countries/photos/russia.svg",
-      "photoSource": "https://thumb.wikimedia.org/wikipedia/en/thumb/f/f3/Flag_of_Russia.svg/330px-Flag_of_Russia.svg.png",
-      "photoOk": false
+      "photo": "/assets/countries/photos/russia.jpg",
+      "photoSource": "commons-flag:https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Flag_of_Russia.svg/960px-Flag_of_Russia.svg.png",
+      "photoOk": true
     },
     {
       "id": "mexico",
@@ -223,9 +223,9 @@
       "population": 72000000,
       "foundingYear": 1932,
       "region": "Ásia",
-      "photo": "/assets/countries/photos/tailandia.svg",
-      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Flag_of_Thailand.svg/330px-Flag_of_Thailand.svg.png",
-      "photoOk": false
+      "photo": "/assets/countries/photos/tailandia.jpg",
+      "photoSource": "commons-flag:https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Flag_of_Thailand.svg/960px-Flag_of_Thailand.svg.png",
+      "photoOk": true
     },
     {
       "id": "reino-unido",
@@ -289,9 +289,9 @@
       "population": 54000000,
       "foundingYear": 1948,
       "region": "Ásia",
-      "photo": "/assets/countries/photos/mianmar.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/countries/photos/mianmar.jpg",
+      "photoSource": "commons-flag:https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Flag_of_Myanmar.svg/960px-Flag_of_Myanmar.svg.png",
+      "photoOk": true
     },
     {
       "id": "coreia-do-sul",
@@ -322,9 +322,9 @@
       "population": 55000000,
       "foundingYear": 1963,
       "region": "África",
-      "photo": "/assets/countries/photos/quenia.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/countries/photos/quenia.jpg",
+      "photoSource": "commons-flag:https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Flag_of_Kenya.svg/960px-Flag_of_Kenya.svg.png",
+      "photoOk": true
     },
     {
       "id": "espanha",
@@ -333,9 +333,9 @@
       "population": 48000000,
       "foundingYear": 1479,
       "region": "Europa",
-      "photo": "/assets/countries/photos/espanha.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/countries/photos/espanha.jpg",
+      "photoSource": "commons-flag:https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Flag_of_Spain.svg/960px-Flag_of_Spain.svg.png",
+      "photoOk": true
     },
     {
       "id": "argentina",
@@ -377,9 +377,9 @@
       "population": 48000000,
       "foundingYear": 1962,
       "region": "África",
-      "photo": "/assets/countries/photos/uganda.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/countries/photos/uganda.jpg",
+      "photoSource": "commons-flag:https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Flag_of_Uganda.svg/960px-Flag_of_Uganda.svg.png",
+      "photoOk": true
     },
     {
       "id": "iraque",
@@ -388,9 +388,9 @@
       "population": 45000000,
       "foundingYear": 1932,
       "region": "Ásia",
-      "photo": "/assets/countries/photos/iraque.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/countries/photos/iraque.jpg",
+      "photoSource": "wikipedia-en-summary:https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Flag_of_Iraq.svg/330px-Flag_of_Iraq.svg.png",
+      "photoOk": true
     },
     {
       "id": "ucrania",

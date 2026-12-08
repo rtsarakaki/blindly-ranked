@@ -637,10 +637,88 @@ def drop_weak_game_photos(items: list[dict], photos: Path) -> int:
     return dropped
 
 
+# Wikimedia file titles that are not "Flag of {Wikipedia title}.svg".
+_COUNTRY_FLAG_FILES: dict[str, list[str]] = {
+    "Republic of Ireland": ["Flag of Ireland.svg"],
+    "Taiwan": ["Flag of the Republic of China.svg"],
+    "Ivory Coast": ["Flag of Côte d'Ivoire.svg", "Flag of Ivory Coast.svg"],
+    "Georgia (country)": ["Flag of Georgia.svg"],
+    "Vatican City": ["Flag of Vatican City.svg"],
+    "Czech Republic": ["Flag of the Czech Republic.svg"],
+    "Netherlands": ["Flag of the Netherlands.svg"],
+    "United Arab Emirates": ["Flag of the United Arab Emirates.svg"],
+    "Dominican Republic": ["Flag of the Dominican Republic.svg"],
+    "Democratic Republic of the Congo": [
+        "Flag of the Democratic Republic of the Congo.svg"
+    ],
+}
+
+
+def country_flag_candidates(wiki_title: str) -> list[str]:
+    name = wiki_title.replace("_", " ").strip()
+    plain = re.sub(r"\s*\([^)]*\)", "", name).strip()
+    files = list(_COUNTRY_FLAG_FILES.get(name, []))
+    files.append(f"Flag of {plain}.svg")
+    files.append(f"Flag of the {plain}.svg")
+    seen: set[str] = set()
+    out: list[str] = []
+    for filename in files:
+        key = filename.lower()
+        if key in seen:
+            continue
+        seen.add(key)
+        out.append(filename)
+    return out
+
+
+def commons_file_thumb(filename: str) -> str | None:
+    """Raster thumbnail of a Wikimedia Commons file, including SVG flags."""
+    params = {
+        "action": "query",
+        "format": "json",
+        "prop": "imageinfo",
+        "titles": f"File:{filename}",
+        "iiprop": "url",
+        "iiurlwidth": "640",
+        "redirects": "1",
+    }
+    url = "https://commons.wikimedia.org/w/api.php?" + urllib.parse.urlencode(params)
+    payload = http_json(url, referer="https://commons.wikimedia.org/")
+    time.sleep(SLEEP)
+    if not isinstance(payload, dict):
+        return None
+    pages = (payload.get("query") or {}).get("pages") or {}
+    for page in pages.values():
+        infos = (page or {}).get("imageinfo") or []
+        if not infos:
+            continue
+        thumb = infos[0].get("thumburl") or infos[0].get("url")
+        raster = raster_image_url(thumb if isinstance(thumb, str) else None)
+        if raster:
+            return raster
+    return None
+
+
+def country_flag_url(item: dict) -> str | None:
+    wiki = item.get("wikipediaTitle")
+    if not isinstance(wiki, str) or not wiki.strip():
+        return None
+    for filename in country_flag_candidates(wiki):
+        thumb = commons_file_thumb(filename)
+        if thumb:
+            return thumb
+    return None
+
+
 def find_image_url(item: dict, cfg: dict) -> tuple[str | None, str | None]:
     """Return (url, source_label)."""
     if cfg["kind"] == "game":
         return find_game_image_url(item)
+
+    if cfg["kind"] == "country":
+        flag = country_flag_url(item)
+        if flag:
+            return flag, "commons-flag"
 
     titles = candidate_titles(item, cfg)
     label = str(item.get(cfg["label"]) or item.get("name") or "")

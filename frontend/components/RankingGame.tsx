@@ -1013,20 +1013,24 @@ export function RankingGame({ pools }: RankingGameProps) {
                   ? `Você ordenou do menor para o maior ${formatCriterionLabel(category, criterion).toLowerCase()}.`
                   : criterion === "firstFilmYear"
                   ? "Você ordenou de quem estreou antes para quem estreou depois."
-                  : isAscendingCriterion(category, criterion)
-                    ? "Você ordenou do mais antigo / mais velho para o mais novo."
-                    : criterion === "heightCm"
-                      ? "Você ordenou do mais alto para o mais baixo."
-                      : `Você ordenou do maior para o menor em ${formatCriterionLabel(category, criterion).toLowerCase()}.`
+                  : criterion === "lastTitleYear"
+                    ? "Você ordenou do título mais recente para o mais antigo."
+                    : isAscendingCriterion(category, criterion)
+                      ? "Você ordenou do mais antigo / mais velho para o mais novo."
+                      : criterion === "heightCm"
+                        ? "Você ordenou do mais alto para o mais baixo."
+                        : `Você ordenou do maior para o menor em ${formatCriterionLabel(category, criterion).toLowerCase()}.`
                 : category === "elements"
                   ? `O 1º deveria ter o menor ${formatCriterionLabel(category, criterion).toLowerCase()}.`
                   : criterion === "firstFilmYear"
                   ? "O 1º deveria ser quem estreou antes (menor ano)."
-                  : isAscendingCriterion(category, criterion)
-                    ? "O 1º deveria ser o mais antigo / mais velho."
-                    : criterion === "heightCm"
-                      ? "O 1º deveria ser o mais alto."
-                      : `O 1º deveria ter o maior valor de ${formatCriterionLabel(category, criterion).toLowerCase()}.`}
+                  : criterion === "lastTitleYear"
+                    ? "O 1º deveria ser o título mais recente."
+                    : isAscendingCriterion(category, criterion)
+                      ? "O 1º deveria ser o mais antigo / mais velho."
+                      : criterion === "heightCm"
+                        ? "O 1º deveria ser o mais alto."
+                        : `O 1º deveria ter o maior valor de ${formatCriterionLabel(category, criterion).toLowerCase()}.`}
             </p>
             <div className="actions sticky-actions">
               <button type="button" onClick={returnToModeSetup}>

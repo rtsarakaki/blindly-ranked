@@ -656,7 +656,6 @@ export function isAscendingCriterion(
     criterion === "foundingYear" ||
     criterion === "formedYear" ||
     criterion === "foundedYear" ||
-    criterion === "lastTitleYear" ||
     criterion === "atomicNumber" ||
     criterion === "massNumber"
   );
@@ -906,7 +905,7 @@ export function formatCriterionObjective(
     return "Ordene do mais para o menos titulados";
   }
   if (criterion === "lastTitleYear") {
-    return "Ordene do título mais antigo para o mais recente";
+    return "Ordene do título mais recente para o mais antigo";
   }
   if (criterion === "atomicNumber") {
     return "Ordene do menor para o maior número atômico";
