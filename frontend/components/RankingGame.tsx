@@ -797,7 +797,14 @@ export function RankingGame({ pools }: RankingGameProps) {
                   Deslize a bandeja →
                 </p>
               </div>
-              <div className="tray-grid carousel-rail">
+              <div
+                className={`tray-grid carousel-rail tray-${slotCount}`}
+                style={
+                  {
+                    ["--tray-capacity" as string]: String(slotCount),
+                  } as CSSProperties
+                }
+              >
                 {tray.map((item) => {
                   const selected = selectedId === item.id;
                   return (

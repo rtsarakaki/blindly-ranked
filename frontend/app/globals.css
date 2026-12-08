@@ -1026,6 +1026,7 @@ a,
 
 /* Desktop: always one row — column count from slots-6 / slots-8 / slots-10 */
 .slots-grid {
+  --slot-photo-size: 5.75rem;
   display: grid;
   grid-template-columns: repeat(6, minmax(0, 1fr));
   gap: 0.55rem;
@@ -1033,15 +1034,18 @@ a,
 }
 
 .slots-grid.slots-6 {
+  --slot-photo-size: 5.75rem;
   grid-template-columns: repeat(6, minmax(0, 1fr));
 }
 
 .slots-grid.slots-8 {
+  --slot-photo-size: 5rem;
   grid-template-columns: repeat(8, minmax(0, 1fr));
   gap: 0.45rem;
 }
 
 .slots-grid.slots-10 {
+  --slot-photo-size: 4.25rem;
   grid-template-columns: repeat(10, minmax(0, 1fr));
   gap: 0.4rem;
 }
@@ -1065,20 +1069,18 @@ a,
   transition: transform 160ms ease, box-shadow 160ms ease, border-color 160ms ease;
 }
 
+.slots-grid .rank-slot {
+  grid-template-rows: auto var(--slot-photo-size) auto auto;
+}
+
 .slots-grid .slot-photo,
 .slots-grid .slot-placeholder {
-  max-height: 6.25rem;
+  width: 100%;
+  height: var(--slot-photo-size);
+  max-height: var(--slot-photo-size);
+  aspect-ratio: auto;
+  object-fit: cover;
   border-radius: 0.55rem;
-}
-
-.slots-grid.slots-8 .slot-photo,
-.slots-grid.slots-8 .slot-placeholder {
-  max-height: 5.25rem;
-}
-
-.slots-grid.slots-10 .slot-photo,
-.slots-grid.slots-10 .slot-placeholder {
-  max-height: 4.5rem;
 }
 
 .slots-grid .rank-slot strong {
@@ -1286,33 +1288,51 @@ a,
   font-size: clamp(1.4rem, 3vw, 1.9rem);
 }
 
-/* Desktop: options / candidates on one row (shrink to fit 6–10) */
+/* Desktop: one row with fixed capacity columns so card/photo size stays put */
 .tray-grid {
-  display: flex;
-  flex-wrap: nowrap;
-  align-items: stretch;
+  --tray-capacity: 6;
+  --tray-photo-size: 4.75rem;
+  display: grid;
+  grid-template-columns: repeat(var(--tray-capacity), minmax(0, 1fr));
   gap: 0.45rem;
+  align-items: stretch;
+}
+
+.tray-grid.tray-6 {
+  --tray-capacity: 6;
+  --tray-photo-size: 5rem;
+}
+
+.tray-grid.tray-8 {
+  --tray-capacity: 8;
+  --tray-photo-size: 4.35rem;
+  gap: 0.4rem;
+}
+
+.tray-grid.tray-10 {
+  --tray-capacity: 10;
+  --tray-photo-size: 3.85rem;
+  gap: 0.35rem;
 }
 
 .tray-card {
   appearance: none;
-  flex: 1 1 0;
   min-width: 0;
+  width: 100%;
   border: 1px solid var(--line);
   background: rgba(255, 255, 255, 0.03);
   border-radius: 0.75rem;
   padding: 0.45rem 0.4rem;
   display: grid;
+  grid-template-rows: var(--tray-photo-size) auto auto;
   gap: 0.28rem;
   text-align: left;
   color: inherit;
   cursor: pointer;
-  transition: transform 160ms ease, border-color 160ms ease, background 160ms ease,
-    box-shadow 160ms ease;
+  transition: border-color 160ms ease, background 160ms ease, box-shadow 160ms ease;
 }
 
 .tray-card:hover {
-  transform: translateY(-2px);
   border-color: color-mix(in srgb, var(--accent) 45%, transparent);
 }
 
@@ -1325,8 +1345,9 @@ a,
 
 .tray-photo {
   width: 100%;
-  max-height: 5.5rem;
-  aspect-ratio: 1;
+  height: var(--tray-photo-size);
+  max-height: var(--tray-photo-size);
+  aspect-ratio: auto;
   object-fit: cover;
   object-position: center top;
   border-radius: 0.5rem;
@@ -1334,8 +1355,6 @@ a,
 }
 
 .game-shell[data-category="films"] .tray-photo {
-  aspect-ratio: 2 / 3;
-  max-height: 6.25rem;
   object-position: center center;
 }
 
@@ -2140,12 +2159,22 @@ a,
     scroll-snap-stop: normal;
   }
 
+  .carousel-rail.tray-grid {
+    --tray-photo-size: 6.5rem;
+  }
+
   .carousel-rail.tray-grid > .tray-card {
     flex: 0 0 min(56vw, 11rem);
     width: min(56vw, 11rem);
     min-height: var(--touch-min);
+    grid-template-rows: var(--tray-photo-size) auto auto;
     scroll-snap-align: start;
     scroll-snap-stop: normal;
+  }
+
+  .carousel-rail.tray-grid > .tray-card .tray-photo {
+    height: var(--tray-photo-size);
+    max-height: var(--tray-photo-size);
   }
 
   .carousel-rail.tray-grid > .tray-empty {
@@ -2159,9 +2188,18 @@ a,
     padding-inline: 0.45rem calc(var(--app-gutter) + 1.25rem);
   }
 
-  .carousel-rail .slot-photo,
-  .carousel-rail .tray-photo {
-    max-height: 7.25rem;
+  .carousel-rail.slots-grid {
+    --slot-photo-size: 7rem;
+  }
+
+  .carousel-rail.slots-grid > .rank-slot {
+    grid-template-rows: auto var(--slot-photo-size) auto auto;
+  }
+
+  .carousel-rail.slots-grid .slot-photo,
+  .carousel-rail.slots-grid .slot-placeholder {
+    height: var(--slot-photo-size);
+    max-height: var(--slot-photo-size);
   }
 
   .carousel-rail.slots-grid > .rank-slot strong,
