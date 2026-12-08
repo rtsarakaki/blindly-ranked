@@ -1075,11 +1075,16 @@ a,
 
 .slots-grid .slot-photo,
 .slots-grid .slot-placeholder {
-  width: 100%;
+  width: var(--slot-photo-size);
   height: var(--slot-photo-size);
+  min-width: var(--slot-photo-size);
+  min-height: var(--slot-photo-size);
+  max-width: var(--slot-photo-size);
   max-height: var(--slot-photo-size);
   aspect-ratio: auto;
   object-fit: cover;
+  justify-self: center;
+  flex: 0 0 var(--slot-photo-size);
   border-radius: 0.55rem;
 }
 
@@ -1344,12 +1349,17 @@ a,
 }
 
 .tray-photo {
-  width: 100%;
+  width: var(--tray-photo-size);
   height: var(--tray-photo-size);
+  min-width: var(--tray-photo-size);
+  min-height: var(--tray-photo-size);
+  max-width: var(--tray-photo-size);
   max-height: var(--tray-photo-size);
   aspect-ratio: auto;
   object-fit: cover;
   object-position: center top;
+  justify-self: center;
+  flex: 0 0 var(--tray-photo-size);
   border-radius: 0.5rem;
   background: rgba(255, 255, 255, 0.06);
 }
@@ -2160,7 +2170,7 @@ a,
   }
 
   .carousel-rail.tray-grid {
-    --tray-photo-size: 6.5rem;
+    --tray-photo-size: 8.5rem;
   }
 
   .carousel-rail.tray-grid > .tray-card {
@@ -2189,7 +2199,7 @@ a,
   }
 
   .carousel-rail.slots-grid {
-    --slot-photo-size: 7rem;
+    --slot-photo-size: 9rem;
   }
 
   .carousel-rail.slots-grid > .rank-slot {
@@ -2198,7 +2208,11 @@ a,
 
   .carousel-rail.slots-grid .slot-photo,
   .carousel-rail.slots-grid .slot-placeholder {
+    width: var(--slot-photo-size);
     height: var(--slot-photo-size);
+    min-width: var(--slot-photo-size);
+    min-height: var(--slot-photo-size);
+    max-width: var(--slot-photo-size);
     max-height: var(--slot-photo-size);
   }
 
