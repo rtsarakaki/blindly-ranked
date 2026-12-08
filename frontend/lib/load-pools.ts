@@ -8,7 +8,10 @@ import {
   type FilmItem,
   type GameCategory,
   type GameItem,
+  type InventionItem,
+  type OlympianItem,
   type PersonItem,
+  type SingerItem,
   type SongItem,
 } from "@/lib/catalog";
 import type { PlayersDataset } from "@/lib/players";
@@ -19,8 +22,12 @@ type FilmsDataset = { films: FilmItem[] };
 type SongsDataset = { songs: SongItem[] };
 type CountriesDataset = { countries: CountryItem[] };
 type BandsDataset = { bands: BandItem[] };
+type SingersDataset = { singers: SingerItem[] };
 type ClubsDataset = { clubs: ClubItem[] };
+type OlympiansDataset = { olympians: OlympianItem[] };
+type OlympianWomenDataset = { olympianWomen: OlympianItem[] };
 type GamesDataset = { games: GameItem[] };
+type InventionsDataset = { inventions: InventionItem[] };
 
 export type LobbyCounts = Record<GameCategory, number>;
 
@@ -35,14 +42,11 @@ export async function loadCategory(
       return data.players;
     }
     case "actors": {
-      const data = (await import("@/public/assets/actors/actors.json"))
+      const men = (await import("@/public/assets/actors/actors.json"))
         .default as ActorsDataset;
-      return data.actors ?? [];
-    }
-    case "actresses": {
-      const data = (await import("@/public/assets/actresses/actresses.json"))
+      const women = (await import("@/public/assets/actresses/actresses.json"))
         .default as ActressesDataset;
-      return data.actresses ?? [];
+      return [...(men.actors ?? []), ...(women.actresses ?? [])];
     }
     case "films": {
       const data = (await import("@/public/assets/films/films.json"))
@@ -64,10 +68,23 @@ export async function loadCategory(
         .default as BandsDataset;
       return data.bands ?? [];
     }
+    case "singers": {
+      const data = (await import("@/public/assets/singers/singers.json"))
+        .default as SingersDataset;
+      return data.singers ?? [];
+    }
     case "clubs": {
       const data = (await import("@/public/assets/clubs/clubs.json"))
         .default as ClubsDataset;
       return data.clubs ?? [];
+    }
+    case "olympians": {
+      const men = (await import("@/public/assets/olympians/olympians.json"))
+        .default as OlympiansDataset;
+      const women = (
+        await import("@/public/assets/olympian-women/olympian-women.json")
+      ).default as OlympianWomenDataset;
+      return [...(men.olympians ?? []), ...(women.olympianWomen ?? [])];
     }
     case "games": {
       const data = (await import("@/public/assets/games/games.json"))
@@ -81,6 +98,15 @@ export async function loadCategory(
     case "elements": {
       const { ELEMENTS } = await import("@/lib/elements");
       return ELEMENTS;
+    }
+    case "animals": {
+      const { ANIMALS } = await import("@/lib/animals");
+      return ANIMALS;
+    }
+    case "inventions": {
+      const data = (await import("@/public/assets/inventions/inventions.json"))
+        .default as InventionsDataset;
+      return data.inventions ?? [];
     }
   }
 }

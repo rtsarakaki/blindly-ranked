@@ -1,6 +1,6 @@
 # Blindly Ranked
 
-Jogo de ranking às cegas (jogadores de futebol, atores, atrizes, filmes, músicas, países, bandas e times). **Produção é frontend-only** — Next.js carrega catálogos e mídia de `frontend/public/assets`. A pasta `backend/` (FastAPI de experimento) **não** é usada no deploy.
+Jogo de ranking às cegas (jogadores de futebol, atletas olímpicos, atores, atrizes, filmes, músicas, países, bandas e times). **Produção é frontend-only** — Next.js carrega catálogos e mídia de `frontend/public/assets`. A pasta `backend/` (FastAPI de experimento) **não** é usada no deploy.
 
 ## Deploy na Vercel (painel — manual)
 
@@ -32,7 +32,7 @@ npm run dev
 
 Abra [http://localhost:3000](http://localhost:3000).
 
-Catálogos JSON e fotos/clips ficam em `frontend/public/assets/{players,actors,actresses,films,songs}/`. Scripts em `scripts/` regeneram/enriquecem esses assets offline; não fazem parte do runtime publicado.
+Catálogos JSON e fotos/clips ficam em `frontend/public/assets/{players,actors,actresses,films,songs,olympians,olympian-women}/`. As fotos de atletas olímpicos, homens e mulheres, ficam juntas em `olympians/photos/`. Scripts em `scripts/` regeneram/enriquecem esses assets offline; não fazem parte do runtime publicado.
 
 ## Estrutura
 

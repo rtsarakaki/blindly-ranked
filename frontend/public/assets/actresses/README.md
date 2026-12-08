@@ -1,6 +1,6 @@
 # Atrizes
 
-`actresses.json` — pool de **atrizes** (Hollywood e Brasil) para Blindly Ranked.
+`actresses.json` — metade feminina do mesmo ranking de atores e atrizes. Não existe categoria separada: `/atores` carrega os dois pools. `/atrizes` redireciona para essa página.
 
 ## Fields
 

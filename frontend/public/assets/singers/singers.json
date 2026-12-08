@@ -1,0 +1,4589 @@
+{
+  "version": 1,
+  "count": 299,
+  "fields": {
+    "birthYear": "Year of birth for ranking",
+    "group": "Band or duo; omitted when the career ranked is solo",
+    "origin": "Brasil for the Brazilian pool",
+    "netWorthMillions": "Approximate net worth in millions of USD; null when unknown",
+    "debutYear": "Solo or group debut year; null when unknown",
+    "photoOk": "True when a usable JPG exists under photos/"
+  },
+  "singers": [
+    {
+      "id": "michael-jackson",
+      "name": "Michael Jackson",
+      "wikipediaTitle": "Michael_Jackson",
+      "birthYear": 1958,
+      "group": null,
+      "netWorthMillions": 400,
+      "debutYear": 1972,
+      "photo": "/assets/singers/photos/michael-jackson.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Michael_Jackson_1983_%283x4_cropped%29_%28contrast%29.jpg/330px-Michael_Jackson_1983_%283x4_cropped%29_%28contrast%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "elvis-presley",
+      "name": "Elvis Presley",
+      "wikipediaTitle": "Elvis_Presley",
+      "birthYear": 1935,
+      "group": null,
+      "netWorthMillions": 500,
+      "debutYear": 1956,
+      "photo": "/assets/singers/photos/elvis-presley.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Elvis_Presley_promoting_Jailhouse_Rock.jpg/330px-Elvis_Presley_promoting_Jailhouse_Rock.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "freddie-mercury",
+      "name": "Freddie Mercury",
+      "wikipediaTitle": "Freddie_Mercury",
+      "birthYear": 1946,
+      "group": "Queen",
+      "netWorthMillions": 300,
+      "debutYear": 1973,
+      "photo": "/assets/singers/photos/freddie-mercury.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Freddie_Mercury_performing_in_New_Haven%2C_CT%2C_November_1977.jpg/330px-Freddie_Mercury_performing_in_New_Haven%2C_CT%2C_November_1977.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "elton-john",
+      "name": "Elton John",
+      "wikipediaTitle": "Elton_John",
+      "birthYear": 1947,
+      "group": null,
+      "netWorthMillions": 300,
+      "debutYear": 1969,
+      "photo": "/assets/singers/photos/elton-john.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/EltonDocBFILFF101024_%284_of_17%29_%28cropped%29.jpg/330px-EltonDocBFILFF101024_%284_of_17%29_%28cropped%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "david-bowie",
+      "name": "David Bowie",
+      "wikipediaTitle": "David_Bowie",
+      "birthYear": 1947,
+      "group": null,
+      "netWorthMillions": 140,
+      "debutYear": 1967,
+      "photo": "/assets/singers/photos/david-bowie.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/David-Bowie_Chicago_2002-08-08_photoby_Adam-Bielawski-cropped.jpg/330px-David-Bowie_Chicago_2002-08-08_photoby_Adam-Bielawski-cropped.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "john-lennon",
+      "name": "John Lennon",
+      "wikipediaTitle": "John_Lennon",
+      "birthYear": 1940,
+      "group": null,
+      "netWorthMillions": 100,
+      "debutYear": 1970,
+      "photo": "/assets/singers/photos/john-lennon.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/John_Lennon_%22Walls_and_Bridges%22_1974_press_photo_2_%28color%29_%28cropped%29.jpg/330px-John_Lennon_%22Walls_and_Bridges%22_1974_press_photo_2_%28color%29_%28cropped%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "paul-mccartney",
+      "name": "Paul McCartney",
+      "wikipediaTitle": "Paul_McCartney",
+      "birthYear": 1942,
+      "group": null,
+      "netWorthMillions": 100,
+      "debutYear": 1970,
+      "photo": "/assets/singers/photos/paul-mccartney.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/MaccaLyricsRFH051121_%2815_of_18%29_%28updated%29_%28cropped%29.jpg/330px-MaccaLyricsRFH051121_%2815_of_18%29_%28updated%29_%28cropped%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "george-michael",
+      "name": "George Michael",
+      "wikipediaTitle": "George_Michael",
+      "birthYear": 1963,
+      "group": null,
+      "netWorthMillions": 120,
+      "debutYear": 1987,
+      "photo": "/assets/singers/photos/george-michael.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/George_Michael.jpeg/330px-George_Michael.jpeg",
+      "photoOk": true
+    },
+    {
+      "id": "prince",
+      "name": "Prince",
+      "wikipediaTitle": "Prince_(musician)",
+      "birthYear": 1958,
+      "group": null,
+      "netWorthMillions": 100,
+      "debutYear": 1978,
+      "photo": "/assets/singers/photos/prince.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Prince_promo_picture_%281988%3B_cropped_and_retouched%29.png/330px-Prince_promo_picture_%281988%3B_cropped_and_retouched%29.png",
+      "photoOk": true
+    },
+    {
+      "id": "stevie-wonder",
+      "name": "Stevie Wonder",
+      "wikipediaTitle": "Stevie_Wonder",
+      "birthYear": 1950,
+      "group": null,
+      "netWorthMillions": 100,
+      "debutYear": 1962,
+      "photo": "/assets/singers/photos/stevie-wonder.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/SWonderBSTHyde060719-72_%28cropped%29.jpg/330px-SWonderBSTHyde060719-72_%28cropped%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "bob-dylan",
+      "name": "Bob Dylan",
+      "wikipediaTitle": "Bob_Dylan",
+      "birthYear": 1941,
+      "group": null,
+      "netWorthMillions": 125,
+      "debutYear": 1962,
+      "photo": "/assets/singers/photos/bob-dylan.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/DylanYoungKilkenny140719v2_%2850_of_52%29_%2852246124397%29_%28cropped%29.jpg/330px-DylanYoungKilkenny140719v2_%2850_of_52%29_%2852246124397%29_%28cropped%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "bruce-springsteen",
+      "name": "Bruce Springsteen",
+      "wikipediaTitle": "Bruce_Springsteen",
+      "birthYear": 1949,
+      "group": null,
+      "netWorthMillions": 140,
+      "debutYear": 1973,
+      "photo": "/assets/singers/photos/bruce-springsteen.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Bruce_Springsteen_Springsteen-79_%28cropped%29.jpg/330px-Bruce_Springsteen_Springsteen-79_%28cropped%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "mick-jagger",
+      "name": "Mick Jagger",
+      "wikipediaTitle": "Mick_Jagger",
+      "birthYear": 1943,
+      "group": "Rolling Stones",
+      "netWorthMillions": 250,
+      "debutYear": 1964,
+      "photo": "/assets/singers/photos/mick-jagger.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/RStonesHydePark030722_%2849_of_125%29_%2852193656268%29_%28cropped%29.jpg/330px-RStonesHydePark030722_%2849_of_125%29_%2852193656268%29_%28cropped%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "bono",
+      "name": "Bono",
+      "wikipediaTitle": "Bono",
+      "birthYear": 1960,
+      "group": "U2",
+      "netWorthMillions": 170,
+      "debutYear": 1980,
+      "photo": "/assets/singers/photos/bono.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Bono_singing_in_Indianapolis_on_Joshua_Tree_Tour_2017_9-10-17.jpg/330px-Bono_singing_in_Indianapolis_on_Joshua_Tree_Tour_2017_9-10-17.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "sting",
+      "name": "Sting",
+      "wikipediaTitle": "Sting_(musician)",
+      "birthYear": 1951,
+      "group": null,
+      "netWorthMillions": 100,
+      "debutYear": 1985,
+      "photo": "/assets/singers/photos/sting.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Sting_at_2026_Montreux_Jazz_Festival-12-CA_%28cropped%29.jpg/330px-Sting_at_2026_Montreux_Jazz_Festival-12-CA_%28cropped%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "rod-stewart",
+      "name": "Rod Stewart",
+      "wikipediaTitle": "Rod_Stewart",
+      "birthYear": 1945,
+      "group": null,
+      "netWorthMillions": 250,
+      "debutYear": 1969,
+      "photo": "/assets/singers/photos/rod-stewart.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Rod_Stewart_at_Coca-Cola_Amphitheater%2C_Birmingham%2C_Alabama_2025.jpg/330px-Rod_Stewart_at_Coca-Cola_Amphitheater%2C_Birmingham%2C_Alabama_2025.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "phil-collins",
+      "name": "Phil Collins",
+      "wikipediaTitle": "Phil_Collins",
+      "birthYear": 1951,
+      "group": null,
+      "netWorthMillions": 150,
+      "debutYear": 1981,
+      "photo": "/assets/singers/photos/phil-collins.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Phil_Collins%2C_2025_for_%22Eras%22_%28cropped%29.jpg/330px-Phil_Collins%2C_2025_for_%22Eras%22_%28cropped%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "lionel-richie",
+      "name": "Lionel Richie",
+      "wikipediaTitle": "Lionel_Richie",
+      "birthYear": 1949,
+      "group": null,
+      "netWorthMillions": 100,
+      "debutYear": 1982,
+      "photo": "/assets/singers/photos/lionel-richie.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Lionel_Richie_2022_%2851930307118%29_%28cropped%29.jpg/330px-Lionel_Richie_2022_%2851930307118%29_%28cropped%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "billy-joel",
+      "name": "Billy Joel",
+      "wikipediaTitle": "Billy_Joel",
+      "birthYear": 1949,
+      "group": null,
+      "netWorthMillions": 160,
+      "debutYear": 1971,
+      "photo": "/assets/singers/photos/billy-joel.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/BillyJoelHydeP070723_%2857_of_112%29_%2853031688782%29_%28cropped%29.jpg/330px-BillyJoelHydeP070723_%2857_of_112%29_%2853031688782%29_%28cropped%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "eric-clapton",
+      "name": "Eric Clapton",
+      "wikipediaTitle": "Eric_Clapton",
+      "birthYear": 1945,
+      "group": null,
+      "netWorthMillions": 100,
+      "debutYear": 1970,
+      "photo": "/assets/singers/photos/eric-clapton.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/ClaptonGingerEventim170220-38_%28cropped%29.jpg/330px-ClaptonGingerEventim170220-38_%28cropped%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "frank-sinatra",
+      "name": "Frank Sinatra",
+      "wikipediaTitle": "Frank_Sinatra",
+      "birthYear": 1915,
+      "group": null,
+      "netWorthMillions": 150,
+      "debutYear": 1946,
+      "photo": "/assets/singers/photos/frank-sinatra.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Frank_Sinatra_%281957_studio_portrait_close-up%29.jpg/330px-Frank_Sinatra_%281957_studio_portrait_close-up%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "nat-king-cole",
+      "name": "Nat King Cole",
+      "wikipediaTitle": "Nat_King_Cole",
+      "birthYear": 1919,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 1944,
+      "photo": "/assets/singers/photos/nat-king-cole.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Nat_King_Cole_1947.jpg/330px-Nat_King_Cole_1947.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "louis-armstrong",
+      "name": "Louis Armstrong",
+      "wikipediaTitle": "Louis_Armstrong",
+      "birthYear": 1901,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": null,
+      "photo": "/assets/singers/photos/louis-armstrong.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Louis_Armstrong_in_Color_%28restored%29.jpg/330px-Louis_Armstrong_in_Color_%28restored%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "ray-charles",
+      "name": "Ray Charles",
+      "wikipediaTitle": "Ray_Charles",
+      "birthYear": 1930,
+      "group": null,
+      "netWorthMillions": 75,
+      "debutYear": 1957,
+      "photo": "/assets/singers/photos/ray-charles.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Ray_Charles_classic_piano_pose.jpg/330px-Ray_Charles_classic_piano_pose.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "james-brown",
+      "name": "James Brown",
+      "wikipediaTitle": "James_Brown",
+      "birthYear": 1933,
+      "group": null,
+      "netWorthMillions": 100,
+      "debutYear": 1958,
+      "photo": "/assets/singers/photos/james-brown.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/James_Brown_1996_%28HQ%29.jpg/330px-James_Brown_1996_%28HQ%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "marvin-gaye",
+      "name": "Marvin Gaye",
+      "wikipediaTitle": "Marvin_Gaye",
+      "birthYear": 1939,
+      "group": null,
+      "netWorthMillions": 25,
+      "debutYear": 1961,
+      "photo": "/assets/singers/photos/marvin-gaye.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Marvin_Gaye_in_1973.jpg/330px-Marvin_Gaye_in_1973.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "sam-cooke",
+      "name": "Sam Cooke",
+      "wikipediaTitle": "Sam_Cooke",
+      "birthYear": 1931,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 1958,
+      "photo": "/assets/singers/photos/sam-cooke.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Sam_Cooke_2.jpg/330px-Sam_Cooke_2.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "otis-redding",
+      "name": "Otis Redding",
+      "wikipediaTitle": "Otis_Redding",
+      "birthYear": 1941,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 1964,
+      "photo": "/assets/singers/photos/otis-redding.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Otis_Redding_1967.JPG/330px-Otis_Redding_1967.JPG",
+      "photoOk": true
+    },
+    {
+      "id": "barry-white",
+      "name": "Barry White",
+      "wikipediaTitle": "Barry_White",
+      "birthYear": 1944,
+      "group": null,
+      "netWorthMillions": 100,
+      "debutYear": 1973,
+      "photo": "/assets/singers/photos/barry-white.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Barry_White%2C_Bestanddeelnr_927-0098_%28cropped%29.jpg/330px-Barry_White%2C_Bestanddeelnr_927-0098_%28cropped%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "luther-vandross",
+      "name": "Luther Vandross",
+      "wikipediaTitle": "Luther_Vandross",
+      "birthYear": 1951,
+      "group": null,
+      "netWorthMillions": 35,
+      "debutYear": 1981,
+      "photo": "/assets/singers/photos/luther-vandross.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Luther_Vandross_1985b.jpg/330px-Luther_Vandross_1985b.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "justin-bieber",
+      "name": "Justin Bieber",
+      "wikipediaTitle": "Justin_Bieber",
+      "birthYear": 1994,
+      "group": null,
+      "netWorthMillions": 150,
+      "debutYear": 2010,
+      "photo": "/assets/singers/photos/justin-bieber.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/P20260719DT-1213_President_Donald_J._Trump_and_First_Lady_Melania_Trump_attend_the_FIFA_World_Cup_Final_%28cropped_2%29.jpg/330px-P20260719DT-1213_President_Donald_J._Trump_and_First_Lady_Melania_Trump_attend_the_FIFA_World_Cup_Final_%28cropped_2%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "justin-timberlake",
+      "name": "Justin Timberlake",
+      "wikipediaTitle": "Justin_Timberlake",
+      "birthYear": 1981,
+      "group": null,
+      "netWorthMillions": 88,
+      "debutYear": 2002,
+      "photo": "/assets/singers/photos/justin-timberlake.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Justin_Timberlake_by_Gage_Skidmore.jpg/330px-Justin_Timberlake_by_Gage_Skidmore.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "bruno-mars",
+      "name": "Bruno Mars",
+      "wikipediaTitle": "Bruno_Mars",
+      "birthYear": 1985,
+      "group": null,
+      "netWorthMillions": 150,
+      "debutYear": 2010,
+      "photo": "/assets/singers/photos/bruno-mars.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/BrunoMars24KMagicWorldTourLive_%28cropped%29.jpg/330px-BrunoMars24KMagicWorldTourLive_%28cropped%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "the-weeknd",
+      "name": "The Weeknd",
+      "wikipediaTitle": "The_Weeknd",
+      "birthYear": 1990,
+      "group": null,
+      "netWorthMillions": 100,
+      "debutYear": 2013,
+      "photo": "/assets/singers/photos/the-weeknd.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/The_Weeknd_Portrait_by_Brian_Ziff.jpg/330px-The_Weeknd_Portrait_by_Brian_Ziff.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "ed-sheeran",
+      "name": "Ed Sheeran",
+      "wikipediaTitle": "Ed_Sheeran",
+      "birthYear": 1991,
+      "group": null,
+      "netWorthMillions": 150,
+      "debutYear": 2011,
+      "photo": "/assets/singers/photos/ed-sheeran.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Ed_Sheeran_2022_%283x4_crop%29.jpg/330px-Ed_Sheeran_2022_%283x4_crop%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "harry-styles",
+      "name": "Harry Styles",
+      "wikipediaTitle": "Harry_Styles",
+      "birthYear": 1994,
+      "group": null,
+      "netWorthMillions": 30,
+      "debutYear": 2017,
+      "photo": "/assets/singers/photos/harry-styles.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/HarryStylesWembley170623_%2865_of_93%29_%2852982678051%29_%28cropped_2%29.jpg/330px-HarryStylesWembley170623_%2865_of_93%29_%2852982678051%29_%28cropped_2%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "shawn-mendes",
+      "name": "Shawn Mendes",
+      "wikipediaTitle": "Shawn_Mendes",
+      "birthYear": 1998,
+      "group": null,
+      "netWorthMillions": 25,
+      "debutYear": 2015,
+      "photo": "/assets/singers/photos/shawn-mendes.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/191125_Shawn_Mendes_at_the_2019_American_Music_Awards.png/330px-191125_Shawn_Mendes_at_the_2019_American_Music_Awards.png",
+      "photoOk": true
+    },
+    {
+      "id": "charlie-puth",
+      "name": "Charlie Puth",
+      "wikipediaTitle": "Charlie_Puth",
+      "birthYear": 1991,
+      "group": null,
+      "netWorthMillions": 15,
+      "debutYear": 2016,
+      "photo": "/assets/singers/photos/charlie-puth.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Charlie_Puth.jpg/330px-Charlie_Puth.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "sam-smith",
+      "name": "Sam Smith",
+      "wikipediaTitle": "Sam_Smith",
+      "birthYear": 1992,
+      "group": null,
+      "netWorthMillions": 30,
+      "debutYear": 2014,
+      "photo": "/assets/singers/photos/sam-smith.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/SamSmith-byPhilipRomano.jpg/330px-SamSmith-byPhilipRomano.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "adam-levine",
+      "name": "Adam Levine",
+      "wikipediaTitle": "Adam_Levine",
+      "birthYear": 1979,
+      "group": "Maroon 5",
+      "netWorthMillions": 100,
+      "debutYear": 2002,
+      "photo": "/assets/singers/photos/adam-levine.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Maroon_5_11_19_2016_-58_%2831101308922%29_%28cropped%29.jpg/330px-Maroon_5_11_19_2016_-58_%2831101308922%29_%28cropped%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "chris-martin",
+      "name": "Chris Martin",
+      "wikipediaTitle": "Chris_Martin",
+      "birthYear": 1977,
+      "group": "Coldplay",
+      "netWorthMillions": 100,
+      "debutYear": 2000,
+      "photo": "/assets/singers/photos/chris-martin.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/ChrisMartinManch030623_%28cropped%29.jpg/330px-ChrisMartinManch030623_%28cropped%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "james-blunt",
+      "name": "James Blunt",
+      "wikipediaTitle": "James_Blunt",
+      "birthYear": 1974,
+      "group": null,
+      "netWorthMillions": 20,
+      "debutYear": 2004,
+      "photo": "/assets/singers/photos/james-blunt.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/James_Blunt_in_2021.png/330px-James_Blunt_in_2021.png",
+      "photoOk": true
+    },
+    {
+      "id": "robbie-williams",
+      "name": "Robbie Williams",
+      "wikipediaTitle": "Robbie_Williams",
+      "birthYear": 1974,
+      "group": null,
+      "netWorthMillions": 75,
+      "debutYear": 1997,
+      "photo": "/assets/singers/photos/robbie-williams.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Robbie_Williams_at_the_2024_Toronto_International_Film_Festival_%28cropped%29.jpg/330px-Robbie_Williams_at_the_2024_Toronto_International_Film_Festival_%28cropped%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "enrique-iglesias",
+      "name": "Enrique Iglesias",
+      "wikipediaTitle": "Enrique_Iglesias",
+      "birthYear": 1975,
+      "group": null,
+      "netWorthMillions": 70,
+      "debutYear": 1995,
+      "photo": "/assets/singers/photos/enrique-iglesias.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Enrique_Iglesias_2011%2C_2_%28cropped%29.jpg/330px-Enrique_Iglesias_2011%2C_2_%28cropped%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "ricky-martin",
+      "name": "Ricky Martin",
+      "wikipediaTitle": "Ricky_Martin",
+      "birthYear": 1971,
+      "group": null,
+      "netWorthMillions": 70,
+      "debutYear": 1991,
+      "photo": "/assets/singers/photos/ricky-martin.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Ricky_Martin-4262.jpg/330px-Ricky_Martin-4262.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "luis-miguel",
+      "name": "Luis Miguel",
+      "wikipediaTitle": "Luis_Miguel",
+      "birthYear": 1970,
+      "group": null,
+      "netWorthMillions": 60,
+      "debutYear": 1982,
+      "photo": "/assets/singers/photos/luis-miguel.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Luis_miguel_328_%28cropped%29_%282%29.jpg/330px-Luis_miguel_328_%28cropped%29_%282%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "julio-iglesias",
+      "name": "Julio Iglesias",
+      "wikipediaTitle": "Julio_Iglesias",
+      "birthYear": 1943,
+      "group": null,
+      "netWorthMillions": 300,
+      "debutYear": 1969,
+      "photo": "/assets/singers/photos/julio-iglesias.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Julio_Iglesias09.jpg/330px-Julio_Iglesias09.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "alejandro-sanz",
+      "name": "Alejandro Sanz",
+      "wikipediaTitle": "Alejandro_Sanz",
+      "birthYear": 1968,
+      "group": null,
+      "netWorthMillions": 25,
+      "debutYear": 1991,
+      "photo": "/assets/singers/photos/alejandro-sanz.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Goyas_2025_-_Alejandro_Sanz_%28cropped%29.jpg/330px-Goyas_2025_-_Alejandro_Sanz_%28cropped%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "marc-anthony",
+      "name": "Marc Anthony",
+      "wikipediaTitle": "Marc_Anthony",
+      "birthYear": 1968,
+      "group": null,
+      "netWorthMillions": 30,
+      "debutYear": 1991,
+      "photo": "/assets/singers/photos/marc-anthony.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Interview_with_Marc_Anthony_%28cropped%29.png/330px-Interview_with_Marc_Anthony_%28cropped%29.png",
+      "photoOk": true
+    },
+    {
+      "id": "bad-bunny",
+      "name": "Bad Bunny",
+      "wikipediaTitle": "Bad_Bunny",
+      "birthYear": 1994,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 2018,
+      "photo": "/assets/singers/photos/bad-bunny.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Bad_Bunny_2019_by_Glenn_Francis_%28cropped%29.jpg/330px-Bad_Bunny_2019_by_Glenn_Francis_%28cropped%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "daddy-yankee",
+      "name": "Daddy Yankee",
+      "wikipediaTitle": "Daddy_Yankee",
+      "birthYear": 1976,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 1995,
+      "photo": "/assets/singers/photos/daddy-yankee.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/27th_Latin_GRAMMY_Awards_-_Red_Carpet_0320_-_Daddy_Yankee_%28cropped%29.jpg/330px-27th_Latin_GRAMMY_Awards_-_Red_Carpet_0320_-_Daddy_Yankee_%28cropped%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "maluma",
+      "name": "Maluma",
+      "wikipediaTitle": "Maluma_(singer)",
+      "birthYear": 1994,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 2012,
+      "photo": "/assets/singers/photos/maluma.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/2023-11-16_Gala_de_los_Latin_Grammy%2C_20_%28Maluma%29.jpg/330px-2023-11-16_Gala_de_los_Latin_Grammy%2C_20_%28Maluma%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "j-balvin",
+      "name": "J Balvin",
+      "wikipediaTitle": "J_Balvin",
+      "birthYear": 1985,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 2010,
+      "photo": "/assets/singers/photos/j-balvin.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/J_Balvin%2C_Noisey_Meets%3B_Oct_2018.jpg/330px-J_Balvin%2C_Noisey_Meets%3B_Oct_2018.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "ozuna",
+      "name": "Ozuna",
+      "wikipediaTitle": "Ozuna_(singer)",
+      "birthYear": 1992,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 2017,
+      "photo": "/assets/singers/photos/ozuna.jpg",
+      "photoSource": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Ozuna-2019.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "rauw-alejandro",
+      "name": "Rauw Alejandro",
+      "wikipediaTitle": "Rauw_Alejandro",
+      "birthYear": 1993,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 2020,
+      "photo": "/assets/singers/photos/rauw-alejandro.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/2023-11-16_Gala_de_los_Latin_Grammy%2C_13_%28cropped%29.jpg/330px-2023-11-16_Gala_de_los_Latin_Grammy%2C_13_%28cropped%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "post-malone",
+      "name": "Post Malone",
+      "wikipediaTitle": "Post_Malone",
+      "birthYear": 1995,
+      "group": null,
+      "netWorthMillions": 80,
+      "debutYear": 2016,
+      "photo": "/assets/singers/photos/post-malone.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Post_Malone_July_2021_%28cropped%29.jpg/330px-Post_Malone_July_2021_%28cropped%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "eminem",
+      "name": "Eminem",
+      "wikipediaTitle": "Eminem",
+      "birthYear": 1972,
+      "group": null,
+      "netWorthMillions": 220,
+      "debutYear": 1996,
+      "photo": "/assets/singers/photos/eminem.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Eminem_2021_Color_Corrected.jpg/330px-Eminem_2021_Color_Corrected.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "drake",
+      "name": "Drake",
+      "wikipediaTitle": "Drake_(musician)",
+      "birthYear": 1986,
+      "group": null,
+      "netWorthMillions": 170,
+      "debutYear": 2010,
+      "photo": "/assets/singers/photos/drake.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Drake_at_The_Carter_Effect_2017_%2836818935200%29_%28cropped%29.jpg/330px-Drake_at_The_Carter_Effect_2017_%2836818935200%29_%28cropped%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "kanye-west",
+      "name": "Kanye West",
+      "wikipediaTitle": "Kanye_West",
+      "birthYear": 1977,
+      "group": null,
+      "netWorthMillions": 160,
+      "debutYear": 2004,
+      "photo": "/assets/singers/photos/kanye-west.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Kanye_West_at_the_2009_Tribeca_Film_Festival_%28crop_2%29.jpg/330px-Kanye_West_at_the_2009_Tribeca_Film_Festival_%28crop_2%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "jay-z",
+      "name": "Jay-Z",
+      "wikipediaTitle": "Jay-Z",
+      "birthYear": 1969,
+      "group": null,
+      "netWorthMillions": 100,
+      "debutYear": 1996,
+      "photo": "/assets/singers/photos/jay-z.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Jay-Z_meets_with_New_York_Senate_Majority_Leader_in_Albany_%28cropped%29.webp/330px-Jay-Z_meets_with_New_York_Senate_Majority_Leader_in_Albany_%28cropped%29.webp",
+      "photoOk": true
+    },
+    {
+      "id": "kendrick-lamar",
+      "name": "Kendrick Lamar",
+      "wikipediaTitle": "Kendrick_Lamar",
+      "birthYear": 1987,
+      "group": null,
+      "netWorthMillions": 40,
+      "debutYear": 2011,
+      "photo": "/assets/singers/photos/kendrick-lamar.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/KendrickSZASPurs230725-144_%28cropped%29_desaturated.jpg/330px-KendrickSZASPurs230725-144_%28cropped%29_desaturated.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "snoop-dogg",
+      "name": "Snoop Dogg",
+      "wikipediaTitle": "Snoop_Dogg",
+      "birthYear": 1971,
+      "group": null,
+      "netWorthMillions": 35,
+      "debutYear": 1993,
+      "photo": "/assets/singers/photos/snoop-dogg.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Snoop_Dogg%2C_WrestleMania_XL_%28cropped%29_%28cropped%29.jpg/330px-Snoop_Dogg%2C_WrestleMania_XL_%28cropped%29_%28cropped%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "50-cent",
+      "name": "50 Cent",
+      "wikipediaTitle": "50_Cent",
+      "birthYear": 1975,
+      "group": null,
+      "netWorthMillions": 30,
+      "debutYear": 2003,
+      "photo": "/assets/singers/photos/50-cent.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Curtis_%2250_Cent%22_Jackson_visits_Barksdale_AFB_%285%29_%28cropped%29.jpg/330px-Curtis_%2250_Cent%22_Jackson_visits_Barksdale_AFB_%285%29_%28cropped%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "pitbull",
+      "name": "Pitbull",
+      "wikipediaTitle": "Pitbull_(rapper)",
+      "birthYear": 1981,
+      "group": null,
+      "netWorthMillions": 25,
+      "debutYear": 2004,
+      "photo": "/assets/singers/photos/pitbull.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Pitbull_%2852703405994%29_%28cropped%29.jpg/330px-Pitbull_%2852703405994%29_%28cropped%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "akon",
+      "name": "Akon",
+      "wikipediaTitle": "Akon",
+      "birthYear": 1973,
+      "group": null,
+      "netWorthMillions": 35,
+      "debutYear": 2004,
+      "photo": "/assets/singers/photos/akon.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Akon_DF2_4639_%2847859034612%29_%28cropped%29.jpg/330px-Akon_DF2_4639_%2847859034612%29_%28cropped%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "chris-brown",
+      "name": "Chris Brown",
+      "wikipediaTitle": "Chris_Brown",
+      "birthYear": 1989,
+      "group": null,
+      "netWorthMillions": 50,
+      "debutYear": 2005,
+      "photo": "/assets/singers/photos/chris-brown.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/A1_Chris_Brown_2025.jpg/330px-A1_Chris_Brown_2025.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "usher",
+      "name": "Usher",
+      "wikipediaTitle": "Usher_(musician)",
+      "birthYear": 1978,
+      "group": null,
+      "netWorthMillions": 80,
+      "debutYear": 1994,
+      "photo": "/assets/singers/photos/usher.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Usher_Milan_2026.jpg/330px-Usher_Milan_2026.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "ne-yo",
+      "name": "Ne-Yo",
+      "wikipediaTitle": "Ne-Yo",
+      "birthYear": 1979,
+      "group": null,
+      "netWorthMillions": 15,
+      "debutYear": 2006,
+      "photo": "/assets/singers/photos/ne-yo.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/P20230704CS-0962_%2853235069464%29_%28cropped%29.jpg/330px-P20230704CS-0962_%2853235069464%29_%28cropped%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "john-legend",
+      "name": "John Legend",
+      "wikipediaTitle": "John_Legend",
+      "birthYear": 1978,
+      "group": null,
+      "netWorthMillions": 15,
+      "debutYear": 2004,
+      "photo": "/assets/singers/photos/john-legend.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/JohnLegend-byPhilipRomano.jpg/330px-JohnLegend-byPhilipRomano.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "michael-buble",
+      "name": "Michael Bublé",
+      "wikipediaTitle": "Michael_Bublé",
+      "birthYear": 1975,
+      "group": null,
+      "netWorthMillions": 75,
+      "debutYear": 2003,
+      "photo": "/assets/singers/photos/michael-buble.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Michael_Bubl%C3%A9_%2853695559289%29_%28cropped%29.jpg/330px-Michael_Bubl%C3%A9_%2853695559289%29_%28cropped%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "andrea-bocelli",
+      "name": "Andrea Bocelli",
+      "wikipediaTitle": "Andrea_Bocelli",
+      "birthYear": 1958,
+      "group": null,
+      "netWorthMillions": 90,
+      "debutYear": 1994,
+      "photo": "/assets/singers/photos/andrea-bocelli.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/2025_Andrea_Bocelli_in_the_White_House_Oval_Office_on_October_17_%28cropped%29.jpg/330px-2025_Andrea_Bocelli_in_the_White_House_Oval_Office_on_October_17_%28cropped%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "luciano-pavarotti",
+      "name": "Luciano Pavarotti",
+      "wikipediaTitle": "Luciano_Pavarotti",
+      "birthYear": 1935,
+      "group": null,
+      "netWorthMillions": 100,
+      "debutYear": 1979,
+      "photo": "/assets/singers/photos/luciano-pavarotti.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Luciano_Pavarotti_2004.jpg/330px-Luciano_Pavarotti_2004.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "placido-domingo",
+      "name": "Plácido Domingo",
+      "wikipediaTitle": "Plácido_Domingo",
+      "birthYear": 1941,
+      "group": null,
+      "netWorthMillions": 50,
+      "debutYear": 1968,
+      "photo": "/assets/singers/photos/placido-domingo.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Concierto_de_Pl%C3%A1cido_Domingo_%28cropped%29.jpg/330px-Concierto_de_Pl%C3%A1cido_Domingo_%28cropped%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "axl-rose",
+      "name": "Axl Rose",
+      "wikipediaTitle": "Axl_Rose",
+      "birthYear": 1962,
+      "group": "Guns N' Roses",
+      "netWorthMillions": 100,
+      "debutYear": 1987,
+      "photo": "/assets/singers/photos/axl-rose.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Glasto2023_%28239_of_468%29_%2853009325175%29_%28cropped%29.jpg/330px-Glasto2023_%28239_of_468%29_%2853009325175%29_%28cropped%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "kurt-cobain",
+      "name": "Kurt Cobain",
+      "wikipediaTitle": "Kurt_Cobain",
+      "birthYear": 1967,
+      "group": "Nirvana",
+      "netWorthMillions": 75,
+      "debutYear": 1989,
+      "photo": "/assets/singers/photos/kurt-cobain.jpg",
+      "photoSource": "https://upload.wikimedia.org/wikipedia/commons/3/37/Nirvana_around_1992_%28cropped%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "chris-cornell",
+      "name": "Chris Cornell",
+      "wikipediaTitle": "Chris_Cornell",
+      "birthYear": 1964,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 1999,
+      "photo": "/assets/singers/photos/chris-cornell.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/ChrisCornellTIFFSept2011.jpg/330px-ChrisCornellTIFFSept2011.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "eddie-vedder",
+      "name": "Eddie Vedder",
+      "wikipediaTitle": "Eddie_Vedder",
+      "birthYear": 1964,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 2007,
+      "photo": "/assets/singers/photos/eddie-vedder.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Eddie_Vedder_2018_-2.jpg/330px-Eddie_Vedder_2018_-2.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "robert-plant",
+      "name": "Robert Plant",
+      "wikipediaTitle": "Robert_Plant",
+      "birthYear": 1948,
+      "group": null,
+      "netWorthMillions": 100,
+      "debutYear": 1982,
+      "photo": "/assets/singers/photos/robert-plant.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/RPlantSavGraceIpswich140324_%285_of_12%29_%2853589044022%29_%28cropped%29.jpg/330px-RPlantSavGraceIpswich140324_%285_of_12%29_%2853589044022%29_%28cropped%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "ozzy-osbourne",
+      "name": "Ozzy Osbourne",
+      "wikipediaTitle": "Ozzy_Osbourne",
+      "birthYear": 1948,
+      "group": null,
+      "netWorthMillions": 100,
+      "debutYear": 1980,
+      "photo": "/assets/singers/photos/ozzy-osbourne.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Ozzy_Osbourne_in_1970_%28medium-sized_crop%29.jpg/330px-Ozzy_Osbourne_in_1970_%28medium-sized_crop%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "james-hetfield",
+      "name": "James Hetfield",
+      "wikipediaTitle": "James_Hetfield",
+      "birthYear": 1963,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": null,
+      "photo": "/assets/singers/photos/james-hetfield.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/James_Hetfield_2025_Marvel_Stadium_%288%29.jpg/330px-James_Hetfield_2025_Marvel_Stadium_%288%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "dave-grohl",
+      "name": "Dave Grohl",
+      "wikipediaTitle": "Dave_Grohl",
+      "birthYear": 1969,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 1995,
+      "photo": "/assets/singers/photos/dave-grohl.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/FoosDublin210819-6_%2848620330261%29_%28cropped%29.jpg/330px-FoosDublin210819-6_%2848620330261%29_%28cropped%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "liam-gallagher",
+      "name": "Liam Gallagher",
+      "wikipediaTitle": "Liam_Gallagher",
+      "birthYear": 1972,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 2017,
+      "photo": "/assets/singers/photos/liam-gallagher.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/OasisCardiff040725-88_-_54640244776_%28landscape_crop%29_%28cropped%29.jpg/330px-OasisCardiff040725-88_-_54640244776_%28landscape_crop%29_%28cropped%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "noel-gallagher",
+      "name": "Noel Gallagher",
+      "wikipediaTitle": "Noel_Gallagher",
+      "birthYear": 1967,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 2011,
+      "photo": "/assets/singers/photos/noel-gallagher.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Noel_Gallagher_Glastonbury_2022_%28cropped%29.jpg/330px-Noel_Gallagher_Glastonbury_2022_%28cropped%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "morrissey",
+      "name": "Morrissey",
+      "wikipediaTitle": "Morrissey",
+      "birthYear": 1959,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 1988,
+      "photo": "/assets/singers/photos/morrissey.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Morrissey_Hop_Farm_Music_Festival_%28cropped%29.jpg/330px-Morrissey_Hop_Farm_Music_Festival_%28cropped%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "thom-yorke",
+      "name": "Thom Yorke",
+      "wikipediaTitle": "Thom_Yorke",
+      "birthYear": 1968,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 2006,
+      "photo": "/assets/singers/photos/thom-yorke.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/RadioheadO2241125-12_%2854952217862%29_%28cropped%29.jpg/330px-RadioheadO2241125-12_%2854952217862%29_%28cropped%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "steven-tyler",
+      "name": "Steven Tyler",
+      "wikipediaTitle": "Steven_Tyler",
+      "birthYear": 1948,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": null,
+      "photo": "/assets/singers/photos/steven-tyler.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Steven_Tyler_by_Gage_Skidmore_3.jpg/330px-Steven_Tyler_by_Gage_Skidmore_3.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "jon-bon-jovi",
+      "name": "Jon Bon Jovi",
+      "wikipediaTitle": "Jon_Bon_Jovi",
+      "birthYear": 1962,
+      "group": "Bon Jovi",
+      "netWorthMillions": 130,
+      "debutYear": 1984,
+      "photo": "/assets/singers/photos/jon-bon-jovi.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Jon_Bon_Jovi_at_Health_Datapalooza_Event.jpg/330px-Jon_Bon_Jovi_at_Health_Datapalooza_Event.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "bryan-adams",
+      "name": "Bryan Adams",
+      "wikipediaTitle": "Bryan_Adams",
+      "birthYear": 1959,
+      "group": null,
+      "netWorthMillions": 100,
+      "debutYear": 1980,
+      "photo": "/assets/singers/photos/bryan-adams.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Bryan_Adams_2026.jpg/330px-Bryan_Adams_2026.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "roberto-carlos",
+      "name": "Roberto Carlos",
+      "wikipediaTitle": "Roberto_Carlos_(singer)",
+      "birthYear": 1941,
+      "group": null,
+      "netWorthMillions": 140,
+      "debutYear": 1961,
+      "photo": "/assets/singers/photos/roberto-carlos.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Roberto_Carlos_Credicard_Hall_%2842626066250%29.jpg/330px-Roberto_Carlos_Credicard_Hall_%2842626066250%29.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Roberto_Carlos_(cantor)"
+        ]
+      ]
+    },
+    {
+      "id": "caetano-veloso",
+      "name": "Caetano Veloso",
+      "wikipediaTitle": "Caetano_Veloso",
+      "birthYear": 1942,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 1967,
+      "photo": "/assets/singers/photos/caetano-veloso.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Caetano_Veloso_%28cropped%29.jpg/330px-Caetano_Veloso_%28cropped%29.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Caetano_Veloso"
+        ]
+      ]
+    },
+    {
+      "id": "gilberto-gil",
+      "name": "Gilberto Gil",
+      "wikipediaTitle": "Gilberto_Gil",
+      "birthYear": 1942,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 1967,
+      "photo": "/assets/singers/photos/gilberto-gil.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/22.05.2026_-_Gilberto_Gil_%28cropped%29.jpg/330px-22.05.2026_-_Gilberto_Gil_%28cropped%29.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Gilberto_Gil"
+        ]
+      ]
+    },
+    {
+      "id": "chico-buarque",
+      "name": "Chico Buarque",
+      "wikipediaTitle": "Chico_Buarque",
+      "birthYear": 1944,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 1966,
+      "photo": "/assets/singers/photos/chico-buarque.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/06.12.2023_-_Jantar_na_casa_do_m%C3%BAsico_Chico_Buarque_de_Holanda_%28cropped%29.jpg/330px-06.12.2023_-_Jantar_na_casa_do_m%C3%BAsico_Chico_Buarque_de_Holanda_%28cropped%29.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Chico_Buarque"
+        ]
+      ]
+    },
+    {
+      "id": "milton-nascimento",
+      "name": "Milton Nascimento",
+      "wikipediaTitle": "Milton_Nascimento",
+      "birthYear": 1942,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 1967,
+      "photo": "/assets/singers/photos/milton-nascimento.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Milton_Nascimento_2008.04.30_007.jpg/330px-Milton_Nascimento_2008.04.30_007.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Milton_Nascimento"
+        ]
+      ]
+    },
+    {
+      "id": "djavan",
+      "name": "Djavan",
+      "wikipediaTitle": "Djavan",
+      "birthYear": 1949,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 1976,
+      "photo": "/assets/singers/photos/djavan.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Djavan_San_Javier_Jazz_2023_26_%28cropped%29.jpg/330px-Djavan_San_Javier_Jazz_2023_26_%28cropped%29.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Djavan"
+        ]
+      ]
+    },
+    {
+      "id": "ney-matogrosso",
+      "name": "Ney Matogrosso",
+      "wikipediaTitle": "Ney_Matogrosso",
+      "birthYear": 1941,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 1975,
+      "photo": "/assets/singers/photos/ney-matogrosso.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/25o_Premio_da_Musica_Brasileira_%2814003644597%29_%28cropped%29.jpg/330px-25o_Premio_da_Musica_Brasileira_%2814003644597%29_%28cropped%29.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Ney_Matogrosso"
+        ]
+      ]
+    },
+    {
+      "id": "jorge-ben-jor",
+      "name": "Jorge Ben Jor",
+      "wikipediaTitle": "Jorge_Ben_Jor",
+      "birthYear": 1939,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 1963,
+      "photo": "/assets/singers/photos/jorge-ben-jor.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Jorge_Ben%2C_1972.jpg/330px-Jorge_Ben%2C_1972.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Jorge_Ben_Jor"
+        ]
+      ]
+    },
+    {
+      "id": "tim-maia",
+      "name": "Tim Maia",
+      "wikipediaTitle": "Tim_Maia",
+      "birthYear": 1942,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 1970,
+      "photo": "/assets/singers/photos/tim-maia.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/TIM_MAIA_SONIA_D%27ALMEIDA_1987.jpg/330px-TIM_MAIA_SONIA_D%27ALMEIDA_1987.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Tim_Maia"
+        ]
+      ]
+    },
+    {
+      "id": "erasmo-carlos",
+      "name": "Erasmo Carlos",
+      "wikipediaTitle": "Erasmo_Carlos",
+      "birthYear": 1941,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 1965,
+      "photo": "/assets/singers/photos/erasmo-carlos.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/26_Pr%C3%AAmio_da_M%C3%BAsica_Brasileira_%2818686942786%29_%28cropped%29.jpg/330px-26_Pr%C3%AAmio_da_M%C3%BAsica_Brasileira_%2818686942786%29_%28cropped%29.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Erasmo_Carlos"
+        ]
+      ]
+    },
+    {
+      "id": "raul-seixas",
+      "name": "Raul Seixas",
+      "wikipediaTitle": "Raul_Seixas",
+      "birthYear": 1945,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 1968,
+      "photo": "/assets/singers/photos/raul-seixas.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Raul_Seixas_%281972%29_colorized.tif/lossy-page1-330px-Raul_Seixas_%281972%29_colorized.tif.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Raul_Seixas"
+        ]
+      ]
+    },
+    {
+      "id": "cazuza",
+      "name": "Cazuza",
+      "wikipediaTitle": "Cazuza",
+      "birthYear": 1958,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 1985,
+      "photo": "/assets/singers/photos/cazuza.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Cazuza_flickr_%28cropped%29.jpg/330px-Cazuza_flickr_%28cropped%29.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Cazuza"
+        ]
+      ]
+    },
+    {
+      "id": "renato-russo",
+      "name": "Renato Russo",
+      "wikipediaTitle": "Renato_Russo",
+      "birthYear": 1960,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 1994,
+      "photo": "/assets/singers/photos/renato-russo.jpg",
+      "photoSource": "https://upload.wikimedia.org/wikipedia/en/4/4f/Renato_Russo.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Renato_Russo"
+        ]
+      ]
+    },
+    {
+      "id": "lulu-santos",
+      "name": "Lulu Santos",
+      "wikipediaTitle": "Lulu_Santos",
+      "birthYear": 1953,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 1982,
+      "photo": "/assets/singers/photos/lulu-santos.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Lulu_Santos_Tom_Brasil_%2845615278041%29.jpg/330px-Lulu_Santos_Tom_Brasil_%2845615278041%29.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Lulu_Santos"
+        ]
+      ]
+    },
+    {
+      "id": "fabio-jr",
+      "name": "Fábio Jr.",
+      "wikipediaTitle": "Fábio_Júnior",
+      "birthYear": 1953,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 1975,
+      "photo": "/assets/singers/photos/fabio-jr.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Fabiojr.jpg/330px-Fabiojr.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Fábio_Júnior"
+        ]
+      ]
+    },
+    {
+      "id": "zeca-pagodinho",
+      "name": "Zeca Pagodinho",
+      "wikipediaTitle": "Zeca_Pagodinho",
+      "birthYear": 1959,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 1986,
+      "photo": "/assets/singers/photos/zeca-pagodinho.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Zeca_Pagodinho.jpg/330px-Zeca_Pagodinho.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Zeca_Pagodinho"
+        ]
+      ]
+    },
+    {
+      "id": "martinho-da-vila",
+      "name": "Martinho da Vila",
+      "wikipediaTitle": "Martinho_da_Vila",
+      "birthYear": 1938,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 1969,
+      "photo": "/assets/singers/photos/martinho-da-vila.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Entrevistas_Diversas_%2815811968236%29_%28cropped%29.jpg/330px-Entrevistas_Diversas_%2815811968236%29_%28cropped%29.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Martinho_da_Vila"
+        ]
+      ]
+    },
+    {
+      "id": "paulinho-da-viola",
+      "name": "Paulinho da Viola",
+      "wikipediaTitle": "Paulinho_da_Viola",
+      "birthYear": 1942,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 1968,
+      "photo": "/assets/singers/photos/paulinho-da-viola.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Paulinho_da_Viola_2012.jpg/330px-Paulinho_da_Viola_2012.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Paulinho_da_Viola"
+        ]
+      ]
+    },
+    {
+      "id": "ze-ramalho",
+      "name": "Zé Ramalho",
+      "wikipediaTitle": "Zé_Ramalho",
+      "birthYear": 1949,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 1978,
+      "photo": "/assets/singers/photos/ze-ramalho.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Z%C3%A9_Ramalho_%282446166084%29.jpg/330px-Z%C3%A9_Ramalho_%282446166084%29.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Zé_Ramalho"
+        ]
+      ]
+    },
+    {
+      "id": "alceu-valenca",
+      "name": "Alceu Valença",
+      "wikipediaTitle": "Alceu_Valença",
+      "birthYear": 1946,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 1972,
+      "photo": "/assets/singers/photos/alceu-valenca.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/26_Pr%C3%AAmio_da_M%C3%BAsica_Brasileira_%2818510130870%29.jpg/330px-26_Pr%C3%AAmio_da_M%C3%BAsica_Brasileira_%2818510130870%29.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Alceu_Valença"
+        ]
+      ]
+    },
+    {
+      "id": "geraldo-azevedo",
+      "name": "Geraldo Azevedo",
+      "wikipediaTitle": "Geraldo_Azevedo",
+      "birthYear": 1945,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 1972,
+      "photo": "/assets/singers/photos/geraldo-azevedo.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Geraldo_Azevedo_.jpg/330px-Geraldo_Azevedo_.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Geraldo_Azevedo"
+        ]
+      ]
+    },
+    {
+      "id": "belchior",
+      "name": "Belchior",
+      "wikipediaTitle": "Belchior_(singer)",
+      "birthYear": 1946,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 1974,
+      "photo": "/assets/singers/photos/belchior.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Belchior_%282004%29.jpg/330px-Belchior_%282004%29.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Belchior_(cantor)"
+        ]
+      ]
+    },
+    {
+      "id": "seu-jorge",
+      "name": "Seu Jorge",
+      "wikipediaTitle": "Seu_Jorge",
+      "birthYear": 1970,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 2001,
+      "photo": "/assets/singers/photos/seu-jorge.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/26_-_Seu_Jorge-002_%2817133102915%29.jpg/330px-26_-_Seu_Jorge-002_%2817133102915%29.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Seu_Jorge"
+        ]
+      ]
+    },
+    {
+      "id": "alexandre-pires",
+      "name": "Alexandre Pires",
+      "wikipediaTitle": "Alexandre_Pires",
+      "birthYear": 1976,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 2001,
+      "photo": "/assets/singers/photos/alexandre-pires.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Alexandre_Pires%2C_%E2%80%9CEm_casa_ao_vivo%E2%80%9C_%28cropped%29.jpg/330px-Alexandre_Pires%2C_%E2%80%9CEm_casa_ao_vivo%E2%80%9C_%28cropped%29.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Alexandre_Pires"
+        ]
+      ]
+    },
+    {
+      "id": "belo",
+      "name": "Belo",
+      "wikipediaTitle": "Belo_(singer)",
+      "birthYear": 1974,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 2000,
+      "photo": "/assets/singers/photos/belo.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Belo_In_Concert_2025_%28cropped%29.png/330px-Belo_In_Concert_2025_%28cropped%29.png",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Belo_(cantor)"
+        ]
+      ]
+    },
+    {
+      "id": "thiaguinho",
+      "name": "Thiaguinho",
+      "wikipediaTitle": "Thiaguinho",
+      "birthYear": 1983,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 2012,
+      "photo": "/assets/singers/photos/thiaguinho.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Thiaguinho_Pr%C3%AAmio_Multishow_2022.png/330px-Thiaguinho_Pr%C3%AAmio_Multishow_2022.png",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Thiaguinho"
+        ]
+      ]
+    },
+    {
+      "id": "pericles",
+      "name": "Péricles",
+      "wikipediaTitle": "Péricles_(singer)",
+      "birthYear": 1969,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 2012,
+      "photo": "/assets/singers/photos/pericles.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/P%C3%A9ricles_-_Lady_Night_-_2025.jpg/330px-P%C3%A9ricles_-_Lady_Night_-_2025.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Péricles_(cantor)"
+        ]
+      ]
+    },
+    {
+      "id": "dilsinho",
+      "name": "Dilsinho",
+      "wikipediaTitle": "Dilsinho",
+      "birthYear": 1992,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 2014,
+      "photo": "/assets/singers/photos/dilsinho.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Dilsinho_Credicard_Hall_%2846494958774%29_%28cropped%29.jpg/330px-Dilsinho_Credicard_Hall_%2846494958774%29_%28cropped%29.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Dilsinho"
+        ]
+      ]
+    },
+    {
+      "id": "ferrugem",
+      "name": "Ferrugem",
+      "wikipediaTitle": "Ferrugem_(singer)",
+      "birthYear": 1988,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 2015,
+      "photo": "/assets/singers/photos/ferrugem.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Ferrugem_2022.jpg/330px-Ferrugem_2022.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Ferrugem_(cantor)"
+        ]
+      ]
+    },
+    {
+      "id": "luan-santana",
+      "name": "Luan Santana",
+      "wikipediaTitle": "Luan_Santana",
+      "birthYear": 1991,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 2009,
+      "photo": "/assets/singers/photos/luan-santana.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/2Z9A7852.jpg/330px-2Z9A7852.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Luan_Santana"
+        ]
+      ]
+    },
+    {
+      "id": "gusttavo-lima",
+      "name": "Gusttavo Lima",
+      "wikipediaTitle": "Gusttavo_Lima",
+      "birthYear": 1989,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 2009,
+      "photo": "/assets/singers/photos/gusttavo-lima.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Gustavo_Lima_2021.jpg/330px-Gustavo_Lima_2021.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Gusttavo_Lima"
+        ]
+      ]
+    },
+    {
+      "id": "michel-telo",
+      "name": "Michel Teló",
+      "wikipediaTitle": "Michel_Teló",
+      "birthYear": 1981,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 2009,
+      "photo": "/assets/singers/photos/michel-telo.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Michel_Tel%C3%B3.jpg/330px-Michel_Tel%C3%B3.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Michel_Teló"
+        ]
+      ]
+    },
+    {
+      "id": "zeze-di-camargo",
+      "name": "Zezé Di Camargo",
+      "wikipediaTitle": "Zezé_Di_Camargo_&_Luciano",
+      "birthYear": 1962,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 1991,
+      "photo": "/assets/singers/photos/zeze-di-camargo.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Zeze_di_Camargo_e_Luciano-028_%2815694097364%29.jpg/330px-Zeze_di_Camargo_e_Luciano-028_%2815694097364%29.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Zezé_Di_Camargo"
+        ]
+      ]
+    },
+    {
+      "id": "luciano",
+      "name": "Luciano",
+      "wikipediaTitle": "Luciano_Camargo",
+      "birthYear": 1973,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 1991,
+      "photo": "/assets/singers/photos/luciano.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Luciano_Camargo_no_A_Elimina%C3%A7%C3%A3o_em_2021.png/330px-Luciano_Camargo_no_A_Elimina%C3%A7%C3%A3o_em_2021.png",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Luciano_Camargo"
+        ]
+      ]
+    },
+    {
+      "id": "leonardo",
+      "name": "Leonardo",
+      "wikipediaTitle": "Leonardo_(Brazilian_singer)",
+      "birthYear": 1963,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 1995,
+      "photo": "/assets/singers/photos/leonardo.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Festa_da_virada_na_Beira_Rio_%282023_-_2024%29_04_%28cropped%29.jpg/330px-Festa_da_virada_na_Beira_Rio_%282023_-_2024%29_04_%28cropped%29.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Leonardo_(cantor)"
+        ]
+      ]
+    },
+    {
+      "id": "daniel",
+      "name": "Daniel",
+      "wikipediaTitle": "Daniel_(Brazilian_singer)",
+      "birthYear": 1968,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 1998,
+      "photo": "/assets/singers/photos/daniel.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Daniel_em_abril_de_2018_%28cropped%29.jpg/330px-Daniel_em_abril_de_2018_%28cropped%29.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Daniel_(cantor)"
+        ]
+      ]
+    },
+    {
+      "id": "chitaozinho",
+      "name": "Chitãozinho",
+      "wikipediaTitle": "Chitãozinho_&_Xororó",
+      "birthYear": 1954,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 1970,
+      "photo": "/assets/singers/photos/chitaozinho.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Chit%C3%A3ozinho_e_Xoror%C3%B3_%2820058650421%29.jpg/330px-Chit%C3%A3ozinho_e_Xoror%C3%B3_%2820058650421%29.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Chitãozinho"
+        ]
+      ]
+    },
+    {
+      "id": "xororo",
+      "name": "Xororó",
+      "wikipediaTitle": "Chitãozinho_&_Xororó",
+      "birthYear": 1957,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 1970,
+      "photo": "/assets/singers/photos/xororo.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Chit%C3%A3ozinho_e_Xoror%C3%B3_%2820058650421%29.jpg/330px-Chit%C3%A3ozinho_e_Xoror%C3%B3_%2820058650421%29.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Xororó"
+        ]
+      ]
+    },
+    {
+      "id": "bruno-bruno-and-marrone",
+      "name": "Bruno (Bruno & Marrone)",
+      "wikipediaTitle": "Bruno_&_Marrone",
+      "birthYear": 1969,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 1994,
+      "photo": "/assets/singers/photos/bruno-bruno-and-marrone.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Show_-_Bruno_e_Marrone_-_Chit%C3%A3ozinho_e_Xororo-010_%2819747842906%29.jpg/330px-Show_-_Bruno_e_Marrone_-_Chit%C3%A3ozinho_e_Xororo-010_%2819747842906%29.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Bruno_(cantor)"
+        ]
+      ]
+    },
+    {
+      "id": "marrone",
+      "name": "Marrone",
+      "wikipediaTitle": "Bruno_&_Marrone",
+      "birthYear": 1964,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 1994,
+      "photo": "/assets/singers/photos/marrone.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Show_-_Bruno_e_Marrone_-_Chit%C3%A3ozinho_e_Xororo-010_%2819747842906%29.jpg/330px-Show_-_Bruno_e_Marrone_-_Chit%C3%A3ozinho_e_Xororo-010_%2819747842906%29.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Marrone"
+        ]
+      ]
+    },
+    {
+      "id": "eduardo-costa",
+      "name": "Eduardo Costa",
+      "wikipediaTitle": "Eduardo_Costa_(cantor)",
+      "birthYear": 1979,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 2003,
+      "photo": "/assets/singers/photos/eduardo-costa.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Eduardo_Costa_2025.jpg/330px-Eduardo_Costa_2025.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Eduardo_Costa"
+        ]
+      ]
+    },
+    {
+      "id": "cristiano-araujo",
+      "name": "Cristiano Araújo",
+      "wikipediaTitle": "Cristiano_Araújo",
+      "birthYear": 1986,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 2011,
+      "photo": "/assets/singers/photos/cristiano-araujo.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Crisaraujo_fanfest.JPG/330px-Crisaraujo_fanfest.JPG",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Cristiano_Araújo"
+        ]
+      ]
+    },
+    {
+      "id": "jorge-jorge-and-mateus",
+      "name": "Jorge (Jorge & Mateus)",
+      "wikipediaTitle": "Jorge_&_Mateus",
+      "birthYear": 1982,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 2007,
+      "photo": "/assets/singers/photos/jorge-jorge-and-mateus.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Jorge_%26_Mateus_show_na_Bahia.jpg/330px-Jorge_%26_Mateus_show_na_Bahia.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Jorge_&_Mateus"
+        ]
+      ]
+    },
+    {
+      "id": "mateus-jorge-and-mateus",
+      "name": "Mateus (Jorge & Mateus)",
+      "wikipediaTitle": "Jorge_&_Mateus",
+      "birthYear": 1986,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 2007,
+      "photo": "/assets/singers/photos/mateus-jorge-and-mateus.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Jorge_%26_Mateus_show_na_Bahia.jpg/330px-Jorge_%26_Mateus_show_na_Bahia.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Jorge_&_Mateus"
+        ]
+      ]
+    },
+    {
+      "id": "wesley-safadao",
+      "name": "Wesley Safadão",
+      "wikipediaTitle": "Wesley_Safadão",
+      "birthYear": 1988,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 2015,
+      "photo": "/assets/singers/photos/wesley-safadao.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Wesley_Safad%C3%A3o_Citibank_Hall_2017_%2836674588052%29_%28cropped%29.jpg/330px-Wesley_Safad%C3%A3o_Citibank_Hall_2017_%2836674588052%29_%28cropped%29.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Wesley_Safadão"
+        ]
+      ]
+    },
+    {
+      "id": "gustavo-mioto",
+      "name": "Gustavo Mioto",
+      "wikipediaTitle": "Gustavo_Mioto",
+      "birthYear": 1997,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 2012,
+      "photo": "/assets/singers/photos/gustavo-mioto.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Jaguari%C3%BAna_Rodeo_Festival_2018_-_Gustavo_Mioto.jpg/330px-Jaguari%C3%BAna_Rodeo_Festival_2018_-_Gustavo_Mioto.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Gustavo_Mioto"
+        ]
+      ]
+    },
+    {
+      "id": "ze-neto",
+      "name": "Zé Neto",
+      "wikipediaTitle": "Zé_Neto_&_Cristiano",
+      "birthYear": 1990,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 2012,
+      "photo": "/assets/singers/photos/ze-neto.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Ze_Neto_e_Cristiano_2026.png/330px-Ze_Neto_e_Cristiano_2026.png",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Zé_Neto_&_Cristiano"
+        ]
+      ]
+    },
+    {
+      "id": "cristiano-ze-neto-and-cristiano",
+      "name": "Cristiano (Zé Neto & Cristiano)",
+      "wikipediaTitle": "Zé_Neto_&_Cristiano",
+      "birthYear": 1988,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 2012,
+      "photo": "/assets/singers/photos/cristiano-ze-neto-and-cristiano.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Ze_Neto_e_Cristiano_2026.png/330px-Ze_Neto_e_Cristiano_2026.png",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Zé_Neto_&_Cristiano"
+        ]
+      ]
+    },
+    {
+      "id": "henrique-henrique-and-juliano",
+      "name": "Henrique (Henrique & Juliano)",
+      "wikipediaTitle": "Henrique_&_Juliano",
+      "birthYear": 1989,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 2012,
+      "photo": "/assets/singers/photos/henrique-henrique-and-juliano.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Henrique_%26_Juliano_-_Citibank_Hall_%2838306450541%29.jpg/330px-Henrique_%26_Juliano_-_Citibank_Hall_%2838306450541%29.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Henrique_&_Juliano"
+        ]
+      ]
+    },
+    {
+      "id": "juliano-henrique-and-juliano",
+      "name": "Juliano (Henrique & Juliano)",
+      "wikipediaTitle": "Henrique_&_Juliano",
+      "birthYear": 1990,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 2012,
+      "photo": "/assets/singers/photos/juliano-henrique-and-juliano.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Henrique_%26_Juliano_-_Citibank_Hall_%2838306450541%29.jpg/330px-Henrique_%26_Juliano_-_Citibank_Hall_%2838306450541%29.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Henrique_&_Juliano"
+        ]
+      ]
+    },
+    {
+      "id": "alok",
+      "name": "Alok",
+      "wikipediaTitle": "Alok_(DJ)",
+      "birthYear": 1991,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 2008,
+      "photo": "/assets/singers/photos/alok.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Alok_-_Lady_Night.png/330px-Alok_-_Lady_Night.png",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Alok"
+        ]
+      ]
+    },
+    {
+      "id": "mc-kevinho",
+      "name": "MC Kevinho",
+      "wikipediaTitle": "Kevinho",
+      "birthYear": 1998,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": null,
+      "photo": "/assets/singers/photos/mc-kevinho.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Kevinho_2019.jpg/330px-Kevinho_2019.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "MC_Kevinho"
+        ]
+      ]
+    },
+    {
+      "id": "mc-livinho",
+      "name": "MC Livinho",
+      "wikipediaTitle": "MC_Livinho",
+      "birthYear": 1994,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": null,
+      "photo": "/assets/singers/photos/mc-livinho.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Mc_Livinho_mostra_o_shape.2.jpg/330px-Mc_Livinho_mostra_o_shape.2.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "MC_Livinho"
+        ]
+      ]
+    },
+    {
+      "id": "mc-hariel",
+      "name": "MC Hariel",
+      "wikipediaTitle": "MC_Hariel",
+      "birthYear": 1997,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": null,
+      "photo": "/assets/singers/photos/mc-hariel.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/MC_Hariel.jpg/330px-MC_Hariel.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Hariel"
+        ]
+      ]
+    },
+    {
+      "id": "mc-ryan-sp",
+      "name": "MC Ryan SP",
+      "wikipediaTitle": "MC_Ryan_SP",
+      "birthYear": 2001,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": null,
+      "photo": "/assets/singers/photos/mc-ryan-sp.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/MC_Ryan_SP.png/330px-MC_Ryan_SP.png",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "MC_Ryan_SP"
+        ]
+      ]
+    },
+    {
+      "id": "emicida",
+      "name": "Emicida",
+      "wikipediaTitle": "Emicida",
+      "birthYear": 1985,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 2009,
+      "photo": "/assets/singers/photos/emicida.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Emicida_Festival_Sensacional_2020.jpg/330px-Emicida_Festival_Sensacional_2020.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Emicida"
+        ]
+      ]
+    },
+    {
+      "id": "criolo",
+      "name": "Criolo",
+      "wikipediaTitle": "Criolo",
+      "birthYear": 1975,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 2006,
+      "photo": "/assets/singers/photos/criolo.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/25o_Premio_da_Musica_Brasileira_%2814004576099%29.jpg/330px-25o_Premio_da_Musica_Brasileira_%2814004576099%29.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Criolo"
+        ]
+      ]
+    },
+    {
+      "id": "mano-brown",
+      "name": "Mano Brown",
+      "wikipediaTitle": "Mano_Brown",
+      "birthYear": 1970,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 2016,
+      "photo": "/assets/singers/photos/mano-brown.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Mano_Brown%2C_June_2025.jpg/330px-Mano_Brown%2C_June_2025.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Mano_Brown"
+        ]
+      ]
+    },
+    {
+      "id": "gabriel-o-pensador",
+      "name": "Gabriel o Pensador",
+      "wikipediaTitle": "Gabriel_o_Pensador",
+      "birthYear": 1974,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 1993,
+      "photo": "/assets/singers/photos/gabriel-o-pensador.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Gabriel_o_Pensador.jpg/330px-Gabriel_o_Pensador.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Gabriel_o_Pensador"
+        ]
+      ]
+    },
+    {
+      "id": "projota",
+      "name": "Projota",
+      "wikipediaTitle": "Projota",
+      "birthYear": 1986,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 2014,
+      "photo": "/assets/singers/photos/projota.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Projota_Divulgacao_Clipe_09_Final_.jpg/330px-Projota_Divulgacao_Clipe_09_Final_.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Projota"
+        ]
+      ]
+    },
+    {
+      "id": "fagner",
+      "name": "Fagner",
+      "wikipediaTitle": "Raimundo_Fagner",
+      "birthYear": 1949,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 1973,
+      "photo": "/assets/singers/photos/fagner.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/A%C3%A9cio_Neves_na_Feira_de_S%C3%A3o_Cristov%C3%A3o_2_%28cropped%29.jpg/330px-A%C3%A9cio_Neves_na_Feira_de_S%C3%A3o_Cristov%C3%A3o_2_%28cropped%29.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Raimundo_Fagner"
+        ]
+      ]
+    },
+    {
+      "id": "madonna",
+      "name": "Madonna",
+      "wikipediaTitle": "Madonna_(entertainer)",
+      "birthYear": 1958,
+      "group": null,
+      "netWorthMillions": 300,
+      "debutYear": 1983,
+      "photo": "/assets/singers/photos/madonna.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/MadonnaO2171023_%2897_of_133%29_%2853269593787%29_%28cropped%29.jpg/330px-MadonnaO2171023_%2897_of_133%29_%2853269593787%29_%28cropped%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "beyonce",
+      "name": "Beyoncé",
+      "wikipediaTitle": "Beyoncé",
+      "birthYear": 1981,
+      "group": "Destiny's Child",
+      "netWorthMillions": 200,
+      "debutYear": 2003,
+      "photo": "/assets/singers/photos/beyonce.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Beyonc%C3%A9_-_Tottenham_Hotspur_Stadium_-_1st_June_2023_%2810_of_118%29_%2852946364598%29_%28best_crop%29.jpg/330px-Beyonc%C3%A9_-_Tottenham_Hotspur_Stadium_-_1st_June_2023_%2810_of_118%29_%2852946364598%29_%28best_crop%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "taylor-swift",
+      "name": "Taylor Swift",
+      "wikipediaTitle": "Taylor_Swift",
+      "birthYear": 1989,
+      "group": null,
+      "netWorthMillions": 200,
+      "debutYear": 2006,
+      "photo": "/assets/singers/photos/taylor-swift.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Taylor_Swift_at_the_2023_MTV_Video_Music_Awards_%283%29.png/330px-Taylor_Swift_at_the_2023_MTV_Video_Music_Awards_%283%29.png",
+      "photoOk": true
+    },
+    {
+      "id": "rihanna",
+      "name": "Rihanna",
+      "wikipediaTitle": "Rihanna",
+      "birthYear": 1988,
+      "group": null,
+      "netWorthMillions": 250,
+      "debutYear": 2005,
+      "photo": "/assets/singers/photos/rihanna.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Rihanna_Fenty_2018.png/330px-Rihanna_Fenty_2018.png",
+      "photoOk": true
+    },
+    {
+      "id": "lady-gaga",
+      "name": "Lady Gaga",
+      "wikipediaTitle": "Lady_Gaga",
+      "birthYear": 1986,
+      "group": null,
+      "netWorthMillions": 170,
+      "debutYear": 2008,
+      "photo": "/assets/singers/photos/lady-gaga.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Lady_Gaga_at_Joe_Biden%27s_inauguration_%28cropped_5%29.jpg/330px-Lady_Gaga_at_Joe_Biden%27s_inauguration_%28cropped_5%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "adele",
+      "name": "Adele",
+      "wikipediaTitle": "Adele",
+      "birthYear": 1988,
+      "group": null,
+      "netWorthMillions": 120,
+      "debutYear": 2008,
+      "photo": "/assets/singers/photos/adele.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Adele_2016.jpg/330px-Adele_2016.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "whitney-houston",
+      "name": "Whitney Houston",
+      "wikipediaTitle": "Whitney_Houston",
+      "birthYear": 1963,
+      "group": null,
+      "netWorthMillions": 200,
+      "debutYear": 1985,
+      "photo": "/assets/singers/photos/whitney-houston.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Whitney_Houston_%28cropped3%29.JPEG/330px-Whitney_Houston_%28cropped3%29.JPEG",
+      "photoOk": true
+    },
+    {
+      "id": "mariah-carey",
+      "name": "Mariah Carey",
+      "wikipediaTitle": "Mariah_Carey",
+      "birthYear": 1969,
+      "group": null,
+      "netWorthMillions": 200,
+      "debutYear": 1990,
+      "photo": "/assets/singers/photos/mariah-carey.jpg",
+      "photoSource": "https://upload.wikimedia.org/wikipedia/commons/2/22/Mariah_Carey_Library_of_Congress_2023_1_Cropped_3.png",
+      "photoOk": true
+    },
+    {
+      "id": "celine-dion",
+      "name": "Celine Dion",
+      "wikipediaTitle": "Celine_Dion",
+      "birthYear": 1968,
+      "group": null,
+      "netWorthMillions": 200,
+      "debutYear": 1981,
+      "photo": "/assets/singers/photos/celine-dion.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/C%C3%A9line_Dion_2012.jpg/330px-C%C3%A9line_Dion_2012.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "britney-spears",
+      "name": "Britney Spears",
+      "wikipediaTitle": "Britney_Spears",
+      "birthYear": 1981,
+      "group": null,
+      "netWorthMillions": 100,
+      "debutYear": 1999,
+      "photo": "/assets/singers/photos/britney-spears.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Britney_Spears_2013_%28Straighten_Crop%29.jpg/330px-Britney_Spears_2013_%28Straighten_Crop%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "christina-aguilera",
+      "name": "Christina Aguilera",
+      "wikipediaTitle": "Christina_Aguilera",
+      "birthYear": 1980,
+      "group": null,
+      "netWorthMillions": 75,
+      "debutYear": 1999,
+      "photo": "/assets/singers/photos/christina-aguilera.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Christina_Aguilera_2019_Disney_Legends_Awards_Ceremony_D23_EXPO_2019_%2851440742748%29_%28cropped3%29.jpg/330px-Christina_Aguilera_2019_Disney_Legends_Awards_Ceremony_D23_EXPO_2019_%2851440742748%29_%28cropped3%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "shakira",
+      "name": "Shakira",
+      "wikipediaTitle": "Shakira",
+      "birthYear": 1977,
+      "group": null,
+      "netWorthMillions": 95,
+      "debutYear": 1991,
+      "photo": "/assets/singers/photos/shakira.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/2023-11-16_Gala_de_los_Latin_Grammy%2C_03_%28cropped%2902.jpg/330px-2023-11-16_Gala_de_los_Latin_Grammy%2C_03_%28cropped%2902.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "jennifer-lopez",
+      "name": "Jennifer Lopez",
+      "wikipediaTitle": "Jennifer_Lopez",
+      "birthYear": 1969,
+      "group": null,
+      "netWorthMillions": 80,
+      "debutYear": 1999,
+      "photo": "/assets/singers/photos/jennifer-lopez.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Jennifer_Lopez_at_the_2025_Sundance_Film_Festival_%28cropped_3%29.jpg/330px-Jennifer_Lopez_at_the_2025_Sundance_Film_Festival_%28cropped_3%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "alicia-keys",
+      "name": "Alicia Keys",
+      "wikipediaTitle": "Alicia_Keys",
+      "birthYear": 1981,
+      "group": null,
+      "netWorthMillions": 65,
+      "debutYear": 2001,
+      "photo": "/assets/singers/photos/alicia-keys.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Alicia_Keys_%282025%29.jpg/330px-Alicia_Keys_%282025%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "amy-winehouse",
+      "name": "Amy Winehouse",
+      "wikipediaTitle": "Amy_Winehouse",
+      "birthYear": 1983,
+      "group": null,
+      "netWorthMillions": 30,
+      "debutYear": 2003,
+      "photo": "/assets/singers/photos/amy-winehouse.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Amy_Winehouse_f4962007_crop.jpg/330px-Amy_Winehouse_f4962007_crop.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "tina-turner",
+      "name": "Tina Turner",
+      "wikipediaTitle": "Tina_Turner",
+      "birthYear": 1939,
+      "group": null,
+      "netWorthMillions": 100,
+      "debutYear": 1974,
+      "photo": "/assets/singers/photos/tina-turner.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Tina_Turner_Breaks_All_the_Rules.png/330px-Tina_Turner_Breaks_All_the_Rules.png",
+      "photoOk": true
+    },
+    {
+      "id": "aretha-franklin",
+      "name": "Aretha Franklin",
+      "wikipediaTitle": "Aretha_Franklin",
+      "birthYear": 1942,
+      "group": null,
+      "netWorthMillions": 75,
+      "debutYear": 1961,
+      "photo": "/assets/singers/photos/aretha-franklin.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Aretha_Franklin_1968.jpg/330px-Aretha_Franklin_1968.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "diana-ross",
+      "name": "Diana Ross",
+      "wikipediaTitle": "Diana_Ross",
+      "birthYear": 1944,
+      "group": "The Supremes",
+      "netWorthMillions": 100,
+      "debutYear": 1970,
+      "photo": "/assets/singers/photos/diana-ross.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/DRossLongleat010722_%289_of_43%29_%2852189231585%29_%28cropped%29.jpg/330px-DRossLongleat010722_%289_of_43%29_%2852189231585%29_%28cropped%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "cher",
+      "name": "Cher",
+      "wikipediaTitle": "Cher",
+      "birthYear": 1946,
+      "group": null,
+      "netWorthMillions": 100,
+      "debutYear": 1965,
+      "photo": "/assets/singers/photos/cher.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Cher_in_2019_cropped.jpg/330px-Cher_in_2019_cropped.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "barbra-streisand",
+      "name": "Barbra Streisand",
+      "wikipediaTitle": "Barbra_Streisand",
+      "birthYear": 1942,
+      "group": null,
+      "netWorthMillions": 150,
+      "debutYear": 1963,
+      "photo": "/assets/singers/photos/barbra-streisand.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Barbra_Streisand_with_Francis_Collins_and_Anthony_Fauci_%2827806589237%29_%28cropped%29.jpg/330px-Barbra_Streisand_with_Francis_Collins_and_Anthony_Fauci_%2827806589237%29_%28cropped%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "dolly-parton",
+      "name": "Dolly Parton",
+      "wikipediaTitle": "Dolly_Parton",
+      "birthYear": 1946,
+      "group": null,
+      "netWorthMillions": 100,
+      "debutYear": 1967,
+      "photo": "/assets/singers/photos/dolly-parton.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Young-Dolly-Parton_%28higher_quality_scan%29_%28cropped%29.jpg/330px-Young-Dolly-Parton_%28higher_quality_scan%29_%28cropped%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "lana-del-rey",
+      "name": "Lana Del Rey",
+      "wikipediaTitle": "Lana_Del_Rey",
+      "birthYear": 1985,
+      "group": null,
+      "netWorthMillions": 25,
+      "debutYear": 2010,
+      "photo": "/assets/singers/photos/lana-del-rey.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/LanaDRPrimavera310524_%2832_of_147%29_%2853765476960%29_%28cropped%29.jpg/330px-LanaDRPrimavera310524_%2832_of_147%29_%2853765476960%29_%28cropped%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "miley-cyrus",
+      "name": "Miley Cyrus",
+      "wikipediaTitle": "Miley_Cyrus",
+      "birthYear": 1992,
+      "group": null,
+      "netWorthMillions": 55,
+      "debutYear": 2007,
+      "photo": "/assets/singers/photos/miley-cyrus.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Miley_Cyrus_Primavera19_-226_%2848986293772%29_%28cropped%29.jpg/330px-Miley_Cyrus_Primavera19_-226_%2848986293772%29_%28cropped%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "ariana-grande",
+      "name": "Ariana Grande",
+      "wikipediaTitle": "Ariana_Grande",
+      "birthYear": 1993,
+      "group": null,
+      "netWorthMillions": 80,
+      "debutYear": 2013,
+      "photo": "/assets/singers/photos/ariana-grande.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/ArianaGrande-byPhilipRomano6_%28crop_1%29.jpg/330px-ArianaGrande-byPhilipRomano6_%28crop_1%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "selena-gomez",
+      "name": "Selena Gomez",
+      "wikipediaTitle": "Selena_Gomez",
+      "birthYear": 1992,
+      "group": "Selena Gomez & the Scene",
+      "netWorthMillions": 30,
+      "debutYear": 2009,
+      "photo": "/assets/singers/photos/selena-gomez.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Selena_Gomez_at_the_2024_Toronto_International_Film_Festival_10_%28cropped%29.jpg/330px-Selena_Gomez_at_the_2024_Toronto_International_Film_Festival_10_%28cropped%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "demi-lovato",
+      "name": "Demi Lovato",
+      "wikipediaTitle": "Demi_Lovato",
+      "birthYear": 1992,
+      "group": null,
+      "netWorthMillions": 25,
+      "debutYear": 2008,
+      "photo": "/assets/singers/photos/demi-lovato.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Demi_Lovato_%28Red_carpet%29_-_Global_Citizen_Festival_Hamburg_06.jpg/330px-Demi_Lovato_%28Red_carpet%29_-_Global_Citizen_Festival_Hamburg_06.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "katy-perry",
+      "name": "Katy Perry",
+      "wikipediaTitle": "Katy_Perry",
+      "birthYear": 1984,
+      "group": null,
+      "netWorthMillions": 100,
+      "debutYear": 2001,
+      "photo": "/assets/singers/photos/katy-perry.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Katy_Perry_2026_Tribeca_Film_Festival_%28cropped%29.jpg/330px-Katy_Perry_2026_Tribeca_Film_Festival_%28cropped%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "billie-eilish",
+      "name": "Billie Eilish",
+      "wikipediaTitle": "Billie_Eilish",
+      "birthYear": 2001,
+      "group": null,
+      "netWorthMillions": 35,
+      "debutYear": 2019,
+      "photo": "/assets/singers/photos/billie-eilish.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/BillieEilishO2140725-39_-_54665577407_%28cropped%29.jpg/330px-BillieEilishO2140725-39_-_54665577407_%28cropped%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "olivia-rodrigo",
+      "name": "Olivia Rodrigo",
+      "wikipediaTitle": "Olivia_Rodrigo",
+      "birthYear": 2003,
+      "group": null,
+      "netWorthMillions": 20,
+      "debutYear": 2021,
+      "photo": "/assets/singers/photos/olivia-rodrigo.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Glasto2025-546_%28cropped%29_2.jpg/330px-Glasto2025-546_%28cropped%29_2.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "dua-lipa",
+      "name": "Dua Lipa",
+      "wikipediaTitle": "Dua_Lipa",
+      "birthYear": 1995,
+      "group": null,
+      "netWorthMillions": 40,
+      "debutYear": 2017,
+      "photo": "/assets/singers/photos/dua-lipa.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Dua_Lipa-69798_%28cropped%29.jpg/330px-Dua_Lipa-69798_%28cropped%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "sabrina-carpenter",
+      "name": "Sabrina Carpenter",
+      "wikipediaTitle": "Sabrina_Carpenter",
+      "birthYear": 1999,
+      "group": null,
+      "netWorthMillions": 15,
+      "debutYear": 2015,
+      "photo": "/assets/singers/photos/sabrina-carpenter.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Sabrina_Carpenter_-_O2_Arena_2025_-_086_%28cropped_2%29.jpg/330px-Sabrina_Carpenter_-_O2_Arena_2025_-_086_%28cropped_2%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "sia",
+      "name": "Sia",
+      "wikipediaTitle": "Sia_(musician)",
+      "birthYear": 1975,
+      "group": null,
+      "netWorthMillions": 25,
+      "debutYear": 1997,
+      "photo": "/assets/singers/photos/sia.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Sia_%28cropped_2%29.jpg/330px-Sia_%28cropped_2%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "p-nk",
+      "name": "P!nk",
+      "wikipediaTitle": "Pink_(singer)",
+      "birthYear": 1979,
+      "group": null,
+      "netWorthMillions": 90,
+      "debutYear": 2000,
+      "photo": "/assets/singers/photos/p-nk.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/PinkSpurs160624_%2833_of_156%29_%28cropped%29.jpg/330px-PinkSpurs160624_%2833_of_156%29_%28cropped%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "avril-lavigne",
+      "name": "Avril Lavigne",
+      "wikipediaTitle": "Avril_Lavigne",
+      "birthYear": 1984,
+      "group": null,
+      "netWorthMillions": 40,
+      "debutYear": 2002,
+      "photo": "/assets/singers/photos/avril-lavigne.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Glaston2024_2806_300624_%28129_of_173%29_%28cropped%29.jpg/330px-Glaston2024_2806_300624_%28129_of_173%29_%28cropped%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "gwen-stefani",
+      "name": "Gwen Stefani",
+      "wikipediaTitle": "Gwen_Stefani",
+      "birthYear": 1969,
+      "group": "No Doubt",
+      "netWorthMillions": 60,
+      "debutYear": 2004,
+      "photo": "/assets/singers/photos/gwen-stefani.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Barack_Obama_and_Gwen_Stefani_State_Dinner_performance_%28cropped%29_%28cropped%29.jpg/330px-Barack_Obama_and_Gwen_Stefani_State_Dinner_performance_%28cropped%29_%28cropped%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "alanis-morissette",
+      "name": "Alanis Morissette",
+      "wikipediaTitle": "Alanis_Morissette",
+      "birthYear": 1974,
+      "group": null,
+      "netWorthMillions": 75,
+      "debutYear": 1991,
+      "photo": "/assets/singers/photos/alanis-morissette.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Glasto_2025_%2846%29_-_Alanis_Morissette_%28cropped%29.jpg/330px-Glasto_2025_%2846%29_-_Alanis_Morissette_%28cropped%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "sheryl-crow",
+      "name": "Sheryl Crow",
+      "wikipediaTitle": "Sheryl_Crow",
+      "birthYear": 1962,
+      "group": null,
+      "netWorthMillions": 35,
+      "debutYear": 1993,
+      "photo": "/assets/singers/photos/sheryl-crow.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Katherine_Clark_and_Sheryl_Crow_Grammy_Event_%28cropped%29.jpg/330px-Katherine_Clark_and_Sheryl_Crow_Grammy_Event_%28cropped%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "norah-jones",
+      "name": "Norah Jones",
+      "wikipediaTitle": "Norah_Jones",
+      "birthYear": 1979,
+      "group": null,
+      "netWorthMillions": 50,
+      "debutYear": 2002,
+      "photo": "/assets/singers/photos/norah-jones.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/NorahJones-byPhilipRomano3.jpg/330px-NorahJones-byPhilipRomano3.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "etta-james",
+      "name": "Etta James",
+      "wikipediaTitle": "Etta_James",
+      "birthYear": 1938,
+      "group": null,
+      "netWorthMillions": 30,
+      "debutYear": 1960,
+      "photo": "/assets/singers/photos/etta-james.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Etta_James04.JPG/330px-Etta_James04.JPG",
+      "photoOk": true
+    },
+    {
+      "id": "nina-simone",
+      "name": "Nina Simone",
+      "wikipediaTitle": "Nina_Simone",
+      "birthYear": 1933,
+      "group": null,
+      "netWorthMillions": 20,
+      "debutYear": 1959,
+      "photo": "/assets/singers/photos/nina-simone.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Nina_Simone_-1969.jpg/330px-Nina_Simone_-1969.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "ella-fitzgerald",
+      "name": "Ella Fitzgerald",
+      "wikipediaTitle": "Ella_Fitzgerald",
+      "birthYear": 1917,
+      "group": null,
+      "netWorthMillions": 40,
+      "debutYear": 1956,
+      "photo": "/assets/singers/photos/ella-fitzgerald.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Ella_Fitzgerald_6_%28cropped%29.jpg/330px-Ella_Fitzgerald_6_%28cropped%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "billie-holiday",
+      "name": "Billie Holiday",
+      "wikipediaTitle": "Billie_Holiday",
+      "birthYear": 1915,
+      "group": null,
+      "netWorthMillions": 25,
+      "debutYear": 1952,
+      "photo": "/assets/singers/photos/billie-holiday.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Portrait_of_Billie_Holiday_and_Mister%2C_Downbeat%2C_New_York%2C_N.Y.%2C_ca._Feb._1947_%28LOC%2C_5020400274%2C_cropped%29.jpg/330px-Portrait_of_Billie_Holiday_and_Mister%2C_Downbeat%2C_New_York%2C_N.Y.%2C_ca._Feb._1947_%28LOC%2C_5020400274%2C_cropped%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "sarah-vaughan",
+      "name": "Sarah Vaughan",
+      "wikipediaTitle": "Sarah_Vaughan",
+      "birthYear": 1924,
+      "group": null,
+      "netWorthMillions": 20,
+      "debutYear": 1950,
+      "photo": "/assets/singers/photos/sarah-vaughan.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Sarah_Vaughan_-_William_P._Gottlieb_-_No._1.jpg/330px-Sarah_Vaughan_-_William_P._Gottlieb_-_No._1.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "diana-krall",
+      "name": "Diana Krall",
+      "wikipediaTitle": "Diana_Krall",
+      "birthYear": 1964,
+      "group": null,
+      "netWorthMillions": 15,
+      "debutYear": 1993,
+      "photo": "/assets/singers/photos/diana-krall.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Diana_krall.jpg/330px-Diana_krall.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "jennifer-hudson",
+      "name": "Jennifer Hudson",
+      "wikipediaTitle": "Jennifer_Hudson",
+      "birthYear": 1981,
+      "group": null,
+      "netWorthMillions": 5,
+      "debutYear": 2008,
+      "photo": "/assets/singers/photos/jennifer-hudson.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Jennifer_Hudson_at_MVAAFF_2025_%28cropped%29.jpg/330px-Jennifer_Hudson_at_MVAAFF_2025_%28cropped%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "kelly-clarkson",
+      "name": "Kelly Clarkson",
+      "wikipediaTitle": "Kelly_Clarkson",
+      "birthYear": 1982,
+      "group": null,
+      "netWorthMillions": 30,
+      "debutYear": 2003,
+      "photo": "/assets/singers/photos/kelly-clarkson.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Kelly_Clarkson_2018_DoD_Warrior_Games_Opening_Ceremony_14_-_Cropped_01.jpg/330px-Kelly_Clarkson_2018_DoD_Warrior_Games_Opening_Ceremony_14_-_Cropped_01.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "leona-lewis",
+      "name": "Leona Lewis",
+      "wikipediaTitle": "Leona_Lewis",
+      "birthYear": 1985,
+      "group": null,
+      "netWorthMillions": 20,
+      "debutYear": 2007,
+      "photo": "/assets/singers/photos/leona-lewis.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Leona_Lewis_attends_the_Premiere_of_the_Film_%22ARGYLLE%22_at_Odeon_Luxe_Leicester_Square_on_January_24%2C_2024_in_London%2C_England.jpg/330px-Leona_Lewis_attends_the_Premiere_of_the_Film_%22ARGYLLE%22_at_Odeon_Luxe_Leicester_Square_on_January_24%2C_2024_in_London%2C_England.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "jessie-j",
+      "name": "Jessie J",
+      "wikipediaTitle": "Jessie_J",
+      "birthYear": 1988,
+      "group": null,
+      "netWorthMillions": 15,
+      "debutYear": 2011,
+      "photo": "/assets/singers/photos/jessie-j.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/WEHO2022_%2852125746986%29_%28cropped%29.jpg/330px-WEHO2022_%2852125746986%29_%28cropped%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "florence-welch",
+      "name": "Florence Welch",
+      "wikipediaTitle": "Florence_Welch",
+      "birthYear": 1986,
+      "group": "Florence + The Machine",
+      "netWorthMillions": 20,
+      "debutYear": 2009,
+      "photo": "/assets/singers/photos/florence-welch.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/FlorenceRAHProms110924_%2868_of_76%29_%2853989416201%29_%28cropped%29.jpg/330px-FlorenceRAHProms110924_%2868_of_76%29_%2853989416201%29_%28cropped%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "bjork",
+      "name": "Björk",
+      "wikipediaTitle": "Björk",
+      "birthYear": 1965,
+      "group": null,
+      "netWorthMillions": 20,
+      "debutYear": 1977,
+      "photo": "/assets/singers/photos/bjork.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Bjork_Orkestral_Paris_%28cropped%29.png/330px-Bjork_Orkestral_Paris_%28cropped%29.png",
+      "photoOk": true
+    },
+    {
+      "id": "enya",
+      "name": "Enya",
+      "wikipediaTitle": "Enya",
+      "birthYear": 1961,
+      "group": null,
+      "netWorthMillions": 80,
+      "debutYear": 1987,
+      "photo": "/assets/singers/photos/enya.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Enya_-_The_Orlando_Sentinel_%281989%29_%28cropped%29.jpg/330px-Enya_-_The_Orlando_Sentinel_%281989%29_%28cropped%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "kylie-minogue",
+      "name": "Kylie Minogue",
+      "wikipediaTitle": "Kylie_Minogue",
+      "birthYear": 1968,
+      "group": null,
+      "netWorthMillions": 80,
+      "debutYear": 1988,
+      "photo": "/assets/singers/photos/kylie-minogue.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/KylieMinogue-byPhilipRomano.jpg/330px-KylieMinogue-byPhilipRomano.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "annie-lennox",
+      "name": "Annie Lennox",
+      "wikipediaTitle": "Annie_Lennox",
+      "birthYear": 1954,
+      "group": "Eurythmics",
+      "netWorthMillions": 80,
+      "debutYear": 1992,
+      "photo": "/assets/singers/photos/annie-lennox.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Annie_Lennox_March_2023.jpg/330px-Annie_Lennox_March_2023.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "cyndi-lauper",
+      "name": "Cyndi Lauper",
+      "wikipediaTitle": "Cyndi_Lauper",
+      "birthYear": 1953,
+      "group": null,
+      "netWorthMillions": 50,
+      "debutYear": 1983,
+      "photo": "/assets/singers/photos/cyndi-lauper.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Glasto24_2806_300624_%282_of_382%29_%2853837926858%29_%28cropped%29.jpg/330px-Glasto24_2806_300624_%282_of_382%29_%2853837926858%29_%28cropped%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "gloria-estefan",
+      "name": "Gloria Estefan",
+      "wikipediaTitle": "Gloria_Estefan",
+      "birthYear": 1957,
+      "group": "Miami Sound Machine",
+      "netWorthMillions": 100,
+      "debutYear": 1977,
+      "photo": "/assets/singers/photos/gloria-estefan.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Gloria_Estefan_in_2017.jpg/330px-Gloria_Estefan_in_2017.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "camila-cabello",
+      "name": "Camila Cabello",
+      "wikipediaTitle": "Camila_Cabello",
+      "birthYear": 1997,
+      "group": null,
+      "netWorthMillions": 20,
+      "debutYear": 2018,
+      "photo": "/assets/singers/photos/camila-cabello.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/27th_Latin_GRAMMY_Awards_-_Red_Carpet_0261_-_Camila_Cabello_%28cropped%29.jpg/330px-27th_Latin_GRAMMY_Awards_-_Red_Carpet_0261_-_Camila_Cabello_%28cropped%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "karol-g",
+      "name": "Karol G",
+      "wikipediaTitle": "Karol_G",
+      "birthYear": 1991,
+      "group": null,
+      "netWorthMillions": 20,
+      "debutYear": 2017,
+      "photo": "/assets/singers/photos/karol-g.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/2023-11-16_Gala_de_los_Latin_Grammy%2C_15.jpg/330px-2023-11-16_Gala_de_los_Latin_Grammy%2C_15.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "rosalia",
+      "name": "Rosalía",
+      "wikipediaTitle": "Rosalía",
+      "birthYear": 1992,
+      "group": null,
+      "netWorthMillions": 10,
+      "debutYear": 2017,
+      "photo": "/assets/singers/photos/rosalia.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/27th_Latin_GRAMMY_Awards_-_Red_Carpet_0275_-_Rosal%C3%ADa_Vila_Tobella_%28cropped_2%29.jpg/330px-27th_Latin_GRAMMY_Awards_-_Red_Carpet_0275_-_Rosal%C3%ADa_Vila_Tobella_%28cropped_2%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "becky-g",
+      "name": "Becky G",
+      "wikipediaTitle": "Becky_G",
+      "birthYear": 1997,
+      "group": null,
+      "netWorthMillions": 10,
+      "debutYear": 2013,
+      "photo": "/assets/singers/photos/becky-g.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Becky_G_2023_01.jpg/330px-Becky_G_2023_01.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "natti-natasha",
+      "name": "Natti Natasha",
+      "wikipediaTitle": "Natti_Natasha",
+      "birthYear": 1986,
+      "group": null,
+      "netWorthMillions": 5,
+      "debutYear": 2012,
+      "photo": "/assets/singers/photos/natti-natasha.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Natti_Natasha_2019.jpg/330px-Natti_Natasha_2019.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "anitta",
+      "name": "Anitta",
+      "wikipediaTitle": "Anitta_(singer)",
+      "birthYear": 1993,
+      "group": null,
+      "netWorthMillions": 15,
+      "debutYear": 2013,
+      "photo": "/assets/singers/photos/anitta.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/27th_Latin_GRAMMY_Awards_-_Red_Carpet_0163-_Anitta_%28cropped%29.jpg/330px-27th_Latin_GRAMMY_Awards_-_Red_Carpet_0163-_Anitta_%28cropped%29.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Anitta"
+        ]
+      ]
+    },
+    {
+      "id": "ludmilla",
+      "name": "Ludmilla",
+      "wikipediaTitle": "Ludmilla_(singer)",
+      "birthYear": 1995,
+      "group": null,
+      "netWorthMillions": 5,
+      "debutYear": 2014,
+      "photo": "/assets/singers/photos/ludmilla.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Ludmilla_-_TVZ_2024_%281%29.png/330px-Ludmilla_-_TVZ_2024_%281%29.png",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Ludmilla"
+        ]
+      ]
+    },
+    {
+      "id": "ivete-sangalo",
+      "name": "Ivete Sangalo",
+      "wikipediaTitle": "Ivete_Sangalo",
+      "birthYear": 1972,
+      "group": null,
+      "netWorthMillions": 20,
+      "debutYear": 1999,
+      "photo": "/assets/singers/photos/ivete-sangalo.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Ivete_Sangalo_%28Jul_2024%29.png/330px-Ivete_Sangalo_%28Jul_2024%29.png",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Ivete_Sangalo"
+        ]
+      ]
+    },
+    {
+      "id": "claudia-leitte",
+      "name": "Claudia Leitte",
+      "wikipediaTitle": "Claudia_Leitte",
+      "birthYear": 1980,
+      "group": "Babado Novo",
+      "netWorthMillions": 10,
+      "debutYear": 2003,
+      "photo": "/assets/singers/photos/claudia-leitte.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/COMBATCHY_-_Espa%C3%A7o_das_Am%C3%A9ricas_%2837663604825%29.jpg/330px-COMBATCHY_-_Espa%C3%A7o_das_Am%C3%A9ricas_%2837663604825%29.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Claudia_Leitte"
+        ]
+      ]
+    },
+    {
+      "id": "daniela-mercury",
+      "name": "Daniela Mercury",
+      "wikipediaTitle": "Daniela_Mercury",
+      "birthYear": 1965,
+      "group": null,
+      "netWorthMillions": 15,
+      "debutYear": 1991,
+      "photo": "/assets/singers/photos/daniela-mercury.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Conferencia_de_prensa_por_festival_Ac%C3%A1_Estamos_20_%28Daniela_Mercury%29.jpg/330px-Conferencia_de_prensa_por_festival_Ac%C3%A1_Estamos_20_%28Daniela_Mercury%29.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Daniela_Mercury"
+        ]
+      ]
+    },
+    {
+      "id": "marisa-monte",
+      "name": "Marisa Monte",
+      "wikipediaTitle": "Marisa_Monte",
+      "birthYear": 1967,
+      "group": null,
+      "netWorthMillions": 10,
+      "debutYear": 1989,
+      "photo": "/assets/singers/photos/marisa-monte.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Marisa_Monte_%283%29.jpg/330px-Marisa_Monte_%283%29.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Marisa_Monte"
+        ]
+      ]
+    },
+    {
+      "id": "elis-regina",
+      "name": "Elis Regina",
+      "wikipediaTitle": "Elis_Regina",
+      "birthYear": 1945,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 1961,
+      "photo": "/assets/singers/photos/elis-regina.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Elis_Regina_1965.jpg/330px-Elis_Regina_1965.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Elis_Regina"
+        ]
+      ]
+    },
+    {
+      "id": "gal-costa",
+      "name": "Gal Costa",
+      "wikipediaTitle": "Gal_Costa",
+      "birthYear": 1945,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 1969,
+      "photo": "/assets/singers/photos/gal-costa.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Gal_Costa_e_Andr%C3%A9_Midani_%28D%C3%A9cada_de_1970%29_%28cropped_2%29.jpg/330px-Gal_Costa_e_Andr%C3%A9_Midani_%28D%C3%A9cada_de_1970%29_%28cropped_2%29.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Gal_Costa"
+        ]
+      ]
+    },
+    {
+      "id": "maria-bethania",
+      "name": "Maria Bethânia",
+      "wikipediaTitle": "Maria_Bethânia",
+      "birthYear": 1946,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 1965,
+      "photo": "/assets/singers/photos/maria-bethania.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/26_Pr%C3%AAmio_da_M%C3%BAsica_Brasileira_%2818072631074%29.jpg/330px-26_Pr%C3%AAmio_da_M%C3%BAsica_Brasileira_%2818072631074%29.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Maria_Bethânia"
+        ]
+      ]
+    },
+    {
+      "id": "rita-lee",
+      "name": "Rita Lee",
+      "wikipediaTitle": "Rita_Lee",
+      "birthYear": 1947,
+      "group": "Os Mutantes",
+      "netWorthMillions": null,
+      "debutYear": 1970,
+      "photo": "/assets/singers/photos/rita-lee.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Rita_Lee_%28cropped%29.jpg/330px-Rita_Lee_%28cropped%29.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Rita_Lee"
+        ]
+      ]
+    },
+    {
+      "id": "elza-soares",
+      "name": "Elza Soares",
+      "wikipediaTitle": "Elza_Soares",
+      "birthYear": 1930,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 1960,
+      "photo": "/assets/singers/photos/elza-soares.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Elza_Soares_recebendo_o_diploma_de_Embaixatriz_do_Samba_no_Museu_da_Imagem_e_do_Sim%2C_com_Garrincha_ao_fundo_%28cropped%29.tif/lossy-page1-330px-Elza_Soares_recebendo_o_diploma_de_Embaixatriz_do_Samba_no_Museu_da_Imagem_e_do_Sim%2C_com_Garrincha_ao_fundo_%28cropped%29.tif.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Elza_Soares"
+        ]
+      ]
+    },
+    {
+      "id": "alcione",
+      "name": "Alcione",
+      "wikipediaTitle": "Alcione_(singer)",
+      "birthYear": 1947,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 1975,
+      "photo": "/assets/singers/photos/alcione.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Alcione_SJDR_2025.jpg/330px-Alcione_SJDR_2025.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Alcione_(cantora)"
+        ]
+      ]
+    },
+    {
+      "id": "beth-carvalho",
+      "name": "Beth Carvalho",
+      "wikipediaTitle": "Beth_Carvalho",
+      "birthYear": 1946,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 1965,
+      "photo": "/assets/singers/photos/beth-carvalho.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Beth_Carvalho_%282011%29.jpg/330px-Beth_Carvalho_%282011%29.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Beth_Carvalho"
+        ]
+      ]
+    },
+    {
+      "id": "clara-nunes",
+      "name": "Clara Nunes",
+      "wikipediaTitle": "Clara_Nunes",
+      "birthYear": 1942,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 1966,
+      "photo": "/assets/singers/photos/clara-nunes.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Clara_Nunes_no_Zicartola.jpg/330px-Clara_Nunes_no_Zicartola.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Clara_Nunes"
+        ]
+      ]
+    },
+    {
+      "id": "elba-ramalho",
+      "name": "Elba Ramalho",
+      "wikipediaTitle": "Elba_Ramalho",
+      "birthYear": 1951,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 1979,
+      "photo": "/assets/singers/photos/elba-ramalho.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/26_Pr%C3%AAmio_da_M%C3%BAsica_Brasileira_%2818712621331%29_%28cropped%29.jpg/330px-26_Pr%C3%AAmio_da_M%C3%BAsica_Brasileira_%2818712621331%29_%28cropped%29.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Elba_Ramalho"
+        ]
+      ]
+    },
+    {
+      "id": "fafa-de-belem",
+      "name": "Fafá de Belém",
+      "wikipediaTitle": "Fafá_de_Belém",
+      "birthYear": 1956,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 1976,
+      "photo": "/assets/singers/photos/fafa-de-belem.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Faf%C3%A1_de_Bel%C3%A9m_2022.JPG/330px-Faf%C3%A1_de_Bel%C3%A9m_2022.JPG",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Fafá_de_Belém"
+        ]
+      ]
+    },
+    {
+      "id": "simone",
+      "name": "Simone",
+      "wikipediaTitle": "Simone_Bittencourt_de_Oliveira",
+      "birthYear": 1949,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 1973,
+      "photo": "/assets/singers/photos/simone.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Simone_%28cropped%29.jpg/330px-Simone_%28cropped%29.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Simone_(cantora)"
+        ]
+      ]
+    },
+    {
+      "id": "zizi-possi",
+      "name": "Zizi Possi",
+      "wikipediaTitle": "Zizi_Possi",
+      "birthYear": 1956,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 1978,
+      "photo": "/assets/singers/photos/zizi-possi.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/IBPA_16760_-_Comemorando_seus_40_anos_de_carreira%2C_Zizi_Possi_-_2018-09-19_-_Caio_Galliucci-Divulga%C3%A7%C3%A3o_PMPA.JPG/330px-IBPA_16760_-_Comemorando_seus_40_anos_de_carreira%2C_Zizi_Possi_-_2018-09-19_-_Caio_Galliucci-Divulga%C3%A7%C3%A3o_PMPA.JPG",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Zizi_Possi"
+        ]
+      ]
+    },
+    {
+      "id": "adriana-calcanhotto",
+      "name": "Adriana Calcanhotto",
+      "wikipediaTitle": "Adriana_Calcanhotto",
+      "birthYear": 1965,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 1990,
+      "photo": "/assets/singers/photos/adriana-calcanhotto.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Adriana_Calcanhotto_2015.JPG/330px-Adriana_Calcanhotto_2015.JPG",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Adriana_Calcanhotto"
+        ]
+      ]
+    },
+    {
+      "id": "vanessa-da-mata",
+      "name": "Vanessa da Mata",
+      "wikipediaTitle": "Vanessa_da_Mata",
+      "birthYear": 1976,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 2002,
+      "photo": "/assets/singers/photos/vanessa-da-mata.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/VanessadaMata_cropped.jpg/330px-VanessadaMata_cropped.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Vanessa_da_Mata"
+        ]
+      ]
+    },
+    {
+      "id": "ana-carolina",
+      "name": "Ana Carolina",
+      "wikipediaTitle": "Ana_Carolina_(cantora)",
+      "birthYear": 1974,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 1999,
+      "photo": "/assets/singers/photos/ana-carolina.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Ana_Carolina_cropped.jpg/330px-Ana_Carolina_cropped.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Ana_Carolina"
+        ]
+      ]
+    },
+    {
+      "id": "cassia-eller",
+      "name": "Cássia Eller",
+      "wikipediaTitle": "Cássia_Eller",
+      "birthYear": 1962,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 1990,
+      "photo": "/assets/singers/photos/cassia-eller.jpg",
+      "photoSource": "https://upload.wikimedia.org/wikipedia/en/7/79/Cassia_Eller_000.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Cássia_Eller"
+        ]
+      ]
+    },
+    {
+      "id": "pitty",
+      "name": "Pitty",
+      "wikipediaTitle": "Pitty",
+      "birthYear": 1977,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 2003,
+      "photo": "/assets/singers/photos/pitty.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Pitty_cropped_01.jpg/330px-Pitty_cropped_01.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Pitty"
+        ]
+      ]
+    },
+    {
+      "id": "paula-toller",
+      "name": "Paula Toller",
+      "wikipediaTitle": "Paula_Toller",
+      "birthYear": 1962,
+      "group": "Kid Abelha",
+      "netWorthMillions": null,
+      "debutYear": 1984,
+      "photo": "/assets/singers/photos/paula-toller.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Paula_Toller_e_Bar%C3%A3o_Vermelho_Tom_Brasil_%2844300434484%29.jpg/330px-Paula_Toller_e_Bar%C3%A3o_Vermelho_Tom_Brasil_%2844300434484%29.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Paula_Toller"
+        ]
+      ]
+    },
+    {
+      "id": "fernanda-abreu",
+      "name": "Fernanda Abreu",
+      "wikipediaTitle": "Fernanda_Abreu",
+      "birthYear": 1961,
+      "group": "Blitz",
+      "netWorthMillions": null,
+      "debutYear": 1990,
+      "photo": "/assets/singers/photos/fernanda-abreu.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Fernanda_Abreu_2020.jpg/330px-Fernanda_Abreu_2020.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Fernanda_Abreu"
+        ]
+      ]
+    },
+    {
+      "id": "sandy",
+      "name": "Sandy",
+      "wikipediaTitle": "Sandy_(Brazilian_singer)",
+      "birthYear": 1983,
+      "group": "Sandy & Junior",
+      "netWorthMillions": null,
+      "debutYear": 2010,
+      "photo": "/assets/singers/photos/sandy.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Sandy_-_Tom_Brasil.jpg/330px-Sandy_-_Tom_Brasil.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Sandy_(cantora)"
+        ]
+      ]
+    },
+    {
+      "id": "wanessa-camargo",
+      "name": "Wanessa Camargo",
+      "wikipediaTitle": "Wanessa_Camargo",
+      "birthYear": 1982,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 2000,
+      "photo": "/assets/singers/photos/wanessa-camargo.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Wanessa_Camargo_at_De_Lado_com_a_Loba_2024_01.jpg/330px-Wanessa_Camargo_at_De_Lado_com_a_Loba_2024_01.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Wanessa_Camargo"
+        ]
+      ]
+    },
+    {
+      "id": "kelly-key",
+      "name": "Kelly Key",
+      "wikipediaTitle": "Kelly_Key",
+      "birthYear": 1983,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 2001,
+      "photo": "/assets/singers/photos/kelly-key.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Kelly_Key_Lemonade.jpg/330px-Kelly_Key_Lemonade.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Kelly_Key"
+        ]
+      ]
+    },
+    {
+      "id": "paula-fernandes",
+      "name": "Paula Fernandes",
+      "wikipediaTitle": "Paula_Fernandes",
+      "birthYear": 1984,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 2006,
+      "photo": "/assets/singers/photos/paula-fernandes.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Paula_Fernandes_2017.jpg/330px-Paula_Fernandes_2017.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Paula_Fernandes"
+        ]
+      ]
+    },
+    {
+      "id": "marilia-mendonca",
+      "name": "Marília Mendonça",
+      "wikipediaTitle": "Marília_Mendonça",
+      "birthYear": 1995,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 2015,
+      "photo": "/assets/singers/photos/marilia-mendonca.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Marilia_Mendonca_Pecuaria_de_Goiania_2018_2.jpg/330px-Marilia_Mendonca_Pecuaria_de_Goiania_2018_2.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Marília_Mendonça"
+        ]
+      ]
+    },
+    {
+      "id": "maiara",
+      "name": "Maiara",
+      "wikipediaTitle": "Maiara",
+      "birthYear": 1987,
+      "group": "Maiara & Maraisa",
+      "netWorthMillions": null,
+      "debutYear": 2015,
+      "photo": "/assets/singers/photos/maiara.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Maiara_%26_Maraisa_2024.jpg/330px-Maiara_%26_Maraisa_2024.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Maiara"
+        ]
+      ]
+    },
+    {
+      "id": "maraisa",
+      "name": "Maraisa",
+      "wikipediaTitle": "Maraisa",
+      "birthYear": 1987,
+      "group": "Maiara & Maraisa",
+      "netWorthMillions": null,
+      "debutYear": 2015,
+      "photo": "/assets/singers/photos/maraisa.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Maiara_%26_Maraisa_2024.jpg/330px-Maiara_%26_Maraisa_2024.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Maraisa"
+        ]
+      ]
+    },
+    {
+      "id": "simone-mendes",
+      "name": "Simone Mendes",
+      "wikipediaTitle": "Simone_Mendes",
+      "birthYear": 1984,
+      "group": "Simone & Simaria",
+      "netWorthMillions": null,
+      "debutYear": 2012,
+      "photo": "/assets/singers/photos/simone-mendes.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Simone_Mendes_Lady_Night.png/330px-Simone_Mendes_Lady_Night.png",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Simone_Mendes"
+        ]
+      ]
+    },
+    {
+      "id": "naiara-azevedo",
+      "name": "Naiara Azevedo",
+      "wikipediaTitle": "Naiara_Azevedo",
+      "birthYear": 1989,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 2016,
+      "photo": "/assets/singers/photos/naiara-azevedo.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Naiara_Azevedo_-_TVZ_2023_%281%29.png/330px-Naiara_Azevedo_-_TVZ_2023_%281%29.png",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Naiara_Azevedo"
+        ]
+      ]
+    },
+    {
+      "id": "lauana-prado",
+      "name": "Lauana Prado",
+      "wikipediaTitle": "Lauana_Prado",
+      "birthYear": 1989,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 2018,
+      "photo": "/assets/singers/photos/lauana-prado.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Lauana_Prado_%28Mar_2024%29_%28cropped%29.png/330px-Lauana_Prado_%28Mar_2024%29_%28cropped%29.png",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Lauana_Prado"
+        ]
+      ]
+    },
+    {
+      "id": "roberta-miranda",
+      "name": "Roberta Miranda",
+      "wikipediaTitle": "Roberta_Miranda",
+      "birthYear": 1956,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 1986,
+      "photo": "/assets/singers/photos/roberta-miranda.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Roberta_Miranda_-_Os_Tempos_Mudaram_.jpg/330px-Roberta_Miranda_-_Os_Tempos_Mudaram_.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Roberta_Miranda"
+        ]
+      ]
+    },
+    {
+      "id": "iza",
+      "name": "Iza",
+      "wikipediaTitle": "Iza (cantora)",
+      "birthYear": 1990,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 2018,
+      "photo": "/assets/singers/photos/iza.jpg",
+      "photoSource": "https://pt.wikipedia.org/wiki/Iza_(cantora)",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "IZA_(cantora)"
+        ]
+      ]
+    },
+    {
+      "id": "gloria-groove",
+      "name": "Gloria Groove",
+      "wikipediaTitle": "Gloria_Groove",
+      "birthYear": 1995,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 2017,
+      "photo": "/assets/singers/photos/gloria-groove.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/10_230624_-_Bruno_Figueiredo_-_SENSA_-_275_%2853011340565%29.jpg/330px-10_230624_-_Bruno_Figueiredo_-_SENSA_-_275_%2853011340565%29.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Gloria_Groove"
+        ]
+      ]
+    },
+    {
+      "id": "pabllo-vittar",
+      "name": "Pabllo Vittar",
+      "wikipediaTitle": "Pabllo_Vittar",
+      "birthYear": 1994,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 2017,
+      "photo": "/assets/singers/photos/pabllo-vittar.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Pabllo_Vittar_-_TVZ_2024_%281%29.png/330px-Pabllo_Vittar_-_TVZ_2024_%281%29.png",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Pabllo_Vittar"
+        ]
+      ]
+    },
+    {
+      "id": "liniker",
+      "name": "Liniker",
+      "wikipediaTitle": "Liniker",
+      "birthYear": 1995,
+      "group": "Liniker e os Caramelows",
+      "netWorthMillions": null,
+      "debutYear": 2016,
+      "photo": "/assets/singers/photos/liniker.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Liniker_at_Montreux_Jazz_Festival_2026_04.jpg/330px-Liniker_at_Montreux_Jazz_Festival_2026_04.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Liniker"
+        ]
+      ]
+    },
+    {
+      "id": "marina-sena",
+      "name": "Marina Sena",
+      "wikipediaTitle": "Marina_Sena",
+      "birthYear": 1996,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 2021,
+      "photo": "/assets/singers/photos/marina-sena.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/SENSACIONAL%21_2024_-_MARINA_SENA_%2854312729181%29_%28cropped%29.jpg/330px-SENSACIONAL%21_2024_-_MARINA_SENA_%2854312729181%29_%28cropped%29.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Marina_Sena"
+        ]
+      ]
+    },
+    {
+      "id": "duda-beat",
+      "name": "Duda Beat",
+      "wikipediaTitle": "Duda_Beat",
+      "birthYear": 1987,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 2018,
+      "photo": "/assets/singers/photos/duda-beat.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Duda-Beat-Durante-premiere-de-um-filme-em-Los-Angeles.jpg/330px-Duda-Beat-Durante-premiere-de-um-filme-em-Los-Angeles.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Duda_Beat"
+        ]
+      ]
+    },
+    {
+      "id": "pocah",
+      "name": "Pocah",
+      "wikipediaTitle": "Pocah",
+      "birthYear": 1994,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": null,
+      "photo": "/assets/singers/photos/pocah.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Pocah_-_TVZ_2024.png/330px-Pocah_-_TVZ_2024.png",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Pocah"
+        ]
+      ]
+    },
+    {
+      "id": "lexa",
+      "name": "Lexa",
+      "wikipediaTitle": "Lexa_(singer)",
+      "birthYear": 1995,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 2015,
+      "photo": "/assets/singers/photos/lexa.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Lexa_at_the_Lady_Night_in_2022_%2802%29.png/330px-Lexa_at_the_Lady_Night_in_2022_%2802%29.png",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Lexa"
+        ]
+      ]
+    },
+    {
+      "id": "mc-carol",
+      "name": "MC Carol",
+      "wikipediaTitle": "MC_Carol",
+      "birthYear": 1993,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": null,
+      "photo": "/assets/singers/photos/mc-carol.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Cisheterofobia_Existe_-_A_FESTA_-_MC_Linn_da_Quebrada_%26_MC_Carol_-_01.04.2017_-_%28RJ%29_%2833416465070%29.jpg/330px-Cisheterofobia_Existe_-_A_FESTA_-_MC_Linn_da_Quebrada_%26_MC_Carol_-_01.04.2017_-_%28RJ%29_%2833416465070%29.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "MC_Carol"
+        ]
+      ]
+    },
+    {
+      "id": "mc-rebecca",
+      "name": "MC Rebecca",
+      "wikipediaTitle": "MC_Rebecca",
+      "birthYear": 1998,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": null,
+      "photo": "/assets/singers/photos/mc-rebecca.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Rebecca_2022.jpg/330px-Rebecca_2022.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "MC_Rebecca"
+        ]
+      ]
+    },
+    {
+      "id": "tati-quebra-barraco",
+      "name": "Tati Quebra Barraco",
+      "wikipediaTitle": "Tati_Quebra_Barraco",
+      "birthYear": 1979,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": null,
+      "photo": "/assets/singers/photos/tati-quebra-barraco.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/TatiQuebraBarraco2021.jpg/330px-TatiQuebraBarraco2021.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Tati_Quebra_Barraco"
+        ]
+      ]
+    },
+    {
+      "id": "gaby-amarantos",
+      "name": "Gaby Amarantos",
+      "wikipediaTitle": "Gaby_Amarantos",
+      "birthYear": 1978,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 2012,
+      "photo": "/assets/singers/photos/gaby-amarantos.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Gaby_Amarantos_at_Web_Summit_Rio_2025.jpg/330px-Gaby_Amarantos_at_Web_Summit_Rio_2025.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Gaby_Amarantos"
+        ]
+      ]
+    },
+    {
+      "id": "joelma",
+      "name": "Joelma",
+      "wikipediaTitle": "Joelma_(singer)",
+      "birthYear": 1974,
+      "group": "Calypso",
+      "netWorthMillions": null,
+      "debutYear": 1999,
+      "photo": "/assets/singers/photos/joelma.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Joelma_%282020%29_%281%29.jpg/330px-Joelma_%282020%29_%281%29.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Joelma_(cantora)"
+        ]
+      ]
+    },
+    {
+      "id": "solange-almeida",
+      "name": "Solange Almeida",
+      "wikipediaTitle": "Solange_Almeida",
+      "birthYear": 1974,
+      "group": "Aviões do Forró",
+      "netWorthMillions": null,
+      "debutYear": 2016,
+      "photo": "/assets/singers/photos/solange-almeida.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Solange_Almeida_no_A_Elimina%C3%A7%C3%A3o_em_2021_%282%29.jpg/330px-Solange_Almeida_no_A_Elimina%C3%A7%C3%A3o_em_2021_%282%29.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Solange_Almeida"
+        ]
+      ]
+    },
+    {
+      "id": "maria-gadu",
+      "name": "Maria Gadú",
+      "wikipediaTitle": "Maria_Gadú",
+      "birthYear": 1986,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 2009,
+      "photo": "/assets/singers/photos/maria-gadu.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Maria_Gad%C3%BA_2018.jpg/330px-Maria_Gad%C3%BA_2018.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Maria_Gadú"
+        ]
+      ]
+    },
+    {
+      "id": "tie",
+      "name": "Tiê",
+      "wikipediaTitle": "Tiê_(singer)",
+      "birthYear": 1980,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 2009,
+      "photo": "/assets/singers/photos/tie.jpg",
+      "photoSource": null,
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Tiê"
+        ]
+      ]
+    },
+    {
+      "id": "tulipa-ruiz",
+      "name": "Tulipa Ruiz",
+      "wikipediaTitle": "Tulipa_Ruiz",
+      "birthYear": 1978,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 2010,
+      "photo": "/assets/singers/photos/tulipa-ruiz.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Tulipa_Ruiz_Virada_Sustentavel.jpg/330px-Tulipa_Ruiz_Virada_Sustentavel.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Tulipa_Ruiz"
+        ]
+      ]
+    },
+    {
+      "id": "ceu",
+      "name": "Céu",
+      "wikipediaTitle": "Céu_(singer)",
+      "birthYear": 1980,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 2005,
+      "photo": "/assets/singers/photos/ceu.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/2023-06-24_Baile_Reggae_da_C%C3%A9u_no_Festival_Sensacional%2C_26_%28C%C3%A9u%29.jpg/330px-2023-06-24_Baile_Reggae_da_C%C3%A9u_no_Festival_Sensacional%2C_26_%28C%C3%A9u%29.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Céu_(cantora)"
+        ]
+      ]
+    },
+    {
+      "id": "mallu-magalhaes",
+      "name": "Mallu Magalhães",
+      "wikipediaTitle": "Mallu_Magalhães",
+      "birthYear": 1992,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 2008,
+      "photo": "/assets/singers/photos/mallu-magalhaes.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Mallu_Magalh%C3%A3es_-_Tom_Brasil_%2836679529992%29.jpg/330px-Mallu_Magalh%C3%A3es_-_Tom_Brasil_%2836679529992%29.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Mallu_Magalhães"
+        ]
+      ]
+    },
+    {
+      "id": "roberta-sa",
+      "name": "Roberta Sá",
+      "wikipediaTitle": "Roberta_Sá",
+      "birthYear": 1980,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 2005,
+      "photo": "/assets/singers/photos/roberta-sa.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Singer%2C_Roberta_S%C3%A1.jpg/330px-Singer%2C_Roberta_S%C3%A1.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Roberta_Sá"
+        ]
+      ]
+    },
+    {
+      "id": "teresa-cristina",
+      "name": "Teresa Cristina",
+      "wikipediaTitle": "Teresa_Cristina_(singer)",
+      "birthYear": 1968,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 2002,
+      "photo": "/assets/singers/photos/teresa-cristina.jpg",
+      "photoSource": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Teresa_cristina_cantora.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Teresa_Cristina"
+        ]
+      ]
+    },
+    {
+      "id": "luedji-luna",
+      "name": "Luedji Luna",
+      "wikipediaTitle": "Luedji_Luna",
+      "birthYear": 1987,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 2017,
+      "photo": "/assets/singers/photos/luedji-luna.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Luedji_Luna_en_el_cierre_del_MICA_2023_%28cropped%29.jpg/330px-Luedji_Luna_en_el_cierre_del_MICA_2023_%28cropped%29.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Luedji_Luna"
+        ]
+      ]
+    },
+    {
+      "id": "maria-rita",
+      "name": "Maria Rita",
+      "wikipediaTitle": "Maria_Rita",
+      "birthYear": 1977,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 2003,
+      "photo": "/assets/singers/photos/maria-rita.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Maria_Rita_%40_Virada_Cultural_2009_07.jpg/330px-Maria_Rita_%40_Virada_Cultural_2009_07.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Maria_Rita"
+        ]
+      ]
+    },
+    {
+      "id": "monica-salmaso",
+      "name": "Mônica Salmaso",
+      "wikipediaTitle": "Mônica_Salmaso",
+      "birthYear": 1971,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 1995,
+      "photo": "/assets/singers/photos/monica-salmaso.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Monica_Salmaso_%282015%29.jpg/330px-Monica_Salmaso_%282015%29.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Mônica_Salmaso"
+        ]
+      ]
+    },
+    {
+      "id": "mariene-de-castro",
+      "name": "Mariene de Castro",
+      "wikipediaTitle": "Mariene_de_Castro",
+      "birthYear": 1978,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 2004,
+      "photo": "/assets/singers/photos/mariene-de-castro.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Mariene_Castro.jpg/330px-Mariene_Castro.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Mariene_de_Castro"
+        ]
+      ]
+    },
+    {
+      "id": "sandra-de-sa",
+      "name": "Sandra de Sá",
+      "wikipediaTitle": "Sandra_de_Sá",
+      "birthYear": 1955,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 1980,
+      "photo": "/assets/singers/photos/sandra-de-sa.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Sandra_de_S%C3%A1_2010_reuni%C3%A3o_no_MinC.jpg/330px-Sandra_de_S%C3%A1_2010_reuni%C3%A3o_no_MinC.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Sandra_de_Sá"
+        ]
+      ]
+    },
+    {
+      "id": "baby-do-brasil",
+      "name": "Baby do Brasil",
+      "wikipediaTitle": "Baby_do_Brasil",
+      "birthYear": 1952,
+      "group": "Novos Baianos",
+      "netWorthMillions": null,
+      "debutYear": 1978,
+      "photo": "/assets/singers/photos/baby-do-brasil.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/25o_Premio_da_Musica_Brasileira_%2814003567137%29.jpg/330px-25o_Premio_da_Musica_Brasileira_%2814003567137%29.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Baby_do_Brasil"
+        ]
+      ]
+    },
+    {
+      "id": "marina-lima",
+      "name": "Marina Lima",
+      "wikipediaTitle": "Marina_Lima",
+      "birthYear": 1955,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 1979,
+      "photo": "/assets/singers/photos/marina-lima.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Marina_lima_florianopolis_2007.jpg/330px-Marina_lima_florianopolis_2007.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Marina_Lima"
+        ]
+      ]
+    },
+    {
+      "id": "angela-ro-ro",
+      "name": "Angela Ro Ro",
+      "wikipediaTitle": "Angela_Ro_Ro",
+      "birthYear": 1949,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 1979,
+      "photo": "/assets/singers/photos/angela-ro-ro.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/26_Pr%C3%AAmio_da_M%C3%BAsica_Brasileira_%2818087963604%29.jpg/330px-26_Pr%C3%AAmio_da_M%C3%BAsica_Brasileira_%2818087963604%29.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Angela_Ro_Ro"
+        ]
+      ]
+    },
+    {
+      "id": "wanderlea",
+      "name": "Wanderléa",
+      "wikipediaTitle": "Wanderléa",
+      "birthYear": 1946,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 1963,
+      "photo": "/assets/singers/photos/wanderlea.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Wanderlea%2C_Fundo_Correio_da_Manh%C3%A3_-_2.tif/lossy-page1-330px-Wanderlea%2C_Fundo_Correio_da_Manh%C3%A3_-_2.tif.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Wanderléa"
+        ]
+      ]
+    },
+    {
+      "id": "gretchen",
+      "name": "Gretchen",
+      "wikipediaTitle": "Gretchen_(singer)",
+      "birthYear": 1959,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 1978,
+      "photo": "/assets/singers/photos/gretchen.jpg",
+      "photoSource": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Gretchen_cantora_2.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Gretchen"
+        ]
+      ]
+    },
+    {
+      "id": "perlla",
+      "name": "Perlla",
+      "wikipediaTitle": "Perlla",
+      "birthYear": 1988,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 2006,
+      "photo": "/assets/singers/photos/perlla.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Perla_Fernandes_dos_Santos_%28born_1988%29_in_the_video_%27Boas_Novas_no_Ar_-_Perlla-_22-02-2017%27.png/330px-Perla_Fernandes_dos_Santos_%28born_1988%29_in_the_video_%27Boas_Novas_no_Ar_-_Perlla-_22-02-2017%27.png",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Perlla"
+        ]
+      ]
+    },
+    {
+      "id": "melody",
+      "name": "Melody",
+      "wikipediaTitle": "Melody_(Brazilian_singer)",
+      "birthYear": 2007,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": null,
+      "photo": "/assets/singers/photos/melody.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Melody_PodDelas_2026.png/330px-Melody_PodDelas_2026.png",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Melody_(cantora)"
+        ]
+      ]
+    },
+    {
+      "id": "luisa-sonza",
+      "name": "Luísa Sonza",
+      "wikipediaTitle": "Luísa_Sonza",
+      "birthYear": 1998,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 2019,
+      "photo": "/assets/singers/photos/luisa-sonza.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/LuisaSonza_Gisele.jpg/330px-LuisaSonza_Gisele.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Luísa_Sonza"
+        ]
+      ]
+    },
+    {
+      "id": "manu-gavassi",
+      "name": "Manu Gavassi",
+      "wikipediaTitle": "Manu_Gavassi",
+      "birthYear": 1993,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 2010,
+      "photo": "/assets/singers/photos/manu-gavassi.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Manu_Gavassi_-_Festival_Grls%21_2023_%2802%29.jpg/330px-Manu_Gavassi_-_Festival_Grls%21_2023_%2802%29.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Manu_Gavassi"
+        ]
+      ]
+    },
+    {
+      "id": "priscilla",
+      "name": "Priscilla",
+      "wikipediaTitle": "Priscilla_Alcântara",
+      "birthYear": 1996,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 2008,
+      "photo": "/assets/singers/photos/priscilla.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Priscilla_Alcantara_Multishow_2026.png/330px-Priscilla_Alcantara_Multishow_2026.png",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Priscilla_Alcântara"
+        ]
+      ]
+    },
+    {
+      "id": "giulia-be",
+      "name": "Giulia Be",
+      "wikipediaTitle": "Giulia_Be",
+      "birthYear": 1999,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 2022,
+      "photo": "/assets/singers/photos/giulia-be.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Giulia_Be%2C_October_2022.jpg/330px-Giulia_Be%2C_October_2022.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Giulia_Be"
+        ]
+      ]
+    },
+    {
+      "id": "carol-biazin",
+      "name": "Carol Biazin",
+      "wikipediaTitle": "Carol_Biazin",
+      "birthYear": 1997,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 2021,
+      "photo": "/assets/singers/photos/carol-biazin.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Carol_Biazin_2023_Humor_Multishow_01.png/330px-Carol_Biazin_2023_Humor_Multishow_01.png",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Carol_Biazin"
+        ]
+      ]
+    },
+    {
+      "id": "danni-carlos",
+      "name": "Danni Carlos",
+      "wikipediaTitle": "Danni_Carlos",
+      "birthYear": 1975,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 2003,
+      "photo": "/assets/singers/photos/danni-carlos.svg",
+      "photoSource": null,
+      "photoOk": false,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Danni_Carlos"
+        ]
+      ]
+    },
+    {
+      "id": "aline-barros",
+      "name": "Aline Barros",
+      "wikipediaTitle": "Aline_Barros",
+      "birthYear": 1976,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 1995,
+      "photo": "/assets/singers/photos/aline-barros.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/2016_Aline_Barros_%28cropped%29.jpg/330px-2016_Aline_Barros_%28cropped%29.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Aline_Barros"
+        ]
+      ]
+    },
+    {
+      "id": "cassiane",
+      "name": "Cassiane",
+      "wikipediaTitle": "Cassiane",
+      "birthYear": 1973,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 1990,
+      "photo": "/assets/singers/photos/cassiane.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Cantora_Gospel_Cassiane.jpg/330px-Cantora_Gospel_Cassiane.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Cassiane"
+        ]
+      ]
+    },
+    {
+      "id": "fernanda-brum",
+      "name": "Fernanda Brum",
+      "wikipediaTitle": "Fernanda_Brum",
+      "birthYear": 1976,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 1993,
+      "photo": "/assets/singers/photos/fernanda-brum.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Fernanda_Brum_na_sess%C3%A3o_de_fotos_do_%C3%A1lbum_Som_da_Minha_Vida%2Cem_2017_%28cropped%29.jpg/330px-Fernanda_Brum_na_sess%C3%A3o_de_fotos_do_%C3%A1lbum_Som_da_Minha_Vida%2Cem_2017_%28cropped%29.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Fernanda_Brum"
+        ]
+      ]
+    },
+    {
+      "id": "gabriela-rocha",
+      "name": "Gabriela Rocha",
+      "wikipediaTitle": "Gabriela_Rocha_(singer)",
+      "birthYear": 1994,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 2012,
+      "photo": "/assets/singers/photos/gabriela-rocha.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Festival_Alterna_Olinda_2020_-_41_%28cropped%29.jpg/330px-Festival_Alterna_Olinda_2020_-_41_%28cropped%29.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Gabriela_Rocha"
+        ]
+      ]
+    },
+    {
+      "id": "bruna-karla",
+      "name": "Bruna Karla",
+      "wikipediaTitle": "Bruna_Karla",
+      "birthYear": 1989,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 2001,
+      "photo": "/assets/singers/photos/bruna-karla.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Bruna_Karla_2019.jpg/330px-Bruna_Karla_2019.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Bruna_Karla"
+        ]
+      ]
+    },
+    {
+      "id": "maren-morris",
+      "name": "Maren Morris",
+      "wikipediaTitle": "Maren_Morris",
+      "birthYear": 1990,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 2016,
+      "photo": "/assets/singers/photos/maren-morris.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Maren_Morris_at_the_2024_Toronto_International_Film_Festival_%28cropped%29.jpg/330px-Maren_Morris_at_the_2024_Toronto_International_Film_Festival_%28cropped%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "kacey-musgraves",
+      "name": "Kacey Musgraves",
+      "wikipediaTitle": "Kacey_Musgraves",
+      "birthYear": 1988,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 2007,
+      "photo": "/assets/singers/photos/kacey-musgraves.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/KaceyMRoundhouse140524_%2811%29_%2853727552385%29_%28cropped%29.jpg/330px-KaceyMRoundhouse140524_%2811%29_%2853727552385%29_%28cropped%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "carrie-underwood",
+      "name": "Carrie Underwood",
+      "wikipediaTitle": "Carrie_Underwood",
+      "birthYear": 1983,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 2005,
+      "photo": "/assets/singers/photos/carrie-underwood.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/191125_Carrie_Underwood_at_the_2019_American_Music_Awards_%28cropped%29.png/330px-191125_Carrie_Underwood_at_the_2019_American_Music_Awards_%28cropped%29.png",
+      "photoOk": true
+    },
+    {
+      "id": "shania-twain",
+      "name": "Shania Twain",
+      "wikipediaTitle": "Shania_Twain",
+      "birthYear": 1965,
+      "group": null,
+      "netWorthMillions": 100,
+      "debutYear": 1993,
+      "photo": "/assets/singers/photos/shania-twain.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Shania_Twain_Glaston2024_2806_300624_%2822_of_173%29_%2853838020769%29_%28cropped%29.jpg/330px-Shania_Twain_Glaston2024_2806_300624_%2822_of_173%29_%2853838020769%29_%28cropped%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "faith-hill",
+      "name": "Faith Hill",
+      "wikipediaTitle": "Faith_Hill",
+      "birthYear": 1967,
+      "group": null,
+      "netWorthMillions": 40,
+      "debutYear": 1993,
+      "photo": "/assets/singers/photos/faith-hill.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Faith_Hill_04.jpg/330px-Faith_Hill_04.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "reba-mcentire",
+      "name": "Reba McEntire",
+      "wikipediaTitle": "Reba_McEntire",
+      "birthYear": 1955,
+      "group": null,
+      "netWorthMillions": 75,
+      "debutYear": 1977,
+      "photo": "/assets/singers/photos/reba-mcentire.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Reba_McEntire_%2851936713933%29_%28cropped%29.jpg/330px-Reba_McEntire_%2851936713933%29_%28cropped%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "miranda-lambert",
+      "name": "Miranda Lambert",
+      "wikipediaTitle": "Miranda_Lambert",
+      "birthYear": 1983,
+      "group": null,
+      "netWorthMillions": null,
+      "debutYear": 2005,
+      "photo": "/assets/singers/photos/miranda-lambert.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Miranda-Lambert-Bandwagon-Tour-2019.jpg/330px-Miranda-Lambert-Bandwagon-Tour-2019.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "leann-rimes",
+      "name": "LeAnn Rimes",
+      "wikipediaTitle": "LeAnn_Rimes",
+      "birthYear": 1982,
+      "group": null,
+      "netWorthMillions": 40,
+      "debutYear": 1996,
+      "photo": "/assets/singers/photos/leann-rimes.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/LeAnn_Rimes_2014_Big_Apple_Awards_Gala_%281%29_%28cropped%29_%28cropped%29.png/330px-LeAnn_Rimes_2014_Big_Apple_Awards_Gala_%281%29_%28cropped%29_%28cropped%29.png",
+      "photoOk": true
+    },
+    {
+      "id": "joni-mitchell",
+      "name": "Joni Mitchell",
+      "wikipediaTitle": "Joni_Mitchell",
+      "birthYear": 1943,
+      "group": null,
+      "netWorthMillions": 20,
+      "debutYear": 1968,
+      "photo": "/assets/singers/photos/joni-mitchell.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Joni_Mitchell_2021_Kennedy_Center_Honors_%28cropped%29.jpg/330px-Joni_Mitchell_2021_Kennedy_Center_Honors_%28cropped%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "joan-baez",
+      "name": "Joan Baez",
+      "wikipediaTitle": "Joan_Baez",
+      "birthYear": 1941,
+      "group": null,
+      "netWorthMillions": 10,
+      "debutYear": 1960,
+      "photo": "/assets/singers/photos/joan-baez.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Joan_Baez_at_The_Egg_%28Albany%2C_NY%29%2C_March_2016_%28cropped%29.jpg/330px-Joan_Baez_at_The_Egg_%28Albany%2C_NY%29%2C_March_2016_%28cropped%29.jpg",
+      "photoOk": true
+    }
+  ]
+}

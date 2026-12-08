@@ -1,6 +1,6 @@
 # Atores
 
-`actors.json` — pool de **atores** (Hollywood e Brasil) para Blindly Ranked.
+`actors.json` — metade masculina do ranking único de atores e atrizes. O jogo junta este arquivo com `actresses.json`.
 
 ## Fields
 

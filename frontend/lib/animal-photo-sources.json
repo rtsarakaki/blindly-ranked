@@ -1,0 +1,404 @@
+{
+  "elefante-africano": {
+    "wikipediaTitle": "African bush elephant",
+    "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/178_Male_African_bush_elephant_in_Etosha_National_Park_Photo_by_Giles_Laurent.jpg/960px-178_Male_African_bush_elephant_in_Etosha_National_Park_Photo_by_Giles_Laurent.jpg"
+  },
+  "elefante-asiatico": {
+    "wikipediaTitle": "Asian elephant",
+    "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Elephas_maximus_%28Bandipur%29.jpg/960px-Elephas_maximus_%28Bandipur%29.jpg"
+  },
+  "baleia-azul": {
+    "wikipediaTitle": "Blue whale",
+    "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Anim1754_-_Flickr_-_NOAA_Photo_Library.jpg/960px-Anim1754_-_Flickr_-_NOAA_Photo_Library.jpg"
+  },
+  "baleia-jubarte": {
+    "wikipediaTitle": "Humpback whale",
+    "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Humpback_whale_breaching_off_Cabo_San_Lucas.jpg/960px-Humpback_whale_breaching_off_Cabo_San_Lucas.jpg"
+  },
+  "orca": {
+    "wikipediaTitle": "Orca",
+    "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Killerwhales_jumping.jpg/960px-Killerwhales_jumping.jpg"
+  },
+  "cachalote": {
+    "wikipediaTitle": "Sperm whale",
+    "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Mother_and_baby_sperm_whale.jpg/960px-Mother_and_baby_sperm_whale.jpg"
+  },
+  "golfinho-nariz-de-garrafa": {
+    "wikipediaTitle": "Common bottlenose dolphin",
+    "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Tursiops_truncatus_01-cropped.jpg/960px-Tursiops_truncatus_01-cropped.jpg"
+  },
+  "tubarao-baleia": {
+    "wikipediaTitle": "Whale shark",
+    "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Similan_Dive_Center_-_great_whale_shark.jpg/960px-Similan_Dive_Center_-_great_whale_shark.jpg"
+  },
+  "leao": {
+    "wikipediaTitle": "Lion",
+    "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/020_The_lion_king_Snyggve_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg/960px-020_The_lion_king_Snyggve_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg"
+  },
+  "tigre": {
+    "wikipediaTitle": "Tiger",
+    "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Bengal_tiger_%28Panthera_tigris_tigris%29_female_3_crop.jpg/960px-Bengal_tiger_%28Panthera_tigris_tigris%29_female_3_crop.jpg"
+  },
+  "guepardo": {
+    "wikipediaTitle": "Cheetah",
+    "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Male_cheetah_facing_left_in_South_Africa.jpg/960px-Male_cheetah_facing_left_in_South_Africa.jpg"
+  },
+  "leopardo": {
+    "wikipediaTitle": "Leopard",
+    "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/African_leopard_male_%28cropped%29.jpg/960px-African_leopard_male_%28cropped%29.jpg"
+  },
+  "onca-pintada": {
+    "wikipediaTitle": "Jaguar",
+    "photoSource": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Standing_jaguar.jpg"
+  },
+  "puma": {
+    "wikipediaTitle": "Cougar",
+    "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Mountain_Lion_in_Glacier_National_Park.jpg/960px-Mountain_Lion_in_Glacier_National_Park.jpg"
+  },
+  "lobo-cinzento": {
+    "wikipediaTitle": "Wolf",
+    "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Eurasian_wolf_2.jpg/960px-Eurasian_wolf_2.jpg"
+  },
+  "raposa-vermelha": {
+    "wikipediaTitle": "Red fox",
+    "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Portrait_of_a_red_fox_in_Rautas_fj%C3%A4llurskog_%284%C3%973%29.jpg/960px-Portrait_of_a_red_fox_in_Rautas_fj%C3%A4llurskog_%284%C3%973%29.jpg"
+  },
+  "hiena-malhada": {
+    "wikipediaTitle": "Spotted hyena",
+    "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Spotted_hyena_%28Crocuta_crocuta%29.jpg/960px-Spotted_hyena_%28Crocuta_crocuta%29.jpg"
+  },
+  "urso-polar": {
+    "wikipediaTitle": "Polar bear",
+    "photoSource": "https://upload.wikimedia.org/wikipedia/commons/6/66/Polar_Bear_-_Alaska_%28cropped%29.jpg"
+  },
+  "urso-pardo": {
+    "wikipediaTitle": "Brown bear",
+    "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/2010-kodiak-bear-1.jpg/960px-2010-kodiak-bear-1.jpg"
+  },
+  "panda-gigante": {
+    "wikipediaTitle": "Giant panda",
+    "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Grosser_Panda.JPG/960px-Grosser_Panda.JPG"
+  },
+  "gorila": {
+    "wikipediaTitle": "Gorilla",
+    "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Gorille_des_plaines_de_l%27ouest_%C3%A0_l%27Espace_Zoologique.jpg/960px-Gorille_des_plaines_de_l%27ouest_%C3%A0_l%27Espace_Zoologique.jpg"
+  },
+  "chimpanze": {
+    "wikipediaTitle": "Chimpanzee",
+    "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/015_Chimpanzee_at_Kibale_forest_National_Park_Photo_by_Giles_Laurent.jpg/960px-015_Chimpanzee_at_Kibale_forest_National_Park_Photo_by_Giles_Laurent.jpg"
+  },
+  "orangotango": {
+    "wikipediaTitle": "Orangutan",
+    "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Orang_Utan%2C_Semenggok_Forest_Reserve%2C_Sarawak%2C_Borneo%2C_Malaysia.JPG/960px-Orang_Utan%2C_Semenggok_Forest_Reserve%2C_Sarawak%2C_Borneo%2C_Malaysia.JPG"
+  },
+  "girafa": {
+    "wikipediaTitle": "Giraffe",
+    "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Giraffe_Mikumi_National_Park.jpg/960px-Giraffe_Mikumi_National_Park.jpg"
+  },
+  "hipopotamo": {
+    "wikipediaTitle": "Hippopotamus",
+    "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Portrait_Hippopotamus_in_the_water.jpg/960px-Portrait_Hippopotamus_in_the_water.jpg"
+  },
+  "rinoceronte-branco": {
+    "wikipediaTitle": "White rhinoceros",
+    "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/109_Male_White_rhinoceros_walking_in_the_Kalahari_Desert_of_Namibia_Photo_by_Giles_Laurent.jpg/960px-109_Male_White_rhinoceros_walking_in_the_Kalahari_Desert_of_Namibia_Photo_by_Giles_Laurent.jpg"
+  },
+  "rinoceronte-negro": {
+    "wikipediaTitle": "Black rhinoceros",
+    "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Black_Rhino_at_Working_with_Wildlife.jpg/960px-Black_Rhino_at_Working_with_Wildlife.jpg"
+  },
+  "zebra": {
+    "wikipediaTitle": "Plains zebra",
+    "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Equus_quagga_burchellii_-_Etosha%2C_2014.jpg/960px-Equus_quagga_burchellii_-_Etosha%2C_2014.jpg"
+  },
+  "cavalo": {
+    "wikipediaTitle": "Horse",
+    "photoSource": "https://upload.wikimedia.org/wikipedia/commons/d/de/Nokota_Horses_cropped.jpg"
+  },
+  "camelo": {
+    "wikipediaTitle": "Bactrian camel",
+    "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Camelus_bactrianus_%2855026866188%29.jpg/960px-Camelus_bactrianus_%2855026866188%29.jpg"
+  },
+  "dromedario": {
+    "wikipediaTitle": "Dromedary",
+    "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Camelus_dromedarius_in_Nuweiba.jpg/960px-Camelus_dromedarius_in_Nuweiba.jpg"
+  },
+  "bufalo-africano": {
+    "wikipediaTitle": "African buffalo",
+    "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/African_buffalo_%28Syncerus_caffer_caffer%29_male_with_cattle_egret.jpg/960px-African_buffalo_%28Syncerus_caffer_caffer%29_male_with_cattle_egret.jpg"
+  },
+  "bisao-americano": {
+    "wikipediaTitle": "American bison",
+    "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/American_bison_k5680-1.jpg/960px-American_bison_k5680-1.jpg"
+  },
+  "alce": {
+    "wikipediaTitle": "Moose",
+    "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Alaska_moose.jpg/960px-Alaska_moose.jpg"
+  },
+  "canguru-vermelho": {
+    "wikipediaTitle": "Red kangaroo",
+    "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Red_kangaroo_-_melbourne_zoo.jpg/960px-Red_kangaroo_-_melbourne_zoo.jpg"
+  },
+  "coala": {
+    "wikipediaTitle": "Koala",
+    "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Koala_climbing_tree.jpg/960px-Koala_climbing_tree.jpg"
+  },
+  "capivara": {
+    "wikipediaTitle": "Capybara",
+    "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Capybaracropped.jpg/960px-Capybaracropped.jpg"
+  },
+  "anta-brasileira": {
+    "wikipediaTitle": "South American tapir",
+    "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/South_American_tapir_%28Tapirus_terrestris%29.JPG/960px-South_American_tapir_%28Tapirus_terrestris%29.JPG"
+  },
+  "tamandua-bandeira": {
+    "wikipediaTitle": "Giant anteater",
+    "photoSource": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Myresluger2.jpg"
+  },
+  "preguica-de-tres-dedos": {
+    "wikipediaTitle": "Brown-throated sloth",
+    "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Bicho-pregui%C3%A7a_3.jpg/960px-Bicho-pregui%C3%A7a_3.jpg"
+  },
+  "avestruz": {
+    "wikipediaTitle": "Common ostrich",
+    "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Struthio_camelus_-_Etosha_2014_%283%29.jpg/960px-Struthio_camelus_-_Etosha_2014_%283%29.jpg"
+  },
+  "ema": {
+    "wikipediaTitle": "Greater rhea",
+    "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Nandu_Rhea_americana_Tierpark_Hellabrunn-1.jpg/960px-Nandu_Rhea_americana_Tierpark_Hellabrunn-1.jpg"
+  },
+  "pinguim-imperador": {
+    "wikipediaTitle": "Emperor penguin",
+    "photoSource": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Aptenodytes_forsteri_-Snow_Hill_Island%2C_Antarctica_-adults_and_juvenile-8.jpg"
+  },
+  "albatroz-errante": {
+    "wikipediaTitle": "Wandering albatross",
+    "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Diomedea_exulans_-_SE_Tasmania.jpg/960px-Diomedea_exulans_-_SE_Tasmania.jpg"
+  },
+  "aguia-real": {
+    "wikipediaTitle": "Golden eagle",
+    "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/015_Wild_Golden_Eagle_in_flight_at_Pfyn-Finges_%28Switzerland%29_Photo_by_Giles_Laurent.jpg/960px-015_Wild_Golden_Eagle_in_flight_at_Pfyn-Finges_%28Switzerland%29_Photo_by_Giles_Laurent.jpg"
+  },
+  "falcao-peregrino": {
+    "wikipediaTitle": "Peregrine falcon",
+    "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Falco_peregrinus_m_Humber_Bay_Park_Toronto.jpg/960px-Falco_peregrinus_m_Humber_Bay_Park_Toronto.jpg"
+  },
+  "condor-dos-andes": {
+    "wikipediaTitle": "Andean condor",
+    "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/AndeanCondorMale.jpg/960px-AndeanCondorMale.jpg"
+  },
+  "harpia": {
+    "wikipediaTitle": "Harpy eagle",
+    "photoSource": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Harpia_harpyja_001_800.jpg"
+  },
+  "coruja-das-neves": {
+    "wikipediaTitle": "Snowy owl",
+    "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Bubo_scandiacus_%28Linnaeus%2C_1758%29_Male.jpg/960px-Bubo_scandiacus_%28Linnaeus%2C_1758%29_Male.jpg",
+    "file": "File:Bubo scandiacus (Linnaeus, 1758) Male.jpg"
+  },
+  "arara-azul-grande": {
+    "wikipediaTitle": "Hyacinth macaw",
+    "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/008_Hyacinth_macaw_couple_kissing_under_Pink_Ip%C3%AA_tree_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent.jpg/960px-008_Hyacinth_macaw_couple_kissing_under_Pink_Ip%C3%AA_tree_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent.jpg"
+  },
+  "tucano-toco": {
+    "wikipediaTitle": "Toco toucan",
+    "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/006_Toco_toucan_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent_%28cropped%29.jpg/960px-006_Toco_toucan_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent_%28cropped%29.jpg"
+  },
+  "flamingo": {
+    "wikipediaTitle": "Greater flamingo",
+    "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/010_Greater_flamingos_male_and_female_in_the_Camargue_during_mating_season_Photo_by_Giles_Laurent.jpg/960px-010_Greater_flamingos_male_and_female_in_the_Camargue_during_mating_season_Photo_by_Giles_Laurent.jpg"
+  },
+  "pelicano-branco": {
+    "wikipediaTitle": "Great white pelican",
+    "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Great_white_pelican_%28Pelecanus_onocrotalus%29.jpg/960px-Great_white_pelican_%28Pelecanus_onocrotalus%29.jpg"
+  },
+  "cisne-branco": {
+    "wikipediaTitle": "Mute swan",
+    "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/CygneVaires.jpg/960px-CygneVaires.jpg"
+  },
+  "pavao": {
+    "wikipediaTitle": "Indian peafowl",
+    "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Peacock_on_tree_%2852077240794%29.jpg/960px-Peacock_on_tree_%2852077240794%29.jpg"
+  },
+  "papagaio-cinzento": {
+    "wikipediaTitle": "African grey parrot",
+    "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Perroquet_%C3%A0_Yampopo_Beach_-_Douala.jpg/960px-Perroquet_%C3%A0_Yampopo_Beach_-_Douala.jpg"
+  },
+  "beija-flor": {
+    "wikipediaTitle": "Ruby-throated hummingbird",
+    "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Archilochus_colubris_-flying_-male-8.jpg/960px-Archilochus_colubris_-flying_-male-8.jpg",
+    "file": "File:Archilochus colubris -flying -male-8.jpg"
+  },
+  "pato-real": {
+    "wikipediaTitle": "Mallard",
+    "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Anas_platyrhynchos_male_female_quadrat.jpg/960px-Anas_platyrhynchos_male_female_quadrat.jpg"
+  },
+  "corvo": {
+    "wikipediaTitle": "Common raven",
+    "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Corvus_corax_clarionensis%2C_Point_Reyes_National_Seashore.jpg/960px-Corvus_corax_clarionensis%2C_Point_Reyes_National_Seashore.jpg"
+  },
+  "gaivota-prateada": {
+    "wikipediaTitle": "European herring gull",
+    "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/European_herring_gull_vocalizing_%2800170%29.jpg/960px-European_herring_gull_vocalizing_%2800170%29.jpg"
+  },
+  "crocodilo-de-agua-salgada": {
+    "wikipediaTitle": "Saltwater crocodile",
+    "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/SaltwaterCrocodile%28%27Maximo%27%29.jpg/960px-SaltwaterCrocodile%28%27Maximo%27%29.jpg"
+  },
+  "crocodilo-do-nilo": {
+    "wikipediaTitle": "Nile crocodile",
+    "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/NileCrocodile.jpg/960px-NileCrocodile.jpg"
+  },
+  "jacare-acu": {
+    "wikipediaTitle": "Black caiman",
+    "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Melanosuchus_niger_in_Moscow_zoo.jpg/960px-Melanosuchus_niger_in_Moscow_zoo.jpg"
+  },
+  "dragao-de-komodo": {
+    "wikipediaTitle": "Komodo dragon",
+    "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/202306_Varanus_komodoensis.jpg/960px-202306_Varanus_komodoensis.jpg"
+  },
+  "iguana-verde": {
+    "wikipediaTitle": "Green iguana",
+    "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Iguana_iguana_%28male_resting%29.jpg/960px-Iguana_iguana_%28male_resting%29.jpg"
+  },
+  "jiboia": {
+    "wikipediaTitle": "Boa constrictor",
+    "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Red-tailed_boa_%28Boa_constrictor_constrictor%29_Rio_Napo.jpg/960px-Red-tailed_boa_%28Boa_constrictor_constrictor%29_Rio_Napo.jpg"
+  },
+  "sucuri-verde": {
+    "wikipediaTitle": "Green anaconda",
+    "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Sucuri_verde.jpg/960px-Sucuri_verde.jpg"
+  },
+  "piton-reticulada": {
+    "wikipediaTitle": "Reticulated python",
+    "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Python_reticulatus_%D1%81%D0%B5%D1%82%D1%87%D0%B0%D1%82%D1%8B%D0%B9_%D0%BF%D0%B8%D1%82%D0%BE%D0%BD-2.jpg/960px-Python_reticulatus_%D1%81%D0%B5%D1%82%D1%87%D0%B0%D1%82%D1%8B%D0%B9_%D0%BF%D0%B8%D1%82%D0%BE%D0%BD-2.jpg"
+  },
+  "naja-real": {
+    "wikipediaTitle": "King cobra",
+    "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/12_-_The_Mystical_King_Cobra_and_Coffee_Forests.jpg/960px-12_-_The_Mystical_King_Cobra_and_Coffee_Forests.jpg"
+  },
+  "cascavel": {
+    "wikipediaTitle": "Crotalus durissus",
+    "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Crotalus_durissus.jpg/960px-Crotalus_durissus.jpg"
+  },
+  "tartaruga-de-couro": {
+    "wikipediaTitle": "Leatherback sea turtle",
+    "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Leatherback_sea_turtle_Tinglar%2C_USVI_%285839996547%29.jpg/960px-Leatherback_sea_turtle_Tinglar%2C_USVI_%285839996547%29.jpg"
+  },
+  "tartaruga-verde": {
+    "wikipediaTitle": "Green sea turtle",
+    "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Green_sea_turtle_%28Chelonia_mydas%29_Moorea.jpg/960px-Green_sea_turtle_%28Chelonia_mydas%29_Moorea.jpg"
+  },
+  "tartaruga-gigante-de-galapagos": {
+    "wikipediaTitle": "Galápagos tortoise",
+    "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Galapagos_giant_tortoise_Geochelone_elephantopus.jpg/960px-Galapagos_giant_tortoise_Geochelone_elephantopus.jpg"
+  },
+  "jabuti-piranga": {
+    "wikipediaTitle": "Chelonoidis carbonarius",
+    "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Geochelone_carbonaria_IMG_4978.jpg/960px-Geochelone_carbonaria_IMG_4978.jpg"
+  },
+  "camaleao-pantera": {
+    "wikipediaTitle": "Panther chameleon",
+    "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Panther_chameleon_%28Furcifer_pardalis%29_male_Nosy_Be.jpg/960px-Panther_chameleon_%28Furcifer_pardalis%29_male_Nosy_Be.jpg"
+  },
+  "lagartixa-leopardo": {
+    "wikipediaTitle": "Leopard gecko",
+    "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Eublepharis_macularius_2009_G6.jpg/960px-Eublepharis_macularius_2009_G6.jpg"
+  },
+  "axolote": {
+    "wikipediaTitle": "Axolotl",
+    "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Axolotl_ganz.jpg/960px-Axolotl_ganz.jpg"
+  },
+  "salamandra-gigante-chinesa": {
+    "wikipediaTitle": "Chinese giant salamander",
+    "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Velemlok_%C4%8D%C3%ADnsk%C3%BD_zoo_praha_1.jpg/960px-Velemlok_%C4%8D%C3%ADnsk%C3%BD_zoo_praha_1.jpg"
+  },
+  "sapo-cururu": {
+    "wikipediaTitle": "Cane toad",
+    "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Canetoadmale.jpg/960px-Canetoadmale.jpg"
+  },
+  "ra-touro-americana": {
+    "wikipediaTitle": "American bullfrog",
+    "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/North-American-bullfrog1.jpg/960px-North-American-bullfrog1.jpg"
+  },
+  "tubarao-branco": {
+    "wikipediaTitle": "Great white shark",
+    "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/White_shark.jpg/960px-White_shark.jpg"
+  },
+  "tubarao-martelo": {
+    "wikipediaTitle": "Hammerhead shark",
+    "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Scalloped_Hammerhead_Shark_Sphyrna_Lewini_%28226845659%29.jpeg/960px-Scalloped_Hammerhead_Shark_Sphyrna_Lewini_%28226845659%29.jpeg"
+  },
+  "tubarao-tigre": {
+    "wikipediaTitle": "Tiger shark",
+    "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Tiger_shark.jpg/960px-Tiger_shark.jpg"
+  },
+  "tubarao-da-groenlandia": {
+    "wikipediaTitle": "Greenland shark",
+    "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Somniosus_microcephalus_okeanos.jpg/960px-Somniosus_microcephalus_okeanos.jpg"
+  },
+  "peixe-espada": {
+    "wikipediaTitle": "Swordfish",
+    "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Xiphias_gladius_Linnaeus%2C_1758_2599925021.jpg/960px-Xiphias_gladius_Linnaeus%2C_1758_2599925021.jpg"
+  },
+  "marlim-azul": {
+    "wikipediaTitle": "Atlantic blue marlin",
+    "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Atlantic_blue_marlin.jpg/960px-Atlantic_blue_marlin.jpg"
+  },
+  "atum-rabilho": {
+    "wikipediaTitle": "Atlantic bluefin tuna",
+    "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Bluefin-big.jpg/960px-Bluefin-big.jpg"
+  },
+  "peixe-lua": {
+    "wikipediaTitle": "Ocean sunfish",
+    "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Mola_mola.jpg/960px-Mola_mola.jpg"
+  },
+  "arraia-manta": {
+    "wikipediaTitle": "Giant oceanic manta ray",
+    "photoSource": "https://upload.wikimedia.org/wikipedia/commons/d/df/Manta_birostris-Thailand4.jpg"
+  },
+  "peixe-serra": {
+    "wikipediaTitle": "Sawfish",
+    "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Sawfish_Pristis_zijsron_Genova_Aquarium.jpg/960px-Sawfish_Pristis_zijsron_Genova_Aquarium.jpg"
+  },
+  "pirarucu": {
+    "wikipediaTitle": "Arapaima",
+    "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Arapaima_gigas_at_Beijing_aquarium.JPG/960px-Arapaima_gigas_at_Beijing_aquarium.JPG"
+  },
+  "piranha-vermelha": {
+    "wikipediaTitle": "Red-bellied piranha",
+    "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Pygocentrus_nattereri_-_Karlsruhe_Zoo_01.jpg/960px-Pygocentrus_nattereri_-_Karlsruhe_Zoo_01.jpg"
+  },
+  "peixe-palhaco": {
+    "wikipediaTitle": "Ocellaris clownfish",
+    "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Clown_fish_in_the_Andaman_Coral_Reef.jpg/960px-Clown_fish_in_the_Andaman_Coral_Reef.jpg"
+  },
+  "cavalo-marinho": {
+    "wikipediaTitle": "Seahorse",
+    "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Hippocampus_hippocampus_%28on_Ascophyllum_nodosum%29.jpg/960px-Hippocampus_hippocampus_%28on_Ascophyllum_nodosum%29.jpg"
+  },
+  "polvo-gigante-do-pacifico": {
+    "wikipediaTitle": "Giant Pacific octopus",
+    "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Enteroctopus_dolfeini.jpg/960px-Enteroctopus_dolfeini.jpg"
+  },
+  "lula-gigante": {
+    "wikipediaTitle": "Giant squid",
+    "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Giant_squid_Ranheim.jpg/960px-Giant_squid_Ranheim.jpg"
+  },
+  "agua-viva-juba-de-leao": {
+    "wikipediaTitle": "Lion's mane jellyfish",
+    "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Lion%27s_mane_jellyfish_in_Gullmarn_fjord_at_S%C3%A4mstad_7.jpg/960px-Lion%27s_mane_jellyfish_in_Gullmarn_fjord_at_S%C3%A4mstad_7.jpg"
+  },
+  "caranguejo-aranha-japones": {
+    "wikipediaTitle": "Japanese spider crab",
+    "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Macrocheira_kaempferi.jpg/960px-Macrocheira_kaempferi.jpg"
+  },
+  "lagosta-americana": {
+    "wikipediaTitle": "American lobster",
+    "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Nur01521_-_Flickr_-_NOAA_Photo_Library.jpg/960px-Nur01521_-_Flickr_-_NOAA_Photo_Library.jpg"
+  },
+  "estrela-do-mar-girassol": {
+    "wikipediaTitle": "Sunflower sea star",
+    "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Pycnopodia_helianthoides_SLO_CA.jpg/960px-Pycnopodia_helianthoides_SLO_CA.jpg"
+  }
+}

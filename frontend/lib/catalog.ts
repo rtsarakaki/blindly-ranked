@@ -18,15 +18,18 @@ import {
 export type GameCategory =
   | "football"
   | "actors"
-  | "actresses"
   | "films"
   | "songs"
   | "countries"
   | "bands"
+  | "singers"
   | "clubs"
+  | "olympians"
   | "games"
   | "heroes"
-  | "elements";
+  | "elements"
+  | "animals"
+  | "inventions";
 
 /** Selectable ranking length for metric challenges (draw size = slot count). */
 export const SLOT_COUNT_OPTIONS = [6, 8, 10] as const;
@@ -121,6 +124,42 @@ export type BandItem = {
   photoSource?: string | null;
 };
 
+export type SingerItem = {
+  id: string;
+  name: string;
+  birthYear: number;
+  /** Band or duo. Null when the ranked career is solo. */
+  group: string | null;
+  /** Approximate net worth in millions of USD. Null when unknown. */
+  netWorthMillions: number | null;
+  /** Solo debut, or the group's debut when `group` is set. */
+  debutYear: number | null;
+  photo: string;
+  photoOk?: boolean;
+  wikipediaTitle?: string;
+  photoSource?: string | null;
+  /** Public origin shown under the name, such as Brasil. */
+  origin?: string;
+};
+
+export type OlympianItem = {
+  id: string;
+  name: string;
+  /** Discipline shown under the name during play. */
+  sport: string;
+  /** Country or historical NOC. Not shown on the card. */
+  country: string;
+  birthYear: number;
+  /** Olympic medal total. Hidden until reveal. */
+  medalCount: number;
+  /** Year of Olympic debut. Hidden until reveal. */
+  debutYear: number;
+  photo: string;
+  photoOk?: boolean;
+  wikipediaTitle?: string;
+  photoSource?: string | null;
+};
+
 export type ClubItem = {
   id: string;
   name: string;
@@ -173,6 +212,56 @@ export type ElementItem = {
   photoSource?: string | null;
 };
 
+export type AnimalGroup =
+  | "Mamífero"
+  | "Ave"
+  | "Réptil"
+  | "Anfíbio"
+  | "Peixe"
+  | "Molusco"
+  | "Cnidário"
+  | "Crustáceo"
+  | "Equinodermo";
+
+export type AnimalItem = {
+  id: string;
+  name: string;
+  /** Field-guide plate number. Visible during play; not a ranking metric. */
+  tag: string;
+  /** Coarse taxon. Safe to show during play. */
+  group: AnimalGroup;
+  /** Body mass in kilograms. Hidden until reveal. */
+  weightKg: number;
+  /** Top speed in kilometers per hour. Hidden until reveal. */
+  speedKmh: number;
+  /** Typical lifespan in years. Hidden until reveal. */
+  lifespanYears: number;
+  /** Body length in meters. Hidden until reveal. */
+  sizeM: number;
+  photo: string;
+  photoOk?: boolean;
+  photoSource?: string | null;
+};
+
+export type InventionItem = {
+  id: string;
+  name: string;
+  /** Inventor credit shown under the name. Not a ranking metric. */
+  inventor: string;
+  /** Year the invention was created. Hidden until reveal. */
+  inventionYear: number;
+  /**
+   * Birth year when there is exactly one inventor and the year is known.
+   * Null for teams, co-inventors, and credits without a year.
+   * Hidden until reveal.
+   */
+  birthYear: number | null;
+  photo: string;
+  photoOk?: boolean;
+  wikipediaTitle?: string;
+  photoSource?: string | null;
+};
+
 export type CatalogItem =
   | Player
   | PersonItem
@@ -180,10 +269,14 @@ export type CatalogItem =
   | SongItem
   | CountryItem
   | BandItem
+  | SingerItem
   | ClubItem
+  | OlympianItem
   | GameItem
   | HeroItem
-  | ElementItem;
+  | ElementItem
+  | AnimalItem
+  | InventionItem;
 
 export type ActorCriterion = "birthYear" | "heightCm" | "firstFilmYear";
 export type ActressCriterion = "birthYear" | "heightCm" | "firstFilmYear";
@@ -191,9 +284,17 @@ export type FilmCriterion = "boxOffice" | "releaseYear";
 export type SongCriterion = "spotifyStreams" | "releaseYear";
 export type CountryCriterion = "population" | "foundingYear";
 export type BandCriterion = "formedYear" | "longevityYears";
+export type SingerCriterion = "birthYear" | "debutYear" | "netWorthMillions";
 export type ClubCriterion = "foundedYear" | "majorTitles" | "lastTitleYear";
+export type OlympianCriterion = "medalCount" | "birthYear" | "debutYear";
 export type HeroCriterion = "year" | "heightCm";
 export type ElementCriterion = "atomicNumber" | "massNumber";
+export type AnimalCriterion =
+  | "weightKg"
+  | "speedKmh"
+  | "lifespanYears"
+  | "sizeM";
+export type InventionCriterion = "inventionYear" | "birthYear";
 
 export type AnyCriterion =
   | FootballCriterion
@@ -203,9 +304,13 @@ export type AnyCriterion =
   | SongCriterion
   | CountryCriterion
   | BandCriterion
+  | SingerCriterion
   | ClubCriterion
+  | OlympianCriterion
   | HeroCriterion
-  | ElementCriterion;
+  | ElementCriterion
+  | AnimalCriterion
+  | InventionCriterion;
 
 /** @deprecated Prefer SlotCount / DEFAULT_SLOT_COUNT — kept as default draw size. */
 export const METRIC_DRAW = FOOTBALL_MATCH;
@@ -215,15 +320,18 @@ export const METRIC_SLOTS = FOOTBALL_MATCH;
 export const GAME_CATEGORIES: readonly GameCategory[] = [
   "football",
   "actors",
-  "actresses",
   "films",
   "songs",
   "countries",
   "bands",
+  "singers",
   "clubs",
+  "olympians",
   "games",
   "heroes",
   "elements",
+  "animals",
+  "inventions",
 ] as const;
 
 export type CategoryMeta = {
@@ -231,6 +339,8 @@ export type CategoryMeta = {
   /** Public path segment, e.g. `jogadores` → `/jogadores`. */
   slug: string;
   label: string;
+  /** Plural noun under the lobby count, such as "jogadores". */
+  countLabel: string;
   eyebrow: string;
   tagline: string;
   /** Unique search snippet for the category URL. */
@@ -244,6 +354,7 @@ export const CATEGORY_META: Record<GameCategory, CategoryMeta> = {
     id: "football",
     slug: "jogadores",
     label: "Jogadores de futebol",
+    countLabel: "jogadores",
     eyebrow: "Placar às cegas",
     tagline: "Estádio noturno — ordene jogadores sem ver os números.",
     seoDescription:
@@ -253,27 +364,19 @@ export const CATEGORY_META: Record<GameCategory, CategoryMeta> = {
   actors: {
     id: "actors",
     slug: "atores",
-    label: "Atores",
+    label: "Atores e atrizes",
+    countLabel: "artistas",
     eyebrow: "Cinema · premiere",
     tagline: "Tapete vermelho — Hollywood e Brasil, idade, altura e estreia.",
     seoDescription:
-      "Ranking às cegas de atores. Ordene Hollywood e Brasil por idade, altura ou ano de estreia, sem ver os dados.",
-    perfectTitle: "Premiere perfeita",
-  },
-  actresses: {
-    id: "actresses",
-    slug: "atrizes",
-    label: "Atrizes",
-    eyebrow: "Cinema · premiere",
-    tagline: "Noir glamouroso — Hollywood e Brasil, idade, altura e estreia.",
-    seoDescription:
-      "Ranking às cegas de atrizes. Ordene Hollywood e Brasil por idade, altura ou ano de estreia, sem ver os dados.",
+      "Ranking às cegas de atores e atrizes. Ordene Hollywood e Brasil por idade, altura ou ano de estreia, sem ver os dados.",
     perfectTitle: "Premiere perfeita",
   },
   films: {
     id: "films",
     slug: "filmes",
     label: "Filmes",
+    countLabel: "filmes",
     eyebrow: "Sala escura",
     tagline: "Marquee de cinema — bilheteria e ano de lançamento.",
     seoDescription:
@@ -284,6 +387,7 @@ export const CATEGORY_META: Record<GameCategory, CategoryMeta> = {
     id: "songs",
     slug: "musicas",
     label: "Músicas",
+    countLabel: "músicas",
     eyebrow: "Palco e vinil",
     tagline: "Ouça o clip, esconda as streams — e ranqueie de ouvido.",
     seoDescription:
@@ -294,6 +398,7 @@ export const CATEGORY_META: Record<GameCategory, CategoryMeta> = {
     id: "countries",
     slug: "paises",
     label: "Países",
+    countLabel: "países",
     eyebrow: "Atlas noturno",
     tagline: "Cartografia às cegas — população e ano de fundação.",
     seoDescription:
@@ -304,26 +409,51 @@ export const CATEGORY_META: Record<GameCategory, CategoryMeta> = {
     id: "bands",
     slug: "bandas",
     label: "Bandas",
+    countLabel: "bandas",
     eyebrow: "Backstage âmbar",
     tagline: "Amplificadores no escuro — formação e longevidade.",
     seoDescription:
       "Ranking às cegas de bandas. Ordene por ano de formação ou tempo de duração, sem ver as datas.",
     perfectTitle: "Setlist perfeita",
   },
+  singers: {
+    id: "singers",
+    slug: "cantores",
+    label: "Cantores e cantoras",
+    countLabel: "cantores",
+    eyebrow: "Holofote",
+    tagline: "Microfone no escuro — idade, estreia e fortuna.",
+    seoDescription:
+      "Ranking às cegas de cantores e cantoras. Ordene por idade, ano de estreia ou fortuna, sem ver os números.",
+    perfectTitle: "Bis perfeito",
+  },
   clubs: {
     id: "clubs",
     slug: "times",
     label: "Times de futebol",
+    countLabel: "times",
     eyebrow: "Arquibancada",
     tagline: "Crestes e taças — fundação, títulos e último troféu.",
     seoDescription:
       "Ranking às cegas de times de futebol. Ordene por fundação, quantidade de títulos ou ano do último troféu.",
     perfectTitle: "Hexa mental",
   },
+  olympians: {
+    id: "olympians",
+    slug: "atletas-olimpicos",
+    label: "Atletas olímpicos",
+    countLabel: "atletas",
+    eyebrow: "Pódio",
+    tagline: "Pista apagada — medalhas, nascimento e estreia olímpica.",
+    seoDescription:
+      "Ranking às cegas de atletas olímpicos, homens e mulheres no mesmo pódio. Ordene por medalhas, ano de nascimento ou estreia, sem ver os números.",
+    perfectTitle: "Pódio perfeito",
+  },
   games: {
     id: "games",
     slug: "jogos",
     label: "Jogos de videogame",
+    countLabel: "jogos",
     eyebrow: "Fliperama noturno",
     tagline: "Clássicos e mundos digitais — ordene pelo ano de lançamento.",
     seoDescription:
@@ -334,6 +464,7 @@ export const CATEGORY_META: Record<GameCategory, CategoryMeta> = {
     id: "heroes",
     slug: "herois",
     label: "Heróis e vilões",
+    countLabel: "heróis",
     eyebrow: "Universo dos quadrinhos",
     tagline: "Máscaras e poderes — ordene pela estreia ou pela altura.",
     seoDescription:
@@ -344,11 +475,34 @@ export const CATEGORY_META: Record<GameCategory, CategoryMeta> = {
     id: "elements",
     slug: "tabela-periodica",
     label: "Tabela periódica",
+    countLabel: "elementos",
     eyebrow: "Lousa",
     tagline: "Símbolo à vista — número atômico e número de massa ocultos.",
     seoDescription:
       "Ranking às cegas da tabela periódica. Ordene os elementos por número atômico ou número de massa.",
     perfectTitle: "Tabela fechada",
+  },
+  animals: {
+    id: "animals",
+    slug: "animais",
+    label: "Animais",
+    countLabel: "espécies",
+    eyebrow: "Caderno de campo",
+    tagline: "Ficha de espécie — peso, velocidade, vida e tamanho ocultos.",
+    seoDescription:
+      "Ranking às cegas de animais. Ordene espécies por peso, velocidade, longevidade ou tamanho, sem ver os números.",
+    perfectTitle: "Ficha fechada",
+  },
+  inventions: {
+    id: "inventions",
+    slug: "invencoes",
+    label: "Invenções",
+    countLabel: "invenções",
+    eyebrow: "Oficina",
+    tagline: "Ficha de patente — criação da máquina e nascimento do inventor.",
+    seoDescription:
+      "Ranking às cegas de invenções. Ordene pelo ano de criação ou, quando há um só inventor com data, pelo ano de nascimento.",
+    perfectTitle: "Patente perfeita",
   },
 };
 
@@ -374,7 +528,7 @@ export function criteriaForCategory(category: GameCategory): AnyCriterion[] {
   if (category === "football") {
     return [...FOOTBALL_CRITERIA];
   }
-  if (category === "actors" || category === "actresses") {
+  if (category === "actors") {
     return ["birthYear", "heightCm", "firstFilmYear"];
   }
   if (category === "films") {
@@ -389,6 +543,12 @@ export function criteriaForCategory(category: GameCategory): AnyCriterion[] {
   if (category === "bands") {
     return ["formedYear", "longevityYears"];
   }
+  if (category === "singers") {
+    return ["birthYear", "debutYear", "netWorthMillions"];
+  }
+  if (category === "olympians") {
+    return ["medalCount", "birthYear", "debutYear"];
+  }
   if (category === "games") {
     return ["releaseYear"];
   }
@@ -397,6 +557,12 @@ export function criteriaForCategory(category: GameCategory): AnyCriterion[] {
   }
   if (category === "elements") {
     return ["atomicNumber", "massNumber"];
+  }
+  if (category === "animals") {
+    return ["weightKg", "speedKmh", "lifespanYears", "sizeM"];
+  }
+  if (category === "inventions") {
+    return ["inventionYear", "birthYear"];
   }
   return ["foundedYear", "majorTitles", "lastTitleYear"];
 }
@@ -425,7 +591,7 @@ export function displaySubtitle(
   if (category === "songs" && "artist" in item) {
     return item.artist;
   }
-  if (category === "actors" || category === "actresses") {
+  if (category === "actors") {
     if ("origin" in item && typeof item.origin === "string" && item.origin) {
       return item.origin;
     }
@@ -437,14 +603,32 @@ export function displaySubtitle(
   if (category === "bands" && "origin" in item && item.origin) {
     return item.origin;
   }
+  if (category === "singers") {
+    if ("group" in item && typeof item.group === "string" && item.group) {
+      return item.group;
+    }
+    if ("origin" in item && typeof item.origin === "string" && item.origin) {
+      return item.origin;
+    }
+    return null;
+  }
   if (category === "clubs" && "country" in item && item.country) {
     return item.country;
+  }
+  if (category === "olympians" && "sport" in item && item.sport) {
+    return item.sport;
   }
   if (category === "heroes" && "publisher" in item) {
     return item.publisher;
   }
   if (category === "elements" && "family" in item && item.family) {
     return item.family;
+  }
+  if (category === "animals" && "group" in item && item.group) {
+    return item.group;
+  }
+  if (category === "inventions" && "inventor" in item && item.inventor) {
+    return item.inventor;
   }
   // Never leak ranking metrics (years, titles, population, streams, etc.) until reveal.
   return null;
@@ -556,6 +740,50 @@ function bandEligible(pool: BandItem[], criterion: AnyCriterion): BandItem[] {
   });
 }
 
+function singerEligible(
+  pool: SingerItem[],
+  criterion: AnyCriterion,
+): SingerItem[] {
+  return pool.filter((item) => {
+    if (!isPhotoOk(item)) {
+      return false;
+    }
+    if (criterion === "birthYear") {
+      return hasValidYear(item.birthYear);
+    }
+    if (criterion === "debutYear") {
+      return hasValidYear(item.debutYear);
+    }
+    if (criterion === "netWorthMillions") {
+      return (
+        typeof item.netWorthMillions === "number" && item.netWorthMillions >= 1
+      );
+    }
+    return false;
+  });
+}
+
+function olympianEligible(
+  pool: OlympianItem[],
+  criterion: AnyCriterion,
+): OlympianItem[] {
+  return pool.filter((item) => {
+    if (!isPhotoOk(item)) {
+      return false;
+    }
+    if (criterion === "medalCount") {
+      return Number.isFinite(item.medalCount) && item.medalCount >= 0;
+    }
+    if (criterion === "birthYear") {
+      return hasValidYear(item.birthYear);
+    }
+    if (criterion === "debutYear") {
+      return hasValidYear(item.debutYear);
+    }
+    return false;
+  });
+}
+
 function clubEligible(pool: ClubItem[], criterion: AnyCriterion): ClubItem[] {
   return pool.filter((item) => {
     if (!isPhotoOk(item)) {
@@ -601,6 +829,48 @@ function elementEligible(
   });
 }
 
+function animalEligible(
+  pool: AnimalItem[],
+  criterion: AnyCriterion,
+): AnimalItem[] {
+  return pool.filter((item) => {
+    if (!isPhotoOk(item)) {
+      return false;
+    }
+    if (criterion === "weightKg") {
+      return item.weightKg > 0;
+    }
+    if (criterion === "speedKmh") {
+      return item.speedKmh > 0;
+    }
+    if (criterion === "lifespanYears") {
+      return item.lifespanYears > 0;
+    }
+    if (criterion === "sizeM") {
+      return item.sizeM > 0;
+    }
+    return false;
+  });
+}
+
+function inventionEligible(
+  pool: InventionItem[],
+  criterion: AnyCriterion,
+): InventionItem[] {
+  return pool.filter((item) => {
+    if (!isPhotoOk(item)) {
+      return false;
+    }
+    if (criterion === "inventionYear") {
+      return hasValidYear(item.inventionYear);
+    }
+    if (criterion === "birthYear") {
+      return hasValidYear(item.birthYear);
+    }
+    return false;
+  });
+}
+
 function heroEligible(pool: HeroItem[], criterion: AnyCriterion): HeroItem[] {
   return pool.filter((item) => {
     if (!isPhotoOk(item)) {
@@ -640,7 +910,7 @@ export function filterEligible(
       criterion as FootballCriterion,
     );
   }
-  if (category === "actors" || category === "actresses") {
+  if (category === "actors") {
     return personEligible(items as PersonItem[], criterion);
   }
   if (category === "films") {
@@ -655,6 +925,12 @@ export function filterEligible(
   if (category === "bands") {
     return bandEligible(items as BandItem[], criterion);
   }
+  if (category === "singers") {
+    return singerEligible(items as SingerItem[], criterion);
+  }
+  if (category === "olympians") {
+    return olympianEligible(items as OlympianItem[], criterion);
+  }
   if (category === "games") {
     return gameEligible(items as GameItem[], criterion);
   }
@@ -663,6 +939,12 @@ export function filterEligible(
   }
   if (category === "elements") {
     return elementEligible(items as ElementItem[], criterion);
+  }
+  if (category === "animals") {
+    return animalEligible(items as AnimalItem[], criterion);
+  }
+  if (category === "inventions") {
+    return inventionEligible(items as InventionItem[], criterion);
   }
   return clubEligible(items as ClubItem[], criterion);
 }
@@ -708,9 +990,11 @@ export function isAscendingCriterion(
     criterion === "firstFilmYear" ||
     criterion === "foundingYear" ||
     criterion === "formedYear" ||
+    criterion === "debutYear" ||
     criterion === "foundedYear" ||
     criterion === "atomicNumber" ||
-    criterion === "massNumber"
+    criterion === "massNumber" ||
+    criterion === "inventionYear"
   );
 }
 
@@ -752,6 +1036,15 @@ export function getMetricValue(
   if (criterion === "formedYear" && "formedYear" in item) {
     return item.formedYear;
   }
+  if (criterion === "debutYear" && "debutYear" in item) {
+    return item.debutYear ?? 0;
+  }
+  if (criterion === "medalCount" && "medalCount" in item) {
+    return item.medalCount;
+  }
+  if (criterion === "netWorthMillions" && "netWorthMillions" in item) {
+    return item.netWorthMillions ?? 0;
+  }
   if (criterion === "longevityYears" && "longevityYears" in item) {
     return item.longevityYears;
   }
@@ -769,6 +1062,21 @@ export function getMetricValue(
   }
   if (criterion === "massNumber" && "massNumber" in item) {
     return item.massNumber;
+  }
+  if (criterion === "weightKg" && "weightKg" in item) {
+    return item.weightKg;
+  }
+  if (criterion === "speedKmh" && "speedKmh" in item) {
+    return item.speedKmh;
+  }
+  if (criterion === "lifespanYears" && "lifespanYears" in item) {
+    return item.lifespanYears;
+  }
+  if (criterion === "sizeM" && "sizeM" in item) {
+    return item.sizeM;
+  }
+  if (criterion === "inventionYear" && "inventionYear" in item) {
+    return item.inventionYear;
   }
   return 0;
 }
@@ -813,6 +1121,18 @@ export function formatCriterionLabel(
   if (criterion === "formedYear") {
     return "Ano de criação";
   }
+  if (category === "olympians" && criterion === "debutYear") {
+    return "Estreia olímpica";
+  }
+  if (criterion === "debutYear") {
+    return "Ano de estreia";
+  }
+  if (criterion === "medalCount") {
+    return "Medalhas";
+  }
+  if (criterion === "netWorthMillions") {
+    return "Fortuna";
+  }
   if (criterion === "longevityYears") {
     return "Tempo de duração";
   }
@@ -831,6 +1151,21 @@ export function formatCriterionLabel(
   if (criterion === "massNumber") {
     return "Número de massa";
   }
+  if (criterion === "weightKg") {
+    return "Peso";
+  }
+  if (criterion === "speedKmh") {
+    return "Velocidade";
+  }
+  if (criterion === "lifespanYears") {
+    return "Longevidade";
+  }
+  if (criterion === "sizeM") {
+    return "Tamanho";
+  }
+  if (criterion === "inventionYear") {
+    return "Ano de criação";
+  }
   return String(criterion);
 }
 
@@ -839,79 +1174,112 @@ export function homeHeadline(): string {
   return "Escolha o universo";
 }
 
+/** Lobby line under the headline. Also the home meta description. */
+export function homeStatement(): string {
+  return "Ranking às cegas: escolha um universo, ordene sem ver os números e revele o placar só no fim.";
+}
+
 /** Mode/config setup title after a category is chosen. */
 export function setupModeHeadline(): string {
   return "Escolha seu desafio";
 }
 
-/** In-match header title — criterion-specific Portuguese copy. */
+/** In-match header — the question for whoever belongs at the top. */
 export function matchHeadline(
   category: GameCategory,
   criterion: AnyCriterion,
 ): string {
   if (category === "football") {
     if (criterion === "goals") {
-      return "Ordene pelos gols";
+      return "Quem fez mais gols?";
     }
     if (criterion === "appearances") {
-      return "Ordene pelas partidas";
+      return "Quem jogou mais?";
     }
     if (criterion === "cleanSheets") {
-      return "Ordene os clean sheets";
+      return "Quem tem mais jogos sem tomar gol?";
     }
-    if (criterion === "birthYear") {
-      return "Ordene pela idade";
-    }
+    return "Quem é mais velho?";
   }
-  if (category === "games" && criterion === "releaseYear") {
-    return "Ordene os lançamentos";
+  if (category === "films") {
+    if (criterion === "boxOffice") {
+      return "Qual arrecadou mais?";
+    }
+    return "Qual é mais antigo?";
+  }
+  if (category === "songs") {
+    if (criterion === "spotifyStreams") {
+      return "Qual foi mais ouvida?";
+    }
+    return "Qual é mais antiga?";
+  }
+  if (category === "games") {
+    return "Qual é mais antigo?";
+  }
+  if (category === "countries") {
+    if (criterion === "population") {
+      return "Qual tem mais gente?";
+    }
+    return "Qual é mais antigo?";
+  }
+  if (category === "bands") {
+    if (criterion === "formedYear") {
+      return "Qual é mais antiga?";
+    }
+    return "Qual durou mais?";
+  }
+  if (category === "clubs") {
+    if (criterion === "majorTitles") {
+      return "Qual tem mais títulos?";
+    }
+    if (criterion === "lastTitleYear") {
+      return "Quem foi campeão mais recentemente?";
+    }
+    return "Qual é mais antigo?";
+  }
+  if (category === "elements") {
+    if (criterion === "atomicNumber") {
+      return "Qual tem menos prótons?";
+    }
+    return "Qual tem menos massa?";
+  }
+  if (category === "animals") {
+    if (criterion === "weightKg") {
+      return "Quem pesa mais?";
+    }
+    if (criterion === "speedKmh") {
+      return "Quem é mais rápido?";
+    }
+    if (criterion === "lifespanYears") {
+      return "Quem vive mais?";
+    }
+    return "Quem é maior?";
+  }
+  if (category === "inventions") {
+    if (criterion === "inventionYear") {
+      return "Qual é mais antiga?";
+    }
+    return "Quem é mais velho?";
   }
   if (category === "heroes" && criterion === "year") {
-    return "Ordene as estreias";
+    return "Quem estreou antes?";
   }
-  if (criterion === "birthYear") {
-    return "Ordene pela idade";
+  if (category === "olympians" && criterion === "medalCount") {
+    return "Quem ganhou mais medalhas?";
   }
   if (criterion === "heightCm") {
-    return "Ordene pela altura";
+    return "Quem é mais alto?";
   }
-  if (criterion === "firstFilmYear") {
-    return "Ordene pela estreia";
+  if (criterion === "netWorthMillions") {
+    return "Quem é mais rico?";
   }
-  if (criterion === "boxOffice") {
-    return "Ordene a bilheteria";
+  if (criterion === "birthYear") {
+    return "Quem é mais velho?";
   }
-  if (criterion === "releaseYear") {
-    return "Ordene o lançamento";
+  if (criterion === "firstFilmYear" || criterion === "debutYear") {
+    return "Quem estreou antes?";
   }
-  if (criterion === "spotifyStreams") {
-    return "Ordene as streams";
-  }
-  if (criterion === "population") {
-    return "Ordene a população";
-  }
-  if (criterion === "foundingYear" || criterion === "foundedYear") {
-    return "Ordene a fundação";
-  }
-  if (criterion === "formedYear") {
-    return "Ordene a criação";
-  }
-  if (criterion === "longevityYears") {
-    return "Ordene a duração";
-  }
-  if (criterion === "majorTitles") {
-    return "Ordene os títulos";
-  }
-  if (criterion === "lastTitleYear") {
-    return "Ordene o último título";
-  }
-  if (criterion === "atomicNumber") {
-    return "Ordene pelo número atômico";
-  }
-  if (criterion === "massNumber") {
-    return "Ordene pelo número de massa";
-  }
-  return "Acerte a ordem";
+  return "Quem fica na frente?";
 }
 
 export function formatCriterionObjective(
@@ -920,6 +1288,12 @@ export function formatCriterionObjective(
 ): string {
   if (category === "football") {
     return formatFootballCriterionObjective(criterion as FootballCriterion);
+  }
+  if (category === "inventions" && criterion === "inventionYear") {
+    return "Ordene da invenção mais antiga para a mais recente";
+  }
+  if (category === "inventions" && criterion === "birthYear") {
+    return "Ordene do inventor mais velho para o mais novo";
   }
   if (criterion === "birthYear") {
     return "Ordene do mais velho para o mais novo";
@@ -930,8 +1304,11 @@ export function formatCriterionObjective(
   if (criterion === "heightCm") {
     return "Ordene do mais alto para o mais baixo";
   }
-  if (criterion === "firstFilmYear") {
+  if (criterion === "firstFilmYear" || criterion === "debutYear") {
     return "Ordene de quem estreou antes para quem estreou depois";
+  }
+  if (criterion === "medalCount") {
+    return "Ordene de quem tem mais medalhas para quem tem menos";
   }
   if (criterion === "boxOffice") {
     return "Ordene da maior para a menor bilheteria";
@@ -951,6 +1328,9 @@ export function formatCriterionObjective(
   if (criterion === "formedYear") {
     return "Ordene da banda mais antiga para a mais recente";
   }
+  if (criterion === "netWorthMillions") {
+    return "Ordene da maior para a menor fortuna";
+  }
   if (criterion === "longevityYears") {
     return "Ordene da maior para a menor duração";
   }
@@ -966,7 +1346,26 @@ export function formatCriterionObjective(
   if (criterion === "massNumber") {
     return "Ordene do menor para o maior número de massa";
   }
+  if (criterion === "weightKg") {
+    return "Ordene do mais pesado para o mais leve";
+  }
+  if (criterion === "speedKmh") {
+    return "Ordene do mais rápido para o mais lento";
+  }
+  if (criterion === "lifespanYears") {
+    return "Ordene de quem vive mais para quem vive menos";
+  }
+  if (criterion === "sizeM") {
+    return "Ordene do maior para o menor";
+  }
   return "";
+}
+
+function formatAnimalQuantity(value: number, digits: number): string {
+  return value.toLocaleString("pt-BR", {
+    maximumFractionDigits: digits,
+    minimumFractionDigits: 0,
+  });
 }
 
 export function formatMetricValue(
@@ -988,8 +1387,14 @@ export function formatMetricValue(
     const meters = value / 100;
     return `${meters.toFixed(2).replace(".", ",")} m`;
   }
-  if (criterion === "firstFilmYear") {
+  if (criterion === "firstFilmYear" || criterion === "debutYear") {
     return `Estreia ${value}`;
+  }
+  if (criterion === "medalCount") {
+    return value === 1 ? "1 medalha" : `${value} medalhas`;
+  }
+  if (criterion === "netWorthMillions") {
+    return `US$ ${value} mi`;
   }
   if (criterion === "boxOffice") {
     if (value >= 1_000_000_000) {
@@ -1038,6 +1443,21 @@ export function formatMetricValue(
   }
   if (criterion === "massNumber") {
     return `A ${value}`;
+  }
+  if (criterion === "weightKg") {
+    return `${formatAnimalQuantity(value, 3)} kg`;
+  }
+  if (criterion === "speedKmh") {
+    return `${formatAnimalQuantity(value, 2)} km/h`;
+  }
+  if (criterion === "lifespanYears") {
+    return value === 1 ? "1 ano" : `${formatAnimalQuantity(value, 0)} anos`;
+  }
+  if (criterion === "sizeM") {
+    return `${formatAnimalQuantity(value, 2)} m`;
+  }
+  if (criterion === "inventionYear") {
+    return `Criada em ${value}`;
   }
   return String(value);
 }

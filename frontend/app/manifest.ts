@@ -1,11 +1,11 @@
 import type { MetadataRoute } from "next";
+import { homeStatement } from "@/lib/catalog";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
     name: "Blindly Ranked",
     short_name: "Blindly",
-    description:
-      "Rankings às cegas — jogadores de futebol, atores, atrizes, cinema, músicas, países, bandas, times e a tabela periódica. Métricas ocultas ou favoritos.",
+    description: homeStatement(),
     start_url: "/",
     scope: "/",
     display: "standalone",

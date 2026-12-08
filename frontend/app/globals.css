@@ -148,30 +148,6 @@ a,
   --signal-color: #d4af37;
 }
 
-.game-shell[data-category="actresses"] {
-  --background: #0d0810;
-  --foreground: #f8eef5;
-  --panel: rgba(24, 12, 22, 0.92);
-  --ink-soft: #c4a7b8;
-  --line: rgba(232, 140, 170, 0.2);
-  --accent: #e88caa;
-  --accent-soft: rgba(232, 140, 170, 0.14);
-  --warn: #f4a261;
-  --warn-soft: rgba(244, 162, 97, 0.16);
-  --success: #e88caa;
-  --success-soft: rgba(232, 140, 170, 0.16);
-  --font-display: var(--font-instrument), Georgia, serif;
-  --font-body: var(--font-dm), "Segoe UI", sans-serif;
-  --atmosphere: radial-gradient(
-      ellipse at 70% 0%,
-      rgba(232, 140, 170, 0.22),
-      transparent 40%
-    ),
-    radial-gradient(circle at 0% 100%, rgba(40, 20, 60, 0.45), transparent 42%),
-    linear-gradient(185deg, #08060c 0%, #160a14 50%, #0c0810 100%);
-  --signal-color: #e88caa;
-}
-
 .game-shell[data-category="films"] {
   --background: #08080c;
   --foreground: #f3efe6;
@@ -270,6 +246,32 @@ a,
   --signal-color: #d4a05a;
 }
 
+/* Holofote — cortina vinho e latão de palco, microfone no centro */
+.game-shell[data-category="singers"] {
+  --background: #14070c;
+  --foreground: #f8f1e6;
+  --panel: rgba(32, 14, 20, 0.94);
+  --ink-soft: #cbb3a8;
+  --line: rgba(246, 213, 138, 0.22);
+  --accent: #f6d58a;
+  --accent-soft: rgba(246, 213, 138, 0.14);
+  --warn: #ff6b8a;
+  --warn-soft: rgba(255, 107, 138, 0.16);
+  --success: #f6d58a;
+  --success-soft: rgba(246, 213, 138, 0.16);
+  --font-display: var(--font-bebas), "Arial Narrow", sans-serif;
+  --font-body: var(--font-barlow), "Segoe UI", sans-serif;
+  --atmosphere: radial-gradient(
+      ellipse at 50% -12%,
+      rgba(246, 213, 138, 0.32),
+      transparent 38%
+    ),
+    radial-gradient(ellipse at 0% 100%, rgba(92, 16, 36, 0.55), transparent 48%),
+    radial-gradient(ellipse at 100% 100%, rgba(92, 16, 36, 0.5), transparent 46%),
+    linear-gradient(180deg, #1c0a12 0%, #12060b 58%, #0c0508 100%);
+  --signal-color: #f6d58a;
+}
+
 /* Arquibancada — night stadium navy + crest gold */
 .game-shell[data-category="clubs"] {
   --background: #0a101c;
@@ -348,6 +350,84 @@ a,
     ),
     linear-gradient(180deg, #10120c 0%, #1a1c14 100%);
   --signal-color: #e2b340;
+}
+
+/* Pódio — pista noturna, raia de ouro, medalha fosca */
+.game-shell[data-category="olympians"] {
+  --background: #0c0e12;
+  --foreground: #f6f1e6;
+  --panel: rgba(16, 18, 22, 0.94);
+  --ink-soft: #b7b1a4;
+  --line: rgba(224, 176, 58, 0.28);
+  --accent: #e0b03a;
+  --accent-soft: rgba(224, 176, 58, 0.14);
+  --warn: #c46a3a;
+  --warn-soft: rgba(196, 106, 58, 0.16);
+  --success: #e0b03a;
+  --success-soft: rgba(224, 176, 58, 0.16);
+  --font-display: var(--font-bebas), "Arial Narrow", sans-serif;
+  --font-body: var(--font-barlow), "Segoe UI", sans-serif;
+  --atmosphere: linear-gradient(
+      90deg,
+      transparent 0 7%,
+      rgba(224, 176, 58, 0.22) 7% 7.35%,
+      transparent 7.35% 100%
+    ),
+    repeating-linear-gradient(
+      90deg,
+      transparent 0 78px,
+      rgba(246, 241, 230, 0.04) 78px 79px
+    ),
+    linear-gradient(180deg, #08090c 0%, #14171c 58%, #0c0e12 100%);
+  --signal-color: #e0b03a;
+}
+
+/* Caderno de campo — pauta de ficha, oliva de mata, número de espécime */
+.game-shell[data-category="animals"] {
+  --background: #12160f;
+  --foreground: #f4f1e6;
+  --panel: rgba(22, 28, 18, 0.94);
+  --ink-soft: #b7bea8;
+  --line: rgba(183, 195, 106, 0.28);
+  --accent: #b7c36a;
+  --accent-soft: rgba(183, 195, 106, 0.14);
+  --warn: #d4654a;
+  --warn-soft: rgba(212, 101, 74, 0.16);
+  --success: #e2b340;
+  --success-soft: rgba(226, 179, 64, 0.16);
+  --font-display: var(--font-bebas), "Arial Narrow", sans-serif;
+  --font-body: var(--font-barlow), "Segoe UI", sans-serif;
+  --atmosphere: repeating-linear-gradient(
+      0deg,
+      transparent 0 27px,
+      rgba(183, 195, 106, 0.09) 27px 28px
+    ),
+    linear-gradient(180deg, #10140c 0%, #171c12 100%);
+  --signal-color: #b7c36a;
+}
+
+/* Oficina — ficha de patente, pauta de cobre, papel de arquivo */
+.game-shell[data-category="inventions"] {
+  --background: #14110e;
+  --foreground: #f6f1e6;
+  --panel: rgba(24, 20, 16, 0.94);
+  --ink-soft: #c4b5a0;
+  --line: rgba(196, 122, 58, 0.32);
+  --accent: #c4783a;
+  --accent-soft: rgba(196, 122, 58, 0.16);
+  --warn: #d4654a;
+  --warn-soft: rgba(212, 101, 74, 0.16);
+  --success: #e2b340;
+  --success-soft: rgba(226, 179, 64, 0.16);
+  --font-display: var(--font-bebas), "Arial Narrow", sans-serif;
+  --font-body: var(--font-barlow), "Segoe UI", sans-serif;
+  --atmosphere: repeating-linear-gradient(
+      0deg,
+      transparent 0 31px,
+      rgba(196, 122, 58, 0.14) 31px 32px
+    ),
+    linear-gradient(180deg, #100e0c 0%, #1c1612 100%);
+  --signal-color: #c4783a;
 }
 
 /* Quadrinhos — tinta chapada, vermelho de banca, sem néon */
@@ -483,9 +563,12 @@ a,
 .game-shell[data-category="films"] .game-header h1,
 .game-shell[data-category="songs"] .game-header h1,
 .game-shell[data-category="bands"] .game-header h1,
+.game-shell[data-category="singers"] .game-header h1,
 .game-shell[data-category="clubs"] .game-header h1,
 .game-shell[data-category="games"] .game-header h1,
-.game-shell[data-category="elements"] .game-header h1 {
+.game-shell[data-category="elements"] .game-header h1,
+.game-shell[data-category="animals"] .game-header h1,
+.game-shell[data-category="inventions"] .game-header h1 {
   letter-spacing: 0.02em;
   text-transform: uppercase;
 }
@@ -700,21 +783,6 @@ a,
     linear-gradient(180deg, transparent 42%, rgba(0, 0, 0, 0.38) 100%);
 }
 
-.category-card.cat-actresses {
-  --cat-accent: #d4899f;
-  --cat-surface: #140f12;
-}
-
-.category-card.cat-actresses .category-wash {
-  background:
-    radial-gradient(
-      ellipse 75% 55% at 0% 100%,
-      rgba(212, 137, 159, 0.1),
-      transparent 52%
-    ),
-    linear-gradient(180deg, transparent 40%, rgba(0, 0, 0, 0.36) 100%);
-}
-
 .category-card.cat-films {
   --cat-accent: #e94560;
   --cat-surface: #100e10;
@@ -793,6 +861,26 @@ a,
       transparent 42%
     ),
     linear-gradient(180deg, transparent 40%, rgba(0, 0, 0, 0.38) 100%);
+}
+
+.category-card.cat-singers {
+  --cat-accent: #f6d58a;
+  --cat-surface: #160910;
+}
+
+.category-card.cat-singers .category-wash {
+  background:
+    radial-gradient(
+      ellipse 55% 70% at 50% -15%,
+      rgba(246, 213, 138, 0.2),
+      transparent 52%
+    ),
+    radial-gradient(
+      ellipse 40% 50% at 0% 100%,
+      rgba(92, 16, 36, 0.28),
+      transparent 55%
+    ),
+    linear-gradient(180deg, transparent 40%, rgba(0, 0, 0, 0.4) 100%);
 }
 
 .category-card.cat-clubs {
@@ -1539,6 +1627,21 @@ a,
   font-size: calc(var(--tray-photo-size) * 0.36);
 }
 
+.slots-grid .specimen-cell,
+.tray-card .specimen-cell {
+  font-family: var(--font-bebas), "Arial Narrow", sans-serif;
+  font-weight: 400;
+  letter-spacing: 0.04em;
+}
+
+.slots-grid .specimen-cell {
+  font-size: calc(var(--slot-photo-size) * 0.42);
+}
+
+.tray-card .specimen-cell {
+  font-size: calc(var(--tray-photo-size) * 0.4);
+}
+
 .slot-placeholder {
   width: 100%;
   aspect-ratio: 1;
@@ -1671,7 +1774,9 @@ a,
 }
 
 .game-shell[data-category="films"] .tray-photo,
-.game-shell[data-category="games"] .tray-photo {
+.game-shell[data-category="games"] .tray-photo,
+.game-shell[data-category="animals"] .slot-photo,
+.game-shell[data-category="animals"] .tray-photo {
   object-position: center center;
 }
 
@@ -1837,12 +1942,13 @@ a,
 /* Ghost must beat solid-button ink overrides on dark category shells */
 .game-shell[data-category="football"] .actions .ghost,
 .game-shell[data-category="actors"] .actions .ghost,
-.game-shell[data-category="actresses"] .actions .ghost,
 .game-shell[data-category="films"] .actions .ghost,
 .game-shell[data-category="songs"] .actions .ghost,
 .game-shell[data-category="countries"] .actions .ghost,
 .game-shell[data-category="bands"] .actions .ghost,
+.game-shell[data-category="singers"] .actions .ghost,
 .game-shell[data-category="clubs"] .actions .ghost,
+.game-shell[data-category="olympians"] .actions .ghost,
 .game-shell[data-category="games"] .actions .ghost {
   color: var(--accent);
   background: color-mix(in srgb, var(--accent) 8%, transparent);
@@ -1851,12 +1957,13 @@ a,
 
 .game-shell[data-category="football"] .actions .ghost:hover:not(:disabled),
 .game-shell[data-category="actors"] .actions .ghost:hover:not(:disabled),
-.game-shell[data-category="actresses"] .actions .ghost:hover:not(:disabled),
 .game-shell[data-category="films"] .actions .ghost:hover:not(:disabled),
 .game-shell[data-category="songs"] .actions .ghost:hover:not(:disabled),
 .game-shell[data-category="countries"] .actions .ghost:hover:not(:disabled),
 .game-shell[data-category="bands"] .actions .ghost:hover:not(:disabled),
+.game-shell[data-category="singers"] .actions .ghost:hover:not(:disabled),
 .game-shell[data-category="clubs"] .actions .ghost:hover:not(:disabled),
+.game-shell[data-category="olympians"] .actions .ghost:hover:not(:disabled),
 .game-shell[data-category="games"] .actions .ghost:hover:not(:disabled) {
   color: var(--foreground);
   background: color-mix(in srgb, var(--accent) 18%, transparent);
@@ -2022,10 +2129,6 @@ a,
 }
 
 .game-shell[data-category="actors"] .celebration-spark,
-.game-shell[data-category="actresses"] .celebration-spark {
-  background: color-mix(in srgb, var(--accent) 75%, #fff8e7);
-}
-
 .game-shell[data-category="films"] .celebration-spark {
   background: color-mix(in srgb, var(--accent) 70%, #ffd6a5);
 }
@@ -2042,6 +2145,10 @@ a,
   background: color-mix(in srgb, var(--accent) 70%, #fff0d8);
 }
 
+.game-shell[data-category="singers"] .celebration-spark {
+  background: color-mix(in srgb, var(--accent) 75%, #fff8e7);
+}
+
 .game-shell[data-category="clubs"] .celebration-spark {
   background: color-mix(in srgb, var(--accent) 75%, #fff8e7);
 }
@@ -2052,6 +2159,18 @@ a,
 
 .game-shell[data-category="elements"] .celebration-spark {
   background: color-mix(in srgb, var(--accent) 80%, #fff8e0);
+}
+
+.game-shell[data-category="animals"] .celebration-spark {
+  background: color-mix(in srgb, var(--accent) 75%, #f4f1e6);
+}
+
+.game-shell[data-category="olympians"] .celebration-spark {
+  background: color-mix(in srgb, var(--accent) 72%, #fff8e0);
+}
+
+.game-shell[data-category="inventions"] .celebration-spark {
+  background: color-mix(in srgb, var(--accent) 75%, #f6f1e6);
 }
 
 @keyframes perfect-title-pulse {
@@ -2309,8 +2428,8 @@ a,
   }
 
   .lobby-picker .game-header h1 {
-    white-space: normal;
-    font-size: clamp(1.65rem, 8vw, 2.2rem);
+    white-space: nowrap;
+    font-size: clamp(1.4rem, 7.2vw, 5.4rem);
   }
 
   .lobby-picker .lede {
@@ -2858,11 +2977,11 @@ a,
 .score-bug h1,
 .lobby-picker .game-header h1 {
   font-weight: 400;
-  font-size: clamp(3.1rem, 7vw, 5.4rem);
+  font-size: clamp(1.4rem, 7.2vw, 5.4rem);
   line-height: 0.84;
   letter-spacing: 0.015em;
-  white-space: normal;
-  max-width: 11ch;
+  white-space: nowrap;
+  max-width: none;
 }
 
 body:has(.lobby-picker) {
@@ -2873,13 +2992,14 @@ body:has(.lobby-picker) {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 0 2.4rem;
-  align-items: start;
+  align-items: stretch;
   border-top: none;
 }
 
 .running-column {
   display: flex;
   flex-direction: column;
+  justify-content: flex-start;
   gap: 1.35rem;
 }
 
@@ -2920,15 +3040,18 @@ body:has(.lobby-picker) {
 
 .running-row.cat-football { --cat-accent: #3ddc97; }
 .running-row.cat-actors { --cat-accent: #c9a227; }
-.running-row.cat-actresses { --cat-accent: #d4899f; }
 .running-row.cat-films { --cat-accent: #e94560; }
 .running-row.cat-songs { --cat-accent: #ff2e63; }
 .running-row.cat-countries { --cat-accent: #3d9aad; }
 .running-row.cat-bands { --cat-accent: #d4a05a; }
+.running-row.cat-singers { --cat-accent: #f6d58a; }
 .running-row.cat-clubs { --cat-accent: #c9a227; }
 .running-row.cat-games { --cat-accent: #46dcff; }
 .running-row.cat-heroes { --cat-accent: #e23b2f; }
 .running-row.cat-elements { --cat-accent: #e2b340; }
+.running-row.cat-animals { --cat-accent: #b7c36a; }
+.running-row.cat-olympians { --cat-accent: #e0b03a; }
+.running-row.cat-inventions { --cat-accent: #c4783a; }
 
 .running-group:not(.is-mixed) .running-row {
   --cat-accent: var(--group-accent);

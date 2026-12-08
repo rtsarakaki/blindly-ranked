@@ -73,25 +73,6 @@ export function CategoryIcon({ category, className }: CategoryIconProps) {
     );
   }
 
-  if (category === "actresses") {
-    return (
-      <svg {...common}>
-        <path
-          d="M32 8.5 36.2 21.5l13.6 1.2-10.3 8.9 3.1 13.3L32 37.8 21.4 44.9l3.1-13.3-10.3-8.9 13.6-1.2L32 8.5Z"
-          stroke="currentColor"
-          strokeWidth="2.35"
-          strokeLinejoin="round"
-        />
-        <path
-          d="M16 54c3.6-6.2 9.2-9.4 16-9.4s12.4 3.2 16 9.4"
-          stroke="currentColor"
-          strokeWidth="2.1"
-          strokeLinecap="round"
-        />
-      </svg>
-    );
-  }
-
   if (category === "films") {
     return (
       <svg {...common}>
@@ -196,6 +177,56 @@ export function CategoryIcon({ category, className }: CategoryIconProps) {
     );
   }
 
+  if (category === "singers") {
+    return (
+      <svg {...common}>
+        <rect
+          x="24"
+          y="8"
+          width="16"
+          height="26"
+          rx="8"
+          stroke="currentColor"
+          strokeWidth="2.4"
+        />
+        <path
+          d="M24 18.5h16"
+          stroke="currentColor"
+          strokeWidth="1.8"
+          strokeLinecap="round"
+        />
+        <path
+          d="M20 22c0 8.2 5.2 14.5 12 14.5S44 30.2 44 22"
+          stroke="currentColor"
+          strokeWidth="2.3"
+          strokeLinecap="round"
+        />
+        <path
+          d="M32 36.5V46M23 48h18"
+          stroke="currentColor"
+          strokeWidth="2.3"
+          strokeLinecap="round"
+        />
+      </svg>
+    );
+  }
+
+  if (category === "olympians") {
+    return (
+      <svg {...common}>
+        <circle cx="32" cy="40" r="13" stroke="currentColor" strokeWidth="2.4" />
+        <circle cx="32" cy="40" r="6.5" stroke="currentColor" strokeWidth="2" />
+        <path
+          d="M22 14h7.5L32 28l2.5-14H42"
+          stroke="currentColor"
+          strokeWidth="2.3"
+          strokeLinejoin="round"
+          strokeLinecap="round"
+        />
+      </svg>
+    );
+  }
+
   if (category === "games") {
     return (
       <svg {...common}>
@@ -235,6 +266,71 @@ export function CategoryIcon({ category, className }: CategoryIconProps) {
         />
         <path
           d="m32 16 4.2 9.2 10 .9-7.5 6.7 2.2 9.8L32 37.5l-8.9 5.1 2.2-9.8-7.5-6.7 10-.9L32 16Z"
+          stroke="currentColor"
+          strokeWidth="2.1"
+          strokeLinejoin="round"
+        />
+      </svg>
+    );
+  }
+
+  if (category === "animals") {
+    return (
+      <svg {...common}>
+        <path
+          d="M20 34c1.2-9.5 8.4-16 16.2-16 1.4-6.2 7.4-10.2 13.6-8.2"
+          stroke="currentColor"
+          strokeWidth="2.35"
+          strokeLinecap="round"
+        />
+        <path
+          d="M46.5 14.5c6.8 2.2 10.2 9.2 8.4 16.2-1.1 4.2-4.2 7.2-8.2 8.4"
+          stroke="currentColor"
+          strokeWidth="2.35"
+          strokeLinecap="round"
+        />
+        <path
+          d="M18.5 34.5c-6.2 2.4-9.4 9.2-6.6 14.6 1.4 2.6 4 2.4 5.2-.4"
+          stroke="currentColor"
+          strokeWidth="2.35"
+          strokeLinecap="round"
+        />
+        <path
+          d="M22 46c6.5 3.2 18 4.2 28-1.5"
+          stroke="currentColor"
+          strokeWidth="2.35"
+          strokeLinecap="round"
+        />
+        <path
+          d="M24 47.5v7.5M34 48.5V56M44 45.5V56"
+          stroke="currentColor"
+          strokeWidth="2.3"
+          strokeLinecap="round"
+        />
+        <path
+          d="M28 24c5.5 1.6 8.2 8.4 4.6 13.6"
+          stroke="currentColor"
+          strokeWidth="2.15"
+          strokeLinecap="round"
+        />
+        <circle cx="44.5" cy="22.5" r="1.35" fill="currentColor" />
+      </svg>
+    );
+  }
+
+  if (category === "inventions") {
+    return (
+      <svg {...common}>
+        <circle cx="32" cy="34" r="9" stroke="currentColor" strokeWidth="2.4" />
+        <circle cx="32" cy="34" r="3" fill="currentColor" />
+        <path
+          d="M32 12v7M32 49v7M14 34h7M43 34h7M19.2 21.2l5 5M39.8 41.8l5 5M44.8 21.2l-5 5M24.2 41.8l-5 5"
+          stroke="currentColor"
+          strokeWidth="2.3"
+          strokeLinecap="round"
+        />
+        <path
+          d="M24 10h16l-2.2 6H26.2L24 10Z"
           stroke="currentColor"
           strokeWidth="2.1"
           strokeLinejoin="round"

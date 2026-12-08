@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Barlow, Bebas_Neue } from "next/font/google";
+import { homeStatement } from "@/lib/catalog";
 import { SITE_ORIGIN } from "@/lib/site";
 import "./globals.css";
 
@@ -21,8 +22,7 @@ export const metadata: Metadata = {
     default: "Blindly Ranked",
     template: "%s — Blindly Ranked",
   },
-  description:
-    "Rankings às cegas — jogadores de futebol, atores, atrizes, cinema, músicas, países, bandas, times e a tabela periódica. Métricas ocultas ou favoritos.",
+  description: homeStatement(),
   applicationName: "Blindly Ranked",
   appleWebApp: {
     capable: true,

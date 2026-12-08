@@ -29,6 +29,7 @@ import {
   getSlotCorrectness,
   categoryPath,
   homeHeadline,
+  homeStatement,
   isAscendingCriterion,
   isOrderedByMetric,
   matchHeadline,
@@ -36,6 +37,7 @@ import {
   youtubeId,
   type AnyCriterion,
   type CatalogItem,
+  type AnimalItem,
   type ElementItem,
   type GameCategory,
   type SlotCount,
@@ -104,41 +106,41 @@ const LOBBY_GROUPS: ReadonlyArray<{
   ids: readonly GameCategory[];
 }> = [
   {
-    label: "Futebol",
+    label: "Esportes",
     accent: "#3ddc97",
     mixed: false,
-    ids: ["football", "clubs"],
+    ids: ["football", "clubs", "olympians"],
   },
   {
     label: "Cinema",
     accent: "#c9a227",
     mixed: false,
-    ids: ["actors", "actresses", "films"],
+    ids: ["actors", "films"],
   },
   {
     label: "Música",
     accent: "#ff2e63",
     mixed: false,
-    ids: ["songs", "bands"],
+    ids: ["songs", "bands", "singers"],
   },
   {
-    label: "Ciência",
-    accent: "#d4654a",
-    mixed: false,
-    ids: ["elements"],
-  },
-  {
-    label: "Mais",
-    accent: "#a8a29a",
+    label: "Mundo",
+    accent: "#3d9aad",
     mixed: true,
-    ids: ["countries", "games", "heroes"],
+    ids: ["elements", "animals", "countries", "inventions"],
+  },
+  {
+    label: "Entretenimento",
+    accent: "#46dcff",
+    mixed: true,
+    ids: ["games", "heroes"],
   },
 ];
 
-/** Two columns so a short family sits flush on the next one, not on a grid hole. */
+/** Esportes lines up with Música. Mundo is the other three-row block. */
 const LOBBY_COLUMN_LABELS = [
-  ["Futebol", "Música", "Ciência"],
-  ["Cinema", "Mais"],
+  ["Esportes", "Cinema", "Entretenimento"],
+  ["Música", "Mundo"],
 ] as const;
 
 const LOBBY_COLUMNS = LOBBY_COLUMN_LABELS.map((labels) => {
@@ -169,6 +171,10 @@ const LOBBY_COLUMN_ROWS = (() => {
 /** Ambient card subtitle only — never ranking metrics (year, streams, etc.). */
 function isElementCard(item: CatalogItem): item is ElementItem {
   return "symbol" in item && "atomicNumber" in item;
+}
+
+function isAnimalCard(item: CatalogItem): item is AnimalItem {
+  return "weightKg" in item && "tag" in item;
 }
 
 function itemSubtitle(
@@ -650,7 +656,7 @@ export function RankingGame({
         <header className="game-header hero-brand score-bug">
           <p className="eyebrow brand-mark">Blindly Ranked</p>
           <h1>{homeHeadline()}</h1>
-          <p className="lede">Desafio por métrica — onze universos.</p>
+          <p className="lede">{homeStatement()}</p>
           <LegalLink />
         </header>
         <section className="running-order" aria-label="Categorias">
@@ -690,7 +696,7 @@ export function RankingGame({
                         <span className="running-count">
                           {ready}
                           <span className="running-count-label">
-                            {id === "elements" ? "elementos" : "itens"}
+                            {item.countLabel}
                           </span>
                         </span>
                       </Link>
@@ -943,6 +949,8 @@ export function RankingGame({
                 <>
                   {category === "elements" && isElementCard(slot) ? (
                     <span className="element-cell">{slot.symbol}</span>
+                  ) : category === "animals" && isAnimalCard(slot) && !slot.photo ? (
+                    <span className="element-cell specimen-cell">{slot.tag}</span>
                   ) : (
                     <img
                       src={slot.photo}
@@ -1035,7 +1043,9 @@ export function RankingGame({
                       }. Toque a linha.`
                     : category === "elements"
                       ? "Toque um elemento, depois a linha."
-                      : "Toque um rosto, depois a linha."}
+                      : category === "animals"
+                        ? "Toque uma espécie, depois a linha."
+                        : "Toque um rosto, depois a linha."}
               </p>
               )}
               {tray.length === 0 ? (
@@ -1062,6 +1072,10 @@ export function RankingGame({
                     >
                       {category === "elements" && isElementCard(item) ? (
                         <span className="element-cell">{item.symbol}</span>
+                      ) : category === "animals" && isAnimalCard(item) && !item.photo ? (
+                        <span className="element-cell specimen-cell">
+                          {item.tag}
+                        </span>
                       ) : (
                         <img
                           src={item.photo}
@@ -1140,7 +1154,15 @@ export function RankingGame({
                       ? "Você ordenou do mais antigo / mais velho para o mais novo."
                       : criterion === "heightCm"
                         ? "Você ordenou do mais alto para o mais baixo."
-                        : `Você ordenou do maior para o menor em ${formatCriterionLabel(category, criterion).toLowerCase()}.`
+                        : criterion === "weightKg"
+                          ? "Você ordenou do mais pesado para o mais leve."
+                          : criterion === "speedKmh"
+                            ? "Você ordenou do mais rápido para o mais lento."
+                            : criterion === "lifespanYears"
+                              ? "Você ordenou de quem vive mais para quem vive menos."
+                              : criterion === "sizeM"
+                                ? "Você ordenou do maior para o menor."
+                                : `Você ordenou do maior para o menor em ${formatCriterionLabel(category, criterion).toLowerCase()}.`
                 : category === "elements"
                   ? `O 1º deveria ter o menor ${formatCriterionLabel(category, criterion).toLowerCase()}.`
                   : criterion === "firstFilmYear"
@@ -1151,7 +1173,15 @@ export function RankingGame({
                       ? "O 1º deveria ser o mais antigo / mais velho."
                       : criterion === "heightCm"
                         ? "O 1º deveria ser o mais alto."
-                        : `O 1º deveria ter o maior valor de ${formatCriterionLabel(category, criterion).toLowerCase()}.`}
+                        : criterion === "weightKg"
+                          ? "O 1º deveria ser o mais pesado."
+                          : criterion === "speedKmh"
+                            ? "O 1º deveria ser o mais rápido."
+                            : criterion === "lifespanYears"
+                              ? "O 1º deveria ser quem vive mais."
+                              : criterion === "sizeM"
+                                ? "O 1º deveria ser o maior."
+                                : `O 1º deveria ter o maior valor de ${formatCriterionLabel(category, criterion).toLowerCase()}.`}
             </p>
             <div className="finish-actions" role="group" aria-label="Depois do placar">
               <button type="button" onClick={playAgain}>
