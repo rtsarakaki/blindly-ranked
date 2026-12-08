@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "count": 100,
+  "count": 158,
   "fields": {
     "birthYear": "Approximate year of birth for ranking gameplay",
     "photoOk": "True when a usable JPG exists under photos/"
@@ -11,1100 +11,2088 @@
       "name": "Tom Hanks",
       "wikipediaTitle": "Tom_Hanks",
       "birthYear": 1956,
+      "heightCm": 183,
+      "firstFilmYear": 1980,
       "photo": "/assets/actors/photos/tom-hanks.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/TomHanksPrincEdw031223_%2811_of_41%29_%28cropped%29.jpg/330px-TomHanksPrincEdw031223_%2811_of_41%29_%28cropped%29.jpg",
-      "photoOk": true,
-      "heightCm": 183,
-      "firstFilmYear": 1980
+      "photoOk": true
     },
     {
       "id": "leonardo-dicaprio",
       "name": "Leonardo DiCaprio",
       "wikipediaTitle": "Leonardo_DiCaprio",
       "birthYear": 1974,
+      "heightCm": 183,
+      "firstFilmYear": 1991,
       "photo": "/assets/actors/photos/leonardo-dicaprio.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/LeoPTABFI191125-28_%28cropped%29.jpg/330px-LeoPTABFI191125-28_%28cropped%29.jpg",
-      "photoOk": true,
-      "heightCm": 183,
-      "firstFilmYear": 1991
+      "photoOk": true
     },
     {
       "id": "denzel-washington",
       "name": "Denzel Washington",
       "wikipediaTitle": "Denzel_Washington",
       "birthYear": 1954,
+      "heightCm": 185,
+      "firstFilmYear": 1981,
       "photo": "/assets/actors/photos/denzel-washington.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Denzel_Washington_at_the_2025_Cannes_Film_Festival.jpg/330px-Denzel_Washington_at_the_2025_Cannes_Film_Festival.jpg",
-      "photoOk": true,
-      "heightCm": 185,
-      "firstFilmYear": 1981
+      "photoOk": true
     },
     {
       "id": "brad-pitt",
       "name": "Brad Pitt",
       "wikipediaTitle": "Brad_Pitt",
       "birthYear": 1963,
+      "heightCm": 180,
+      "firstFilmYear": 1987,
       "photo": "/assets/actors/photos/brad-pitt.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Brad_Pitt-69858.jpg/330px-Brad_Pitt-69858.jpg",
-      "photoOk": true,
-      "heightCm": 180,
-      "firstFilmYear": 1987
+      "photoOk": true
     },
     {
       "id": "robert-downey-jr",
       "name": "Robert Downey Jr.",
       "wikipediaTitle": "Robert_Downey_Jr.",
       "birthYear": 1965,
+      "heightCm": 174,
+      "firstFilmYear": 1970,
       "photo": "/assets/actors/photos/robert-downey-jr.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/RobertDowneyJr-byPhilipRomano7_%28cropped%29.jpg/330px-RobertDowneyJr-byPhilipRomano7_%28cropped%29.jpg",
-      "photoOk": true,
-      "heightCm": 174,
-      "firstFilmYear": 1970
+      "photoOk": true
     },
     {
       "id": "johnny-depp",
       "name": "Johnny Depp",
       "wikipediaTitle": "Johnny_Depp",
       "birthYear": 1963,
+      "heightCm": 178,
+      "firstFilmYear": 1984,
       "photo": "/assets/actors/photos/johnny-depp.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Johnny_Depp_2020.jpg/330px-Johnny_Depp_2020.jpg",
-      "photoOk": true,
-      "heightCm": 178,
-      "firstFilmYear": 1984
+      "photoOk": true
     },
     {
       "id": "morgan-freeman",
       "name": "Morgan Freeman",
       "wikipediaTitle": "Morgan_Freeman",
       "birthYear": 1937,
+      "heightCm": 188,
+      "firstFilmYear": 1964,
       "photo": "/assets/actors/photos/morgan-freeman.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Morgan_Freeman_at_The_Pentagon_on_2_August_2023_-_230802-D-PM193-3363_%28cropped%29.jpg/330px-Morgan_Freeman_at_The_Pentagon_on_2_August_2023_-_230802-D-PM193-3363_%28cropped%29.jpg",
-      "photoOk": true,
-      "heightCm": 188,
-      "firstFilmYear": 1964
+      "photoOk": true
     },
     {
       "id": "al-pacino",
       "name": "Al Pacino",
       "wikipediaTitle": "Al_Pacino",
       "birthYear": 1940,
+      "heightCm": 170,
+      "firstFilmYear": 1969,
       "photo": "/assets/actors/photos/al-pacino.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Al_Pacino_-_Killing_Castro_-_Q%26A_-_Tribeca_2026_-_by_%40JJxFile-23_%28cropped%29.jpg/330px-Al_Pacino_-_Killing_Castro_-_Q%26A_-_Tribeca_2026_-_by_%40JJxFile-23_%28cropped%29.jpg",
-      "photoOk": true,
-      "heightCm": 170,
-      "firstFilmYear": 1969
+      "photoOk": true
     },
     {
       "id": "robert-de-niro",
       "name": "Robert De Niro",
       "wikipediaTitle": "Robert_De_Niro",
       "birthYear": 1943,
+      "heightCm": 178,
+      "firstFilmYear": 1965,
       "photo": "/assets/actors/photos/robert-de-niro.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Robert_de_Niro_Cannes_Film_Festival_%283x4_cropped%29.jpg/330px-Robert_de_Niro_Cannes_Film_Festival_%283x4_cropped%29.jpg",
-      "photoOk": true,
-      "heightCm": 178,
-      "firstFilmYear": 1965
+      "photoOk": true
     },
     {
       "id": "tom-cruise",
       "name": "Tom Cruise",
       "wikipediaTitle": "Tom_Cruise",
       "birthYear": 1962,
+      "heightCm": 170,
+      "firstFilmYear": 1981,
       "photo": "/assets/actors/photos/tom-cruise.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Tom_Cruise_at_53rd_Saturn_Awards_2026-01.jpg/330px-Tom_Cruise_at_53rd_Saturn_Awards_2026-01.jpg",
-      "photoOk": true,
-      "heightCm": 170,
-      "firstFilmYear": 1981
+      "photoOk": true
     },
     {
       "id": "will-smith",
       "name": "Will Smith",
       "wikipediaTitle": "Will_Smith",
       "birthYear": 1968,
+      "heightCm": 188,
+      "firstFilmYear": 1992,
       "photo": "/assets/actors/photos/will-smith.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/TechCrunch_Disrupt_San_Francisco_2019_-_Day_1_%2848834070763%29_%28cropped%29.jpg/330px-TechCrunch_Disrupt_San_Francisco_2019_-_Day_1_%2848834070763%29_%28cropped%29.jpg",
-      "photoOk": true,
-      "heightCm": 188,
-      "firstFilmYear": 1992
+      "photoOk": true
     },
     {
       "id": "matt-damon",
       "name": "Matt Damon",
       "wikipediaTitle": "Matt_Damon",
       "birthYear": 1970,
+      "heightCm": 178,
+      "firstFilmYear": 1988,
       "photo": "/assets/actors/photos/matt-damon.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/MattDamon-byPhilipRomano2.jpg/330px-MattDamon-byPhilipRomano2.jpg",
-      "photoOk": true,
-      "heightCm": 178,
-      "firstFilmYear": 1988
+      "photoOk": true
     },
     {
       "id": "george-clooney",
       "name": "George Clooney",
       "wikipediaTitle": "George_Clooney",
       "birthYear": 1961,
+      "heightCm": 180,
+      "firstFilmYear": 1983,
       "photo": "/assets/actors/photos/george-clooney.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/George_Clooney_Jay_Kelly-19_%28cropped%29.jpg/330px-George_Clooney_Jay_Kelly-19_%28cropped%29.jpg",
-      "photoOk": true,
-      "heightCm": 180,
-      "firstFilmYear": 1983
+      "photoOk": true
     },
     {
       "id": "harrison-ford",
       "name": "Harrison Ford",
       "wikipediaTitle": "Harrison_Ford",
       "birthYear": 1942,
+      "heightCm": 185,
+      "firstFilmYear": 1966,
       "photo": "/assets/actors/photos/harrison-ford.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Harrison_Ford_-_Televerse_2025-03.jpg/330px-Harrison_Ford_-_Televerse_2025-03.jpg",
-      "photoOk": true,
-      "heightCm": 185,
-      "firstFilmYear": 1966
+      "photoOk": true
     },
     {
       "id": "samuel-l-jackson",
       "name": "Samuel L. Jackson",
       "wikipediaTitle": "Samuel_L._Jackson",
       "birthYear": 1948,
+      "heightCm": 189,
+      "firstFilmYear": 1972,
       "photo": "/assets/actors/photos/samuel-l-jackson.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/SamuelLJackson.jpg/330px-SamuelLJackson.jpg",
-      "photoOk": true,
-      "heightCm": 189,
-      "firstFilmYear": 1972
+      "photoOk": true
     },
     {
       "id": "christian-bale",
       "name": "Christian Bale",
       "wikipediaTitle": "Christian_Bale",
       "birthYear": 1974,
+      "heightCm": 183,
+      "firstFilmYear": 1987,
       "photo": "/assets/actors/photos/christian-bale.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Christian_Bale-7837.jpg/330px-Christian_Bale-7837.jpg",
-      "photoOk": true,
-      "heightCm": 183,
-      "firstFilmYear": 1987
+      "photoOk": true
     },
     {
       "id": "hugh-jackman",
       "name": "Hugh Jackman",
       "wikipediaTitle": "Hugh_Jackman",
       "birthYear": 1968,
+      "heightCm": 190,
+      "firstFilmYear": 1994,
       "photo": "/assets/actors/photos/hugh-jackman.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Hugh_Jackman_Is_This_Thing_On-68_%28cropped%29.jpg/330px-Hugh_Jackman_Is_This_Thing_On-68_%28cropped%29.jpg",
-      "photoOk": true,
-      "heightCm": 190,
-      "firstFilmYear": 1994
+      "photoOk": true
     },
     {
       "id": "keanu-reeves",
       "name": "Keanu Reeves",
       "wikipediaTitle": "Keanu_Reeves",
       "birthYear": 1964,
+      "heightCm": 186,
+      "firstFilmYear": 1986,
       "photo": "/assets/actors/photos/keanu-reeves.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Keanu_Reeves_at_TIFF_2025_02_%28Cropped%29.jpg/330px-Keanu_Reeves_at_TIFF_2025_02_%28Cropped%29.jpg",
-      "photoOk": true,
-      "heightCm": 186,
-      "firstFilmYear": 1986
+      "photoOk": true
     },
     {
       "id": "ryan-gosling",
       "name": "Ryan Gosling",
       "wikipediaTitle": "Ryan_Gosling",
       "birthYear": 1980,
+      "heightCm": 184,
+      "firstFilmYear": 1997,
       "photo": "/assets/actors/photos/ryan-gosling.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/GoslingBFI081223_%2810_of_30%29_%2853389077811%29_%28cropped%29.jpg/330px-GoslingBFI081223_%2810_of_30%29_%2853389077811%29_%28cropped%29.jpg",
-      "photoOk": true,
-      "heightCm": 184,
-      "firstFilmYear": 1997
+      "photoOk": true
     },
     {
       "id": "chris-hemsworth",
       "name": "Chris Hemsworth",
       "wikipediaTitle": "Chris_Hemsworth",
       "birthYear": 1983,
+      "heightCm": 190,
+      "firstFilmYear": 2009,
       "photo": "/assets/actors/photos/chris-hemsworth.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Chris_Hemsworth_-_Crime_101.jpg/330px-Chris_Hemsworth_-_Crime_101.jpg",
-      "photoOk": true,
-      "heightCm": 190,
-      "firstFilmYear": 2009
+      "photoOk": true
     },
     {
       "id": "chris-evans",
       "name": "Chris Evans",
       "wikipediaTitle": "Chris_Evans_(actor)",
       "birthYear": 1981,
+      "heightCm": 183,
+      "firstFilmYear": 2001,
       "photo": "/assets/actors/photos/chris-evans.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Chris_Evans_at_the_2025_Toronto_International_Film_Festival_%28cropped%29.jpg/330px-Chris_Evans_at_the_2025_Toronto_International_Film_Festival_%28cropped%29.jpg",
-      "photoOk": true,
-      "heightCm": 183,
-      "firstFilmYear": 2001
+      "photoOk": true
     },
     {
       "id": "chris-pratt",
       "name": "Chris Pratt",
       "wikipediaTitle": "Chris_Pratt",
       "birthYear": 1979,
+      "heightCm": 188,
+      "firstFilmYear": 2000,
       "photo": "/assets/actors/photos/chris-pratt.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Chris_Pratt_Jurassic_World_Fallen_Kingdom_Japan_Premiere_Red_Carpet_%283x4_cropped%29.jpg/330px-Chris_Pratt_Jurassic_World_Fallen_Kingdom_Japan_Premiere_Red_Carpet_%283x4_cropped%29.jpg",
-      "photoOk": true,
-      "heightCm": 188,
-      "firstFilmYear": 2000
+      "photoOk": true
     },
     {
       "id": "mark-ruffalo",
       "name": "Mark Ruffalo",
       "wikipediaTitle": "Mark_Ruffalo",
       "birthYear": 1967,
+      "heightCm": 173,
+      "firstFilmYear": 1996,
       "photo": "/assets/actors/photos/mark-ruffalo.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Mark_Ruffalo_%2836201774756%29_%28cropped%29.jpg/330px-Mark_Ruffalo_%2836201774756%29_%28cropped%29.jpg",
-      "photoOk": true,
-      "heightCm": 173,
-      "firstFilmYear": 1996
+      "photoOk": true
     },
     {
       "id": "benedict-cumberbatch",
       "name": "Benedict Cumberbatch",
       "wikipediaTitle": "Benedict_Cumberbatch",
       "birthYear": 1976,
+      "heightCm": 183,
+      "firstFilmYear": 2002,
       "photo": "/assets/actors/photos/benedict-cumberbatch.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Benedict_Cumberbatch-67555.jpg/330px-Benedict_Cumberbatch-67555.jpg",
-      "photoOk": true,
-      "heightCm": 183,
-      "firstFilmYear": 2002
+      "photoOk": true
     },
     {
       "id": "michael-b-jordan",
       "name": "Michael B. Jordan",
       "wikipediaTitle": "Michael_B._Jordan",
       "birthYear": 1987,
+      "heightCm": 183,
+      "firstFilmYear": 2009,
       "photo": "/assets/actors/photos/michael-b-jordan.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Michael_B_Jordan_-_Sinners_%28cropped%29.jpg/330px-Michael_B_Jordan_-_Sinners_%28cropped%29.jpg",
-      "photoOk": true,
-      "heightCm": 183,
-      "firstFilmYear": 2009
+      "photoOk": true
     },
     {
       "id": "idris-elba",
       "name": "Idris Elba",
       "wikipediaTitle": "Idris_Elba",
       "birthYear": 1972,
+      "heightCm": 189,
+      "firstFilmYear": 1999,
       "photo": "/assets/actors/photos/idris-elba.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Idris_Elba_A_House_of_Dynamite-21_%28cropped%29.jpg/330px-Idris_Elba_A_House_of_Dynamite-21_%28cropped%29.jpg",
-      "photoOk": true,
-      "heightCm": 189,
-      "firstFilmYear": 1999
+      "photoOk": true
     },
     {
       "id": "daniel-craig",
       "name": "Daniel Craig",
       "wikipediaTitle": "Daniel_Craig",
       "birthYear": 1968,
+      "heightCm": 178,
+      "firstFilmYear": 1992,
       "photo": "/assets/actors/photos/daniel-craig.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Daniel_Craig_TIFF_2025_Red_Carpet_%28cropped%29.jpg/330px-Daniel_Craig_TIFF_2025_Red_Carpet_%28cropped%29.jpg",
-      "photoOk": true,
-      "heightCm": 178,
-      "firstFilmYear": 1992
+      "photoOk": true
     },
     {
       "id": "joaquin-phoenix",
       "name": "Joaquin Phoenix",
       "wikipediaTitle": "Joaquin_Phoenix",
       "birthYear": 1974,
+      "heightCm": 173,
+      "firstFilmYear": 1986,
       "photo": "/assets/actors/photos/joaquin-phoenix.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Joaquin_Phoenix-64908_%28cropped%29.jpg/330px-Joaquin_Phoenix-64908_%28cropped%29.jpg",
-      "photoOk": true,
-      "heightCm": 173,
-      "firstFilmYear": 1986
+      "photoOk": true
     },
     {
       "id": "anthony-hopkins",
       "name": "Anthony Hopkins",
       "wikipediaTitle": "Anthony_Hopkins",
       "birthYear": 1937,
+      "heightCm": 174,
+      "firstFilmYear": 1968,
       "photo": "/assets/actors/photos/anthony-hopkins.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Anthony_Hopkins_Red_Sea_Festival_2025_Portrait_%28cropped%29.jpg/330px-Anthony_Hopkins_Red_Sea_Festival_2025_Portrait_%28cropped%29.jpg",
-      "photoOk": true,
-      "heightCm": 174,
-      "firstFilmYear": 1968
+      "photoOk": true
     },
     {
       "id": "ian-mckellen",
       "name": "Ian McKellen",
       "wikipediaTitle": "Ian_McKellen",
       "birthYear": 1939,
+      "heightCm": 180,
+      "firstFilmYear": 1969,
       "photo": "/assets/actors/photos/ian-mckellen.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/SDCC13_-_Ian_McKellen.jpg/330px-SDCC13_-_Ian_McKellen.jpg",
-      "photoOk": true,
-      "heightCm": 180,
-      "firstFilmYear": 1969
+      "photoOk": true
     },
     {
       "id": "patrick-stewart",
       "name": "Patrick Stewart",
       "wikipediaTitle": "Patrick_Stewart",
       "birthYear": 1940,
+      "heightCm": 178,
+      "firstFilmYear": 1975,
       "photo": "/assets/actors/photos/patrick-stewart.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Patrick_Stewart_1999_%28retouch%29.jpg/330px-Patrick_Stewart_1999_%28retouch%29.jpg",
-      "photoOk": true,
-      "heightCm": 178,
-      "firstFilmYear": 1975
+      "photoOk": true
     },
     {
       "id": "jake-gyllenhaal",
       "name": "Jake Gyllenhaal",
       "wikipediaTitle": "Jake_Gyllenhaal",
       "birthYear": 1980,
+      "heightCm": 182,
+      "firstFilmYear": 1991,
       "photo": "/assets/actors/photos/jake-gyllenhaal.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Jake_Gyllenhaal_2019_by_Glenn_Francis.jpg/330px-Jake_Gyllenhaal_2019_by_Glenn_Francis.jpg",
-      "photoOk": true,
-      "heightCm": 182,
-      "firstFilmYear": 1991
+      "photoOk": true
     },
     {
       "id": "ryan-reynolds",
       "name": "Ryan Reynolds",
       "wikipediaTitle": "Ryan_Reynolds",
       "birthYear": 1976,
+      "heightCm": 188,
+      "firstFilmYear": 1999,
       "photo": "/assets/actors/photos/ryan-reynolds.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Deadpool_2_Japan_Premiere_Red_Carpet_Ryan_Reynolds_%28cropped%29.jpg/330px-Deadpool_2_Japan_Premiere_Red_Carpet_Ryan_Reynolds_%28cropped%29.jpg",
-      "photoOk": true,
-      "heightCm": 188,
-      "firstFilmYear": 1999
+      "photoOk": true
     },
     {
       "id": "timothee-chalamet",
       "name": "Timothée Chalamet",
       "wikipediaTitle": "Timothée_Chalamet",
       "birthYear": 1995,
+      "heightCm": 178,
+      "firstFilmYear": 2014,
       "photo": "/assets/actors/photos/timothee-chalamet.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Timoth%C3%A9e_Chalamet-63482_%28cropped%29.jpg/330px-Timoth%C3%A9e_Chalamet-63482_%28cropped%29.jpg",
-      "photoOk": true,
-      "heightCm": 178,
-      "firstFilmYear": 2014
+      "photoOk": true
     },
     {
       "id": "adam-driver",
       "name": "Adam Driver",
       "wikipediaTitle": "Adam_Driver",
       "birthYear": 1983,
-      "photo": "/assets/actors/photos/adam-driver.svg",
-      "photoSource": null,
-      "photoOk": false,
       "heightCm": 189,
-      "firstFilmYear": 2011
+      "firstFilmYear": 2011,
+      "photo": "/assets/actors/photos/adam-driver.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Adam_Driver_at_the_2026_New_York_Film_Festival-084_%28cropped%29.jpg/330px-Adam_Driver_at_the_2026_New_York_Film_Festival-084_%28cropped%29.jpg",
+      "photoOk": true
     },
     {
       "id": "oscar-isaac",
       "name": "Oscar Isaac",
       "wikipediaTitle": "Oscar_Isaac",
       "birthYear": 1979,
-      "photo": "/assets/actors/photos/oscar-isaac.svg",
-      "photoSource": null,
-      "photoOk": false,
       "heightCm": 174,
-      "firstFilmYear": 2006
+      "firstFilmYear": 2006,
+      "photo": "/assets/actors/photos/oscar-isaac.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Oscar_Isaac_at_82nd_Venice_International_Film_Festival-1_%28cropped%29.jpg/330px-Oscar_Isaac_at_82nd_Venice_International_Film_Festival-1_%28cropped%29.jpg",
+      "photoOk": true
     },
     {
       "id": "pedro-pascal",
       "name": "Pedro Pascal",
       "wikipediaTitle": "Pedro_Pascal",
       "birthYear": 1975,
-      "photo": "/assets/actors/photos/pedro-pascal.svg",
-      "photoSource": null,
-      "photoOk": false,
       "heightCm": 178,
-      "firstFilmYear": 2005
+      "firstFilmYear": 2005,
+      "photo": "/assets/actors/photos/pedro-pascal.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Pedro_Pascal_at_the_2026_New_York_Film_Festival-042.jpg/330px-Pedro_Pascal_at_the_2026_New_York_Film_Festival-042.jpg",
+      "photoOk": true
     },
     {
       "id": "javier-bardem",
       "name": "Javier Bardem",
       "wikipediaTitle": "Javier_Bardem",
       "birthYear": 1969,
-      "photo": "/assets/actors/photos/javier-bardem.svg",
-      "photoSource": null,
-      "photoOk": false,
       "heightCm": 181,
-      "firstFilmYear": 1992
+      "firstFilmYear": 1992,
+      "photo": "/assets/actors/photos/javier-bardem.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Javier_Bardem_-_Bunker_-_TIFF_2026-12.jpg/330px-Javier_Bardem_-_Bunker_-_TIFF_2026-12.jpg",
+      "photoOk": true
     },
     {
       "id": "antonio-banderas",
       "name": "Antonio Banderas",
       "wikipediaTitle": "Antonio_Banderas",
       "birthYear": 1960,
-      "photo": "/assets/actors/photos/antonio-banderas.svg",
-      "photoSource": null,
-      "photoOk": false,
       "heightCm": 174,
-      "firstFilmYear": 1982
+      "firstFilmYear": 1982,
+      "photo": "/assets/actors/photos/antonio-banderas.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Goyas_2025_-_Antonio_Banderas_%28cropped%29.jpg/330px-Goyas_2025_-_Antonio_Banderas_%28cropped%29.jpg",
+      "photoOk": true
     },
     {
       "id": "sean-connery",
       "name": "Sean Connery",
       "wikipediaTitle": "Sean_Connery",
       "birthYear": 1930,
+      "heightCm": 188,
+      "firstFilmYear": 1957,
       "photo": "/assets/actors/photos/sean-connery.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Sean_Connery_as_James_Bond_at_Switzerland_1964_%28two_thirds_crop%29.jpg/330px-Sean_Connery_as_James_Bond_at_Switzerland_1964_%28two_thirds_crop%29.jpg",
-      "photoOk": true,
-      "heightCm": 188,
-      "firstFilmYear": 1957
+      "photoOk": true
     },
     {
       "id": "clint-eastwood",
       "name": "Clint Eastwood",
       "wikipediaTitle": "Clint_Eastwood",
       "birthYear": 1930,
+      "heightCm": 193,
+      "firstFilmYear": 1955,
       "photo": "/assets/actors/photos/clint-eastwood.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Clint_Eastwood_visits_MCB_Camp_Pendleton_%281%29_%28cropped%29.jpg/330px-Clint_Eastwood_visits_MCB_Camp_Pendleton_%281%29_%28cropped%29.jpg",
-      "photoOk": true,
-      "heightCm": 193,
-      "firstFilmYear": 1955
+      "photoOk": true
     },
     {
       "id": "jack-nicholson",
       "name": "Jack Nicholson",
       "wikipediaTitle": "Jack_Nicholson",
       "birthYear": 1937,
+      "heightCm": 177,
+      "firstFilmYear": 1958,
       "photo": "/assets/actors/photos/jack-nicholson.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Jack_Nicholson_2002.jpg/330px-Jack_Nicholson_2002.jpg",
-      "photoOk": true,
-      "heightCm": 177,
-      "firstFilmYear": 1958
+      "photoOk": true
     },
     {
       "id": "marlon-brando",
       "name": "Marlon Brando",
       "wikipediaTitle": "Marlon_Brando",
       "birthYear": 1924,
+      "heightCm": 175,
+      "firstFilmYear": 1950,
       "photo": "/assets/actors/photos/marlon-brando.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Marlon_Brando_publicity_for_One-Eyed_Jacks.png/330px-Marlon_Brando_publicity_for_One-Eyed_Jacks.png",
-      "photoOk": true,
-      "heightCm": 175,
-      "firstFilmYear": 1950
+      "photoOk": true
     },
     {
       "id": "paul-newman",
       "name": "Paul Newman",
       "wikipediaTitle": "Paul_Newman",
       "birthYear": 1925,
-      "photo": "/assets/actors/photos/paul-newman.svg",
-      "photoSource": null,
-      "photoOk": false,
       "heightCm": 177,
-      "firstFilmYear": 1954
+      "firstFilmYear": 1954,
+      "photo": "/assets/actors/photos/paul-newman.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Paul_Newman_-_1958.jpg/330px-Paul_Newman_-_1958.jpg",
+      "photoOk": true
     },
     {
       "id": "steve-mcqueen",
       "name": "Steve McQueen",
       "wikipediaTitle": "Steve_McQueen",
       "birthYear": 1930,
+      "heightCm": 177,
+      "firstFilmYear": 1956,
       "photo": "/assets/actors/photos/steve-mcqueen.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Steve-McQueen-1968.jpg/330px-Steve-McQueen-1968.jpg",
-      "photoOk": true,
-      "heightCm": 177,
-      "firstFilmYear": 1956
+      "photoOk": true
     },
     {
       "id": "dustin-hoffman",
       "name": "Dustin Hoffman",
       "wikipediaTitle": "Dustin_Hoffman",
       "birthYear": 1937,
+      "heightCm": 166,
+      "firstFilmYear": 1967,
       "photo": "/assets/actors/photos/dustin-hoffman.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Dustin_Hoffman_at_the_2025_Toronto_International_Film_Festival._02_%28cropped%29.jpg/330px-Dustin_Hoffman_at_the_2025_Toronto_International_Film_Festival._02_%28cropped%29.jpg",
-      "photoOk": true,
-      "heightCm": 166,
-      "firstFilmYear": 1967
+      "photoOk": true
     },
     {
       "id": "gene-hackman",
       "name": "Gene Hackman",
       "wikipediaTitle": "Gene_Hackman",
       "birthYear": 1930,
+      "heightCm": 188,
+      "firstFilmYear": 1961,
       "photo": "/assets/actors/photos/gene-hackman.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Gene_Hackman_in_the_White_House%2C_1987.jpg/330px-Gene_Hackman_in_the_White_House%2C_1987.jpg",
-      "photoOk": true,
-      "heightCm": 188,
-      "firstFilmYear": 1961
+      "photoOk": true
     },
     {
       "id": "robin-williams",
       "name": "Robin Williams",
       "wikipediaTitle": "Robin_Williams",
       "birthYear": 1951,
+      "heightCm": 170,
+      "firstFilmYear": 1977,
       "photo": "/assets/actors/photos/robin-williams.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Robin_Williams_1996_%28cropped%29_2.jpg/330px-Robin_Williams_1996_%28cropped%29_2.jpg",
-      "photoOk": true,
-      "heightCm": 170,
-      "firstFilmYear": 1977
+      "photoOk": true
     },
     {
       "id": "jim-carrey",
       "name": "Jim Carrey",
       "wikipediaTitle": "Jim_Carrey",
       "birthYear": 1962,
-      "photo": "/assets/actors/photos/jim-carrey.svg",
-      "photoSource": null,
-      "photoOk": false,
       "heightCm": 188,
-      "firstFilmYear": 1983
+      "firstFilmYear": 1983,
+      "photo": "/assets/actors/photos/jim-carrey.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Jim_Carrey_2020_cropped.jpg/330px-Jim_Carrey_2020_cropped.jpg",
+      "photoOk": true
     },
     {
       "id": "eddie-murphy",
       "name": "Eddie Murphy",
       "wikipediaTitle": "Eddie_Murphy",
       "birthYear": 1961,
+      "heightCm": 175,
+      "firstFilmYear": 1982,
       "photo": "/assets/actors/photos/eddie-murphy.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Eddie_Murphy_by_David_Shankbone.jpg/330px-Eddie_Murphy_by_David_Shankbone.jpg",
-      "photoOk": true,
-      "heightCm": 175,
-      "firstFilmYear": 1982
+      "photoOk": true
     },
     {
       "id": "steve-carell",
       "name": "Steve Carell",
       "wikipediaTitle": "Steve_Carell",
       "birthYear": 1962,
+      "heightCm": 175,
+      "firstFilmYear": 2003,
       "photo": "/assets/actors/photos/steve-carell.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Steve_Carell_-_The_40-Year-Old-Virgin.jpg/330px-Steve_Carell_-_The_40-Year-Old-Virgin.jpg",
-      "photoOk": true,
-      "heightCm": 175,
-      "firstFilmYear": 2003
+      "photoOk": true
     },
     {
       "id": "seth-rogen",
       "name": "Seth Rogen",
       "wikipediaTitle": "Seth_Rogen",
       "birthYear": 1982,
-      "photo": "/assets/actors/photos/seth-rogen.svg",
-      "photoSource": null,
-      "photoOk": false,
       "heightCm": 180,
-      "firstFilmYear": 2001
+      "firstFilmYear": 2001,
+      "photo": "/assets/actors/photos/seth-rogen.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Seth_Rogen_at_Toronto_International_Film_Festival_2026_-_8.jpg/330px-Seth_Rogen_at_Toronto_International_Film_Festival_2026_-_8.jpg",
+      "photoOk": true
     },
     {
       "id": "jonah-hill",
       "name": "Jonah Hill",
       "wikipediaTitle": "Jonah_Hill",
       "birthYear": 1983,
-      "photo": "/assets/actors/photos/jonah-hill.svg",
-      "photoSource": null,
-      "photoOk": false,
       "heightCm": 170,
-      "firstFilmYear": 2004
+      "firstFilmYear": 2004,
+      "photo": "/assets/actors/photos/jonah-hill.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Jonah_Hill-4939_%28cropped%29_%28cropped%29.jpg/330px-Jonah_Hill-4939_%28cropped%29_%28cropped%29.jpg",
+      "photoOk": true
     },
     {
       "id": "paul-rudd",
       "name": "Paul Rudd",
       "wikipediaTitle": "Paul_Rudd",
       "birthYear": 1969,
+      "heightCm": 178,
+      "firstFilmYear": 1995,
       "photo": "/assets/actors/photos/paul-rudd.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Paul_Rudd_at_the_2026_New_York_Film_Festival-003.jpg/330px-Paul_Rudd_at_the_2026_New_York_Film_Festival-003.jpg",
-      "photoOk": true,
-      "heightCm": 178,
-      "firstFilmYear": 1995
+      "photoOk": true
     },
     {
       "id": "jason-statham",
       "name": "Jason Statham",
       "wikipediaTitle": "Jason_Statham",
       "birthYear": 1967,
-      "photo": "/assets/actors/photos/jason-statham.svg",
-      "photoSource": null,
-      "photoOk": false,
       "heightCm": 178,
-      "firstFilmYear": 1998
+      "firstFilmYear": 1998,
+      "photo": "/assets/actors/photos/jason-statham.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Jason_Statham_2018.jpg/330px-Jason_Statham_2018.jpg",
+      "photoOk": true
     },
     {
       "id": "dwayne-johnson",
       "name": "Dwayne Johnson",
       "wikipediaTitle": "Dwayne_Johnson",
       "birthYear": 1972,
-      "photo": "/assets/actors/photos/dwayne-johnson.svg",
-      "photoSource": null,
-      "photoOk": false,
       "heightCm": 196,
-      "firstFilmYear": 2001
+      "firstFilmYear": 2001,
+      "photo": "/assets/actors/photos/dwayne-johnson.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Dwayne_Johnson-1764_%284x5_cropped_with_moderate_headroom%29.jpg/330px-Dwayne_Johnson-1764_%284x5_cropped_with_moderate_headroom%29.jpg",
+      "photoOk": true
     },
     {
       "id": "vin-diesel",
       "name": "Vin Diesel",
       "wikipediaTitle": "Vin_Diesel",
       "birthYear": 1967,
+      "heightCm": 182,
+      "firstFilmYear": 1999,
       "photo": "/assets/actors/photos/vin-diesel.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Vin_Diesel_by_Gage_Skidmore_2.jpg/330px-Vin_Diesel_by_Gage_Skidmore_2.jpg",
-      "photoOk": true,
-      "heightCm": 182,
-      "firstFilmYear": 1999
+      "photoOk": true
     },
     {
       "id": "bruce-willis",
       "name": "Bruce Willis",
       "wikipediaTitle": "Bruce_Willis",
       "birthYear": 1955,
-      "photo": "/assets/actors/photos/bruce-willis.svg",
-      "photoSource": null,
-      "photoOk": false,
       "heightCm": 183,
-      "firstFilmYear": 1980
+      "firstFilmYear": 1980,
+      "photo": "/assets/actors/photos/bruce-willis.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Bruce_Willis_by_Gage_Skidmore_3.jpg/330px-Bruce_Willis_by_Gage_Skidmore_3.jpg",
+      "photoOk": true
     },
     {
       "id": "arnold-schwarzenegger",
       "name": "Arnold Schwarzenegger",
       "wikipediaTitle": "Arnold_Schwarzenegger",
       "birthYear": 1947,
+      "heightCm": 188,
+      "firstFilmYear": 1970,
       "photo": "/assets/actors/photos/arnold-schwarzenegger.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Arnold_Schwarzenegger_-_Austrian_World_Summit_2026_BHO-2906.jpg/330px-Arnold_Schwarzenegger_-_Austrian_World_Summit_2026_BHO-2906.jpg",
-      "photoOk": true,
-      "heightCm": 188,
-      "firstFilmYear": 1970
+      "photoOk": true
     },
     {
       "id": "sylvester-stallone",
       "name": "Sylvester Stallone",
       "wikipediaTitle": "Sylvester_Stallone",
       "birthYear": 1946,
+      "heightCm": 177,
+      "firstFilmYear": 1970,
       "photo": "/assets/actors/photos/sylvester-stallone.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/P20251206DT-0472_%283x4_cropped_on_Stallone_with_moderate_headroom%29.jpg/330px-P20251206DT-0472_%283x4_cropped_on_Stallone_with_moderate_headroom%29.jpg",
-      "photoOk": true,
-      "heightCm": 177,
-      "firstFilmYear": 1970
+      "photoOk": true
     },
     {
       "id": "jackie-chan",
       "name": "Jackie Chan",
       "wikipediaTitle": "Jackie_Chan",
       "birthYear": 1954,
-      "photo": "/assets/actors/photos/jackie-chan.svg",
-      "photoSource": null,
-      "photoOk": false,
       "heightCm": 174,
-      "firstFilmYear": 1971
+      "firstFilmYear": 1971,
+      "photo": "/assets/actors/photos/jackie-chan.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Jackie_Chan_%283x4_cropped%29.jpg/330px-Jackie_Chan_%283x4_cropped%29.jpg",
+      "photoOk": true
     },
     {
       "id": "jet-li",
       "name": "Jet Li",
       "wikipediaTitle": "Jet_Li",
       "birthYear": 1963,
-      "photo": "/assets/actors/photos/jet-li.svg",
-      "photoSource": null,
-      "photoOk": false,
       "heightCm": 168,
-      "firstFilmYear": 1982
+      "firstFilmYear": 1982,
+      "photo": "/assets/actors/photos/jet-li.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Jet_Li_2009_%28cropped%29.jpg/330px-Jet_Li_2009_%28cropped%29.jpg",
+      "photoOk": true
     },
     {
       "id": "nicolas-cage",
       "name": "Nicolas Cage",
       "wikipediaTitle": "Nicolas_Cage",
       "birthYear": 1964,
-      "photo": "/assets/actors/photos/nicolas-cage.svg",
-      "photoSource": null,
-      "photoOk": false,
       "heightCm": 183,
-      "firstFilmYear": 1981
+      "firstFilmYear": 1981,
+      "photo": "/assets/actors/photos/nicolas-cage.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Nicolas_Cage_at_Los_Angeles_Comic_Con_2026-2.jpg/330px-Nicolas_Cage_at_Los_Angeles_Comic_Con_2026-2.jpg",
+      "photoOk": true
     },
     {
       "id": "john-travolta",
       "name": "John Travolta",
       "wikipediaTitle": "John_Travolta",
       "birthYear": 1954,
-      "photo": "/assets/actors/photos/john-travolta.svg",
-      "photoSource": null,
-      "photoOk": false,
       "heightCm": 188,
-      "firstFilmYear": 1975
+      "firstFilmYear": 1975,
+      "photo": "/assets/actors/photos/john-travolta.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/John_Travolta_in_2024_%28cropped%29.jpg/330px-John_Travolta_in_2024_%28cropped%29.jpg",
+      "photoOk": true
     },
     {
       "id": "kevin-costner",
       "name": "Kevin Costner",
       "wikipediaTitle": "Kevin_Costner",
       "birthYear": 1955,
+      "heightCm": 185,
+      "firstFilmYear": 1981,
       "photo": "/assets/actors/photos/kevin-costner.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Kevin_Costner_at_81st_Venice_Film_Festival_%28cropped%29.jpg/330px-Kevin_Costner_at_81st_Venice_Film_Festival_%28cropped%29.jpg",
-      "photoOk": true,
-      "heightCm": 185,
-      "firstFilmYear": 1981
+      "photoOk": true
     },
     {
       "id": "mel-gibson",
       "name": "Mel Gibson",
       "wikipediaTitle": "Mel_Gibson",
       "birthYear": 1956,
-      "photo": "/assets/actors/photos/mel-gibson.svg",
-      "photoSource": null,
-      "photoOk": false,
       "heightCm": 177,
-      "firstFilmYear": 1977
+      "firstFilmYear": 1977,
+      "photo": "/assets/actors/photos/mel-gibson.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Mel_Gibson_Cannes_2016_2.jpg/330px-Mel_Gibson_Cannes_2016_2.jpg",
+      "photoOk": true
     },
     {
       "id": "russell-crowe",
       "name": "Russell Crowe",
       "wikipediaTitle": "Russell_Crowe",
       "birthYear": 1964,
-      "photo": "/assets/actors/photos/russell-crowe.svg",
-      "photoSource": null,
-      "photoOk": false,
       "heightCm": 182,
-      "firstFilmYear": 1990
+      "firstFilmYear": 1990,
+      "photo": "/assets/actors/photos/russell-crowe.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Russell_Crowe_Venice_2026.jpg/330px-Russell_Crowe_Venice_2026.jpg",
+      "photoOk": true
     },
     {
       "id": "hugh-grant",
       "name": "Hugh Grant",
       "wikipediaTitle": "Hugh_Grant",
       "birthYear": 1960,
-      "photo": "/assets/actors/photos/hugh-grant.svg",
-      "photoSource": null,
-      "photoOk": false,
       "heightCm": 180,
-      "firstFilmYear": 1987
+      "firstFilmYear": 1987,
+      "photo": "/assets/actors/photos/hugh-grant.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Hugh_Grant_in_2014.jpg/330px-Hugh_Grant_in_2014.jpg",
+      "photoOk": true
     },
     {
       "id": "colin-firth",
       "name": "Colin Firth",
       "wikipediaTitle": "Colin_Firth",
       "birthYear": 1960,
+      "heightCm": 187,
+      "firstFilmYear": 1984,
       "photo": "/assets/actors/photos/colin-firth.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Colin_Firth_%2836124162705%29_%28cropped%29.jpg/330px-Colin_Firth_%2836124162705%29_%28cropped%29.jpg",
-      "photoOk": true,
-      "heightCm": 187,
-      "firstFilmYear": 1984
+      "photoOk": true
     },
     {
       "id": "jude-law",
       "name": "Jude Law",
       "wikipediaTitle": "Jude_Law",
       "birthYear": 1972,
-      "photo": "/assets/actors/photos/jude-law.svg",
-      "photoSource": null,
-      "photoOk": false,
       "heightCm": 180,
-      "firstFilmYear": 1994
+      "firstFilmYear": 1994,
+      "photo": "/assets/actors/photos/jude-law.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Jude_Law-7806_%28cropped%29.jpg/330px-Jude_Law-7806_%28cropped%29.jpg",
+      "photoOk": true
     },
     {
       "id": "ewan-mcgregor",
       "name": "Ewan McGregor",
       "wikipediaTitle": "Ewan_McGregor",
       "birthYear": 1971,
-      "photo": "/assets/actors/photos/ewan-mcgregor.svg",
-      "photoSource": null,
-      "photoOk": false,
       "heightCm": 178,
-      "firstFilmYear": 1994
+      "firstFilmYear": 1994,
+      "photo": "/assets/actors/photos/ewan-mcgregor.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Ewan_McGregor_-_Los_Angeles_Comic_Con_2024.jpg/330px-Ewan_McGregor_-_Los_Angeles_Comic_Con_2024.jpg",
+      "photoOk": true
     },
     {
       "id": "orlando-bloom",
       "name": "Orlando Bloom",
       "wikipediaTitle": "Orlando_Bloom",
       "birthYear": 1977,
-      "photo": "/assets/actors/photos/orlando-bloom.svg",
-      "photoSource": null,
-      "photoOk": false,
       "heightCm": 180,
-      "firstFilmYear": 1997
+      "firstFilmYear": 1997,
+      "photo": "/assets/actors/photos/orlando-bloom.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Orlando_Bloom-9047_%28cropped%29.jpg/330px-Orlando_Bloom-9047_%28cropped%29.jpg",
+      "photoOk": true
     },
     {
       "id": "viggo-mortensen",
       "name": "Viggo Mortensen",
       "wikipediaTitle": "Viggo_Mortensen",
       "birthYear": 1958,
-      "photo": "/assets/actors/photos/viggo-mortensen.svg",
-      "photoSource": null,
-      "photoOk": false,
       "heightCm": 180,
-      "firstFilmYear": 1985
+      "firstFilmYear": 1985,
+      "photo": "/assets/actors/photos/viggo-mortensen.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Viggo_Mortensen%2C_director_y_actor%2C_en_AWFF_2024_%28cropped%29.jpg/330px-Viggo_Mortensen%2C_director_y_actor%2C_en_AWFF_2024_%28cropped%29.jpg",
+      "photoOk": true
     },
     {
       "id": "sean-penn",
       "name": "Sean Penn",
       "wikipediaTitle": "Sean_Penn",
       "birthYear": 1960,
-      "photo": "/assets/actors/photos/sean-penn.svg",
-      "photoSource": null,
-      "photoOk": false,
       "heightCm": 173,
-      "firstFilmYear": 1981
+      "firstFilmYear": 1981,
+      "photo": "/assets/actors/photos/sean-penn.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Superpower_%282023%29-60523_%28cropped%29.jpg/330px-Superpower_%282023%29-60523_%28cropped%29.jpg",
+      "photoOk": true
     },
     {
       "id": "edward-norton",
       "name": "Edward Norton",
       "wikipediaTitle": "Edward_Norton",
       "birthYear": 1969,
-      "photo": "/assets/actors/photos/edward-norton.svg",
-      "photoSource": null,
-      "photoOk": false,
       "heightCm": 183,
-      "firstFilmYear": 1996
+      "firstFilmYear": 1996,
+      "photo": "/assets/actors/photos/edward-norton.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Ed_Norton_and_Shauna_Robertson_TIFF_2025_%28cropped%29.jpg/330px-Ed_Norton_and_Shauna_Robertson_TIFF_2025_%28cropped%29.jpg",
+      "photoOk": true
     },
     {
       "id": "ralph-fiennes",
       "name": "Ralph Fiennes",
       "wikipediaTitle": "Ralph_Fiennes",
       "birthYear": 1962,
-      "photo": "/assets/actors/photos/ralph-fiennes.svg",
-      "photoSource": null,
-      "photoOk": false,
       "heightCm": 180,
-      "firstFilmYear": 1992
+      "firstFilmYear": 1992,
+      "photo": "/assets/actors/photos/ralph-fiennes.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/ConclaveBFILFF101024_%2816_of_44%29_%2854062064271%29_%28cropped%29.jpg/330px-ConclaveBFILFF101024_%2816_of_44%29_%2854062064271%29_%28cropped%29.jpg",
+      "photoOk": true
     },
     {
       "id": "gary-oldman",
       "name": "Gary Oldman",
       "wikipediaTitle": "Gary_Oldman",
       "birthYear": 1958,
+      "heightCm": 174,
+      "firstFilmYear": 1986,
       "photo": "/assets/actors/photos/gary-oldman.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Gary_Oldman_%2813925515511%29_%28cropped%29.jpg/330px-Gary_Oldman_%2813925515511%29_%28cropped%29.jpg",
-      "photoOk": true,
-      "heightCm": 174,
-      "firstFilmYear": 1986
+      "photoOk": true
     },
     {
       "id": "willem-dafoe",
       "name": "Willem Dafoe",
       "wikipediaTitle": "Willem_Dafoe",
       "birthYear": 1955,
+      "heightCm": 175,
+      "firstFilmYear": 1981,
       "photo": "/assets/actors/photos/willem-dafoe.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Willem_Dafoe_at_78th_Locarno_Film_Festival_%28cropped%29.jpg/330px-Willem_Dafoe_at_78th_Locarno_Film_Festival_%28cropped%29.jpg",
-      "photoOk": true,
-      "heightCm": 175,
-      "firstFilmYear": 1981
+      "photoOk": true
     },
     {
       "id": "jeff-goldblum",
       "name": "Jeff Goldblum",
       "wikipediaTitle": "Jeff_Goldblum",
       "birthYear": 1952,
-      "photo": "/assets/actors/photos/jeff-goldblum.svg",
-      "photoSource": null,
-      "photoOk": false,
       "heightCm": 194,
-      "firstFilmYear": 1974
+      "firstFilmYear": 1974,
+      "photo": "/assets/actors/photos/jeff-goldblum.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Jeff_Goldblum_by_Gage_Skidmore_3.jpg/330px-Jeff_Goldblum_by_Gage_Skidmore_3.jpg",
+      "photoOk": true
     },
     {
       "id": "bill-murray",
       "name": "Bill Murray",
       "wikipediaTitle": "Bill_Murray",
       "birthYear": 1950,
-      "photo": "/assets/actors/photos/bill-murray.svg",
-      "photoSource": null,
-      "photoOk": false,
       "heightCm": 185,
-      "firstFilmYear": 1979
+      "firstFilmYear": 1979,
+      "photo": "/assets/actors/photos/bill-murray.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Bill_Murray_at_the_2025_Sundance_Film_Festival_2_%28cropped%29.jpg/330px-Bill_Murray_at_the_2025_Sundance_Film_Festival_2_%28cropped%29.jpg",
+      "photoOk": true
     },
     {
       "id": "owen-wilson",
       "name": "Owen Wilson",
       "wikipediaTitle": "Owen_Wilson",
       "birthYear": 1968,
-      "photo": "/assets/actors/photos/owen-wilson.svg",
-      "photoSource": null,
-      "photoOk": false,
       "heightCm": 180,
-      "firstFilmYear": 1996
+      "firstFilmYear": 1996,
+      "photo": "/assets/actors/photos/owen-wilson.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/OwenWilson-byPhilipRomano.jpg/330px-OwenWilson-byPhilipRomano.jpg",
+      "photoOk": true
     },
     {
       "id": "ben-stiller",
       "name": "Ben Stiller",
       "wikipediaTitle": "Ben_Stiller",
       "birthYear": 1965,
-      "photo": "/assets/actors/photos/ben-stiller.svg",
-      "photoSource": null,
-      "photoOk": false,
       "heightCm": 173,
-      "firstFilmYear": 1987
+      "firstFilmYear": 1987,
+      "photo": "/assets/actors/photos/ben-stiller.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/BenStiller-byPhilipRomano.jpg/330px-BenStiller-byPhilipRomano.jpg",
+      "photoOk": true
     },
     {
       "id": "vince-vaughn",
       "name": "Vince Vaughn",
       "wikipediaTitle": "Vince_Vaughn",
       "birthYear": 1970,
-      "photo": "/assets/actors/photos/vince-vaughn.svg",
-      "photoSource": null,
-      "photoOk": false,
       "heightCm": 196,
-      "firstFilmYear": 1996
+      "firstFilmYear": 1996,
+      "photo": "/assets/actors/photos/vince-vaughn.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Actor_Vince_Vaughn_%282025%29_%28cropped%29.jpg/330px-Actor_Vince_Vaughn_%282025%29_%28cropped%29.jpg",
+      "photoOk": true
     },
     {
       "id": "matthew-mcconaughey",
       "name": "Matthew McConaughey",
       "wikipediaTitle": "Matthew_McConaughey",
       "birthYear": 1969,
-      "photo": "/assets/actors/photos/matthew-mcconaughey.svg",
-      "photoSource": null,
-      "photoOk": false,
       "heightCm": 182,
-      "firstFilmYear": 1993
+      "firstFilmYear": 1993,
+      "photo": "/assets/actors/photos/matthew-mcconaughey.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Matthew_McConaughey_at_the_2025_Toronto_Film_Festival_%283x4_cropped%29.jpg/330px-Matthew_McConaughey_at_the_2025_Toronto_Film_Festival_%283x4_cropped%29.jpg",
+      "photoOk": true
     },
     {
       "id": "woody-harrelson",
       "name": "Woody Harrelson",
       "wikipediaTitle": "Woody_Harrelson",
       "birthYear": 1961,
+      "heightCm": 178,
+      "firstFilmYear": 1986,
       "photo": "/assets/actors/photos/woody-harrelson.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Woody_Harrelson_191020-N-NU281-1028_%28cropped%29.jpg/330px-Woody_Harrelson_191020-N-NU281-1028_%28cropped%29.jpg",
-      "photoOk": true,
-      "heightCm": 178,
-      "firstFilmYear": 1986
+      "photoOk": true
     },
     {
       "id": "john-goodman",
       "name": "John Goodman",
       "wikipediaTitle": "John_Goodman",
       "birthYear": 1952,
-      "photo": "/assets/actors/photos/john-goodman.svg",
-      "photoSource": null,
-      "photoOk": false,
       "heightCm": 188,
-      "firstFilmYear": 1983
+      "firstFilmYear": 1983,
+      "photo": "/assets/actors/photos/john-goodman.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/John_Goodman_%2830383991304%29_%28cropped%29.jpg/330px-John_Goodman_%2830383991304%29_%28cropped%29.jpg",
+      "photoOk": true
     },
     {
       "id": "forest-whitaker",
       "name": "Forest Whitaker",
       "wikipediaTitle": "Forest_Whitaker",
       "birthYear": 1961,
+      "heightCm": 188,
+      "firstFilmYear": 1982,
       "photo": "/assets/actors/photos/forest-whitaker.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Forest_Whitaker_TIFF_2026_02_%28cropped%29.jpg/330px-Forest_Whitaker_TIFF_2026_02_%28cropped%29.jpg",
-      "photoOk": true,
-      "heightCm": 188,
-      "firstFilmYear": 1982
+      "photoOk": true
     },
     {
       "id": "jamie-foxx",
       "name": "Jamie Foxx",
       "wikipediaTitle": "Jamie_Foxx",
       "birthYear": 1967,
-      "photo": "/assets/actors/photos/jamie-foxx.svg",
-      "photoSource": null,
-      "photoOk": false,
       "heightCm": 175,
-      "firstFilmYear": 1992
+      "firstFilmYear": 1992,
+      "photo": "/assets/actors/photos/jamie-foxx.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/TIFF_2019_jamie_foxx_%28cropped%29.jpg/330px-TIFF_2019_jamie_foxx_%28cropped%29.jpg",
+      "photoOk": true
     },
     {
       "id": "don-cheadle",
       "name": "Don Cheadle",
       "wikipediaTitle": "Don_Cheadle",
       "birthYear": 1964,
-      "photo": "/assets/actors/photos/don-cheadle.svg",
-      "photoSource": null,
-      "photoOk": false,
       "heightCm": 173,
-      "firstFilmYear": 1987
+      "firstFilmYear": 1987,
+      "photo": "/assets/actors/photos/don-cheadle.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/DonCheadle-byPhilipRomano.jpg/330px-DonCheadle-byPhilipRomano.jpg",
+      "photoOk": true
     },
     {
       "id": "mahershala-ali",
       "name": "Mahershala Ali",
       "wikipediaTitle": "Mahershala_Ali",
       "birthYear": 1974,
+      "heightCm": 178,
+      "firstFilmYear": 2001,
       "photo": "/assets/actors/photos/mahershala-ali.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Mahershala_Ali_at_TIFF_2026_01.jpg/330px-Mahershala_Ali_at_TIFF_2026_01.jpg",
-      "photoOk": true,
-      "heightCm": 178,
-      "firstFilmYear": 2001
+      "photoOk": true
     },
     {
       "id": "chadwick-boseman",
       "name": "Chadwick Boseman",
       "wikipediaTitle": "Chadwick_Boseman",
       "birthYear": 1976,
+      "heightCm": 183,
+      "firstFilmYear": 2008,
       "photo": "/assets/actors/photos/chadwick-boseman.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Chadwick_Boseman_by_Gage_Skidmore_July_2017_%28cropped%29.jpg/330px-Chadwick_Boseman_by_Gage_Skidmore_July_2017_%28cropped%29.jpg",
-      "photoOk": true,
-      "heightCm": 183,
-      "firstFilmYear": 2008
+      "photoOk": true
     },
     {
       "id": "john-david-washington",
       "name": "John David Washington",
       "wikipediaTitle": "John_David_Washington",
       "birthYear": 1984,
+      "heightCm": 178,
+      "firstFilmYear": 2017,
       "photo": "/assets/actors/photos/john-david-washington.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/John_David_Washington_in_2024.jpg/330px-John_David_Washington_in_2024.jpg",
-      "photoOk": true,
-      "heightCm": 178,
-      "firstFilmYear": 2017
+      "photoOk": true
     },
     {
       "id": "lakeith-stanfield",
       "name": "Lakeith Stanfield",
       "wikipediaTitle": "Lakeith_Stanfield",
       "birthYear": 1991,
+      "heightCm": 183,
+      "firstFilmYear": 2013,
       "photo": "/assets/actors/photos/lakeith-stanfield.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/LaKeith_Stanfield_by_Gage_Skidmore.jpg/330px-LaKeith_Stanfield_by_Gage_Skidmore.jpg",
-      "photoOk": true,
-      "heightCm": 183,
-      "firstFilmYear": 2013
+      "photoOk": true
     },
     {
       "id": "dev-patel",
       "name": "Dev Patel",
       "wikipediaTitle": "Dev_Patel",
       "birthYear": 1990,
+      "heightCm": 185,
+      "firstFilmYear": 2008,
       "photo": "/assets/actors/photos/dev-patel.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Dev_Patel_%2829870651654%29.jpg/330px-Dev_Patel_%2829870651654%29.jpg",
-      "photoOk": true,
-      "heightCm": 185,
-      "firstFilmYear": 2008
+      "photoOk": true
     },
     {
       "id": "riz-ahmed",
       "name": "Riz Ahmed",
       "wikipediaTitle": "Riz_Ahmed",
       "birthYear": 1982,
+      "heightCm": 173,
+      "firstFilmYear": 2006,
       "photo": "/assets/actors/photos/riz-ahmed.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Riz_Ahmed-7658_%28cropped%29.jpg/330px-Riz_Ahmed-7658_%28cropped%29.jpg",
-      "photoOk": true,
-      "heightCm": 173,
-      "firstFilmYear": 2006
+      "photoOk": true
     },
     {
       "id": "andrew-garfield",
       "name": "Andrew Garfield",
       "wikipediaTitle": "Andrew_Garfield",
       "birthYear": 1983,
+      "heightCm": 180,
+      "firstFilmYear": 2007,
       "photo": "/assets/actors/photos/andrew-garfield.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Andrew_Garfield_at_the_2026_New_York_Film_Festival-18.jpg/330px-Andrew_Garfield_at_the_2026_New_York_Film_Festival-18.jpg",
-      "photoOk": true,
-      "heightCm": 180,
-      "firstFilmYear": 2007
+      "photoOk": true
     },
     {
       "id": "tobey-maguire",
       "name": "Tobey Maguire",
       "wikipediaTitle": "Tobey_Maguire",
       "birthYear": 1975,
+      "heightCm": 173,
+      "firstFilmYear": 1993,
       "photo": "/assets/actors/photos/tobey-maguire.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Tobey_Maguire_2014.jpg/330px-Tobey_Maguire_2014.jpg",
-      "photoOk": true,
-      "heightCm": 173,
-      "firstFilmYear": 1993
+      "photoOk": true
     },
     {
       "id": "tom-holland",
       "name": "Tom Holland",
       "wikipediaTitle": "Tom_Holland",
       "birthYear": 1996,
+      "heightCm": 173,
+      "firstFilmYear": 2012,
       "photo": "/assets/actors/photos/tom-holland.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/TomHolland-byPhilipRomano.jpg/330px-TomHolland-byPhilipRomano.jpg",
-      "photoOk": true,
-      "heightCm": 173,
-      "firstFilmYear": 2012
+      "photoOk": true
     },
     {
       "id": "austin-butler",
       "name": "Austin Butler",
       "wikipediaTitle": "Austin_Butler",
       "birthYear": 1991,
+      "heightCm": 178,
+      "firstFilmYear": 2012,
       "photo": "/assets/actors/photos/austin-butler.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Austin_Butler_at_the_2025_Cannes_Film_Festival_02.jpg/330px-Austin_Butler_at_the_2025_Cannes_Film_Festival_02.jpg",
-      "photoOk": true,
-      "heightCm": 178,
-      "firstFilmYear": 2012
+      "photoOk": true
     },
     {
       "id": "barry-keoghan",
       "name": "Barry Keoghan",
       "wikipediaTitle": "Barry_Keoghan",
       "birthYear": 1992,
+      "heightCm": 173,
+      "firstFilmYear": 2016,
       "photo": "/assets/actors/photos/barry-keoghan.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Barry_Keoghan_at_the_2024_Toronto_International_Film_Festival_%28cropped%29.jpg/330px-Barry_Keoghan_at_the_2024_Toronto_International_Film_Festival_%28cropped%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "cillian-murphy",
+      "name": "Cillian Murphy",
+      "wikipediaTitle": "Cillian_Murphy",
+      "birthYear": 1976,
+      "heightCm": 175,
+      "firstFilmYear": 2001,
+      "photo": "/assets/actors/photos/cillian-murphy.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Cillian_Murphy_at_the_London_premier_of_Steve_in_September_2025_%28cropped%29.jpg/330px-Cillian_Murphy_at_the_London_premier_of_Steve_in_September_2025_%28cropped%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "glen-powell",
+      "name": "Glen Powell",
+      "wikipediaTitle": "Glen_Powell",
+      "birthYear": 1988,
+      "heightCm": 183,
+      "firstFilmYear": 2003,
+      "photo": "/assets/actors/photos/glen-powell.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Glen_Powell_by_Gage_Skidmore.jpg/330px-Glen_Powell_by_Gage_Skidmore.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "jacob-elordi",
+      "name": "Jacob Elordi",
+      "wikipediaTitle": "Jacob_Elordi",
+      "birthYear": 1997,
+      "heightCm": 196,
+      "firstFilmYear": 2018,
+      "photo": "/assets/actors/photos/jacob-elordi.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/JacobElordi-TIFF2025-01_%28cropped_2%29.png/330px-JacobElordi-TIFF2025-01_%28cropped_2%29.png",
+      "photoOk": true
+    },
+    {
+      "id": "paul-mescal",
+      "name": "Paul Mescal",
+      "wikipediaTitle": "Paul_Mescal",
+      "birthYear": 1996,
+      "heightCm": 180,
+      "firstFilmYear": 2021,
+      "photo": "/assets/actors/photos/paul-mescal.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Paul_Mescal_at_the_Toronto_International_Film_Festival_in_2025_2_%28cropped_2%29.jpg/330px-Paul_Mescal_at_the_Toronto_International_Film_Festival_in_2025_2_%28cropped_2%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "jeremy-allen-white",
+      "name": "Jeremy Allen White",
+      "wikipediaTitle": "Jeremy_Allen_White",
+      "birthYear": 1991,
+      "heightCm": 175,
+      "firstFilmYear": null,
+      "photo": "/assets/actors/photos/jeremy-allen-white.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Jeremy_Allen_White_Springsteen-33_%28cropped%29.jpg/330px-Jeremy_Allen_White_Springsteen-33_%28cropped%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "henry-cavill",
+      "name": "Henry Cavill",
+      "wikipediaTitle": "Henry_Cavill",
+      "birthYear": 1983,
+      "heightCm": 185,
+      "firstFilmYear": 2002,
+      "photo": "/assets/actors/photos/henry-cavill.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Henry_Cavill_%2848417913146%29_%28cropped%29.jpg/330px-Henry_Cavill_%2848417913146%29_%28cropped%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "jason-momoa",
+      "name": "Jason Momoa",
+      "wikipediaTitle": "Jason_Momoa",
+      "birthYear": 1979,
+      "heightCm": 193,
+      "firstFilmYear": 2004,
+      "photo": "/assets/actors/photos/jason-momoa.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Jason_Momoa_%2843055621224%29_%28cropped%29.jpg/330px-Jason_Momoa_%2843055621224%29_%28cropped%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "zachary-levi",
+      "name": "Zachary Levi",
+      "wikipediaTitle": "Zachary_Levi",
+      "birthYear": 1980,
+      "heightCm": 180,
+      "firstFilmYear": 2006,
+      "photo": "/assets/actors/photos/zachary-levi.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Zachary_Levi_%2854238375564%29.jpg/330px-Zachary_Levi_%2854238375564%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "mazzaropi",
+      "name": "Mazzaropi",
+      "wikipediaTitle": "Amácio_Mazzaropi",
+      "birthYear": 1912,
+      "heightCm": null,
+      "firstFilmYear": null,
+      "photo": "/assets/actors/photos/mazzaropi.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Mazzaropi-Am%C3%A1cio.jpg/330px-Mazzaropi-Am%C3%A1cio.jpg",
       "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Amácio_Mazzaropi"
+        ]
+      ]
+    },
+    {
+      "id": "grande-otelo",
+      "name": "Grande Otelo",
+      "wikipediaTitle": "Grande_Otelo",
+      "birthYear": 1915,
+      "heightCm": null,
+      "firstFilmYear": null,
+      "photo": "/assets/actors/photos/grande-otelo.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Grande_Otelo%2C_sem_data.tif/lossy-page1-330px-Grande_Otelo%2C_sem_data.tif.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Grande_Otelo"
+        ]
+      ]
+    },
+    {
+      "id": "oscarito",
+      "name": "Oscarito",
+      "wikipediaTitle": "Oscarito",
+      "birthYear": 1906,
+      "heightCm": null,
+      "firstFilmYear": null,
+      "photo": "/assets/actors/photos/oscarito.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Oscarito1928.jpg/330px-Oscarito1928.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Oscarito"
+        ]
+      ]
+    },
+    {
+      "id": "ze-do-caixao",
+      "name": "Zé do Caixão",
+      "wikipediaTitle": "José_Mojica_Marins",
+      "birthYear": 1936,
+      "heightCm": null,
+      "firstFilmYear": null,
+      "photo": "/assets/actors/photos/ze-do-caixao.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Jos%C3%A9_Mojica_Marins%2C_circa_2009.jpg/330px-Jos%C3%A9_Mojica_Marins%2C_circa_2009.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "José_Mojica_Marins"
+        ]
+      ]
+    },
+    {
+      "id": "lima-duarte",
+      "name": "Lima Duarte",
+      "wikipediaTitle": "Lima_Duarte",
+      "birthYear": 1930,
+      "heightCm": null,
+      "firstFilmYear": null,
+      "photo": "/assets/actors/photos/lima-duarte.jpg",
+      "photoSource": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Limaduarte.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Lima_Duarte"
+        ]
+      ]
+    },
+    {
+      "id": "raul-cortez",
+      "name": "Raul Cortez",
+      "wikipediaTitle": "Raul_Cortez",
+      "birthYear": 1932,
+      "heightCm": null,
+      "firstFilmYear": null,
+      "photo": "/assets/actors/photos/raul-cortez.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Raul_Cortez_%28cropped%29.tif/lossy-page1-330px-Raul_Cortez_%28cropped%29.tif.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Raul_Cortez"
+        ]
+      ]
+    },
+    {
+      "id": "tarcisio-meira",
+      "name": "Tarcísio Meira",
+      "wikipediaTitle": "Tarcísio_Meira",
+      "birthYear": 1935,
+      "heightCm": 181,
+      "firstFilmYear": null,
+      "photo": "/assets/actors/photos/tarcisio-meira.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Tarc%C3%ADsio_Meira%2C_sem_data.tif/lossy-page1-330px-Tarc%C3%ADsio_Meira%2C_sem_data.tif.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Tarcísio_Meira"
+        ]
+      ]
+    },
+    {
+      "id": "juca-de-oliveira",
+      "name": "Juca de Oliveira",
+      "wikipediaTitle": "Juca_de_Oliveira",
+      "birthYear": 1935,
+      "heightCm": null,
+      "firstFilmYear": null,
+      "photo": "/assets/actors/photos/juca-de-oliveira.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/26_Pr%C3%AAmio_da_M%C3%BAsica_Brasileira_%2818507403630%29.jpg/330px-26_Pr%C3%AAmio_da_M%C3%BAsica_Brasileira_%2818507403630%29.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Juca_de_Oliveira"
+        ]
+      ]
+    },
+    {
+      "id": "stenio-garcia",
+      "name": "Stênio Garcia",
+      "wikipediaTitle": "Stênio_Garcia",
+      "birthYear": 1932,
+      "heightCm": null,
+      "firstFilmYear": null,
+      "photo": "/assets/actors/photos/stenio-garcia.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/St%C3%AAnio_Garcia.jpg/330px-St%C3%AAnio_Garcia.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Stênio_Garcia"
+        ]
+      ]
+    },
+    {
+      "id": "antonio-fagundes",
+      "name": "Antônio Fagundes",
+      "wikipediaTitle": "Antônio_Fagundes",
+      "birthYear": 1949,
+      "heightCm": 181,
+      "firstFilmYear": null,
+      "photo": "/assets/actors/photos/antonio-fagundes.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Ant%C3%B4nio_Fagundes_%282013%29.jpg/330px-Ant%C3%B4nio_Fagundes_%282013%29.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Antônio_Fagundes"
+        ]
+      ]
+    },
+    {
+      "id": "tony-ramos",
+      "name": "Tony Ramos",
+      "wikipediaTitle": "Tony_Ramos",
+      "birthYear": 1948,
+      "heightCm": 171,
+      "firstFilmYear": null,
+      "photo": "/assets/actors/photos/tony-ramos.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Tony_Ramos.jpg/330px-Tony_Ramos.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Tony_Ramos"
+        ]
+      ]
+    },
+    {
+      "id": "jose-wilker",
+      "name": "José Wilker",
+      "wikipediaTitle": "José_Wilker",
+      "birthYear": 1944,
+      "heightCm": null,
+      "firstFilmYear": null,
+      "photo": "/assets/actors/photos/jose-wilker.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Josewilker10082006.jpg/330px-Josewilker10082006.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "José_Wilker"
+        ]
+      ]
+    },
+    {
+      "id": "renato-aragao",
+      "name": "Renato Aragão",
+      "wikipediaTitle": "Renato_Aragão",
+      "birthYear": 1935,
+      "heightCm": 163,
+      "firstFilmYear": null,
+      "photo": "/assets/actors/photos/renato-aragao.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Renato_Arag%C3%A3o_%282017%29.jpg/330px-Renato_Arag%C3%A3o_%282017%29.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Renato_Aragão"
+        ]
+      ]
+    },
+    {
+      "id": "milton-goncalves",
+      "name": "Milton Gonçalves",
+      "wikipediaTitle": "Milton_Gonçalves",
+      "birthYear": 1933,
+      "heightCm": null,
+      "firstFilmYear": null,
+      "photo": "/assets/actors/photos/milton-goncalves.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Milton_Gon%C3%A7alves_26_PMB_cropped.jpg/330px-Milton_Gon%C3%A7alves_26_PMB_cropped.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Milton_Gonçalves"
+        ]
+      ]
+    },
+    {
+      "id": "marco-nanini",
+      "name": "Marco Nanini",
+      "wikipediaTitle": "Marco_Nanini",
+      "birthYear": 1948,
+      "heightCm": null,
+      "firstFilmYear": null,
+      "photo": "/assets/actors/photos/marco-nanini.jpg",
+      "photoSource": "https://upload.wikimedia.org/wikipedia/commons/2/21/MarcoNaniniPorAndreaFarias.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Marco_Nanini"
+        ]
+      ]
+    },
+    {
+      "id": "ney-latorraca",
+      "name": "Ney Latorraca",
+      "wikipediaTitle": "Ney_Latorraca",
+      "birthYear": 1944,
+      "heightCm": null,
+      "firstFilmYear": null,
+      "photo": "/assets/actors/photos/ney-latorraca.jpg",
+      "photoSource": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Latorraca28122006.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Ney_Latorraca"
+        ]
+      ]
+    },
+    {
+      "id": "pedro-cardoso",
+      "name": "Pedro Cardoso",
+      "wikipediaTitle": "Pedro_Cardoso_(actor)",
+      "birthYear": 1962,
       "heightCm": 173,
-      "firstFilmYear": 2016
+      "firstFilmYear": null,
+      "photo": "/assets/actors/photos/pedro-cardoso.jpg",
+      "photoSource": "https://upload.wikimedia.org/wikipedia/commons/c/ca/PedroCardosoiPorAndreaFarias.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Pedro_Cardoso"
+        ]
+      ]
+    },
+    {
+      "id": "marcos-palmeira",
+      "name": "Marcos Palmeira",
+      "wikipediaTitle": "Marcos_Palmeira",
+      "birthYear": 1963,
+      "heightCm": 177,
+      "firstFilmYear": null,
+      "photo": "/assets/actors/photos/marcos-palmeira.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Marcos_Palmeira.jpg/330px-Marcos_Palmeira.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Marcos_Palmeira"
+        ]
+      ]
+    },
+    {
+      "id": "alexandre-borges",
+      "name": "Alexandre Borges",
+      "wikipediaTitle": "Alexandre_Borges",
+      "birthYear": 1966,
+      "heightCm": 185,
+      "firstFilmYear": null,
+      "photo": "/assets/actors/photos/alexandre-borges.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Alexandre_Borges_2011_%28cropped%29.jpg/330px-Alexandre_Borges_2011_%28cropped%29.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Alexandre_Borges"
+        ]
+      ]
+    },
+    {
+      "id": "seu-jorge",
+      "name": "Seu Jorge",
+      "wikipediaTitle": "Seu_Jorge",
+      "birthYear": 1970,
+      "heightCm": null,
+      "firstFilmYear": null,
+      "photo": "/assets/actors/photos/seu-jorge.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Seu_Jorge.jpg/330px-Seu_Jorge.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Seu_Jorge"
+        ]
+      ]
+    },
+    {
+      "id": "matheus-nachtergaele",
+      "name": "Matheus Nachtergaele",
+      "wikipediaTitle": "Matheus_Nachtergaele",
+      "birthYear": 1968,
+      "heightCm": 163,
+      "firstFilmYear": null,
+      "photo": "/assets/actors/photos/matheus-nachtergaele.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Matheus_Nachtergaele_2024.jpg/330px-Matheus_Nachtergaele_2024.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Matheus_Nachtergaele"
+        ]
+      ]
+    },
+    {
+      "id": "selton-mello",
+      "name": "Selton Mello",
+      "wikipediaTitle": "Selton_Mello",
+      "birthYear": 1972,
+      "heightCm": 181,
+      "firstFilmYear": null,
+      "photo": "/assets/actors/photos/selton-mello.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Selton_Mello-68509.jpg/330px-Selton_Mello-68509.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Selton_Mello"
+        ]
+      ]
+    },
+    {
+      "id": "murilo-benicio",
+      "name": "Murilo Benício",
+      "wikipediaTitle": "Murilo_Benício",
+      "birthYear": 1971,
+      "heightCm": 176,
+      "firstFilmYear": null,
+      "photo": "/assets/actors/photos/murilo-benicio.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Murilo_2019.jpg/330px-Murilo_2019.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Murilo_Benício"
+        ]
+      ]
+    },
+    {
+      "id": "wagner-moura",
+      "name": "Wagner Moura",
+      "wikipediaTitle": "Wagner_Moura",
+      "birthYear": 1976,
+      "heightCm": null,
+      "firstFilmYear": null,
+      "photo": "/assets/actors/photos/wagner-moura.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Wagner_Moura-6546_%283x4%29.jpg/330px-Wagner_Moura-6546_%283x4%29.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Wagner_Moura"
+        ]
+      ]
+    },
+    {
+      "id": "rodrigo-santoro",
+      "name": "Rodrigo Santoro",
+      "wikipediaTitle": "Rodrigo_Santoro",
+      "birthYear": 1975,
+      "heightCm": null,
+      "firstFilmYear": null,
+      "photo": "/assets/actors/photos/rodrigo-santoro.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Rodrigo_Santoro_at_Berlinale_2025.jpg/330px-Rodrigo_Santoro_at_Berlinale_2025.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Rodrigo_Santoro"
+        ]
+      ]
+    },
+    {
+      "id": "lazaro-ramos",
+      "name": "Lázaro Ramos",
+      "wikipediaTitle": "Lázaro_Ramos",
+      "birthYear": 1978,
+      "heightCm": null,
+      "firstFilmYear": null,
+      "photo": "/assets/actors/photos/lazaro-ramos.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/O_Topo_da_Montanha_Tom_Brasil_%28L%C3%A1zaro_Ramos%29_%28cropped%29.jpg/330px-O_Topo_da_Montanha_Tom_Brasil_%28L%C3%A1zaro_Ramos%29_%28cropped%29.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Lázaro_Ramos"
+        ]
+      ]
+    },
+    {
+      "id": "vladimir-brichta",
+      "name": "Vladimir Brichta",
+      "wikipediaTitle": "Vladimir_Brichta",
+      "birthYear": 1976,
+      "heightCm": 182,
+      "firstFilmYear": null,
+      "photo": "/assets/actors/photos/vladimir-brichta.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Vladimir_Brichta_2020.jpg/330px-Vladimir_Brichta_2020.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Vladimir_Brichta"
+        ]
+      ]
+    },
+    {
+      "id": "leandro-hassum",
+      "name": "Leandro Hassum",
+      "wikipediaTitle": "Leandro_Hassum",
+      "birthYear": 1973,
+      "heightCm": 180,
+      "firstFilmYear": null,
+      "photo": "/assets/actors/photos/leandro-hassum.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Leandro_Hassum_2021.jpg/330px-Leandro_Hassum_2021.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Leandro_Hassum"
+        ]
+      ]
+    },
+    {
+      "id": "paulo-gustavo",
+      "name": "Paulo Gustavo",
+      "wikipediaTitle": "Paulo_Gustavo",
+      "birthYear": 1978,
+      "heightCm": null,
+      "firstFilmYear": null,
+      "photo": "/assets/actors/photos/paulo-gustavo.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Paulo_Gustavo_em_novembro_de_2019_no_Humor_Multishow_%28cropped%29.png/330px-Paulo_Gustavo_em_novembro_de_2019_no_Humor_Multishow_%28cropped%29.png",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Paulo_Gustavo"
+        ]
+      ]
+    },
+    {
+      "id": "caua-reymond",
+      "name": "Cauã Reymond",
+      "wikipediaTitle": "Cauã_Reymond",
+      "birthYear": 1980,
+      "heightCm": null,
+      "firstFilmYear": null,
+      "photo": "/assets/actors/photos/caua-reymond.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Cau%C3%A3_Reymond_%28cropped%29.jpg/330px-Cau%C3%A3_Reymond_%28cropped%29.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Cauã_Reymond"
+        ]
+      ]
+    },
+    {
+      "id": "mateus-solano",
+      "name": "Mateus Solano",
+      "wikipediaTitle": "Mateus_Solano",
+      "birthYear": 1981,
+      "heightCm": 190,
+      "firstFilmYear": null,
+      "photo": "/assets/actors/photos/mateus-solano.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/25o_Premio_da_Musica_Brasileira_%2814189711785%29.jpg/330px-25o_Premio_da_Musica_Brasileira_%2814189711785%29.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Mateus_Solano"
+        ]
+      ]
+    },
+    {
+      "id": "thiago-lacerda",
+      "name": "Thiago Lacerda",
+      "wikipediaTitle": "Thiago_Lacerda",
+      "birthYear": 1978,
+      "heightCm": null,
+      "firstFilmYear": null,
+      "photo": "/assets/actors/photos/thiago-lacerda.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Thiago_Lacerda4.jpg/330px-Thiago_Lacerda4.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Thiago_Lacerda"
+        ]
+      ]
+    },
+    {
+      "id": "reynaldo-gianecchini",
+      "name": "Reynaldo Gianecchini",
+      "wikipediaTitle": "Reynaldo_Gianecchini",
+      "birthYear": 1972,
+      "heightCm": 186,
+      "firstFilmYear": null,
+      "photo": "/assets/actors/photos/reynaldo-gianecchini.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Reynaldo_Gianecchini%2C_2014_%28cropped%29.jpg/330px-Reynaldo_Gianecchini%2C_2014_%28cropped%29.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Reynaldo_Gianecchini"
+        ]
+      ]
+    },
+    {
+      "id": "daniel-de-oliveira",
+      "name": "Daniel de Oliveira",
+      "wikipediaTitle": "Daniel_de_Oliveira_(actor)",
+      "birthYear": 1977,
+      "heightCm": 174,
+      "firstFilmYear": null,
+      "photo": "/assets/actors/photos/daniel-de-oliveira.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/DanieldeOliveira_2015.jpg/330px-DanieldeOliveira_2015.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Daniel_de_Oliveira"
+        ]
+      ]
+    },
+    {
+      "id": "irandhir-santos",
+      "name": "Irandhir Santos",
+      "wikipediaTitle": "Irandhir_Santos",
+      "birthYear": 1978,
+      "heightCm": 181,
+      "firstFilmYear": null,
+      "photo": "/assets/actors/photos/irandhir-santos.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Irandhir_Santos.jpg/330px-Irandhir_Santos.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Irandhir_Santos"
+        ]
+      ]
+    },
+    {
+      "id": "babu-santana",
+      "name": "Babu Santana",
+      "wikipediaTitle": "Babu_Santana",
+      "birthYear": 1979,
+      "heightCm": null,
+      "firstFilmYear": null,
+      "photo": "/assets/actors/photos/babu-santana.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Babu_Santana_%28cropped%29.png/330px-Babu_Santana_%28cropped%29.png",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Babu_Santana"
+        ]
+      ]
+    },
+    {
+      "id": "ailton-graca",
+      "name": "Aílton Graça",
+      "wikipediaTitle": "Ailton_Graça",
+      "birthYear": 1964,
+      "heightCm": null,
+      "firstFilmYear": null,
+      "photo": "/assets/actors/photos/ailton-graca.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Ato_lula_sp_26_%2839750598582%29_%28cropped%29.jpg/330px-Ato_lula_sp_26_%2839750598582%29_%28cropped%29.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Aílton_Graça"
+        ]
+      ]
+    },
+    {
+      "id": "bruno-gagliasso",
+      "name": "Bruno Gagliasso",
+      "wikipediaTitle": "Bruno_Gagliasso",
+      "birthYear": 1982,
+      "heightCm": 170,
+      "firstFilmYear": null,
+      "photo": "/assets/actors/photos/bruno-gagliasso.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Bruno_Gagliasso1.jpg/330px-Bruno_Gagliasso1.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Bruno_Gagliasso"
+        ]
+      ]
+    },
+    {
+      "id": "chay-suede",
+      "name": "Chay Suede",
+      "wikipediaTitle": "Chay_Suede",
+      "birthYear": 1992,
+      "heightCm": 178,
+      "firstFilmYear": null,
+      "photo": "/assets/actors/photos/chay-suede.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Chay_Suede_%28cropped%29.jpg/330px-Chay_Suede_%28cropped%29.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Chay_Suede"
+        ]
+      ]
+    },
+    {
+      "id": "jesuita-barbosa",
+      "name": "Jesuíta Barbosa",
+      "wikipediaTitle": "Jesuíta_Barbosa",
+      "birthYear": 1991,
+      "heightCm": null,
+      "firstFilmYear": null,
+      "photo": "/assets/actors/photos/jesuita-barbosa.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Jesu%C3%ADta_Barbosa_during_an_interview_in_April_2017_01.png/330px-Jesu%C3%ADta_Barbosa_during_an_interview_in_April_2017_01.png",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Jesuíta_Barbosa"
+        ]
+      ]
+    },
+    {
+      "id": "gabriel-leone",
+      "name": "Gabriel Leone",
+      "wikipediaTitle": "Gabriel_Leone",
+      "birthYear": 1993,
+      "heightCm": 178,
+      "firstFilmYear": null,
+      "photo": "/assets/actors/photos/gabriel-leone.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Gabriel_Leone-6611.jpg/330px-Gabriel_Leone-6611.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Gabriel_Leone"
+        ]
+      ]
+    },
+    {
+      "id": "caio-blat",
+      "name": "Caio Blat",
+      "wikipediaTitle": "Caio_Blat",
+      "birthYear": 1980,
+      "heightCm": 170,
+      "firstFilmYear": null,
+      "photo": "/assets/actors/photos/caio-blat.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Caio_Blat_in_2018.jpg/330px-Caio_Blat_in_2018.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Caio_Blat"
+        ]
+      ]
+    },
+    {
+      "id": "andre-ramiro",
+      "name": "André Ramiro",
+      "wikipediaTitle": "André_Ramiro",
+      "birthYear": 1981,
+      "heightCm": null,
+      "firstFilmYear": null,
+      "photo": "/assets/actors/photos/andre-ramiro.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Andr%C3%A9_Ramiro_%28Guadalajara%29_6.jpg/330px-Andr%C3%A9_Ramiro_%28Guadalajara%29_6.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "André_Ramiro"
+        ]
+      ]
+    },
+    {
+      "id": "milhem-cortaz",
+      "name": "Milhem Cortaz",
+      "wikipediaTitle": "Milhem_Cortaz",
+      "birthYear": 1971,
+      "heightCm": null,
+      "firstFilmYear": null,
+      "photo": "/assets/actors/photos/milhem-cortaz.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Milhem_Cortaz.jpg/330px-Milhem_Cortaz.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Milhem_Cortaz"
+        ]
+      ]
+    },
+    {
+      "id": "fabio-assuncao",
+      "name": "Fábio Assunção",
+      "wikipediaTitle": "Fábio_Assunção",
+      "birthYear": 1971,
+      "heightCm": null,
+      "firstFilmYear": null,
+      "photo": "/assets/actors/photos/fabio-assuncao.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Actor_F%C3%A1bio_Assun%C3%A7%C3%A3o_at_2024_Cannes_Film_Festival.jpg/330px-Actor_F%C3%A1bio_Assun%C3%A7%C3%A3o_at_2024_Cannes_Film_Festival.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Fabio_Assunção"
+        ]
+      ]
+    },
+    {
+      "id": "jose-de-abreu",
+      "name": "José de Abreu",
+      "wikipediaTitle": "José_de_Abreu",
+      "birthYear": 1946,
+      "heightCm": null,
+      "firstFilmYear": null,
+      "photo": "/assets/actors/photos/jose-de-abreu.jpg",
+      "photoSource": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Jos%C3%A9_de_Abreu.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "José_de_Abreu_(ator)"
+        ]
+      ]
+    },
+    {
+      "id": "humberto-martins",
+      "name": "Humberto Martins",
+      "wikipediaTitle": "Humberto_Martins",
+      "birthYear": 1961,
+      "heightCm": null,
+      "firstFilmYear": null,
+      "photo": "/assets/actors/photos/humberto-martins.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Humberto_Martins_ator.jpg/330px-Humberto_Martins_ator.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Humberto_Martins"
+        ]
+      ]
+    },
+    {
+      "id": "juliano-cazarre",
+      "name": "Juliano Cazarré",
+      "wikipediaTitle": "Juliano_Cazarré",
+      "birthYear": 1980,
+      "heightCm": null,
+      "firstFilmYear": null,
+      "photo": "/assets/actors/photos/juliano-cazarre.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/02_julianocazarre_bsb.jpg/330px-02_julianocazarre_bsb.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Juliano_Cazarré"
+        ]
+      ]
+    },
+    {
+      "id": "joao-miguel",
+      "name": "João Miguel",
+      "wikipediaTitle": "João_Miguel_(actor)",
+      "birthYear": 1970,
+      "heightCm": null,
+      "firstFilmYear": null,
+      "photo": "/assets/actors/photos/joao-miguel.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Jo%C3%A3o_Miguel_during_an_interview_in_November_2016_01.png/330px-Jo%C3%A3o_Miguel_during_an_interview_in_November_2016_01.png",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "João_Miguel"
+        ]
+      ]
+    },
+    {
+      "id": "julio-andrade",
+      "name": "Júlio Andrade",
+      "wikipediaTitle": "Júlio_Andrade",
+      "birthYear": 1976,
+      "heightCm": null,
+      "firstFilmYear": null,
+      "photo": "/assets/actors/photos/julio-andrade.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/JulioAndradefoto.jpg/330px-JulioAndradefoto.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Júlio_Andrade"
+        ]
+      ]
     }
   ]
 }

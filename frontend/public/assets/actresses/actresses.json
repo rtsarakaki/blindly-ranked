@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "count": 100,
+  "count": 165,
   "fields": {
     "birthYear": "Approximate year of birth for ranking gameplay",
     "photoOk": "True when a usable JPG exists under photos/"
@@ -11,1100 +11,2235 @@
       "name": "Meryl Streep",
       "wikipediaTitle": "Meryl_Streep",
       "birthYear": 1949,
+      "heightCm": 168,
+      "firstFilmYear": 1977,
       "photo": "/assets/actresses/photos/meryl-streep.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Meryl_Streep-_Press_conference_for_the_film_%22The_Devil_Wears_Prada_2%22_-_55194765350_%28cropped1%29.jpg/330px-Meryl_Streep-_Press_conference_for_the_film_%22The_Devil_Wears_Prada_2%22_-_55194765350_%28cropped1%29.jpg",
-      "photoOk": true,
-      "heightCm": 168,
-      "firstFilmYear": 1977
+      "photoOk": true
     },
     {
       "id": "scarlett-johansson",
       "name": "Scarlett Johansson",
       "wikipediaTitle": "Scarlett_Johansson",
       "birthYear": 1984,
+      "heightCm": 160,
+      "firstFilmYear": 1994,
       "photo": "/assets/actresses/photos/scarlett-johansson.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Scarlett_Johansson-8588.jpg/330px-Scarlett_Johansson-8588.jpg",
-      "photoOk": true,
-      "heightCm": 160,
-      "firstFilmYear": 1994
+      "photoOk": true
     },
     {
       "id": "jennifer-lawrence",
       "name": "Jennifer Lawrence",
       "wikipediaTitle": "Jennifer_Lawrence",
       "birthYear": 1990,
+      "heightCm": 175,
+      "firstFilmYear": 2008,
       "photo": "/assets/actresses/photos/jennifer-lawrence.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Jennifer_Lawrence%2C_Cannes_Film_Festival_2025.jpg/330px-Jennifer_Lawrence%2C_Cannes_Film_Festival_2025.jpg",
-      "photoOk": true,
-      "heightCm": 175,
-      "firstFilmYear": 2008
+      "photoOk": true
     },
     {
       "id": "natalie-portman",
       "name": "Natalie Portman",
       "wikipediaTitle": "Natalie_Portman",
       "birthYear": 1981,
+      "heightCm": 160,
+      "firstFilmYear": 1994,
       "photo": "/assets/actresses/photos/natalie-portman.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/NataliePortman.jpg/330px-NataliePortman.jpg",
-      "photoOk": true,
-      "heightCm": 160,
-      "firstFilmYear": 1994
+      "photoOk": true
     },
     {
       "id": "emma-stone",
       "name": "Emma Stone",
       "wikipediaTitle": "Emma_Stone",
       "birthYear": 1988,
+      "heightCm": 168,
+      "firstFilmYear": 2007,
       "photo": "/assets/actresses/photos/emma-stone.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Emma_Stone_at_the_2025_Venice_Film_Festival-6313_%28cropped%29.jpg/330px-Emma_Stone_at_the_2025_Venice_Film_Festival-6313_%28cropped%29.jpg",
-      "photoOk": true,
-      "heightCm": 168,
-      "firstFilmYear": 2007
+      "photoOk": true
     },
     {
       "id": "anne-hathaway",
       "name": "Anne Hathaway",
       "wikipediaTitle": "Anne_Hathaway",
       "birthYear": 1982,
-      "photo": "/assets/actresses/photos/anne-hathaway.svg",
-      "photoSource": null,
-      "photoOk": false,
       "heightCm": 173,
-      "firstFilmYear": 2001
+      "firstFilmYear": 2001,
+      "photo": "/assets/actresses/photos/anne-hathaway.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/AnneHathaway-byPhilipRomano-Crop.jpg/330px-AnneHathaway-byPhilipRomano-Crop.jpg",
+      "photoOk": true
     },
     {
       "id": "sandra-bullock",
       "name": "Sandra Bullock",
       "wikipediaTitle": "Sandra_Bullock",
       "birthYear": 1964,
-      "photo": "/assets/actresses/photos/sandra-bullock.svg",
-      "photoSource": null,
-      "photoOk": false,
       "heightCm": 171,
-      "firstFilmYear": 1987
+      "firstFilmYear": 1987,
+      "photo": "/assets/actresses/photos/sandra-bullock.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Sandra_Bullock_at_The_Egyptian_Theatre_2024.jpg/330px-Sandra_Bullock_at_The_Egyptian_Theatre_2024.jpg",
+      "photoOk": true
     },
     {
       "id": "julia-roberts",
       "name": "Julia Roberts",
       "wikipediaTitle": "Julia_Roberts",
       "birthYear": 1967,
+      "heightCm": 175,
+      "firstFilmYear": 1988,
       "photo": "/assets/actresses/photos/julia-roberts.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Julia_Roberts_2025.jpg/330px-Julia_Roberts_2025.jpg",
-      "photoOk": true,
-      "heightCm": 175,
-      "firstFilmYear": 1988
+      "photoOk": true
     },
     {
       "id": "nicole-kidman",
       "name": "Nicole Kidman",
       "wikipediaTitle": "Nicole_Kidman",
       "birthYear": 1967,
+      "heightCm": 180,
+      "firstFilmYear": 1983,
       "photo": "/assets/actresses/photos/nicole-kidman.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/MKr384262_Nicole_Kidman_%28Women_In_Motion%2C_Cannes_2025%29.jpg/330px-MKr384262_Nicole_Kidman_%28Women_In_Motion%2C_Cannes_2025%29.jpg",
-      "photoOk": true,
-      "heightCm": 180,
-      "firstFilmYear": 1983
+      "photoOk": true
     },
     {
       "id": "cate-blanchett",
       "name": "Cate Blanchett",
       "wikipediaTitle": "Cate_Blanchett",
       "birthYear": 1969,
-      "photo": "/assets/actresses/photos/cate-blanchett.svg",
-      "photoSource": null,
-      "photoOk": false,
       "heightCm": 174,
-      "firstFilmYear": 1994
+      "firstFilmYear": 1994,
+      "photo": "/assets/actresses/photos/cate-blanchett.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Cate_Blanchett-63298_%28cropped_2%29.jpg/330px-Cate_Blanchett-63298_%28cropped_2%29.jpg",
+      "photoOk": true
     },
     {
       "id": "charlize-theron",
       "name": "Charlize Theron",
       "wikipediaTitle": "Charlize_Theron",
       "birthYear": 1975,
-      "photo": "/assets/actresses/photos/charlize-theron.svg",
-      "photoSource": null,
-      "photoOk": false,
       "heightCm": 177,
-      "firstFilmYear": 1996
+      "firstFilmYear": 1996,
+      "photo": "/assets/actresses/photos/charlize-theron.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/CharlizeTheron-byPhilipRomano2.jpg/330px-CharlizeTheron-byPhilipRomano2.jpg",
+      "photoOk": true
     },
     {
       "id": "angelina-jolie",
       "name": "Angelina Jolie",
       "wikipediaTitle": "Angelina_Jolie",
       "birthYear": 1975,
-      "photo": "/assets/actresses/photos/angelina-jolie.svg",
-      "photoSource": null,
-      "photoOk": false,
       "heightCm": 169,
-      "firstFilmYear": 1993
+      "firstFilmYear": 1993,
+      "photo": "/assets/actresses/photos/angelina-jolie.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Angelina_Jolie-643531_%28cropped%29.jpg/330px-Angelina_Jolie-643531_%28cropped%29.jpg",
+      "photoOk": true
     },
     {
       "id": "halle-berry",
       "name": "Halle Berry",
       "wikipediaTitle": "Halle_Berry",
       "birthYear": 1966,
+      "heightCm": 165,
+      "firstFilmYear": 1991,
       "photo": "/assets/actresses/photos/halle-berry.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Halle_Berry-1910.jpg/330px-Halle_Berry-1910.jpg",
-      "photoOk": true,
-      "heightCm": 165,
-      "firstFilmYear": 1991
+      "photoOk": true
     },
     {
       "id": "viola-davis",
       "name": "Viola Davis",
       "wikipediaTitle": "Viola_Davis",
       "birthYear": 1965,
+      "heightCm": 165,
+      "firstFilmYear": 1996,
       "photo": "/assets/actresses/photos/viola-davis.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Viola_Davis_2026_%28cropped%29.jpg/330px-Viola_Davis_2026_%28cropped%29.jpg",
-      "photoOk": true,
-      "heightCm": 165,
-      "firstFilmYear": 1996
+      "photoOk": true
     },
     {
       "id": "michelle-yeoh",
       "name": "Michelle Yeoh",
       "wikipediaTitle": "Michelle_Yeoh",
       "birthYear": 1962,
+      "heightCm": 163,
+      "firstFilmYear": 1985,
       "photo": "/assets/actresses/photos/michelle-yeoh.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Michelle_Yeoh-2268.jpg/330px-Michelle_Yeoh-2268.jpg",
-      "photoOk": true,
-      "heightCm": 163,
-      "firstFilmYear": 1985
+      "photoOk": true
     },
     {
       "id": "zoe-saldana",
       "name": "Zoe Saldaña",
       "wikipediaTitle": "Zoe_Saldaña",
       "birthYear": 1978,
-      "photo": "/assets/actresses/photos/zoe-saldana.svg",
-      "photoSource": null,
-      "photoOk": false,
       "heightCm": 170,
-      "firstFilmYear": 2000
+      "firstFilmYear": 2000,
+      "photo": "/assets/actresses/photos/zoe-saldana.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Zoe_Salda%C3%B1a_at_the_2024_Toronto_International_Film_Festival_%28cropped%29.jpg/330px-Zoe_Salda%C3%B1a_at_the_2024_Toronto_International_Film_Festival_%28cropped%29.jpg",
+      "photoOk": true
     },
     {
       "id": "gal-gadot",
       "name": "Gal Gadot",
       "wikipediaTitle": "Gal_Gadot",
       "birthYear": 1985,
-      "photo": "/assets/actresses/photos/gal-gadot.svg",
-      "photoSource": null,
-      "photoOk": false,
       "heightCm": 178,
-      "firstFilmYear": 2009
+      "firstFilmYear": 2009,
+      "photo": "/assets/actresses/photos/gal-gadot.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Gal_Gadot_by_Gage_Skidmore_3.jpg/330px-Gal_Gadot_by_Gage_Skidmore_3.jpg",
+      "photoOk": true
     },
     {
       "id": "margot-robbie",
       "name": "Margot Robbie",
       "wikipediaTitle": "Margot_Robbie",
       "birthYear": 1990,
+      "heightCm": 168,
+      "firstFilmYear": 2008,
       "photo": "/assets/actresses/photos/margot-robbie.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Margot_Robbie_Wuthering_Heights_premiere_%28cropped%29.jpg/330px-Margot_Robbie_Wuthering_Heights_premiere_%28cropped%29.jpg",
-      "photoOk": true,
-      "heightCm": 168,
-      "firstFilmYear": 2008
+      "photoOk": true
     },
     {
       "id": "zendaya",
       "name": "Zendaya",
       "wikipediaTitle": "Zendaya",
       "birthYear": 1996,
+      "heightCm": 178,
+      "firstFilmYear": 2017,
       "photo": "/assets/actresses/photos/zendaya.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Zendaya-byPhilipRomano.jpg/330px-Zendaya-byPhilipRomano.jpg",
-      "photoOk": true,
-      "heightCm": 178,
-      "firstFilmYear": 2017
+      "photoOk": true
     },
     {
       "id": "florence-pugh",
       "name": "Florence Pugh",
       "wikipediaTitle": "Florence_Pugh",
       "birthYear": 1996,
-      "photo": "/assets/actresses/photos/florence-pugh.svg",
-      "photoSource": null,
-      "photoOk": false,
       "heightCm": 162,
-      "firstFilmYear": 2014
+      "firstFilmYear": 2014,
+      "photo": "/assets/actresses/photos/florence-pugh.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Florence_Pugh_2026.jpg/330px-Florence_Pugh_2026.jpg",
+      "photoOk": true
     },
     {
       "id": "anya-taylor-joy",
       "name": "Anya Taylor-Joy",
       "wikipediaTitle": "Anya_Taylor-Joy",
       "birthYear": 1996,
+      "heightCm": 173,
+      "firstFilmYear": 2015,
       "photo": "/assets/actresses/photos/anya-taylor-joy.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Anya_Taylor-Joy_at_the_2025_Toronto_International_Film_Festival._07_%28cropped%29.jpg/330px-Anya_Taylor-Joy_at_the_2025_Toronto_International_Film_Festival._07_%28cropped%29.jpg",
-      "photoOk": true,
-      "heightCm": 173,
-      "firstFilmYear": 2015
+      "photoOk": true
     },
     {
       "id": "saoirse-ronan",
       "name": "Saoirse Ronan",
       "wikipediaTitle": "Saoirse_Ronan",
       "birthYear": 1994,
-      "photo": "/assets/actresses/photos/saoirse-ronan.svg",
-      "photoSource": null,
-      "photoOk": false,
       "heightCm": 168,
-      "firstFilmYear": 2007
+      "firstFilmYear": 2007,
+      "photo": "/assets/actresses/photos/saoirse-ronan.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/MKr349648_Saoirse_Ronan_%28The_Outrun%2C_Berlinale_2024%29.jpg/330px-MKr349648_Saoirse_Ronan_%28The_Outrun%2C_Berlinale_2024%29.jpg",
+      "photoOk": true
     },
     {
       "id": "emma-watson",
       "name": "Emma Watson",
       "wikipediaTitle": "Emma_Watson",
       "birthYear": 1990,
+      "heightCm": 165,
+      "firstFilmYear": 2001,
       "photo": "/assets/actresses/photos/emma-watson.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Emma_Watson_2013.jpg/330px-Emma_Watson_2013.jpg",
-      "photoOk": true,
-      "heightCm": 165,
-      "firstFilmYear": 2001
+      "photoOk": true
     },
     {
       "id": "keira-knightley",
       "name": "Keira Knightley",
       "wikipediaTitle": "Keira_Knightley",
       "birthYear": 1985,
+      "heightCm": 170,
+      "firstFilmYear": 1999,
       "photo": "/assets/actresses/photos/keira-knightley.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Knightley_Bafta_2015_07.png/330px-Knightley_Bafta_2015_07.png",
-      "photoOk": true,
-      "heightCm": 170,
-      "firstFilmYear": 1999
+      "photoOk": true
     },
     {
       "id": "kate-winslet",
       "name": "Kate Winslet",
       "wikipediaTitle": "Kate_Winslet",
       "birthYear": 1975,
-      "photo": "/assets/actresses/photos/kate-winslet.svg",
-      "photoSource": null,
-      "photoOk": false,
       "heightCm": 175,
-      "firstFilmYear": 1994
+      "firstFilmYear": 1994,
+      "photo": "/assets/actresses/photos/kate-winslet.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/KateWinslet_%28cropped%29.jpg/330px-KateWinslet_%28cropped%29.jpg",
+      "photoOk": true
     },
     {
       "id": "helen-mirren",
       "name": "Helen Mirren",
       "wikipediaTitle": "Helen_Mirren",
       "birthYear": 1945,
+      "heightCm": 163,
+      "firstFilmYear": 1967,
       "photo": "/assets/actresses/photos/helen-mirren.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Helen_Mirren_-_Tribute_Awards_-_TIFF_2026-2.jpg/330px-Helen_Mirren_-_Tribute_Awards_-_TIFF_2026-2.jpg",
-      "photoOk": true,
-      "heightCm": 163,
-      "firstFilmYear": 1967
+      "photoOk": true
     },
     {
       "id": "judi-dench",
       "name": "Judi Dench",
       "wikipediaTitle": "Judi_Dench",
       "birthYear": 1934,
+      "heightCm": 155,
+      "firstFilmYear": 1964,
       "photo": "/assets/actresses/photos/judi-dench.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Judi_Dench_2023.jpg/330px-Judi_Dench_2023.jpg",
-      "photoOk": true,
-      "heightCm": 155,
-      "firstFilmYear": 1964
+      "photoOk": true
     },
     {
       "id": "maggie-smith",
       "name": "Maggie Smith",
       "wikipediaTitle": "Maggie_Smith",
       "birthYear": 1934,
-      "photo": "/assets/actresses/photos/maggie-smith.svg",
-      "photoSource": null,
-      "photoOk": false,
       "heightCm": 165,
-      "firstFilmYear": 1956
+      "firstFilmYear": 1956,
+      "photo": "/assets/actresses/photos/maggie-smith.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Maggie_Smith_-_Vintage_%28trim%29.jpg/330px-Maggie_Smith_-_Vintage_%28trim%29.jpg",
+      "photoOk": true
     },
     {
       "id": "julianne-moore",
       "name": "Julianne Moore",
       "wikipediaTitle": "Julianne_Moore",
       "birthYear": 1960,
-      "photo": "/assets/actresses/photos/julianne-moore.svg",
-      "photoSource": null,
-      "photoOk": false,
       "heightCm": 160,
-      "firstFilmYear": 1990
+      "firstFilmYear": 1990,
+      "photo": "/assets/actresses/photos/julianne-moore.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Julianne_Moore_at_the_2026_Cannes_Film_Festival-65472_%28cropped_2%29.jpg/330px-Julianne_Moore_at_the_2026_Cannes_Film_Festival-65472_%28cropped_2%29.jpg",
+      "photoOk": true
     },
     {
       "id": "amy-adams",
       "name": "Amy Adams",
       "wikipediaTitle": "Amy_Adams",
       "birthYear": 1974,
-      "photo": "/assets/actresses/photos/amy-adams.svg",
-      "photoSource": null,
-      "photoOk": false,
       "heightCm": 163,
-      "firstFilmYear": 1999
+      "firstFilmYear": 1999,
+      "photo": "/assets/actresses/photos/amy-adams.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Amy_Adams_at_the_2024_Toronto_International_Film_Festival._03_%28cropped%29.jpg/330px-Amy_Adams_at_the_2024_Toronto_International_Film_Festival._03_%28cropped%29.jpg",
+      "photoOk": true
     },
     {
       "id": "jessica-chastain",
       "name": "Jessica Chastain",
       "wikipediaTitle": "Jessica_Chastain",
       "birthYear": 1977,
-      "photo": "/assets/actresses/photos/jessica-chastain.svg",
-      "photoSource": null,
-      "photoOk": false,
       "heightCm": 163,
-      "firstFilmYear": 2008
+      "firstFilmYear": 2008,
+      "photo": "/assets/actresses/photos/jessica-chastain.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Jessica_Chastain-64631_%28cropped%29.jpg/330px-Jessica_Chastain-64631_%28cropped%29.jpg",
+      "photoOk": true
     },
     {
       "id": "reese-witherspoon",
       "name": "Reese Witherspoon",
       "wikipediaTitle": "Reese_Witherspoon",
       "birthYear": 1976,
-      "photo": "/assets/actresses/photos/reese-witherspoon.svg",
-      "photoSource": null,
-      "photoOk": false,
       "heightCm": 156,
-      "firstFilmYear": 1991
+      "firstFilmYear": 1991,
+      "photo": "/assets/actresses/photos/reese-witherspoon.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Reese_Witherspoon_at_Nashville_Film_Festival_2026_%28cropped_head_room%29.jpg/330px-Reese_Witherspoon_at_Nashville_Film_Festival_2026_%28cropped_head_room%29.jpg",
+      "photoOk": true
     },
     {
       "id": "jennifer-aniston",
       "name": "Jennifer Aniston",
       "wikipediaTitle": "Jennifer_Aniston",
       "birthYear": 1969,
-      "photo": "/assets/actresses/photos/jennifer-aniston.svg",
-      "photoSource": null,
-      "photoOk": false,
       "heightCm": 164,
-      "firstFilmYear": 1993
+      "firstFilmYear": 1993,
+      "photo": "/assets/actresses/photos/jennifer-aniston.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/JenniferAnistonHWoFFeb2012.jpg/330px-JenniferAnistonHWoFFeb2012.jpg",
+      "photoOk": true
     },
     {
       "id": "courteney-cox",
       "name": "Courteney Cox",
       "wikipediaTitle": "Courteney_Cox",
       "birthYear": 1964,
+      "heightCm": 165,
+      "firstFilmYear": 1987,
       "photo": "/assets/actresses/photos/courteney-cox.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Courteney_Cox_%2710_PaleyFest.jpg/330px-Courteney_Cox_%2710_PaleyFest.jpg",
-      "photoOk": true,
-      "heightCm": 165,
-      "firstFilmYear": 1987
+      "photoOk": true
     },
     {
       "id": "lisa-kudrow",
       "name": "Lisa Kudrow",
       "wikipediaTitle": "Lisa_Kudrow",
       "birthYear": 1963,
-      "photo": "/assets/actresses/photos/lisa-kudrow.svg",
-      "photoSource": null,
-      "photoOk": false,
       "heightCm": 173,
-      "firstFilmYear": 1994
+      "firstFilmYear": 1994,
+      "photo": "/assets/actresses/photos/lisa-kudrow.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Lisa_Kudrow_2.jpg/330px-Lisa_Kudrow_2.jpg",
+      "photoOk": true
     },
     {
       "id": "sarah-jessica-parker",
       "name": "Sarah Jessica Parker",
       "wikipediaTitle": "Sarah_Jessica_Parker",
       "birthYear": 1965,
-      "photo": "/assets/actresses/photos/sarah-jessica-parker.svg",
-      "photoSource": null,
-      "photoOk": false,
       "heightCm": 160,
-      "firstFilmYear": 1984
+      "firstFilmYear": 1984,
+      "photo": "/assets/actresses/photos/sarah-jessica-parker.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/SarahJessicaParker-byPhilipRomano.jpg/330px-SarahJessicaParker-byPhilipRomano.jpg",
+      "photoOk": true
     },
     {
       "id": "gwyneth-paltrow",
       "name": "Gwyneth Paltrow",
       "wikipediaTitle": "Gwyneth_Paltrow",
       "birthYear": 1972,
+      "heightCm": 175,
+      "firstFilmYear": 1991,
       "photo": "/assets/actresses/photos/gwyneth-paltrow.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Gwyneth_Paltrow_-_Marty_Supreme.jpg/330px-Gwyneth_Paltrow_-_Marty_Supreme.jpg",
-      "photoOk": true,
-      "heightCm": 175,
-      "firstFilmYear": 1991
+      "photoOk": true
     },
     {
       "id": "cameron-diaz",
       "name": "Cameron Diaz",
       "wikipediaTitle": "Cameron_Diaz",
       "birthYear": 1972,
+      "heightCm": 174,
+      "firstFilmYear": 1994,
       "photo": "/assets/actresses/photos/cameron-diaz.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Cameron_Diaz_at_WWD_Style_Awards_2026-1998.jpg/330px-Cameron_Diaz_at_WWD_Style_Awards_2026-1998.jpg",
-      "photoOk": true,
-      "heightCm": 174,
-      "firstFilmYear": 1994
+      "photoOk": true
     },
     {
       "id": "drew-barrymore",
       "name": "Drew Barrymore",
       "wikipediaTitle": "Drew_Barrymore",
       "birthYear": 1975,
+      "heightCm": 163,
+      "firstFilmYear": 1980,
       "photo": "/assets/actresses/photos/drew-barrymore.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Drew_Barrymore_in_2019_%28cropped%29.jpg/330px-Drew_Barrymore_in_2019_%28cropped%29.jpg",
-      "photoOk": true,
-      "heightCm": 163,
-      "firstFilmYear": 1980
+      "photoOk": true
     },
     {
       "id": "winona-ryder",
       "name": "Winona Ryder",
       "wikipediaTitle": "Winona_Ryder",
       "birthYear": 1971,
+      "heightCm": 161,
+      "firstFilmYear": 1986,
       "photo": "/assets/actresses/photos/winona-ryder.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Winona_Ryder-63849_%28cropped%29.jpg/330px-Winona_Ryder-63849_%28cropped%29.jpg",
-      "photoOk": true,
-      "heightCm": 161,
-      "firstFilmYear": 1986
+      "photoOk": true
     },
     {
       "id": "uma-thurman",
       "name": "Uma Thurman",
       "wikipediaTitle": "Uma_Thurman",
       "birthYear": 1970,
+      "heightCm": 180,
+      "firstFilmYear": 1987,
       "photo": "/assets/actresses/photos/uma-thurman.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/UmaThurman-byPhilipRomano.jpg/330px-UmaThurman-byPhilipRomano.jpg",
-      "photoOk": true,
-      "heightCm": 180,
-      "firstFilmYear": 1987
+      "photoOk": true
     },
     {
       "id": "penelope-cruz",
       "name": "Penélope Cruz",
       "wikipediaTitle": "Penélope_Cruz",
       "birthYear": 1974,
+      "heightCm": 168,
+      "firstFilmYear": 1992,
       "photo": "/assets/actresses/photos/penelope-cruz.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Penelope_Cruz_Venice_Film_Festival.jpg/330px-Penelope_Cruz_Venice_Film_Festival.jpg",
-      "photoOk": true,
-      "heightCm": 168,
-      "firstFilmYear": 1992
+      "photoOk": true
     },
     {
       "id": "salma-hayek",
       "name": "Salma Hayek",
       "wikipediaTitle": "Salma_Hayek",
       "birthYear": 1966,
+      "heightCm": 157,
+      "firstFilmYear": 1993,
       "photo": "/assets/actresses/photos/salma-hayek.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/MKr383631_Salma_Hayek_%28Women_In_Motion%2C_Cannes_2025%29_crop.jpg/330px-MKr383631_Salma_Hayek_%28Women_In_Motion%2C_Cannes_2025%29_crop.jpg",
-      "photoOk": true,
-      "heightCm": 157,
-      "firstFilmYear": 1993
+      "photoOk": true
     },
     {
       "id": "jennifer-lopez",
       "name": "Jennifer Lopez",
       "wikipediaTitle": "Jennifer_Lopez",
       "birthYear": 1969,
+      "heightCm": 164,
+      "firstFilmYear": 1997,
       "photo": "/assets/actresses/photos/jennifer-lopez.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Jennifer_Lopez_at_the_2025_Sundance_Film_Festival_%28cropped_3%29.jpg/330px-Jennifer_Lopez_at_the_2025_Sundance_Film_Festival_%28cropped_3%29.jpg",
-      "photoOk": true,
-      "heightCm": 164,
-      "firstFilmYear": 1997
+      "photoOk": true
     },
     {
       "id": "eva-mendes",
       "name": "Eva Mendes",
       "wikipediaTitle": "Eva_Mendes",
       "birthYear": 1974,
-      "photo": "/assets/actresses/photos/eva-mendes.svg",
-      "photoSource": null,
-      "photoOk": false,
       "heightCm": 168,
-      "firstFilmYear": 1998
+      "firstFilmYear": 1998,
+      "photo": "/assets/actresses/photos/eva-mendes.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Eva_Mendes_2009.jpg/330px-Eva_Mendes_2009.jpg",
+      "photoOk": true
     },
     {
       "id": "rachel-mcadams",
       "name": "Rachel McAdams",
       "wikipediaTitle": "Rachel_McAdams",
       "birthYear": 1978,
-      "photo": "/assets/actresses/photos/rachel-mcadams.svg",
-      "photoSource": null,
-      "photoOk": false,
       "heightCm": 163,
-      "firstFilmYear": 2002
+      "firstFilmYear": 2002,
+      "photo": "/assets/actresses/photos/rachel-mcadams.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Rachel_McAdams_-_Walk_of_Fame.jpg/330px-Rachel_McAdams_-_Walk_of_Fame.jpg",
+      "photoOk": true
     },
     {
       "id": "blake-lively",
       "name": "Blake Lively",
       "wikipediaTitle": "Blake_Lively",
       "birthYear": 1987,
-      "photo": "/assets/actresses/photos/blake-lively.svg",
-      "photoSource": null,
-      "photoOk": false,
       "heightCm": 178,
-      "firstFilmYear": 2005
+      "firstFilmYear": 2005,
+      "photo": "/assets/actresses/photos/blake-lively.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Guests_at_the_2026_Met_Gala_435_%28Blake_Lively%29.jpg/330px-Guests_at_the_2026_Met_Gala_435_%28Blake_Lively%29.jpg",
+      "photoOk": true
     },
     {
       "id": "emily-blunt",
       "name": "Emily Blunt",
       "wikipediaTitle": "Emily_Blunt",
       "birthYear": 1983,
+      "heightCm": 173,
+      "firstFilmYear": 2004,
       "photo": "/assets/actresses/photos/emily-blunt.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Emily_Blunt_at_WWD_Style_Awards_2026-02.jpg/330px-Emily_Blunt_at_WWD_Style_Awards_2026-02.jpg",
-      "photoOk": true,
-      "heightCm": 173,
-      "firstFilmYear": 2004
+      "photoOk": true
     },
     {
       "id": "rosamund-pike",
       "name": "Rosamund Pike",
       "wikipediaTitle": "Rosamund_Pike",
       "birthYear": 1979,
-      "photo": "/assets/actresses/photos/rosamund-pike.svg",
-      "photoSource": null,
-      "photoOk": false,
       "heightCm": 174,
-      "firstFilmYear": 2002
+      "firstFilmYear": 2002,
+      "photo": "/assets/actresses/photos/rosamund-pike.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/2026_Rosamund_Pike_%28cropped%29.jpg/330px-2026_Rosamund_Pike_%28cropped%29.jpg",
+      "photoOk": true
     },
     {
       "id": "rebecca-ferguson",
       "name": "Rebecca Ferguson",
       "wikipediaTitle": "Rebecca_Ferguson",
       "birthYear": 1983,
+      "heightCm": 165,
+      "firstFilmYear": 2013,
       "photo": "/assets/actresses/photos/rebecca-ferguson.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Rebecca_Ferguson_A_House_of_Dynamite-67_%28cropped2%29.jpg/330px-Rebecca_Ferguson_A_House_of_Dynamite-67_%28cropped2%29.jpg",
-      "photoOk": true,
-      "heightCm": 165,
-      "firstFilmYear": 2013
+      "photoOk": true
     },
     {
       "id": "lupita-nyongo",
       "name": "Lupita Nyong'o",
       "wikipediaTitle": "Lupita_Nyong'o",
       "birthYear": 1983,
-      "photo": "/assets/actresses/photos/lupita-nyongo.svg",
-      "photoSource": null,
-      "photoOk": false,
       "heightCm": 165,
-      "firstFilmYear": 2013
+      "firstFilmYear": 2013,
+      "photo": "/assets/actresses/photos/lupita-nyongo.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/LupitaNyongo-byPhilipRomano3.jpg/330px-LupitaNyongo-byPhilipRomano3.jpg",
+      "photoOk": true
     },
     {
       "id": "janelle-monae",
       "name": "Janelle Monáe",
       "wikipediaTitle": "Janelle_Monáe",
       "birthYear": 1985,
-      "photo": "/assets/actresses/photos/janelle-monae.svg",
-      "photoSource": null,
-      "photoOk": false,
       "heightCm": 160,
-      "firstFilmYear": 2016
+      "firstFilmYear": 2016,
+      "photo": "/assets/actresses/photos/janelle-monae.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Janelle_Monae_Paris_Fashion_Week_Autumn_Winter_2019_%28cropped%29.jpg/330px-Janelle_Monae_Paris_Fashion_Week_Autumn_Winter_2019_%28cropped%29.jpg",
+      "photoOk": true
     },
     {
       "id": "tessa-thompson",
       "name": "Tessa Thompson",
       "wikipediaTitle": "Tessa_Thompson",
       "birthYear": 1983,
-      "photo": "/assets/actresses/photos/tessa-thompson.svg",
-      "photoSource": null,
-      "photoOk": false,
       "heightCm": 163,
-      "firstFilmYear": 2010
+      "firstFilmYear": 2010,
+      "photo": "/assets/actresses/photos/tessa-thompson.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/TessaThompson-byPhilipRomano.jpg/330px-TessaThompson-byPhilipRomano.jpg",
+      "photoOk": true
     },
     {
       "id": "brie-larson",
       "name": "Brie Larson",
       "wikipediaTitle": "Brie_Larson",
       "birthYear": 1989,
+      "heightCm": 170,
+      "firstFilmYear": 2006,
       "photo": "/assets/actresses/photos/brie-larson.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Brie_Larson_at_29th_Critics%27_Choice_Awards_%28brightened%29.jpg/330px-Brie_Larson_at_29th_Critics%27_Choice_Awards_%28brightened%29.jpg",
-      "photoOk": true,
-      "heightCm": 170,
-      "firstFilmYear": 2006
+      "photoOk": true
     },
     {
       "id": "elizabeth-olsen",
       "name": "Elizabeth Olsen",
       "wikipediaTitle": "Elizabeth_Olsen",
       "birthYear": 1989,
-      "photo": "/assets/actresses/photos/elizabeth-olsen.svg",
-      "photoSource": null,
-      "photoOk": false,
       "heightCm": 168,
-      "firstFilmYear": 2011
+      "firstFilmYear": 2011,
+      "photo": "/assets/actresses/photos/elizabeth-olsen.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Elizabeth_Olsen_-_Los_Angeles_Comic_Con_2025.jpg/330px-Elizabeth_Olsen_-_Los_Angeles_Comic_Con_2025.jpg",
+      "photoOk": true
     },
     {
       "id": "sophie-turner",
       "name": "Sophie Turner",
       "wikipediaTitle": "Sophie_Turner",
       "birthYear": 1996,
-      "photo": "/assets/actresses/photos/sophie-turner.svg",
-      "photoSource": null,
-      "photoOk": false,
       "heightCm": 175,
-      "firstFilmYear": 2013
+      "firstFilmYear": 2013,
+      "photo": "/assets/actresses/photos/sophie-turner.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Sophie_Turner_at_SXSW_London_June_2025_%28cropped%29.jpg/330px-Sophie_Turner_at_SXSW_London_June_2025_%28cropped%29.jpg",
+      "photoOk": true
     },
     {
       "id": "maisie-williams",
       "name": "Maisie Williams",
       "wikipediaTitle": "Maisie_Williams",
       "birthYear": 1997,
-      "photo": "/assets/actresses/photos/maisie-williams.svg",
-      "photoSource": null,
-      "photoOk": false,
       "heightCm": 155,
-      "firstFilmYear": 2015
+      "firstFilmYear": 2015,
+      "photo": "/assets/actresses/photos/maisie-williams.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Maisie_Williams_at_DIFF_2026.jpg/330px-Maisie_Williams_at_DIFF_2026.jpg",
+      "photoOk": true
     },
     {
       "id": "millie-bobby-brown",
       "name": "Millie Bobby Brown",
       "wikipediaTitle": "Millie_Bobby_Brown",
       "birthYear": 2004,
+      "heightCm": 163,
+      "firstFilmYear": 2017,
       "photo": "/assets/actresses/photos/millie-bobby-brown.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Millie_Bobby_Brown_2025_%281%29.png/330px-Millie_Bobby_Brown_2025_%281%29.png",
-      "photoOk": true,
-      "heightCm": 163,
-      "firstFilmYear": 2017
+      "photoOk": true
     },
     {
       "id": "sydney-sweeney",
       "name": "Sydney Sweeney",
       "wikipediaTitle": "Sydney_Sweeney",
       "birthYear": 1997,
+      "heightCm": 161,
+      "firstFilmYear": 2018,
       "photo": "/assets/actresses/photos/sydney-sweeney.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Sydney_Sweeney_at_the_2024_Toronto_International_Film_Festival_01_%283x4_cropped_and_rotated%29.jpg/330px-Sydney_Sweeney_at_the_2024_Toronto_International_Film_Festival_01_%283x4_cropped_and_rotated%29.jpg",
-      "photoOk": true,
-      "heightCm": 161,
-      "firstFilmYear": 2018
+      "photoOk": true
     },
     {
       "id": "jenna-ortega",
       "name": "Jenna Ortega",
       "wikipediaTitle": "Jenna_Ortega",
       "birthYear": 2002,
+      "heightCm": 155,
+      "firstFilmYear": 2013,
       "photo": "/assets/actresses/photos/jenna-ortega.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Jenna_Ortega-63799_%28cropped%29.jpg/330px-Jenna_Ortega-63799_%28cropped%29.jpg",
-      "photoOk": true,
-      "heightCm": 155,
-      "firstFilmYear": 2013
+      "photoOk": true
     },
     {
       "id": "ariana-grande",
       "name": "Ariana Grande",
       "wikipediaTitle": "Ariana_Grande",
       "birthYear": 1993,
+      "heightCm": 153,
+      "firstFilmYear": 2011,
       "photo": "/assets/actresses/photos/ariana-grande.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/ArianaGrande-byPhilipRomano6_%28crop_1%29.jpg/330px-ArianaGrande-byPhilipRomano6_%28crop_1%29.jpg",
-      "photoOk": true,
-      "heightCm": 153,
-      "firstFilmYear": 2011
+      "photoOk": true
     },
     {
       "id": "lady-gaga",
       "name": "Lady Gaga",
       "wikipediaTitle": "Lady_Gaga",
       "birthYear": 1986,
+      "heightCm": 155,
+      "firstFilmYear": 2018,
       "photo": "/assets/actresses/photos/lady-gaga.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Lady_Gaga_at_Joe_Biden%27s_inauguration_%28cropped_5%29.jpg/330px-Lady_Gaga_at_Joe_Biden%27s_inauguration_%28cropped_5%29.jpg",
-      "photoOk": true,
-      "heightCm": 155,
-      "firstFilmYear": 2018
+      "photoOk": true
     },
     {
       "id": "beyonce",
       "name": "Beyoncé",
       "wikipediaTitle": "Beyoncé",
       "birthYear": 1981,
+      "heightCm": 169,
+      "firstFilmYear": 2001,
       "photo": "/assets/actresses/photos/beyonce.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Beyonc%C3%A9_-_Tottenham_Hotspur_Stadium_-_1st_June_2023_%2810_of_118%29_%2852946364598%29_%28best_crop%29.jpg/330px-Beyonc%C3%A9_-_Tottenham_Hotspur_Stadium_-_1st_June_2023_%2810_of_118%29_%2852946364598%29_%28best_crop%29.jpg",
-      "photoOk": true,
-      "heightCm": 169,
-      "firstFilmYear": 2001
+      "photoOk": true
     },
     {
       "id": "rihanna",
       "name": "Rihanna",
       "wikipediaTitle": "Rihanna",
       "birthYear": 1988,
+      "heightCm": 173,
+      "firstFilmYear": 2012,
       "photo": "/assets/actresses/photos/rihanna.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Rihanna_Fenty_2018.png/330px-Rihanna_Fenty_2018.png",
-      "photoOk": true,
-      "heightCm": 173,
-      "firstFilmYear": 2012
+      "photoOk": true
     },
     {
       "id": "kirsten-dunst",
       "name": "Kirsten Dunst",
       "wikipediaTitle": "Kirsten_Dunst",
       "birthYear": 1982,
+      "heightCm": 170,
+      "firstFilmYear": 1989,
       "photo": "/assets/actresses/photos/kirsten-dunst.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Kirsten_Dunst_Cannes_2016.jpg/330px-Kirsten_Dunst_Cannes_2016.jpg",
-      "photoOk": true,
-      "heightCm": 170,
-      "firstFilmYear": 1989
+      "photoOk": true
     },
     {
       "id": "carey-mulligan",
       "name": "Carey Mulligan",
       "wikipediaTitle": "Carey_Mulligan",
       "birthYear": 1985,
+      "heightCm": 170,
+      "firstFilmYear": 2009,
       "photo": "/assets/actresses/photos/carey-mulligan.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Carey_Mulligan_at_the_2025_Sundance_Film_Festival_%28cropped%29.jpg/330px-Carey_Mulligan_at_the_2025_Sundance_Film_Festival_%28cropped%29.jpg",
-      "photoOk": true,
-      "heightCm": 170,
-      "firstFilmYear": 2009
+      "photoOk": true
     },
     {
       "id": "olivia-colman",
       "name": "Olivia Colman",
       "wikipediaTitle": "Olivia_Colman",
       "birthYear": 1974,
+      "heightCm": 163,
+      "firstFilmYear": 2007,
       "photo": "/assets/actresses/photos/olivia-colman.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Olivia_Colman_2022_%28cropped_%29.jpg/330px-Olivia_Colman_2022_%28cropped_%29.jpg",
-      "photoOk": true,
-      "heightCm": 163,
-      "firstFilmYear": 2007
+      "photoOk": true
     },
     {
       "id": "emma-thompson",
       "name": "Emma Thompson",
       "wikipediaTitle": "Emma_Thompson",
       "birthYear": 1959,
+      "heightCm": 173,
+      "firstFilmYear": 1989,
       "photo": "/assets/actresses/photos/emma-thompson.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Emma_Thompson_at_the_78th_Locarno_Film_Festival_photocall_01_%28cropped%29.jpg/330px-Emma_Thompson_at_the_78th_Locarno_Film_Festival_photocall_01_%28cropped%29.jpg",
-      "photoOk": true,
-      "heightCm": 173,
-      "firstFilmYear": 1989
+      "photoOk": true
     },
     {
       "id": "sigourney-weaver",
       "name": "Sigourney Weaver",
       "wikipediaTitle": "Sigourney_Weaver",
       "birthYear": 1949,
+      "heightCm": 182,
+      "firstFilmYear": 1977,
       "photo": "/assets/actresses/photos/sigourney-weaver.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Sigourney_Weaver_at_the_2025_Toronto_International_Film_Festival_%28cropped%29.jpg/330px-Sigourney_Weaver_at_the_2025_Toronto_International_Film_Festival_%28cropped%29.jpg",
-      "photoOk": true,
-      "heightCm": 182,
-      "firstFilmYear": 1977
+      "photoOk": true
     },
     {
       "id": "glenn-close",
       "name": "Glenn Close",
       "wikipediaTitle": "Glenn_Close",
       "birthYear": 1947,
+      "heightCm": 165,
+      "firstFilmYear": 1980,
       "photo": "/assets/actresses/photos/glenn-close.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Glenn_Close_TIFF_2025_%28cropped%29.jpg/330px-Glenn_Close_TIFF_2025_%28cropped%29.jpg",
-      "photoOk": true,
-      "heightCm": 165,
-      "firstFilmYear": 1980
+      "photoOk": true
     },
     {
       "id": "susan-sarandon",
       "name": "Susan Sarandon",
       "wikipediaTitle": "Susan_Sarandon",
       "birthYear": 1946,
+      "heightCm": 170,
+      "firstFilmYear": 1970,
       "photo": "/assets/actresses/photos/susan-sarandon.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Premios_Goya_2026_-_Susan_Sarandon_%28cropped%29.jpg/330px-Premios_Goya_2026_-_Susan_Sarandon_%28cropped%29.jpg",
-      "photoOk": true,
-      "heightCm": 170,
-      "firstFilmYear": 1970
+      "photoOk": true
     },
     {
       "id": "diane-keaton",
       "name": "Diane Keaton",
       "wikipediaTitle": "Diane_Keaton",
       "birthYear": 1946,
+      "heightCm": 169,
+      "firstFilmYear": 1970,
       "photo": "/assets/actresses/photos/diane-keaton.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Diane_Keaton_2012-1_%28cropped%29_%28cropped%29.jpg/330px-Diane_Keaton_2012-1_%28cropped%29_%28cropped%29.jpg",
-      "photoOk": true,
-      "heightCm": 169,
-      "firstFilmYear": 1970
+      "photoOk": true
     },
     {
       "id": "whoopi-goldberg",
       "name": "Whoopi Goldberg",
       "wikipediaTitle": "Whoopi_Goldberg",
       "birthYear": 1955,
+      "heightCm": 165,
+      "firstFilmYear": 1985,
       "photo": "/assets/actresses/photos/whoopi-goldberg.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/WhoopiGoldberg-byPhilipRomano2.jpg/330px-WhoopiGoldberg-byPhilipRomano2.jpg",
-      "photoOk": true,
-      "heightCm": 165,
-      "firstFilmYear": 1985
+      "photoOk": true
     },
     {
       "id": "oprah-winfrey",
       "name": "Oprah Winfrey",
       "wikipediaTitle": "Oprah_Winfrey",
       "birthYear": 1954,
+      "heightCm": 169,
+      "firstFilmYear": 1985,
       "photo": "/assets/actresses/photos/oprah-winfrey.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Oprah_Winfrey_2016.jpg/330px-Oprah_Winfrey_2016.jpg",
-      "photoOk": true,
-      "heightCm": 169,
-      "firstFilmYear": 1985
+      "photoOk": true
     },
     {
       "id": "angela-bassett",
       "name": "Angela Bassett",
       "wikipediaTitle": "Angela_Bassett",
       "birthYear": 1958,
+      "heightCm": 163,
+      "firstFilmYear": 1991,
       "photo": "/assets/actresses/photos/angela-bassett.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Angela_Basset_at_the_2025_Cannes_Film_Festival_04_%28cropped%29.jpg/330px-Angela_Basset_at_the_2025_Cannes_Film_Festival_04_%28cropped%29.jpg",
-      "photoOk": true,
-      "heightCm": 163,
-      "firstFilmYear": 1991
+      "photoOk": true
     },
     {
       "id": "octavia-spencer",
       "name": "Octavia Spencer",
       "wikipediaTitle": "Octavia_Spencer",
       "birthYear": 1970,
+      "heightCm": 163,
+      "firstFilmYear": 1996,
       "photo": "/assets/actresses/photos/octavia-spencer.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/%22Hidden_Figures%22_Screening_at_the_White_House_%28NHQ201612150008%29_%28cropped%29.jpg/330px-%22Hidden_Figures%22_Screening_at_the_White_House_%28NHQ201612150008%29_%28cropped%29.jpg",
-      "photoOk": true,
-      "heightCm": 163,
-      "firstFilmYear": 1996
+      "photoOk": true
     },
     {
       "id": "taraji-p-henson",
       "name": "Taraji P. Henson",
       "wikipediaTitle": "Taraji_P._Henson",
       "birthYear": 1970,
+      "heightCm": 163,
+      "firstFilmYear": 2001,
       "photo": "/assets/actresses/photos/taraji-p-henson.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/TarajiPHenson-byPhilipRomano.jpg/330px-TarajiPHenson-byPhilipRomano.jpg",
-      "photoOk": true,
-      "heightCm": 163,
-      "firstFilmYear": 2001
+      "photoOk": true
     },
     {
       "id": "regina-king",
       "name": "Regina King",
       "wikipediaTitle": "Regina_King",
       "birthYear": 1971,
+      "heightCm": 163,
+      "firstFilmYear": 1991,
       "photo": "/assets/actresses/photos/regina-king.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Regina_King_by_Gage_Skidmore.jpg/330px-Regina_King_by_Gage_Skidmore.jpg",
-      "photoOk": true,
-      "heightCm": 163,
-      "firstFilmYear": 1991
+      "photoOk": true
     },
     {
       "id": "kerry-washington",
       "name": "Kerry Washington",
       "wikipediaTitle": "Kerry_Washington",
       "birthYear": 1977,
-      "photo": "/assets/actresses/photos/kerry-washington.svg",
-      "photoSource": null,
-      "photoOk": false,
       "heightCm": 163,
-      "firstFilmYear": 1996
+      "firstFilmYear": 1996,
+      "photo": "/assets/actresses/photos/kerry-washington.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/KerryWashington-byPhilipRomano.jpg/330px-KerryWashington-byPhilipRomano.jpg",
+      "photoOk": true
     },
     {
       "id": "zoe-kravitz",
       "name": "Zoe Kravitz",
       "wikipediaTitle": "Zoe_Kravitz",
       "birthYear": 1988,
-      "photo": "/assets/actresses/photos/zoe-kravitz.svg",
-      "photoSource": null,
-      "photoOk": false,
       "heightCm": 157,
-      "firstFilmYear": 2007
+      "firstFilmYear": 2007,
+      "photo": "/assets/actresses/photos/zoe-kravitz.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Zoe_Kravitz_at_Caught_stealing_premiere_London_2025.jpg/330px-Zoe_Kravitz_at_Caught_stealing_premiere_London_2025.jpg",
+      "photoOk": true
     },
     {
       "id": "laura-dern",
       "name": "Laura Dern",
       "wikipediaTitle": "Laura_Dern",
       "birthYear": 1967,
-      "photo": "/assets/actresses/photos/laura-dern.svg",
-      "photoSource": null,
-      "photoOk": false,
       "heightCm": 178,
-      "firstFilmYear": 1985
+      "firstFilmYear": 1985,
+      "photo": "/assets/actresses/photos/laura-dern.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Laura_Dern_Is_This_Thing_On-21_%28cropped%29.jpg/330px-Laura_Dern_Is_This_Thing_On-21_%28cropped%29.jpg",
+      "photoOk": true
     },
     {
       "id": "tilda-swinton",
       "name": "Tilda Swinton",
       "wikipediaTitle": "Tilda_Swinton",
       "birthYear": 1960,
-      "photo": "/assets/actresses/photos/tilda-swinton.svg",
-      "photoSource": null,
-      "photoOk": false,
       "heightCm": 180,
-      "firstFilmYear": 1986
+      "firstFilmYear": 1986,
+      "photo": "/assets/actresses/photos/tilda-swinton.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Tilda_Swinton_at_Berlinale_2025-2.jpg/330px-Tilda_Swinton_at_Berlinale_2025-2.jpg",
+      "photoOk": true
     },
     {
       "id": "frances-mcdormand",
       "name": "Frances McDormand",
       "wikipediaTitle": "Frances_McDormand",
       "birthYear": 1957,
+      "heightCm": 165,
+      "firstFilmYear": 1984,
       "photo": "/assets/actresses/photos/frances-mcdormand.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Frances_McDormand_2015_%28cropped%29.jpg/330px-Frances_McDormand_2015_%28cropped%29.jpg",
-      "photoOk": true,
-      "heightCm": 165,
-      "firstFilmYear": 1984
+      "photoOk": true
     },
     {
       "id": "melissa-mccarthy",
       "name": "Melissa McCarthy",
       "wikipediaTitle": "Melissa_McCarthy",
       "birthYear": 1970,
+      "heightCm": 160,
+      "firstFilmYear": 1999,
       "photo": "/assets/actresses/photos/melissa-mccarthy.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Melissa_McCarthy_in_2018_%28cropped%29.jpg/330px-Melissa_McCarthy_in_2018_%28cropped%29.jpg",
-      "photoOk": true,
-      "heightCm": 160,
-      "firstFilmYear": 1999
+      "photoOk": true
     },
     {
       "id": "kristen-wiig",
       "name": "Kristen Wiig",
       "wikipediaTitle": "Kristen_Wiig",
       "birthYear": 1973,
-      "photo": "/assets/actresses/photos/kristen-wiig.svg",
-      "photoSource": null,
-      "photoOk": false,
       "heightCm": 174,
-      "firstFilmYear": 2006
+      "firstFilmYear": 2006,
+      "photo": "/assets/actresses/photos/kristen-wiig.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Kristin_Wiig_2013.jpg/330px-Kristin_Wiig_2013.jpg",
+      "photoOk": true
     },
     {
       "id": "tina-fey",
       "name": "Tina Fey",
       "wikipediaTitle": "Tina_Fey",
       "birthYear": 1970,
+      "heightCm": 163,
+      "firstFilmYear": 2004,
       "photo": "/assets/actresses/photos/tina-fey.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/TinaFey-byPhilipRomano2.jpg/330px-TinaFey-byPhilipRomano2.jpg",
-      "photoOk": true,
-      "heightCm": 163,
-      "firstFilmYear": 2004
+      "photoOk": true
     },
     {
       "id": "amy-poehler",
       "name": "Amy Poehler",
       "wikipediaTitle": "Amy_Poehler",
       "birthYear": 1971,
+      "heightCm": 160,
+      "firstFilmYear": 2004,
       "photo": "/assets/actresses/photos/amy-poehler.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Amy_Poehler_%2853671989427%29_cropped.jpg/330px-Amy_Poehler_%2853671989427%29_cropped.jpg",
-      "photoOk": true,
-      "heightCm": 160,
-      "firstFilmYear": 2004
+      "photoOk": true
     },
     {
       "id": "awkwafina",
       "name": "Awkwafina",
       "wikipediaTitle": "Awkwafina",
       "birthYear": 1988,
-      "photo": "/assets/actresses/photos/awkwafina.svg",
-      "photoSource": null,
-      "photoOk": false,
       "heightCm": 157,
-      "firstFilmYear": 2018
+      "firstFilmYear": 2018,
+      "photo": "/assets/actresses/photos/awkwafina.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Awkwafina_by_Gage_Skidmore.jpg/330px-Awkwafina_by_Gage_Skidmore.jpg",
+      "photoOk": true
     },
     {
       "id": "constance-wu",
       "name": "Constance Wu",
       "wikipediaTitle": "Constance_Wu",
       "birthYear": 1982,
-      "photo": "/assets/actresses/photos/constance-wu.svg",
-      "photoSource": null,
-      "photoOk": false,
       "heightCm": 163,
-      "firstFilmYear": 2015
+      "firstFilmYear": 2015,
+      "photo": "/assets/actresses/photos/constance-wu.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/ConstanceWu-byPhilipRomano.jpg/330px-ConstanceWu-byPhilipRomano.jpg",
+      "photoOk": true
     },
     {
       "id": "gemma-chan",
       "name": "Gemma Chan",
       "wikipediaTitle": "Gemma_Chan",
       "birthYear": 1982,
-      "photo": "/assets/actresses/photos/gemma-chan.svg",
-      "photoSource": null,
-      "photoOk": false,
       "heightCm": 173,
-      "firstFilmYear": 2009
+      "firstFilmYear": 2009,
+      "photo": "/assets/actresses/photos/gemma-chan.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Gemma_Chan_at_the_2026_Berlin_International_Film_Festival-69949_%28cropped%29.jpg/330px-Gemma_Chan_at_the_2026_Berlin_International_Film_Festival-69949_%28cropped%29.jpg",
+      "photoOk": true
     },
     {
       "id": "sandra-oh",
       "name": "Sandra Oh",
       "wikipediaTitle": "Sandra_Oh",
       "birthYear": 1971,
-      "photo": "/assets/actresses/photos/sandra-oh.svg",
-      "photoSource": null,
-      "photoOk": false,
       "heightCm": 165,
-      "firstFilmYear": 1994
+      "firstFilmYear": 1994,
+      "photo": "/assets/actresses/photos/sandra-oh.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Sandra_Oh_at_the_2024_Toronto_International_Film_Festival._01_%281%29.jpg/330px-Sandra_Oh_at_the_2024_Toronto_International_Film_Festival._01_%281%29.jpg",
+      "photoOk": true
     },
     {
       "id": "lucy-liu",
       "name": "Lucy Liu",
       "wikipediaTitle": "Lucy_Liu",
       "birthYear": 1968,
-      "photo": "/assets/actresses/photos/lucy-liu.svg",
-      "photoSource": null,
-      "photoOk": false,
       "heightCm": 160,
-      "firstFilmYear": 1999
+      "firstFilmYear": 1999,
+      "photo": "/assets/actresses/photos/lucy-liu.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Lucy_Liu_Rosemead-13_%28cropped%29.jpg/330px-Lucy_Liu_Rosemead-13_%28cropped%29.jpg",
+      "photoOk": true
     },
     {
       "id": "zhang-ziyi",
       "name": "Zhang Ziyi",
       "wikipediaTitle": "Zhang_Ziyi",
       "birthYear": 1979,
-      "photo": "/assets/actresses/photos/zhang-ziyi.svg",
-      "photoSource": null,
-      "photoOk": false,
       "heightCm": 162,
-      "firstFilmYear": 1999
+      "firstFilmYear": 1999,
+      "photo": "/assets/actresses/photos/zhang-ziyi.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Zhang_Ziyi-63357.jpg/330px-Zhang_Ziyi-63357.jpg",
+      "photoOk": true
     },
     {
       "id": "gong-li",
       "name": "Gong Li",
       "wikipediaTitle": "Gong_Li",
       "birthYear": 1965,
-      "photo": "/assets/actresses/photos/gong-li.svg",
-      "photoSource": null,
-      "photoOk": false,
       "heightCm": 170,
-      "firstFilmYear": 1987
+      "firstFilmYear": 1987,
+      "photo": "/assets/actresses/photos/gong-li.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Gong_Li_Cannes_2016.jpg/330px-Gong_Li_Cannes_2016.jpg",
+      "photoOk": true
     },
     {
       "id": "priyanka-chopra",
       "name": "Priyanka Chopra",
       "wikipediaTitle": "Priyanka_Chopra",
       "birthYear": 1982,
-      "photo": "/assets/actresses/photos/priyanka-chopra.svg",
-      "photoSource": null,
-      "photoOk": false,
       "heightCm": 167,
-      "firstFilmYear": 2002
+      "firstFilmYear": 2002,
+      "photo": "/assets/actresses/photos/priyanka-chopra.jpg",
+      "photoSource": "https://upload.wikimedia.org/wikipedia/commons/4/45/Priyanka_Chopra_at_Bulgary_launch%2C_2024_%28cropped%29.jpg",
+      "photoOk": true
     },
     {
       "id": "deepika-padukone",
       "name": "Deepika Padukone",
       "wikipediaTitle": "Deepika_Padukone",
       "birthYear": 1986,
-      "photo": "/assets/actresses/photos/deepika-padukone.svg",
-      "photoSource": null,
-      "photoOk": false,
       "heightCm": 174,
-      "firstFilmYear": 2006
+      "firstFilmYear": 2006,
+      "photo": "/assets/actresses/photos/deepika-padukone.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Deepika_Padukone_2025_%281%29.png/330px-Deepika_Padukone_2025_%281%29.png",
+      "photoOk": true
     },
     {
       "id": "ana-de-armas",
       "name": "Ana de Armas",
       "wikipediaTitle": "Ana_de_Armas",
       "birthYear": 1988,
+      "heightCm": 168,
+      "firstFilmYear": 2015,
       "photo": "/assets/actresses/photos/ana-de-armas.jpg",
       "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Ana_de_Armas_%2854462619561%29_%28cropped_3%29.jpg/330px-Ana_de_Armas_%2854462619561%29_%28cropped_3%29.jpg",
-      "photoOk": true,
-      "heightCm": 168,
-      "firstFilmYear": 2015
+      "photoOk": true
     },
     {
       "id": "eiza-gonzalez",
       "name": "Eiza González",
       "wikipediaTitle": "Eiza_González",
       "birthYear": 1990,
-      "photo": "/assets/actresses/photos/eiza-gonzalez.svg",
-      "photoSource": null,
-      "photoOk": false,
       "heightCm": 173,
-      "firstFilmYear": 2013
+      "firstFilmYear": 2013,
+      "photo": "/assets/actresses/photos/eiza-gonzalez.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Eiza_Gonz%C3%A1lez_at_2026_London_Film_Festival_01_%28cropped2%29.jpg/330px-Eiza_Gonz%C3%A1lez_at_2026_London_Film_Festival_01_%28cropped2%29.jpg",
+      "photoOk": true
     },
     {
       "id": "daisy-ridley",
       "name": "Daisy Ridley",
       "wikipediaTitle": "Daisy_Ridley",
       "birthYear": 1992,
-      "photo": "/assets/actresses/photos/daisy-ridley.svg",
-      "photoSource": null,
-      "photoOk": false,
       "heightCm": 170,
-      "firstFilmYear": 2015
+      "firstFilmYear": 2015,
+      "photo": "/assets/actresses/photos/daisy-ridley.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Daisy_Ridley_Our_Movie_Guide_2024.png/330px-Daisy_Ridley_Our_Movie_Guide_2024.png",
+      "photoOk": true
     },
     {
       "id": "felicity-jones",
       "name": "Felicity Jones",
       "wikipediaTitle": "Felicity_Jones",
       "birthYear": 1983,
-      "photo": "/assets/actresses/photos/felicity-jones.svg",
-      "photoSource": null,
-      "photoOk": false,
       "heightCm": 160,
-      "firstFilmYear": 2007
+      "firstFilmYear": 2007,
+      "photo": "/assets/actresses/photos/felicity-jones.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Felicity_Jones_at_TIFF_2025_01_%28cropped%29.jpg/330px-Felicity_Jones_at_TIFF_2025_01_%28cropped%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "karen-gillan",
+      "name": "Karen Gillan",
+      "wikipediaTitle": "Karen_Gillan",
+      "birthYear": 1987,
+      "heightCm": 180,
+      "firstFilmYear": 2008,
+      "photo": "/assets/actresses/photos/karen-gillan.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Karen_Gillan_Photo_Op_GalaxyCon_Des_Moines_2025_%28cropped%29.jpg/330px-Karen_Gillan_Photo_Op_GalaxyCon_Des_Moines_2025_%28cropped%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "hayley-atwell",
+      "name": "Hayley Atwell",
+      "wikipediaTitle": "Hayley_Atwell",
+      "birthYear": 1982,
+      "heightCm": 170,
+      "firstFilmYear": 2007,
+      "photo": "/assets/actresses/photos/hayley-atwell.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Hayley_Atwell_2025_%28crop%29.jpg/330px-Hayley_Atwell_2025_%28crop%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "jennifer-connelly",
+      "name": "Jennifer Connelly",
+      "wikipediaTitle": "Jennifer_Connelly",
+      "birthYear": 1970,
+      "heightCm": 170,
+      "firstFilmYear": 1984,
+      "photo": "/assets/actresses/photos/jennifer-connelly.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Jennifer_Connelly_2019_2.png/330px-Jennifer_Connelly_2019_2.png",
+      "photoOk": true
+    },
+    {
+      "id": "rachel-weisz",
+      "name": "Rachel Weisz",
+      "wikipediaTitle": "Rachel_Weisz",
+      "birthYear": 1970,
+      "heightCm": 168,
+      "firstFilmYear": 1994,
+      "photo": "/assets/actresses/photos/rachel-weisz.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Rachel_Weisz-62940_%28cropped%29.jpg/330px-Rachel_Weisz-62940_%28cropped%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "helena-bonham-carter",
+      "name": "Helena Bonham Carter",
+      "wikipediaTitle": "Helena_Bonham_Carter",
+      "birthYear": 1966,
+      "heightCm": 157,
+      "firstFilmYear": 1986,
+      "photo": "/assets/actresses/photos/helena-bonham-carter.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/MerchantIvoryCurzMayfair201124_%2816_of_28%29_%2854154554145%29_%28cropped%29.jpg/330px-MerchantIvoryCurzMayfair201124_%2816_of_28%29_%2854154554145%29_%28cropped%29.jpg",
+      "photoOk": true
+    },
+    {
+      "id": "dercy-goncalves",
+      "name": "Dercy Gonçalves",
+      "wikipediaTitle": "Dercy_Gonçalves",
+      "birthYear": 1907,
+      "heightCm": null,
+      "firstFilmYear": null,
+      "photo": "/assets/actresses/photos/dercy-goncalves.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Dercy-goncalves.jpg/330px-Dercy-goncalves.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Dercy_Gonçalves"
+        ]
+      ]
+    },
+    {
+      "id": "tonia-carrero",
+      "name": "Tônia Carrero",
+      "wikipediaTitle": "Tônia_Carrero",
+      "birthYear": 1922,
+      "heightCm": null,
+      "firstFilmYear": null,
+      "photo": "/assets/actresses/photos/tonia-carrero.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/T%C3%B4nia_Carrero_em_1966_%28cropped%29.tiff/lossy-page1-330px-T%C3%B4nia_Carrero_em_1966_%28cropped%29.tiff.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Tônia_Carrero"
+        ]
+      ]
+    },
+    {
+      "id": "ruth-de-souza",
+      "name": "Ruth de Souza",
+      "wikipediaTitle": "Ruth_de_Souza",
+      "birthYear": 1921,
+      "heightCm": null,
+      "firstFilmYear": null,
+      "photo": "/assets/actresses/photos/ruth-de-souza.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Ruth_de_Souza_%281968%29.tif/lossy-page1-330px-Ruth_de_Souza_%281968%29.tif.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Ruth_de_Souza"
+        ]
+      ]
+    },
+    {
+      "id": "laura-cardoso",
+      "name": "Laura Cardoso",
+      "wikipediaTitle": "Laura_Cardoso",
+      "birthYear": 1927,
+      "heightCm": null,
+      "firstFilmYear": null,
+      "photo": "/assets/actresses/photos/laura-cardoso.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/BR_RJANRIO_PH_0_FOT_14548_0001_%28cropped%29.png/330px-BR_RJANRIO_PH_0_FOT_14548_0001_%28cropped%29.png",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Laura_Cardoso"
+        ]
+      ]
+    },
+    {
+      "id": "fernanda-montenegro",
+      "name": "Fernanda Montenegro",
+      "wikipediaTitle": "Fernanda_Montenegro",
+      "birthYear": 1929,
+      "heightCm": null,
+      "firstFilmYear": null,
+      "photo": "/assets/actresses/photos/fernanda-montenegro.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Fernanda_Montenegro2019.jpg/330px-Fernanda_Montenegro2019.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Fernanda_Montenegro"
+        ]
+      ]
+    },
+    {
+      "id": "gloria-menezes",
+      "name": "Glória Menezes",
+      "wikipediaTitle": "Glória_Menezes",
+      "birthYear": 1934,
+      "heightCm": null,
+      "firstFilmYear": null,
+      "photo": "/assets/actresses/photos/gloria-menezes.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Gl%C3%B3ria_Menezes_2020.png/330px-Gl%C3%B3ria_Menezes_2020.png",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Glória_Menezes"
+        ]
+      ]
+    },
+    {
+      "id": "nicette-bruno",
+      "name": "Nicette Bruno",
+      "wikipediaTitle": "Nicette_Bruno",
+      "birthYear": 1933,
+      "heightCm": null,
+      "firstFilmYear": null,
+      "photo": "/assets/actresses/photos/nicette-bruno.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Nicette_Bruno.jpg/330px-Nicette_Bruno.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Nicette_Bruno"
+        ]
+      ]
+    },
+    {
+      "id": "eva-wilma",
+      "name": "Eva Wilma",
+      "wikipediaTitle": "Eva_Wilma",
+      "birthYear": 1933,
+      "heightCm": null,
+      "firstFilmYear": null,
+      "photo": "/assets/actresses/photos/eva-wilma.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Eva_Wilma%2C_Fundo_Correio_da_Manh%C3%A3.tif/lossy-page1-330px-Eva_Wilma%2C_Fundo_Correio_da_Manh%C3%A3.tif.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Eva_Wilma"
+        ]
+      ]
+    },
+    {
+      "id": "norma-bengell",
+      "name": "Norma Bengell",
+      "wikipediaTitle": "Norma_Bengell",
+      "birthYear": 1935,
+      "heightCm": null,
+      "firstFilmYear": null,
+      "photo": "/assets/actresses/photos/norma-bengell.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Norma_Bengell%2C_1966_-_Restoration.jpg/330px-Norma_Bengell%2C_1966_-_Restoration.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Norma_Bengell"
+        ]
+      ]
+    },
+    {
+      "id": "yona-magalhaes",
+      "name": "Yoná Magalhães",
+      "wikipediaTitle": "Yoná_Magalhães",
+      "birthYear": 1935,
+      "heightCm": null,
+      "firstFilmYear": null,
+      "photo": "/assets/actresses/photos/yona-magalhaes.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Yon%C3%A1_Magalh%C3%A3es%2C_sem_data_%28cropped%29.tif/lossy-page1-330px-Yon%C3%A1_Magalh%C3%A3es%2C_sem_data_%28cropped%29.tif.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Yoná_Magalhães"
+        ]
+      ]
+    },
+    {
+      "id": "beatriz-segall",
+      "name": "Beatriz Segall",
+      "wikipediaTitle": "Beatriz_Segall",
+      "birthYear": 1926,
+      "heightCm": null,
+      "firstFilmYear": null,
+      "photo": "/assets/actresses/photos/beatriz-segall.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Beatriz_Segall.jpg/330px-Beatriz_Segall.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Beatriz_Segall"
+        ]
+      ]
+    },
+    {
+      "id": "aracy-balabanian",
+      "name": "Aracy Balabanian",
+      "wikipediaTitle": "Aracy_Balabanian",
+      "birthYear": 1940,
+      "heightCm": null,
+      "firstFilmYear": null,
+      "photo": "/assets/actresses/photos/aracy-balabanian.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Aracy_Balabanian_cropped.jpg/330px-Aracy_Balabanian_cropped.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Aracy_Balabanian"
+        ]
+      ]
+    },
+    {
+      "id": "marilia-pera",
+      "name": "Marília Pêra",
+      "wikipediaTitle": "Marília_Pêra",
+      "birthYear": 1943,
+      "heightCm": null,
+      "firstFilmYear": null,
+      "photo": "/assets/actresses/photos/marilia-pera.jpg",
+      "photoSource": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Mar%C3%ADlia_P%C3%AAra%2C_2012_%28cropped%29.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Marília_Pêra"
+        ]
+      ]
+    },
+    {
+      "id": "regina-duarte",
+      "name": "Regina Duarte",
+      "wikipediaTitle": "Regina_Duarte",
+      "birthYear": 1947,
+      "heightCm": null,
+      "firstFilmYear": null,
+      "photo": "/assets/actresses/photos/regina-duarte.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/2024-06-24_Sess%C3%A3o_solene_de_entrega_do_T%C3%ADtulo_de_Cidad%C3%A3o_Honor%C3%A1rio_do_Estado_do_Paran%C3%A1_a_Andr%C3%A9_Mendon%C3%A7a_35_%28Regina_Duarte%29.jpg/330px-2024-06-24_Sess%C3%A3o_solene_de_entrega_do_T%C3%ADtulo_de_Cidad%C3%A3o_Honor%C3%A1rio_do_Estado_do_Paran%C3%A1_a_Andr%C3%A9_Mendon%C3%A7a_35_%28Regina_Duarte%29.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Regina_Duarte"
+        ]
+      ]
+    },
+    {
+      "id": "susana-vieira",
+      "name": "Susana Vieira",
+      "wikipediaTitle": "Susana_Vieira",
+      "birthYear": 1942,
+      "heightCm": null,
+      "firstFilmYear": null,
+      "photo": "/assets/actresses/photos/susana-vieira.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Susanavieira.jpg/330px-Susanavieira.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Susana_Vieira"
+        ]
+      ]
+    },
+    {
+      "id": "betty-faria",
+      "name": "Betty Faria",
+      "wikipediaTitle": "Betty_Faria",
+      "birthYear": 1941,
+      "heightCm": null,
+      "firstFilmYear": null,
+      "photo": "/assets/actresses/photos/betty-faria.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Betty_Faria_cropped.jpg/330px-Betty_Faria_cropped.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Betty_Faria"
+        ]
+      ]
+    },
+    {
+      "id": "sonia-braga",
+      "name": "Sônia Braga",
+      "wikipediaTitle": "Sônia_Braga",
+      "birthYear": 1950,
+      "heightCm": null,
+      "firstFilmYear": null,
+      "photo": "/assets/actresses/photos/sonia-braga.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/S%C3%B4nia_Braga_-_F%C3%AAnix_2016.png/330px-S%C3%B4nia_Braga_-_F%C3%AAnix_2016.png",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Sônia_Braga"
+        ]
+      ]
+    },
+    {
+      "id": "marieta-severo",
+      "name": "Marieta Severo",
+      "wikipediaTitle": "Marieta_Severo",
+      "birthYear": 1946,
+      "heightCm": null,
+      "firstFilmYear": null,
+      "photo": "/assets/actresses/photos/marieta-severo.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/19.06.2024_-_Ato_em_homenagem_ao_Dia_do_Cinema_Brasileiro_e_de_An%C3%BAncios_para_o_Setor_Audiovisual_%2853803930701%29.jpg/330px-19.06.2024_-_Ato_em_homenagem_ao_Dia_do_Cinema_Brasileiro_e_de_An%C3%BAncios_para_o_Setor_Audiovisual_%2853803930701%29.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Marieta_Severo"
+        ]
+      ]
+    },
+    {
+      "id": "zeze-motta",
+      "name": "Zezé Motta",
+      "wikipediaTitle": "Zezé_Motta",
+      "birthYear": 1944,
+      "heightCm": null,
+      "firstFilmYear": null,
+      "photo": "/assets/actresses/photos/zeze-motta.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Zeze_Motta_2011.jpg/330px-Zeze_Motta_2011.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Zezé_Motta"
+        ]
+      ]
+    },
+    {
+      "id": "vera-fischer",
+      "name": "Vera Fischer",
+      "wikipediaTitle": "Vera_Fischer",
+      "birthYear": 1951,
+      "heightCm": null,
+      "firstFilmYear": null,
+      "photo": "/assets/actresses/photos/vera-fischer.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Vera_Fischer_%28cropped%29.png/330px-Vera_Fischer_%28cropped%29.png",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Vera_Fischer"
+        ]
+      ]
+    },
+    {
+      "id": "eliane-giardini",
+      "name": "Eliane Giardini",
+      "wikipediaTitle": "Eliane_Giardini",
+      "birthYear": 1952,
+      "heightCm": null,
+      "firstFilmYear": null,
+      "photo": "/assets/actresses/photos/eliane-giardini.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Eliane_Giardini_2024.jpg/330px-Eliane_Giardini_2024.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Eliane_Giardini"
+        ]
+      ]
+    },
+    {
+      "id": "lilia-cabral",
+      "name": "Lília Cabral",
+      "wikipediaTitle": "Lília_Cabral",
+      "birthYear": 1957,
+      "heightCm": null,
+      "firstFilmYear": null,
+      "photo": "/assets/actresses/photos/lilia-cabral.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Lilia_Cabral.jpg/330px-Lilia_Cabral.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Lília_Cabral"
+        ]
+      ]
+    },
+    {
+      "id": "christiane-torloni",
+      "name": "Christiane Torloni",
+      "wikipediaTitle": "Christiane_Torloni",
+      "birthYear": 1957,
+      "heightCm": null,
+      "firstFilmYear": null,
+      "photo": "/assets/actresses/photos/christiane-torloni.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/2022-03-09_Audi%C3%AAncia_Ato_Pela_Terra_-_51929002159_%28Christiane_Torloni%29.jpg/330px-2022-03-09_Audi%C3%AAncia_Ato_Pela_Terra_-_51929002159_%28Christiane_Torloni%29.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Christiane_Torloni"
+        ]
+      ]
+    },
+    {
+      "id": "regina-case",
+      "name": "Regina Casé",
+      "wikipediaTitle": "Regina_Casé",
+      "birthYear": 1954,
+      "heightCm": null,
+      "firstFilmYear": null,
+      "photo": "/assets/actresses/photos/regina-case.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Regina_Cas%C3%A9_at_Reis_e_Ratos_VIP_premiere_in_February_2012.jpg/330px-Regina_Cas%C3%A9_at_Reis_e_Ratos_VIP_premiere_in_February_2012.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Regina_Casé"
+        ]
+      ]
+    },
+    {
+      "id": "gloria-pires",
+      "name": "Glória Pires",
+      "wikipediaTitle": "Glória_Pires",
+      "birthYear": 1963,
+      "heightCm": null,
+      "firstFilmYear": null,
+      "photo": "/assets/actresses/photos/gloria-pires.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Gl%C3%B3ria_Pires2019.jpg/330px-Gl%C3%B3ria_Pires2019.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Glória_Pires"
+        ]
+      ]
+    },
+    {
+      "id": "andrea-beltrao",
+      "name": "Andréa Beltrão",
+      "wikipediaTitle": "Andréa_Beltrão",
+      "birthYear": 1963,
+      "heightCm": null,
+      "firstFilmYear": null,
+      "photo": "/assets/actresses/photos/andrea-beltrao.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Andr%C3%A9a_Beltr%C3%A3o_2016.jpg/330px-Andr%C3%A9a_Beltr%C3%A3o_2016.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Andréa_Beltrão"
+        ]
+      ]
+    },
+    {
+      "id": "fernanda-torres",
+      "name": "Fernanda Torres",
+      "wikipediaTitle": "Fernanda_Torres",
+      "birthYear": 1965,
+      "heightCm": null,
+      "firstFilmYear": null,
+      "photo": "/assets/actresses/photos/fernanda-torres.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Fernanda_Torres_at_82nd_Venice_International_Film_Festival-7_%28cropped%29.jpg/330px-Fernanda_Torres_at_82nd_Venice_International_Film_Festival-7_%28cropped%29.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Fernanda_Torres"
+        ]
+      ]
+    },
+    {
+      "id": "cassia-kis",
+      "name": "Cássia Kis",
+      "wikipediaTitle": "Cássia_Kis",
+      "birthYear": 1958,
+      "heightCm": null,
+      "firstFilmYear": null,
+      "photo": "/assets/actresses/photos/cassia-kis.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/C%C3%A1ssia_Kis2019._jpg.jpg/330px-C%C3%A1ssia_Kis2019._jpg.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Cássia_Kis"
+        ]
+      ]
+    },
+    {
+      "id": "adriana-esteves",
+      "name": "Adriana Esteves",
+      "wikipediaTitle": "Adriana_Esteves",
+      "birthYear": 1969,
+      "heightCm": null,
+      "firstFilmYear": null,
+      "photo": "/assets/actresses/photos/adriana-esteves.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Adriana_Esteves_em_2019.jpg/330px-Adriana_Esteves_em_2019.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Adriana_Esteves"
+        ]
+      ]
+    },
+    {
+      "id": "alessandra-negrini",
+      "name": "Alessandra Negrini",
+      "wikipediaTitle": "Alessandra_Negrini",
+      "birthYear": 1970,
+      "heightCm": null,
+      "firstFilmYear": null,
+      "photo": "/assets/actresses/photos/alessandra-negrini.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Alessandra_Negrini.jpg/330px-Alessandra_Negrini.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Alessandra_Negrini"
+        ]
+      ]
+    },
+    {
+      "id": "patricia-pillar",
+      "name": "Patrícia Pillar",
+      "wikipediaTitle": "Patrícia_Pillar",
+      "birthYear": 1964,
+      "heightCm": null,
+      "firstFilmYear": null,
+      "photo": "/assets/actresses/photos/patricia-pillar.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Patricia_Pillar%2C_2012_%282%29.jpg/330px-Patricia_Pillar%2C_2012_%282%29.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Patricia_Pillar"
+        ]
+      ]
+    },
+    {
+      "id": "malu-mader",
+      "name": "Malu Mader",
+      "wikipediaTitle": "Malu_Mader",
+      "birthYear": 1966,
+      "heightCm": null,
+      "firstFilmYear": null,
+      "photo": "/assets/actresses/photos/malu-mader.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/MaluMader2020.jpg/330px-MaluMader2020.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Malu_Mader"
+        ]
+      ]
+    },
+    {
+      "id": "drica-moraes",
+      "name": "Drica Moraes",
+      "wikipediaTitle": "Drica_Moraes",
+      "birthYear": 1969,
+      "heightCm": null,
+      "firstFilmYear": null,
+      "photo": "/assets/actresses/photos/drica-moraes.jpg",
+      "photoSource": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Drica_Moraes.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Drica_Moraes"
+        ]
+      ]
+    },
+    {
+      "id": "dira-paes",
+      "name": "Dira Paes",
+      "wikipediaTitle": "Dira_Paes",
+      "birthYear": 1969,
+      "heightCm": null,
+      "firstFilmYear": null,
+      "photo": "/assets/actresses/photos/dira-paes.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/26_Pr%C3%AAmio_da_M%C3%BAsica_Brasileira_%2818073035924%29.jpg/330px-26_Pr%C3%AAmio_da_M%C3%BAsica_Brasileira_%2818073035924%29.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Dira_Paes"
+        ]
+      ]
+    },
+    {
+      "id": "camila-pitanga",
+      "name": "Camila Pitanga",
+      "wikipediaTitle": "Camila_Pitanga",
+      "birthYear": 1977,
+      "heightCm": null,
+      "firstFilmYear": null,
+      "photo": "/assets/actresses/photos/camila-pitanga.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Camila_Pitanga_at_2025_Cannes_Red_Carpet_for_O_Agente_Secreto_2.jpg/330px-Camila_Pitanga_at_2025_Cannes_Red_Carpet_for_O_Agente_Secreto_2.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Camila_Pitanga"
+        ]
+      ]
+    },
+    {
+      "id": "tais-araujo",
+      "name": "Taís Araújo",
+      "wikipediaTitle": "Taís_Araújo",
+      "birthYear": 1978,
+      "heightCm": null,
+      "firstFilmYear": null,
+      "photo": "/assets/actresses/photos/tais-araujo.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Ta%C3%ADs_Ara%C3%BAjo_2025_%28cropped%29.jpg/330px-Ta%C3%ADs_Ara%C3%BAjo_2025_%28cropped%29.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Taís_Araújo"
+        ]
+      ]
+    },
+    {
+      "id": "debora-falabella",
+      "name": "Débora Falabella",
+      "wikipediaTitle": "Débora_Falabella",
+      "birthYear": 1979,
+      "heightCm": null,
+      "firstFilmYear": null,
+      "photo": "/assets/actresses/photos/debora-falabella.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/D%C3%A9bora_Falabella_2024.jpg/330px-D%C3%A9bora_Falabella_2024.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Débora_Falabella"
+        ]
+      ]
+    },
+    {
+      "id": "deborah-secco",
+      "name": "Deborah Secco",
+      "wikipediaTitle": "Deborah_Secco",
+      "birthYear": 1979,
+      "heightCm": null,
+      "firstFilmYear": null,
+      "photo": "/assets/actresses/photos/deborah-secco.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Deborah_Secco_in_2024.png/330px-Deborah_Secco_in_2024.png",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Deborah_Secco"
+        ]
+      ]
+    },
+    {
+      "id": "ingrid-guimaraes",
+      "name": "Ingrid Guimarães",
+      "wikipediaTitle": "Ingrid_Guimarães",
+      "birthYear": 1972,
+      "heightCm": null,
+      "firstFilmYear": null,
+      "photo": "/assets/actresses/photos/ingrid-guimaraes.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Ingrid_Guimar%C3%A3es_em_2019_%2801%29.jpg/330px-Ingrid_Guimar%C3%A3es_em_2019_%2801%29.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Ingrid_Guimarães"
+        ]
+      ]
+    },
+    {
+      "id": "alice-braga",
+      "name": "Alice Braga",
+      "wikipediaTitle": "Alice_Braga",
+      "birthYear": 1983,
+      "heightCm": null,
+      "firstFilmYear": null,
+      "photo": "/assets/actresses/photos/alice-braga.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Alice_Braga_at_Queen_of_the_South_at_ATX_%28cropped%29.jpg/330px-Alice_Braga_at_Queen_of_the_South_at_ATX_%28cropped%29.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Alice_Braga"
+        ]
+      ]
+    },
+    {
+      "id": "leandra-leal",
+      "name": "Leandra Leal",
+      "wikipediaTitle": "Leandra_Leal",
+      "birthYear": 1982,
+      "heightCm": null,
+      "firstFilmYear": null,
+      "photo": "/assets/actresses/photos/leandra-leal.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Leandra_26_PMB_cropped.jpg/330px-Leandra_26_PMB_cropped.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Leandra_Leal"
+        ]
+      ]
+    },
+    {
+      "id": "grazi-massafera",
+      "name": "Grazi Massafera",
+      "wikipediaTitle": "Grazi_Massafera",
+      "birthYear": 1982,
+      "heightCm": null,
+      "firstFilmYear": null,
+      "photo": "/assets/actresses/photos/grazi-massafera.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Grazi_Massafera_-_Lady_Night_2018.png/330px-Grazi_Massafera_-_Lady_Night_2018.png",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Grazi_Massafera"
+        ]
+      ]
+    },
+    {
+      "id": "juliana-paes",
+      "name": "Juliana Paes",
+      "wikipediaTitle": "Juliana_Paes",
+      "birthYear": 1979,
+      "heightCm": null,
+      "firstFilmYear": null,
+      "photo": "/assets/actresses/photos/juliana-paes.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/7_-_Juliana_Paes-001_%2816945344608%29.jpg/330px-7_-_Juliana_Paes-001_%2816945344608%29.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Juliana_Paes"
+        ]
+      ]
+    },
+    {
+      "id": "giovanna-antonelli",
+      "name": "Giovanna Antonelli",
+      "wikipediaTitle": "Giovanna_Antonelli",
+      "birthYear": 1976,
+      "heightCm": null,
+      "firstFilmYear": null,
+      "photo": "/assets/actresses/photos/giovanna-antonelli.jpg",
+      "photoSource": "https://upload.wikimedia.org/wikipedia/commons/5/56/Giovanna_Antonelli.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Giovanna_Antonelli"
+        ]
+      ]
+    },
+    {
+      "id": "paolla-oliveira",
+      "name": "Paolla Oliveira",
+      "wikipediaTitle": "Paolla_Oliveira",
+      "birthYear": 1982,
+      "heightCm": null,
+      "firstFilmYear": null,
+      "photo": "/assets/actresses/photos/paolla-oliveira.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Paolla_Oliveira1.jpg/330px-Paolla_Oliveira1.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Paolla_Oliveira"
+        ]
+      ]
+    },
+    {
+      "id": "alinne-moraes",
+      "name": "Alinne Moraes",
+      "wikipediaTitle": "Alinne_Moraes",
+      "birthYear": 1982,
+      "heightCm": null,
+      "firstFilmYear": null,
+      "photo": "/assets/actresses/photos/alinne-moraes.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/9_-_Aline_Moraes_%2817107144586%29.jpg/330px-9_-_Aline_Moraes_%2817107144586%29.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Alinne_Moraes"
+        ]
+      ]
+    },
+    {
+      "id": "cleo-pires",
+      "name": "Cléo Pires",
+      "wikipediaTitle": "Cleo_Pires",
+      "birthYear": 1982,
+      "heightCm": null,
+      "firstFilmYear": null,
+      "photo": "/assets/actresses/photos/cleo-pires.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Cleo_On_Demand.jpg/330px-Cleo_On_Demand.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Cleo_Pires"
+        ]
+      ]
+    },
+    {
+      "id": "isis-valverde",
+      "name": "Ísis Valverde",
+      "wikipediaTitle": "Ísis_Valverde",
+      "birthYear": 1987,
+      "heightCm": null,
+      "firstFilmYear": null,
+      "photo": "/assets/actresses/photos/isis-valverde.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/3_-_Isis_Valverde-001_%2817131555112%29.jpg/330px-3_-_Isis_Valverde-001_%2817131555112%29.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Isis_Valverde"
+        ]
+      ]
+    },
+    {
+      "id": "bruna-marquezine",
+      "name": "Bruna Marquezine",
+      "wikipediaTitle": "Bruna_Marquezine",
+      "birthYear": 1995,
+      "heightCm": null,
+      "firstFilmYear": null,
+      "photo": "/assets/actresses/photos/bruna-marquezine.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Marquezine_by_Arezzo_01.jpg/330px-Marquezine_by_Arezzo_01.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Bruna_Marquezine"
+        ]
+      ]
+    },
+    {
+      "id": "marina-ruy-barbosa",
+      "name": "Marina Ruy Barbosa",
+      "wikipediaTitle": "Marina_Ruy_Barbosa",
+      "birthYear": 1995,
+      "heightCm": null,
+      "firstFilmYear": null,
+      "photo": "/assets/actresses/photos/marina-ruy-barbosa.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Marina_Ruy_Barbosa_Cannes.jpg/330px-Marina_Ruy_Barbosa_Cannes.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Marina_Ruy_Barbosa"
+        ]
+      ]
+    },
+    {
+      "id": "sophie-charlotte",
+      "name": "Sophie Charlotte",
+      "wikipediaTitle": "Sophie_Charlotte_(actress)",
+      "birthYear": 1989,
+      "heightCm": null,
+      "firstFilmYear": null,
+      "photo": "/assets/actresses/photos/sophie-charlotte.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/2024-07-02_Pr%C3%AAmio_APCA_2024%2C_005_%28Sophie_Charlotte%29.jpg/330px-2024-07-02_Pr%C3%AAmio_APCA_2024%2C_005_%28Sophie_Charlotte%29.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Sophie_Charlotte"
+        ]
+      ]
+    },
+    {
+      "id": "camila-queiroz",
+      "name": "Camila Queiroz",
+      "wikipediaTitle": "Camila_Queiroz",
+      "birthYear": 1993,
+      "heightCm": null,
+      "firstFilmYear": null,
+      "photo": "/assets/actresses/photos/camila-queiroz.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Camila_Queiroz_2023_01.jpg/330px-Camila_Queiroz_2023_01.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Camila_Queiroz"
+        ]
+      ]
+    },
+    {
+      "id": "larissa-manoela",
+      "name": "Larissa Manoela",
+      "wikipediaTitle": "Larissa_Manoela",
+      "birthYear": 2000,
+      "heightCm": 153,
+      "firstFilmYear": null,
+      "photo": "/assets/actresses/photos/larissa-manoela.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Larissa_Manoela_-_Te_Vejo_no_After_2023.png/330px-Larissa_Manoela_-_Te_Vejo_no_After_2023.png",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Larissa_Manoela"
+        ]
+      ]
+    },
+    {
+      "id": "maisa-silva",
+      "name": "Maisa Silva",
+      "wikipediaTitle": "Maisa_Silva",
+      "birthYear": 2002,
+      "heightCm": null,
+      "firstFilmYear": null,
+      "photo": "/assets/actresses/photos/maisa-silva.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Maisa_Silva_at_Lady_Night_in_2019.jpg/330px-Maisa_Silva_at_Lady_Night_in_2019.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Maisa_Silva"
+        ]
+      ]
+    },
+    {
+      "id": "nanda-costa",
+      "name": "Nanda Costa",
+      "wikipediaTitle": "Nanda_Costa",
+      "birthYear": 1986,
+      "heightCm": null,
+      "firstFilmYear": null,
+      "photo": "/assets/actresses/photos/nanda-costa.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Nanda_Costa_-_Orgulho_e_Fam%C3%ADlia_2023.png/330px-Nanda_Costa_-_Orgulho_e_Fam%C3%ADlia_2023.png",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Nanda_Costa"
+        ]
+      ]
+    },
+    {
+      "id": "maeve-jinkings",
+      "name": "Maeve Jinkings",
+      "wikipediaTitle": "Maeve_Jinkings",
+      "birthYear": 1976,
+      "heightCm": null,
+      "firstFilmYear": null,
+      "photo": "/assets/actresses/photos/maeve-jinkings.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Maeve_Jinkings_WikiPortrait_at_SXSW_2024_from_March_11%2C_2024.jpg/330px-Maeve_Jinkings_WikiPortrait_at_SXSW_2024_from_March_11%2C_2024.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Maeve_Jinkings"
+        ]
+      ]
+    },
+    {
+      "id": "leticia-sabatella",
+      "name": "Letícia Sabatella",
+      "wikipediaTitle": "Letícia_Sabatella",
+      "birthYear": 1971,
+      "heightCm": null,
+      "firstFilmYear": null,
+      "photo": "/assets/actresses/photos/leticia-sabatella.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Let%C3%ADcia_Sabatella%2C_March_2016_cropped.jpg/330px-Let%C3%ADcia_Sabatella%2C_March_2016_cropped.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Letícia_Sabatella"
+        ]
+      ]
+    },
+    {
+      "id": "carolina-dieckmann",
+      "name": "Carolina Dieckmann",
+      "wikipediaTitle": "Carolina_Dieckmann",
+      "birthYear": 1978,
+      "heightCm": null,
+      "firstFilmYear": null,
+      "photo": "/assets/actresses/photos/carolina-dieckmann.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Carolina_Dieckmann%2C_2013.jpg/330px-Carolina_Dieckmann%2C_2013.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Carolina_Dieckmmann"
+        ]
+      ]
+    },
+    {
+      "id": "vanessa-giacomo",
+      "name": "Vanessa Giácomo",
+      "wikipediaTitle": "Vanessa_Giácomo",
+      "birthYear": 1983,
+      "heightCm": null,
+      "firstFilmYear": null,
+      "photo": "/assets/actresses/photos/vanessa-giacomo.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Vanessa_Gi%C3%A1como_in_blue_shirt.jpg/330px-Vanessa_Gi%C3%A1como_in_blue_shirt.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Vanessa_Giácomo"
+        ]
+      ]
+    },
+    {
+      "id": "mariana-ximenes",
+      "name": "Mariana Ximenes",
+      "wikipediaTitle": "Mariana_Ximenes",
+      "birthYear": 1981,
+      "heightCm": null,
+      "firstFilmYear": null,
+      "photo": "/assets/actresses/photos/mariana-ximenes.jpg",
+      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/100_anos_do_Grupo_Globo_e_60_anos_da_Rede_Globo_305_%28Mariana_Ximenes%29_%28cropped%29.jpg/330px-100_anos_do_Grupo_Globo_e_60_anos_da_Rede_Globo_305_%28Mariana_Ximenes%29_%28cropped%29.jpg",
+      "photoOk": true,
+      "origin": "Brasil",
+      "wikiFallbacks": [
+        [
+          "pt",
+          "Mariana_Ximenes"
+        ]
+      ]
     }
   ]
 }

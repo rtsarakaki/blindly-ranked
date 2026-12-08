@@ -2,6 +2,7 @@
 """Fill missing catalog photos from multiple public sources (polite crawl).
 
 Sources (no API keys):
+  - Wikimedia Commons national flags (countries)
   - Wikipedia REST summary thumbs (en + pt)
   - Wikipedia action=query pageimages
   - Wikimedia Commons search API
@@ -154,21 +155,20 @@ def http_json(url: str, *, referer: str | None = None) -> dict | list | None:
     if referer:
         headers["Referer"] = referer
     req = urllib.request.Request(url, headers=headers)
-    try:
-        with urllib.request.urlopen(req, timeout=25) as resp:
-            return json.loads(resp.read().decode("utf-8"))
-    except urllib.error.HTTPError as exc:
-        if exc.code == 429:
-            print("  rate-limited 429 — sleeping")
-            time.sleep(BACKOFF_429)
-            try:
-                with urllib.request.urlopen(req, timeout=25) as resp:
-                    return json.loads(resp.read().decode("utf-8"))
-            except (urllib.error.URLError, TimeoutError, json.JSONDecodeError):
-                return None
-        return None
-    except (urllib.error.URLError, TimeoutError, json.JSONDecodeError):
-        return None
+    for attempt in range(5):
+        try:
+            with urllib.request.urlopen(req, timeout=25) as resp:
+                return json.loads(resp.read().decode("utf-8"))
+        except urllib.error.HTTPError as exc:
+            if exc.code == 429 and attempt < 4:
+                wait = BACKOFF_429 * (attempt + 1)
+                print(f"  rate-limited 429 — sleeping {wait:.0f}s")
+                time.sleep(wait)
+                continue
+            return None
+        except (urllib.error.URLError, TimeoutError, json.JSONDecodeError):
+            return None
+    return None
 
 
 def download_bytes(url: str, *, referer: str | None = None) -> bytes | None:
@@ -194,9 +194,14 @@ def download_bytes(url: str, *, referer: str | None = None) -> bytes | None:
         return None
     except (urllib.error.URLError, TimeoutError):
         return None
-    if len(data) < MIN_BYTES:
-        return None
-    return data
+    if len(data) >= MIN_BYTES:
+        return data
+    # Flat flags are valid PNGs well under 1 KB.
+    if len(data) >= 300 and (
+        data.startswith(b"\x89PNG\r\n\x1a\n") or data.startswith(b"\xff\xd8\xff")
+    ):
+        return data
+    return None
 
 
 def wiki_summary_thumb(lang: str, title: str) -> str | None:
@@ -710,6 +715,119 @@ def country_flag_url(item: dict) -> str | None:
     return None
 
 
+_NON_CREST_MARKERS = (
+    "tower",
+    "skyline",
+    "stadium",
+    "aerial",
+    "cityscape",
+    "panorama",
+    "flag of",
+    "map of",
+    "squad",
+    "team photo",
+    "kit",
+)
+
+
+def looks_like_crest(url: str) -> bool:
+    low = urllib.parse.unquote(url).lower()
+    return not any(marker in low for marker in _NON_CREST_MARKERS)
+
+
+def club_logo_thumb(lang: str, title: str) -> str | None:
+    """Raster thumb of a logo or crest file on the club's Wikipedia page."""
+    params = {
+        "action": "query",
+        "format": "json",
+        "prop": "images",
+        "titles": title,
+        "imlimit": "40",
+        "redirects": "1",
+    }
+    url = f"https://{lang}.wikipedia.org/w/api.php?" + urllib.parse.urlencode(params)
+    payload = http_json(url, referer=f"https://{lang}.wikipedia.org/")
+    time.sleep(SLEEP)
+    if not isinstance(payload, dict):
+        return None
+    pages = (payload.get("query") or {}).get("pages") or {}
+    best_name = ""
+    best_score = 0
+    for page in pages.values():
+        for image in (page or {}).get("images") or []:
+            name = str(image.get("title") or "")
+            low = name.lower()
+            if any(marker in low for marker in _NON_CREST_MARKERS):
+                continue
+            score = 0
+            for word, bonus in (
+                ("logo", 8),
+                ("crest", 8),
+                ("escudo", 8),
+                ("badge", 7),
+                ("emblem", 6),
+            ):
+                if word in low:
+                    score += bonus
+            if low.endswith(".svg") and score:
+                score += 2
+            if score > best_score:
+                best_score = score
+                best_name = name
+    if not best_name or best_score < 6:
+        return None
+    info_params = {
+        "action": "query",
+        "format": "json",
+        "prop": "imageinfo",
+        "titles": best_name,
+        "iiprop": "url",
+        "iiurlwidth": "640",
+    }
+    info_url = f"https://{lang}.wikipedia.org/w/api.php?" + urllib.parse.urlencode(
+        info_params
+    )
+    info_payload = http_json(info_url, referer=f"https://{lang}.wikipedia.org/")
+    time.sleep(SLEEP)
+    if not isinstance(info_payload, dict):
+        return None
+    for page in ((info_payload.get("query") or {}).get("pages") or {}).values():
+        infos = (page or {}).get("imageinfo") or []
+        if not infos:
+            continue
+        thumb = infos[0].get("thumburl") or infos[0].get("url")
+        if isinstance(thumb, str) and looks_like_crest(thumb):
+            return raster_image_url(thumb)
+    return None
+
+
+def find_club_image_url(item: dict) -> tuple[str | None, str | None]:
+    """Crest from the club's Wikipedia page, Portuguese first."""
+    titles: list[str] = []
+    wiki = item.get("wikipediaTitle")
+    if isinstance(wiki, str) and wiki.strip():
+        titles.append(wiki.replace("_", " "))
+    label = item.get("name")
+    if isinstance(label, str) and label.strip():
+        titles.append(f"{label} (football club)")
+        titles.append(f"{label} FC")
+    seen: set[str] = set()
+    for title in titles:
+        key = title.strip().lower()
+        if not key or key in seen:
+            continue
+        seen.add(key)
+        for lang in ("pt", "en"):
+            logo = club_logo_thumb(lang, title)
+            if logo:
+                return logo, f"wikipedia-{lang}-logo:{title}"
+            url = wiki_pageimage(lang, title)
+            raster = raster_image_url(url) if url else None
+            if raster and looks_like_crest(raster):
+                return raster, f"wikipedia-{lang}-pageimage:{title}"
+    return None, None
+
+
 def find_image_url(item: dict, cfg: dict) -> tuple[str | None, str | None]:
     """Return (url, source_label)."""
     if cfg["kind"] == "game":
@@ -719,6 +837,9 @@ def find_image_url(item: dict, cfg: dict) -> tuple[str | None, str | None]:
         flag = country_flag_url(item)
         if flag:
             return flag, "commons-flag"
+
+    if cfg["kind"] == "club":
+        return find_club_image_url(item)
 
     titles = candidate_titles(item, cfg)
     label = str(item.get(cfg["label"]) or item.get("name") or "")
@@ -837,6 +958,8 @@ def process_catalog(cfg: dict, *, limit: int | None = None) -> dict:
             item["photo"] = f"{cfg['prefix']}/{item_id}.jpg"
             item["photoOk"] = True
             item["photoSource"] = item.get("photoSource") or "cached-disk"
+            if svg.exists():
+                svg.unlink(missing_ok=True)
             fixed += 1
             continue
 
@@ -860,6 +983,9 @@ def process_catalog(cfg: dict, *, limit: int | None = None) -> dict:
             failed += 1
             if idx % 10 == 0 or idx == len(missing):
                 print(f"  · {idx}/{len(missing)} still missing ({label})")
+
+        if cfg["kind"] == "club":
+            time.sleep(1.2)
 
         if cfg["id"] == "songs":
             item["mediaOk"] = bool(item.get("youtubeVideoId")) and bool(

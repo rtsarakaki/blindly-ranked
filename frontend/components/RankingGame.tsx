@@ -7,6 +7,8 @@ import {
   useState,
   type CSSProperties,
 } from "react";
+import Link from "next/link";
+import { useRouter } from "next/navigation";
 import {
   CATEGORY_META,
   DEFAULT_SLOT_COUNT,
@@ -22,6 +24,7 @@ import {
   formatCriterionObjective,
   formatMetricValue,
   getSlotCorrectness,
+  categoryPath,
   homeHeadline,
   isAscendingCriterion,
   isOrderedByMetric,
@@ -51,7 +54,16 @@ import {
 
 type RankingGameProps = {
   pools: CatalogPools;
+  /** When set, the page is that category's URL and setup starts on the challenge. */
+  initialCategory?: GameCategory;
 };
+
+function openingCriterion(category: GameCategory | undefined): AnyCriterion {
+  if (!category) {
+    return "goals";
+  }
+  return criteriaForCategory(category)[0] ?? "birthYear";
+}
 
 type SetupStep = "category" | "mode";
 type GamePhase = "setup" | "playing" | "reveal";
@@ -165,10 +177,15 @@ function itemSubtitle(
   return displaySubtitle(item, category);
 }
 
-export function RankingGame({ pools }: RankingGameProps) {
-  const [setupStep, setSetupStep] = useState<SetupStep>("category");
-  const [category, setCategory] = useState<GameCategory>("football");
-  const [criterion, setCriterion] = useState<AnyCriterion>("goals");
+export function RankingGame({ pools, initialCategory }: RankingGameProps) {
+  const router = useRouter();
+  const [setupStep, setSetupStep] = useState<SetupStep>(
+    initialCategory ? "mode" : "category",
+  );
+  const category = initialCategory ?? "football";
+  const [criterion, setCriterion] = useState<AnyCriterion>(() =>
+    openingCriterion(initialCategory),
+  );
   const [slotCountChoice, setSlotCountChoice] =
     useState<SlotCount>(DEFAULT_SLOT_COUNT);
   const [filter, setFilter] = useState<PositionFilter>("ALL");
@@ -384,15 +401,6 @@ export function RankingGame({ pools }: RankingGameProps) {
       : `${tray.length} na bandeja`;
   }, [phase, tray.length]);
 
-  function selectCategory(next: GameCategory) {
-    setCategory(next);
-    setSetupError(null);
-    const nextCriteria = criteriaForCategory(next);
-    setCriterion(nextCriteria[0] ?? "birthYear");
-    setFilter("ALL");
-    setSetupStep("mode");
-  }
-
   function selectCriterion(next: AnyCriterion) {
     setCriterion(next);
     setSetupError(null);
@@ -540,6 +548,10 @@ export function RankingGame({ pools }: RankingGameProps) {
   }
 
   function returnToCategory() {
+    if (initialCategory) {
+      router.push("/");
+      return;
+    }
     setPhase("setup");
     setSetupStep("category");
     setDeck([]);
@@ -594,12 +606,11 @@ export function RankingGame({ pools }: RankingGameProps) {
                     const item = CATEGORY_META[id];
                     const ready = photoReadyCount(poolForCategory(pools, id));
                     return (
-                      <button
+                      <Link
                         key={id}
-                        type="button"
+                        href={categoryPath(id)}
                         className={`running-row cat-${id}`}
                         data-category={id}
-                        onClick={() => selectCategory(id)}
                       >
                         <span className="running-index" aria-hidden="true">
                           {String(index).padStart(2, "0")}
@@ -617,7 +628,7 @@ export function RankingGame({ pools }: RankingGameProps) {
                             {id === "elements" ? "elementos" : "itens"}
                           </span>
                         </span>
-                      </button>
+                      </Link>
                     );
                   })}
                 </div>

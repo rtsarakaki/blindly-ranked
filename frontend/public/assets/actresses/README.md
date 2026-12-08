@@ -1,21 +1,22 @@
-# Hollywood — atrizes
+# Atrizes
 
-`actresses.json` — pool de **atrizes de Hollywood** para Blindly Ranked.
+`actresses.json` — pool de **atrizes** (Hollywood e Brasil) para Blindly Ranked.
 
 ## Fields
 
 | Field | Meaning |
 | --- | --- |
 | `name` | Display name |
-| `birthYear` | Approximate year of birth (gameplay; may be approximate) |
-| `heightCm` | Height in centimeters (sorting); display as meters |
+| `birthYear` | Year of birth from the Wikipedia lead |
+| `origin` | `Brasil` for the Brazilian pool; omitted for Hollywood |
+| `heightCm` | Height in centimeters when the infobox lists it |
 | `firstFilmYear` | Approximate year of first credited film |
 | `photo` | Local path under `/assets/actresses/photos/` |
 | `photoOk` | `true` when a real JPG exists (not an SVG placeholder) |
 
 ## Honesty
 
-Birth years, heights, debut years, and photos are curated for gameplay. Prefer Wikimedia thumbs; values may be approximate.
+Birth years come from Wikipedia leads. Heights and debut years are curated for gameplay and may be approximate. Photos prefer Wikimedia.
 
 ## Regenerate
 

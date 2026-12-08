@@ -16,9 +16,9 @@
       "majorTitles": 51,
       "lastTitleYear": 2026,
       "country": "Brasil",
-      "photo": "/assets/clubs/photos/flamengo.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/clubs/photos/flamengo.jpg",
+      "photoSource": "cached-disk",
+      "photoOk": true
     },
     {
       "id": "palmeiras",
@@ -28,9 +28,9 @@
       "majorTitles": 54,
       "lastTitleYear": 2026,
       "country": "Brasil",
-      "photo": "/assets/clubs/photos/palmeiras.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/clubs/photos/palmeiras.jpg",
+      "photoSource": "cached-disk",
+      "photoOk": true
     },
     {
       "id": "santos",
@@ -64,9 +64,9 @@
       "majorTitles": 39,
       "lastTitleYear": 2026,
       "country": "Brasil",
-      "photo": "/assets/clubs/photos/corinthians.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/clubs/photos/corinthians.jpg",
+      "photoSource": "cached-disk",
+      "photoOk": true
     },
     {
       "id": "gremio",
@@ -76,9 +76,9 @@
       "majorTitles": 42,
       "lastTitleYear": 2023,
       "country": "Brasil",
-      "photo": "/assets/clubs/photos/gremio.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/clubs/photos/gremio.jpg",
+      "photoSource": "cached-disk",
+      "photoOk": true
     },
     {
       "id": "internacional",
@@ -88,9 +88,9 @@
       "majorTitles": 40,
       "lastTitleYear": 2011,
       "country": "Brasil",
-      "photo": "/assets/clubs/photos/internacional.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/clubs/photos/internacional.jpg",
+      "photoSource": "cached-disk",
+      "photoOk": true
     },
     {
       "id": "cruzeiro",
@@ -100,9 +100,9 @@
       "majorTitles": 38,
       "lastTitleYear": 2018,
       "country": "Brasil",
-      "photo": "/assets/clubs/photos/cruzeiro.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/clubs/photos/cruzeiro.jpg",
+      "photoSource": "cached-disk",
+      "photoOk": true
     },
     {
       "id": "atletico-mineiro",
@@ -112,9 +112,9 @@
       "majorTitles": 30,
       "lastTitleYear": 2021,
       "country": "Brasil",
-      "photo": "/assets/clubs/photos/atletico-mineiro.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/clubs/photos/atletico-mineiro.jpg",
+      "photoSource": "cached-disk",
+      "photoOk": true
     },
     {
       "id": "vasco-da-gama",
@@ -136,9 +136,9 @@
       "majorTitles": 28,
       "lastTitleYear": 2023,
       "country": "Brasil",
-      "photo": "/assets/clubs/photos/fluminense.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/clubs/photos/fluminense.jpg",
+      "photoSource": "cached-disk",
+      "photoOk": true
     },
     {
       "id": "botafogo",
@@ -148,9 +148,9 @@
       "majorTitles": 24,
       "lastTitleYear": 2024,
       "country": "Brasil",
-      "photo": "/assets/clubs/photos/botafogo.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/clubs/photos/botafogo.jpg",
+      "photoSource": "cached-disk",
+      "photoOk": true
     },
     {
       "id": "athletico-paranaense",
@@ -160,9 +160,9 @@
       "majorTitles": 14,
       "lastTitleYear": 2021,
       "country": "Brasil",
-      "photo": "/assets/clubs/photos/athletico-paranaense.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/clubs/photos/athletico-paranaense.jpg",
+      "photoSource": "cached-disk",
+      "photoOk": true
     },
     {
       "id": "bahia",
@@ -172,9 +172,9 @@
       "majorTitles": 12,
       "lastTitleYear": 2025,
       "country": "Brasil",
-      "photo": "/assets/clubs/photos/bahia.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/clubs/photos/bahia.jpg",
+      "photoSource": "cached-disk",
+      "photoOk": true
     },
     {
       "id": "sport-recife",
@@ -208,9 +208,9 @@
       "majorTitles": 6,
       "lastTitleYear": 1978,
       "country": "Brasil",
-      "photo": "/assets/clubs/photos/guarani.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/clubs/photos/guarani.jpg",
+      "photoSource": "wikipedia-pt-pageimage:Guarani FC:https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Guarani_Futebol_Clube_logo.svg/960px-Guarani_Futebol_Clube_logo.svg.png",
+      "photoOk": true
     },
     {
       "id": "chapecoense",
@@ -220,9 +220,9 @@
       "majorTitles": 4,
       "lastTitleYear": 2020,
       "country": "Brasil",
-      "photo": "/assets/clubs/photos/chapecoense.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/clubs/photos/chapecoense.jpg",
+      "photoSource": "wikipedia-pt-pageimage:Associação Chapecoense de Futebol:https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Logo_Associa%C3%A7%C3%A3o_Chapecoense_de_Futebol.svg/960px-Logo_Associa%C3%A7%C3%A3o_Chapecoense_de_Futebol.svg.png",
+      "photoOk": true
     },
     {
       "id": "fortaleza",
@@ -232,9 +232,9 @@
       "majorTitles": 10,
       "lastTitleYear": 2024,
       "country": "Brasil",
-      "photo": "/assets/clubs/photos/fortaleza.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/clubs/photos/fortaleza.jpg",
+      "photoSource": "wikipedia-pt-pageimage:Fortaleza Esporte Clube:https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Fortaleza_Esporte_Clube_logo.svg/960px-Fortaleza_Esporte_Clube_logo.svg.png",
+      "photoOk": true
     },
     {
       "id": "ceara",
@@ -244,9 +244,9 @@
       "majorTitles": 8,
       "lastTitleYear": 2020,
       "country": "Brasil",
-      "photo": "/assets/clubs/photos/ceara.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/clubs/photos/ceara.jpg",
+      "photoSource": "wikipedia-pt-pageimage:Ceará Sporting Club:https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Cear%C3%A1_Sporting_Club_logo.svg/960px-Cear%C3%A1_Sporting_Club_logo.svg.png",
+      "photoOk": true
     },
     {
       "id": "goias",
@@ -256,9 +256,9 @@
       "majorTitles": 10,
       "lastTitleYear": 2012,
       "country": "Brasil",
-      "photo": "/assets/clubs/photos/goias.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/clubs/photos/goias.jpg",
+      "photoSource": "wikipedia-pt-pageimage:Goiás Esporte Clube:https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Goi%C3%A1s_Esporte_Clube_logo.svg/960px-Goi%C3%A1s_Esporte_Clube_logo.svg.png",
+      "photoOk": true
     },
     {
       "id": "atletico-goianiense",
@@ -268,9 +268,9 @@
       "majorTitles": 6,
       "lastTitleYear": 2016,
       "country": "Brasil",
-      "photo": "/assets/clubs/photos/atletico-goianiense.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/clubs/photos/atletico-goianiense.jpg",
+      "photoSource": "wikipedia-pt-pageimage:Atlético Clube Goianiense:https://upload.wikimedia.org/wikipedia/commons/9/91/Atl%C3%A9tico_Goianiense_logo_%28sem_estrelas%29.png",
+      "photoOk": true
     },
     {
       "id": "red-bull-bragantino",
@@ -292,9 +292,9 @@
       "majorTitles": 3,
       "lastTitleYear": 2021,
       "country": "Brasil",
-      "photo": "/assets/clubs/photos/cuiaba.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/clubs/photos/cuiaba.jpg",
+      "photoSource": "wikipedia-pt-pageimage:Cuiabá Esporte Clube:https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Cuiab%C3%A1_Esporte_Clube.svg/960px-Cuiab%C3%A1_Esporte_Clube.svg.png",
+      "photoOk": true
     },
     {
       "id": "real-madrid",
@@ -328,9 +328,9 @@
       "majorTitles": 36,
       "lastTitleYear": 2021,
       "country": "Espanha",
-      "photo": "/assets/clubs/photos/atletico-de-madrid.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/clubs/photos/atletico-de-madrid.jpg",
+      "photoSource": "wikipedia-pt-pageimage:Atlético Madrid:https://thumb.wikimedia.org/wikipedia/pt/thumb/c/c1/Atletico_Madrid_logo.svg/960px-Atletico_Madrid_logo.svg.png",
+      "photoOk": true
     },
     {
       "id": "sevilla",
@@ -352,9 +352,9 @@
       "majorTitles": 22,
       "lastTitleYear": 2019,
       "country": "Espanha",
-      "photo": "/assets/clubs/photos/valencia.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/clubs/photos/valencia.jpg",
+      "photoSource": "wikipedia-pt-pageimage:Valencia CF:https://upload.wikimedia.org/wikipedia/pt/6/66/Valencia_Cf_Logo_original.png",
+      "photoOk": true
     },
     {
       "id": "athletic-bilbao",
@@ -376,9 +376,9 @@
       "majorTitles": 10,
       "lastTitleYear": 2020,
       "country": "Espanha",
-      "photo": "/assets/clubs/photos/real-sociedad.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/clubs/photos/real-sociedad.jpg",
+      "photoSource": "wikipedia-pt-pageimage:Real Sociedad:https://upload.wikimedia.org/wikipedia/pt/c/c2/Real_Sociedad_de_Futbol.png",
+      "photoOk": true
     },
     {
       "id": "villarreal",
@@ -448,9 +448,9 @@
       "majorTitles": 36,
       "lastTitleYear": 2024,
       "country": "Inglaterra",
-      "photo": "/assets/clubs/photos/manchester-city.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/clubs/photos/manchester-city.jpg",
+      "photoSource": "wikipedia-pt-pageimage:Manchester City F.C.:https://upload.wikimedia.org/wikipedia/pt/0/02/Manchester_City_Football_Club.png",
+      "photoOk": true
     },
     {
       "id": "tottenham-hotspur",
@@ -520,9 +520,9 @@
       "majorTitles": 8,
       "lastTitleYear": 2023,
       "country": "Inglaterra",
-      "photo": "/assets/clubs/photos/west-ham-united.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/clubs/photos/west-ham-united.jpg",
+      "photoSource": "wikipedia-pt-pageimage:West Ham United F.C.:https://upload.wikimedia.org/wikipedia/pt/1/1d/West_Ham_United_FC_logo.png",
+      "photoOk": true
     },
     {
       "id": "leicester-city",
@@ -544,9 +544,9 @@
       "majorTitles": 70,
       "lastTitleYear": 2024,
       "country": "Itália",
-      "photo": "/assets/clubs/photos/juventus.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/clubs/photos/juventus.jpg",
+      "photoSource": "wikipedia-en-pageimage:Juventus FC:https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Juventus_FC_-_logo_black_%28Italy%2C_2020%29.svg/960px-Juventus_FC_-_logo_black_%28Italy%2C_2020%29.svg.png",
+      "photoOk": true
     },
     {
       "id": "ac-milan",
@@ -556,9 +556,9 @@
       "majorTitles": 52,
       "lastTitleYear": 2022,
       "country": "Itália",
-      "photo": "/assets/clubs/photos/ac-milan.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/clubs/photos/ac-milan.jpg",
+      "photoSource": "wikipedia-pt-pageimage:AC Milan:https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Logo_of_AC_Milan.svg/960px-Logo_of_AC_Milan.svg.png",
+      "photoOk": true
     },
     {
       "id": "inter-de-milao",
@@ -568,9 +568,9 @@
       "majorTitles": 46,
       "lastTitleYear": 2024,
       "country": "Itália",
-      "photo": "/assets/clubs/photos/inter-de-milao.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/clubs/photos/inter-de-milao.jpg",
+      "photoSource": "wikipedia-pt-pageimage:Inter Milan:https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/FC_Internazionale_Milano_2021.svg/960px-FC_Internazionale_Milano_2021.svg.png",
+      "photoOk": true
     },
     {
       "id": "napoli",
@@ -580,9 +580,9 @@
       "majorTitles": 14,
       "lastTitleYear": 2023,
       "country": "Itália",
-      "photo": "/assets/clubs/photos/napoli.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/clubs/photos/napoli.jpg",
+      "photoSource": "wikipedia-pt-pageimage:SSC Napoli:https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/SSC_Napoli_2025_%28white_and_azure%29.svg/960px-SSC_Napoli_2025_%28white_and_azure%29.svg.png",
+      "photoOk": true
     },
     {
       "id": "roma",
@@ -592,9 +592,9 @@
       "majorTitles": 16,
       "lastTitleYear": 2022,
       "country": "Itália",
-      "photo": "/assets/clubs/photos/roma.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/clubs/photos/roma.jpg",
+      "photoSource": "wikipedia-pt-pageimage:A.S. Roma:https://upload.wikimedia.org/wikipedia/pt/8/8c/AS_Roma_logo.png",
+      "photoOk": true
     },
     {
       "id": "lazio",
@@ -664,9 +664,9 @@
       "majorTitles": 12,
       "lastTitleYear": 1987,
       "country": "Alemanha",
-      "photo": "/assets/clubs/photos/hamburger-sv.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/clubs/photos/hamburger-sv.jpg",
+      "photoSource": "wikipedia-pt-pageimage:Hamburger SV:https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Hamburger_SV_logo.svg/960px-Hamburger_SV_logo.svg.png",
+      "photoOk": true
     },
     {
       "id": "schalke-04",
@@ -676,9 +676,9 @@
       "majorTitles": 14,
       "lastTitleYear": 2011,
       "country": "Alemanha",
-      "photo": "/assets/clubs/photos/schalke-04.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/clubs/photos/schalke-04.jpg",
+      "photoSource": "wikipedia-pt-pageimage:FC Schalke 04:https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/FC_Schalke_04_Logo.svg/960px-FC_Schalke_04_Logo.svg.png",
+      "photoOk": true
     },
     {
       "id": "werder-bremen",
@@ -688,9 +688,9 @@
       "majorTitles": 12,
       "lastTitleYear": 2009,
       "country": "Alemanha",
-      "photo": "/assets/clubs/photos/werder-bremen.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/clubs/photos/werder-bremen.jpg",
+      "photoSource": "wikipedia-pt-pageimage:SV Werder Bremen:https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/SV-Werder-Bremen-Logo.svg/960px-SV-Werder-Bremen-Logo.svg.png",
+      "photoOk": true
     },
     {
       "id": "rb-leipzig",
@@ -700,9 +700,9 @@
       "majorTitles": 4,
       "lastTitleYear": 2023,
       "country": "Alemanha",
-      "photo": "/assets/clubs/photos/rb-leipzig.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/clubs/photos/rb-leipzig.jpg",
+      "photoSource": "wikipedia-pt-pageimage:RB Leipzig:https://upload.wikimedia.org/wikipedia/pt/6/65/RB_Leipzig_2020_Logo.png",
+      "photoOk": true
     },
     {
       "id": "bayer-leverkusen",
@@ -724,9 +724,9 @@
       "majorTitles": 48,
       "lastTitleYear": 2025,
       "country": "França",
-      "photo": "/assets/clubs/photos/paris-saint-germain.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/clubs/photos/paris-saint-germain.jpg",
+      "photoSource": "wikipedia-pt-pageimage:Paris Saint-Germain FC:https://thumb.wikimedia.org/wikipedia/pt/thumb/c/c2/Paris_Saint-Germain_F.C.svg/960px-Paris_Saint-Germain_F.C.svg.png",
+      "photoOk": true
     },
     {
       "id": "olympique-de-marseille",
@@ -736,9 +736,9 @@
       "majorTitles": 28,
       "lastTitleYear": 2012,
       "country": "França",
-      "photo": "/assets/clubs/photos/olympique-de-marseille.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/clubs/photos/olympique-de-marseille.jpg",
+      "photoSource": "wikipedia-pt-pageimage:Olympique de Marseille:https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Olympique_de_Marseille_2026_logo.svg/960px-Olympique_de_Marseille_2026_logo.svg.png",
+      "photoOk": true
     },
     {
       "id": "olympique-lyonnais",
@@ -748,9 +748,9 @@
       "majorTitles": 26,
       "lastTitleYear": 2012,
       "country": "França",
-      "photo": "/assets/clubs/photos/olympique-lyonnais.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/clubs/photos/olympique-lyonnais.jpg",
+      "photoSource": "wikipedia-pt-pageimage:Olympique Lyonnais:https://upload.wikimedia.org/wikipedia/pt/6/6d/Olympique_lyonnais.png",
+      "photoOk": true
     },
     {
       "id": "as-monaco",
@@ -760,9 +760,9 @@
       "majorTitles": 16,
       "lastTitleYear": 2017,
       "country": "França",
-      "photo": "/assets/clubs/photos/as-monaco.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/clubs/photos/as-monaco.jpg",
+      "photoSource": "wikipedia-pt-pageimage:AS Monaco FC:https://thumb.wikimedia.org/wikipedia/pt/thumb/5/53/AS_Monaco_FC_logo.svg/960px-AS_Monaco_FC_logo.svg.png",
+      "photoOk": true
     },
     {
       "id": "saint-etienne",
@@ -784,9 +784,9 @@
       "majorTitles": 8,
       "lastTitleYear": 2021,
       "country": "França",
-      "photo": "/assets/clubs/photos/lille.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/clubs/photos/lille.jpg",
+      "photoSource": "wikipedia-pt-pageimage:Lille OSC:https://upload.wikimedia.org/wikipedia/pt/7/74/Lille_osc.png",
+      "photoOk": true
     },
     {
       "id": "benfica",
@@ -808,9 +808,9 @@
       "majorTitles": 84,
       "lastTitleYear": 2023,
       "country": "Portugal",
-      "photo": "/assets/clubs/photos/porto.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/clubs/photos/porto.jpg",
+      "photoSource": "wikipedia-pt-pageimage:FC Porto:https://upload.wikimedia.org/wikipedia/pt/c/c5/F.C._Porto_logo.png",
+      "photoOk": true
     },
     {
       "id": "sporting-cp",
@@ -832,9 +832,9 @@
       "majorTitles": 74,
       "lastTitleYear": 2022,
       "country": "Países Baixos",
-      "photo": "/assets/clubs/photos/ajax.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/clubs/photos/ajax.jpg",
+      "photoSource": "wikipedia-pt-pageimage:AFC Ajax:https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Logo_AFC_Ajax_%281928-1991%2C_2025-%29.png/960px-Logo_AFC_Ajax_%281928-1991%2C_2025-%29.png",
+      "photoOk": true
     },
     {
       "id": "psv-eindhoven",
@@ -844,9 +844,9 @@
       "majorTitles": 50,
       "lastTitleYear": 2025,
       "country": "Países Baixos",
-      "photo": "/assets/clubs/photos/psv-eindhoven.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/clubs/photos/psv-eindhoven.jpg",
+      "photoSource": "wikipedia-pt-pageimage:PSV Eindhoven:https://upload.wikimedia.org/wikipedia/pt/c/ca/PSV_Eindhoven_escudo.png",
+      "photoOk": true
     },
     {
       "id": "feyenoord",
@@ -868,9 +868,9 @@
       "majorTitles": 120,
       "lastTitleYear": 2025,
       "country": "Escócia",
-      "photo": "/assets/clubs/photos/celtic.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/clubs/photos/celtic.jpg",
+      "photoSource": "wikipedia-pt-pageimage:Celtic F.C.:https://upload.wikimedia.org/wikipedia/pt/3/39/Celtic_FC_logo.png",
+      "photoOk": true
     },
     {
       "id": "rangers",
@@ -880,9 +880,9 @@
       "majorTitles": 120,
       "lastTitleYear": 2024,
       "country": "Escócia",
-      "photo": "/assets/clubs/photos/rangers.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/clubs/photos/rangers.jpg",
+      "photoSource": "wikipedia-pt-pageimage:Rangers F.C.:https://upload.wikimedia.org/wikipedia/pt/6/6c/Rangers_FC_logo.svg.png",
+      "photoOk": true
     },
     {
       "id": "anderlecht",
@@ -892,9 +892,9 @@
       "majorTitles": 48,
       "lastTitleYear": 2017,
       "country": "Bélgica",
-      "photo": "/assets/clubs/photos/anderlecht.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/clubs/photos/anderlecht.jpg",
+      "photoSource": "wikipedia-pt-pageimage:R.S.C. Anderlecht:https://upload.wikimedia.org/wikipedia/pt/4/4f/RSC_Anderlecht_logo.png",
+      "photoOk": true
     },
     {
       "id": "club-brugge",
@@ -904,9 +904,9 @@
       "majorTitles": 30,
       "lastTitleYear": 2024,
       "country": "Bélgica",
-      "photo": "/assets/clubs/photos/club-brugge.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/clubs/photos/club-brugge.jpg",
+      "photoSource": "wikipedia-pt-pageimage:Club Brugge KV:https://upload.wikimedia.org/wikipedia/pt/c/cc/Club_Brugge_KV_Logo.png",
+      "photoOk": true
     },
     {
       "id": "galatasaray",
@@ -1096,9 +1096,9 @@
       "majorTitles": 30,
       "lastTitleYear": 2017,
       "country": "Chile",
-      "photo": "/assets/clubs/photos/universidad-de-chile.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/clubs/photos/universidad-de-chile.jpg",
+      "photoSource": "wikipedia-pt-pageimage:Club Universidad de Chile:https://upload.wikimedia.org/wikipedia/commons/5/53/Escudoclubuniversidaddechile_20261030224210.png",
+      "photoOk": true
     },
     {
       "id": "america",
@@ -1120,9 +1120,9 @@
       "majorTitles": 28,
       "lastTitleYear": 2018,
       "country": "México",
-      "photo": "/assets/clubs/photos/guadalajara.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/clubs/photos/guadalajara.jpg",
+      "photoSource": "wikipedia-pt-pageimage:C.D. Guadalajara:https://upload.wikimedia.org/wikipedia/pt/c/c8/Chivas_Guadalajara_-_Escudo.png",
+      "photoOk": true
     },
     {
       "id": "al-ahly",
@@ -1132,9 +1132,9 @@
       "majorTitles": 140,
       "lastTitleYear": 2024,
       "country": "Egito",
-      "photo": "/assets/clubs/photos/al-ahly.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/clubs/photos/al-ahly.jpg",
+      "photoSource": "wikipedia-pt-logo:Al Ahly SC:https://upload.wikimedia.org/wikipedia/pt/c/cb/Alahly_crest.png",
+      "photoOk": true
     },
     {
       "id": "zamalek",
@@ -1144,9 +1144,9 @@
       "majorTitles": 50,
       "lastTitleYear": 2021,
       "country": "Egito",
-      "photo": "/assets/clubs/photos/zamalek.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/clubs/photos/zamalek.jpg",
+      "photoSource": "wikipedia-pt-pageimage:Zamalek SC:https://upload.wikimedia.org/wikipedia/pt/8/87/Zamalek_logo.png",
+      "photoOk": true
     },
     {
       "id": "kaizer-chiefs",
@@ -1156,9 +1156,9 @@
       "majorTitles": 50,
       "lastTitleYear": 2015,
       "country": "África do Sul",
-      "photo": "/assets/clubs/photos/kaizer-chiefs.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/clubs/photos/kaizer-chiefs.jpg",
+      "photoSource": "wikipedia-pt-pageimage:Kaizer Chiefs F.C.:https://upload.wikimedia.org/wikipedia/pt/8/8f/Kaizer_Chiefs_FC.png",
+      "photoOk": true
     },
     {
       "id": "al-hilal",
@@ -1168,9 +1168,9 @@
       "majorTitles": 70,
       "lastTitleYear": 2024,
       "country": "Arábia Saudita",
-      "photo": "/assets/clubs/photos/al-hilal.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/clubs/photos/al-hilal.jpg",
+      "photoSource": "wikipedia-pt-pageimage:Al Hilal SFC:https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Al_Hilal_SFC_Logo.svg/960px-Al_Hilal_SFC_Logo.svg.png",
+      "photoOk": true
     },
     {
       "id": "al-nassr",
@@ -1192,9 +1192,9 @@
       "majorTitles": 20,
       "lastTitleYear": 2022,
       "country": "Japão",
-      "photo": "/assets/clubs/photos/urawa-red-diamonds.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/clubs/photos/urawa-red-diamonds.jpg",
+      "photoSource": "wikipedia-pt-pageimage:Urawa Red Diamonds:https://upload.wikimedia.org/wikipedia/pt/c/c9/Urawa_Red_Diamonds.png",
+      "photoOk": true
     },
     {
       "id": "kashima-antlers",
@@ -1204,9 +1204,9 @@
       "majorTitles": 28,
       "lastTitleYear": 2016,
       "country": "Japão",
-      "photo": "/assets/clubs/photos/kashima-antlers.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/clubs/photos/kashima-antlers.jpg",
+      "photoSource": "wikipedia-pt-pageimage:Kashima Antlers:https://upload.wikimedia.org/wikipedia/pt/1/16/KashimaAntlers.png",
+      "photoOk": true
     },
     {
       "id": "jeonbuk-hyundai",
@@ -1216,9 +1216,9 @@
       "majorTitles": 20,
       "lastTitleYear": 2021,
       "country": "Coreia do Sul",
-      "photo": "/assets/clubs/photos/jeonbuk-hyundai.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/clubs/photos/jeonbuk-hyundai.jpg",
+      "photoSource": "wikipedia-pt-pageimage:Jeonbuk Hyundai Motors FC:https://upload.wikimedia.org/wikipedia/pt/9/92/Jeonbuk_Hyundai_Motors.png",
+      "photoOk": true
     },
     {
       "id": "guangzhou",
@@ -1228,9 +1228,9 @@
       "majorTitles": 16,
       "lastTitleYear": 2017,
       "country": "China",
-      "photo": "/assets/clubs/photos/guangzhou.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/clubs/photos/guangzhou.jpg",
+      "photoSource": "wikipedia-en-logo:Guangzhou F.C.:https://thumb.wikimedia.org/wikipedia/en/thumb/4/4a/Commons-logo.svg/960px-Commons-logo.svg.png",
+      "photoOk": true
     },
     {
       "id": "la-galaxy",
@@ -1240,9 +1240,9 @@
       "majorTitles": 12,
       "lastTitleYear": 2014,
       "country": "EUA",
-      "photo": "/assets/clubs/photos/la-galaxy.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/clubs/photos/la-galaxy.jpg",
+      "photoSource": "wikipedia-pt-pageimage:LA Galaxy:https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Los_Angeles_Galaxy_logo.svg/960px-Los_Angeles_Galaxy_logo.svg.png",
+      "photoOk": true
     },
     {
       "id": "inter-miami",
@@ -1252,9 +1252,9 @@
       "majorTitles": 2,
       "lastTitleYear": 2024,
       "country": "EUA",
-      "photo": "/assets/clubs/photos/inter-miami.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/clubs/photos/inter-miami.jpg",
+      "photoSource": "wikipedia-pt-pageimage:Inter Miami CF:https://thumb.wikimedia.org/wikipedia/pt/thumb/5/5c/Inter_Miami_CF_logo.svg/960px-Inter_Miami_CF_logo.svg.png",
+      "photoOk": true
     },
     {
       "id": "seattle-sounders",
@@ -1264,9 +1264,9 @@
       "majorTitles": 6,
       "lastTitleYear": 2022,
       "country": "EUA",
-      "photo": "/assets/clubs/photos/seattle-sounders.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/clubs/photos/seattle-sounders.jpg",
+      "photoSource": "wikipedia-pt-pageimage:Seattle Sounders FC:https://upload.wikimedia.org/wikipedia/pt/7/7c/Seattle_Sounders_FC.png",
+      "photoOk": true
     },
     {
       "id": "toronto-fc",
@@ -1276,9 +1276,9 @@
       "majorTitles": 4,
       "lastTitleYear": 2017,
       "country": "Canadá",
-      "photo": "/assets/clubs/photos/toronto-fc.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/clubs/photos/toronto-fc.jpg",
+      "photoSource": "wikipedia-pt-pageimage:Toronto FC:https://upload.wikimedia.org/wikipedia/pt/8/8f/Toronto_FC.png",
+      "photoOk": true
     }
   ]
 }

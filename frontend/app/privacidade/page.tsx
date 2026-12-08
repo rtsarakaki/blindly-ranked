@@ -6,9 +6,10 @@ const CONTACT = "rtsarakaki@gmail.com";
 const SITE = "https://blindly-ranked.ricardoarakaki.com/";
 
 export const metadata: Metadata = {
-  title: "Política de privacidade — Blindly Ranked",
+  title: "Política de privacidade",
   description:
     "Como o Blindly Ranked trata acesso, clipes do YouTube, medição de audiência e anúncios.",
+  alternates: { canonical: "/privacidade" },
 };
 
 export default function PrivacyPage() {

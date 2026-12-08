@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-"""Generate Hollywood actors catalog (100) with Wikipedia photos + birthYear."""
+"""Generate actors catalog (Hollywood + Brazil) with Wikipedia photos + birthYear."""
 
 from __future__ import annotations
 
+import json
 import sys
 from pathlib import Path
 
@@ -10,12 +11,13 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 
 from asset_utils import enrich_photos, slugify, sync_photo_ok, write_dataset  # noqa: E402
+from brazilian_screen_people import BRAZILIAN_ACTORS  # noqa: E402
 
 OUT_DIR = ROOT / "frontend" / "public" / "assets" / "actors"
 PHOTOS_DIR = OUT_DIR / "photos"
 META_PATH = OUT_DIR / "actors.json"
 README_PATH = OUT_DIR / "README.md"
-TARGET_COUNT = 100
+TARGET_COUNT = 400
 ASSET_PREFIX = "/assets/actors/photos"
 
 # name, wikipediaTitle, birthYear (approximate OK)
@@ -133,27 +135,46 @@ ACTORS: list[tuple[str, str, int]] = [
 ]
 
 
+def load_existing() -> dict[str, dict]:
+    if not META_PATH.exists():
+        return {}
+    data = json.loads(META_PATH.read_text(encoding="utf-8"))
+    return {item["id"]: item for item in data.get("actors", []) if isinstance(item, dict)}
+
+
 def build_actors() -> list[dict]:
+    existing = load_existing()
+    rows: list[tuple[str, str, int, str | None, str | None]] = [
+        (name, wiki, birth_year, None, None) for name, wiki, birth_year in ACTORS
+    ]
+    rows.extend(
+        (name, wiki, birth_year, "Brasil", pt_wiki)
+        for name, wiki, pt_wiki, birth_year in BRAZILIAN_ACTORS
+    )
     seen: set[str] = set()
     out: list[dict] = []
-    for name, wiki, birth_year in ACTORS:
+    for name, wiki, birth_year, origin, pt_wiki in rows:
         key = slugify(name)
         if key in seen:
             continue
         seen.add(key)
-        out.append(
-            {
-                "id": key,
-                "name": name,
-                "wikipediaTitle": wiki,
-                "birthYear": birth_year,
-                "heightCm": None,
-                "firstFilmYear": None,
-                "photo": f"{ASSET_PREFIX}/{key}.jpg",
-                "photoSource": None,
-                "photoOk": False,
-            }
-        )
+        prev = existing.get(key) or {}
+        item: dict = {
+            "id": key,
+            "name": name,
+            "wikipediaTitle": wiki,
+            "birthYear": birth_year,
+            "heightCm": None,
+            "firstFilmYear": None,
+            "photo": f"{ASSET_PREFIX}/{key}.jpg",
+            "photoSource": prev.get("photoSource"),
+            "photoOk": False,
+        }
+        if origin:
+            item["origin"] = origin
+        if pt_wiki:
+            item["wikiFallbacks"] = [["pt", pt_wiki]]
+        out.append(item)
         if len(out) >= TARGET_COUNT:
             break
     return out
@@ -161,28 +182,34 @@ def build_actors() -> list[dict]:
 
 def write_readme() -> None:
     README_PATH.write_text(
-        """# Hollywood — atores
+        """# Atores
 
-`actors.json` — pool de **atores de Hollywood** para Blindly Ranked.
+`actors.json` — pool de **atores** (Hollywood e Brasil) para Blindly Ranked.
 
 ## Fields
 
 | Field | Meaning |
 | --- | --- |
 | `name` | Display name |
-| `birthYear` | Approximate year of birth (gameplay; may be approximate) |
+| `birthYear` | Year of birth from the Wikipedia lead |
+| `origin` | `Brasil` for the Brazilian pool; omitted for Hollywood |
+| `heightCm` | Height in centimeters when the infobox lists it |
+| `firstFilmYear` | Approximate year of first credited film |
 | `photo` | Local path under `/assets/actors/photos/` |
 | `photoOk` | `true` when a real JPG exists (not an SVG placeholder) |
 
 ## Honesty
 
-Birth years and photos are curated for gameplay. Prefer official / Wikimedia sources; stats may be approximate.
+Birth years come from Wikipedia leads. Heights and debut years are curated for gameplay and may be approximate. Photos prefer Wikimedia.
 
 ## Regenerate
 
 ```bash
 python3 scripts/generate_actors_dataset.py
 python3 scripts/generate_actors_dataset.py --sync-photos
+python3 scripts/enrich_catalog_photos.py --only=actors
+python3 scripts/fill_missing_media.py --only=actors
+python3 scripts/enrich_hollywood_metrics.py
 ```
 """,
         encoding="utf-8",
@@ -197,6 +224,8 @@ def main() -> None:
         actors,
         photos_dir=PHOTOS_DIR,
         asset_prefix=ASSET_PREFIX,
+        sleep_summary=0.8,
+        sleep_download=0.45,
         placeholder_colors={
             "top": "#1d3557",
             "bottom": "#0b132b",

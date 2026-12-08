@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-"""Generate Hollywood actresses catalog (100) with Wikipedia photos + birthYear."""
+"""Generate actresses catalog (Hollywood + Brazil) with Wikipedia photos + birthYear."""
 
 from __future__ import annotations
 
+import json
 import sys
 from pathlib import Path
 
@@ -10,12 +11,13 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 
 from asset_utils import enrich_photos, slugify, sync_photo_ok, write_dataset  # noqa: E402
+from brazilian_screen_people import BRAZILIAN_ACTRESSES  # noqa: E402
 
 OUT_DIR = ROOT / "frontend" / "public" / "assets" / "actresses"
 PHOTOS_DIR = OUT_DIR / "photos"
 META_PATH = OUT_DIR / "actresses.json"
 README_PATH = OUT_DIR / "README.md"
-TARGET_COUNT = 100
+TARGET_COUNT = 400
 ASSET_PREFIX = "/assets/actresses/photos"
 
 ACTRESSES: list[tuple[str, str, int]] = [
@@ -127,27 +129,48 @@ ACTRESSES: list[tuple[str, str, int]] = [
 ]
 
 
+def load_existing() -> dict[str, dict]:
+    if not META_PATH.exists():
+        return {}
+    data = json.loads(META_PATH.read_text(encoding="utf-8"))
+    return {
+        item["id"]: item for item in data.get("actresses", []) if isinstance(item, dict)
+    }
+
+
 def build_actresses() -> list[dict]:
+    existing = load_existing()
+    rows: list[tuple[str, str, int, str | None, str | None]] = [
+        (name, wiki, birth_year, None, None) for name, wiki, birth_year in ACTRESSES
+    ]
+    rows.extend(
+        (name, wiki, birth_year, "Brasil", pt_wiki)
+        for name, wiki, pt_wiki, birth_year in BRAZILIAN_ACTRESSES
+    )
     seen: set[str] = set()
     out: list[dict] = []
-    for name, wiki, birth_year in ACTRESSES:
+    for name, wiki, birth_year, origin, pt_wiki in rows:
         key = slugify(name)
         if key in seen:
             continue
         seen.add(key)
-        out.append(
-            {
-                "id": key,
-                "name": name,
-                "wikipediaTitle": wiki,
-                "birthYear": birth_year,
-                "heightCm": None,
-                "firstFilmYear": None,
-                "photo": f"{ASSET_PREFIX}/{key}.jpg",
-                "photoSource": None,
-                "photoOk": False,
-            }
-        )
+        prev = existing.get(key) or {}
+        item: dict = {
+            "id": key,
+            "name": name,
+            "wikipediaTitle": wiki,
+            "birthYear": birth_year,
+            "heightCm": None,
+            "firstFilmYear": None,
+            "photo": f"{ASSET_PREFIX}/{key}.jpg",
+            "photoSource": prev.get("photoSource"),
+            "photoOk": False,
+        }
+        if origin:
+            item["origin"] = origin
+        if pt_wiki:
+            item["wikiFallbacks"] = [["pt", pt_wiki]]
+        out.append(item)
         if len(out) >= TARGET_COUNT:
             break
     return out
@@ -155,28 +178,34 @@ def build_actresses() -> list[dict]:
 
 def write_readme() -> None:
     README_PATH.write_text(
-        """# Hollywood — atrizes
+        """# Atrizes
 
-`actresses.json` — pool de **atrizes de Hollywood** para Blindly Ranked.
+`actresses.json` — pool de **atrizes** (Hollywood e Brasil) para Blindly Ranked.
 
 ## Fields
 
 | Field | Meaning |
 | --- | --- |
 | `name` | Display name |
-| `birthYear` | Approximate year of birth (gameplay; may be approximate) |
+| `birthYear` | Year of birth from the Wikipedia lead |
+| `origin` | `Brasil` for the Brazilian pool; omitted for Hollywood |
+| `heightCm` | Height in centimeters when the infobox lists it |
+| `firstFilmYear` | Approximate year of first credited film |
 | `photo` | Local path under `/assets/actresses/photos/` |
 | `photoOk` | `true` when a real JPG exists (not an SVG placeholder) |
 
 ## Honesty
 
-Birth years and photos are curated for gameplay. Prefer Wikimedia thumbs; values may be approximate.
+Birth years come from Wikipedia leads. Heights and debut years are curated for gameplay and may be approximate. Photos prefer Wikimedia.
 
 ## Regenerate
 
 ```bash
 python3 scripts/generate_actresses_dataset.py
 python3 scripts/generate_actresses_dataset.py --sync-photos
+python3 scripts/enrich_catalog_photos.py --only=actresses
+python3 scripts/fill_missing_media.py --only=actresses
+python3 scripts/enrich_hollywood_metrics.py
 ```
 """,
         encoding="utf-8",
@@ -191,6 +220,8 @@ def main() -> None:
         items,
         photos_dir=PHOTOS_DIR,
         asset_prefix=ASSET_PREFIX,
+        sleep_summary=0.8,
+        sleep_download=0.45,
         placeholder_colors={
             "top": "#6d2e46",
             "bottom": "#2b1d2e",

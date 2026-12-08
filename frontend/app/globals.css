@@ -2719,6 +2719,7 @@ body:has(.lobby-picker) {
 .running-row {
   --cat-accent: var(--accent);
   appearance: none;
+  text-decoration: none;
   display: grid;
   grid-template-columns: 2.6rem 1.7rem minmax(0, 1fr) auto;
   gap: 0.65rem;

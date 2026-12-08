@@ -45,6 +45,8 @@ export type PersonItem = {
   photoOk?: boolean;
   wikipediaTitle?: string;
   photoSource?: string | null;
+  /** Public origin shown under the name, such as Brasil. */
+  origin?: string;
 };
 
 export type FilmItem = {
@@ -209,9 +211,13 @@ export const GAME_CATEGORIES: readonly GameCategory[] = [
 
 export type CategoryMeta = {
   id: GameCategory;
+  /** Public path segment, e.g. `jogadores` → `/jogadores`. */
+  slug: string;
   label: string;
   eyebrow: string;
   tagline: string;
+  /** Unique search snippet for the category URL. */
+  seoDescription: string;
   /** Short celebration title when metric ranking is perfect. */
   perfectTitle: string;
 };
@@ -219,82 +225,133 @@ export type CategoryMeta = {
 export const CATEGORY_META: Record<GameCategory, CategoryMeta> = {
   football: {
     id: "football",
+    slug: "jogadores",
     label: "Jogadores de futebol",
     eyebrow: "Placar às cegas",
     tagline: "Estádio noturno — ordene jogadores sem ver os números.",
+    seoDescription:
+      "Ranking às cegas de jogadores de futebol. Ordene por gols, partidas, clean sheets ou idade — os números só aparecem na revelação.",
     perfectTitle: "Placar limpo",
   },
   actors: {
     id: "actors",
-    label: "Atores de Hollywood",
-    eyebrow: "Hollywood · premiere",
-    tagline: "Tapete vermelho — idade, altura e estreia sob os holofotes.",
+    slug: "atores",
+    label: "Atores",
+    eyebrow: "Cinema · premiere",
+    tagline: "Tapete vermelho — Hollywood e Brasil, idade, altura e estreia.",
+    seoDescription:
+      "Ranking às cegas de atores. Ordene Hollywood e Brasil por idade, altura ou ano de estreia, sem ver os dados.",
     perfectTitle: "Premiere perfeita",
   },
   actresses: {
     id: "actresses",
-    label: "Atrizes de Hollywood",
-    eyebrow: "Hollywood · premiere",
-    tagline: "Noir glamouroso — idade, altura e estreia sob os holofotes.",
+    slug: "atrizes",
+    label: "Atrizes",
+    eyebrow: "Cinema · premiere",
+    tagline: "Noir glamouroso — Hollywood e Brasil, idade, altura e estreia.",
+    seoDescription:
+      "Ranking às cegas de atrizes. Ordene Hollywood e Brasil por idade, altura ou ano de estreia, sem ver os dados.",
     perfectTitle: "Premiere perfeita",
   },
   films: {
     id: "films",
+    slug: "filmes",
     label: "Filmes",
     eyebrow: "Sala escura",
     tagline: "Marquee de cinema — bilheteria e ano de lançamento.",
+    seoDescription:
+      "Ranking às cegas de filmes. Ordene por bilheteria ou ano de lançamento, com o placar escondido até o fim.",
     perfectTitle: "Cartaz perfeito",
   },
   songs: {
     id: "songs",
+    slug: "musicas",
     label: "Músicas",
     eyebrow: "Palco e vinil",
     tagline: "Ouça o clip, esconda as streams — e ranqueie de ouvido.",
+    seoDescription:
+      "Ranking às cegas de músicas. Ouça o clipe e ordene por streams ou ano de lançamento, sem ver os números.",
     perfectTitle: "Hit perfeito",
   },
   countries: {
     id: "countries",
+    slug: "paises",
     label: "Países",
     eyebrow: "Atlas noturno",
     tagline: "Cartografia às cegas — população e ano de fundação.",
+    seoDescription:
+      "Ranking às cegas de países. Ordene por população ou ano de fundação, com os dados ocultos até a revelação.",
     perfectTitle: "Mapa perfeito",
   },
   bands: {
     id: "bands",
+    slug: "bandas",
     label: "Bandas",
     eyebrow: "Backstage âmbar",
     tagline: "Amplificadores no escuro — formação e longevidade.",
+    seoDescription:
+      "Ranking às cegas de bandas. Ordene por ano de formação ou tempo de duração, sem ver as datas.",
     perfectTitle: "Setlist perfeita",
   },
   clubs: {
     id: "clubs",
+    slug: "times",
     label: "Times de futebol",
     eyebrow: "Arquibancada",
     tagline: "Crestes e taças — fundação, títulos e último troféu.",
+    seoDescription:
+      "Ranking às cegas de times de futebol. Ordene por fundação, quantidade de títulos ou ano do último troféu.",
     perfectTitle: "Hexa mental",
   },
   games: {
     id: "games",
+    slug: "jogos",
     label: "Jogos de videogame",
     eyebrow: "Fliperama noturno",
     tagline: "Clássicos e mundos digitais — ordene pelo ano de lançamento.",
+    seoDescription:
+      "Ranking às cegas de jogos de videogame. Ordene clássicos e mundos digitais pelo ano de lançamento.",
     perfectTitle: "High score perfeito",
   },
   heroes: {
     id: "heroes",
+    slug: "herois",
     label: "Heróis e vilões",
     eyebrow: "Universo dos quadrinhos",
     tagline: "Máscaras e poderes — ordene pela estreia ou pela altura.",
+    seoDescription:
+      "Ranking às cegas de heróis e vilões. Ordene pela estreia nos quadrinhos ou pela altura, sem ver os dados.",
     perfectTitle: "Liga perfeita",
   },
   elements: {
     id: "elements",
+    slug: "tabela-periodica",
     label: "Tabela periódica",
     eyebrow: "Lousa",
     tagline: "Símbolo à vista — número atômico e número de massa ocultos.",
+    seoDescription:
+      "Ranking às cegas da tabela periódica. Ordene os elementos por número atômico ou número de massa.",
     perfectTitle: "Tabela fechada",
   },
 };
+
+export function categoryPath(category: GameCategory): string {
+  return `/${CATEGORY_META[category].slug}`;
+}
+
+export function categoryFromSlug(slug: string): GameCategory | null {
+  for (const id of GAME_CATEGORIES) {
+    if (CATEGORY_META[id].slug === slug) {
+      return id;
+    }
+  }
+  return null;
+}
+
+/** Document title before the root layout template adds the brand. */
+export function categoryPageTitle(category: GameCategory): string {
+  return `${CATEGORY_META[category].label} às cegas`;
+}
 
 export function criteriaForCategory(category: GameCategory): AnyCriterion[] {
   if (category === "football") {
@@ -352,6 +409,9 @@ export function displaySubtitle(
     return item.artist;
   }
   if (category === "actors" || category === "actresses") {
+    if ("origin" in item && typeof item.origin === "string" && item.origin) {
+      return item.origin;
+    }
     return "Hollywood";
   }
   if (category === "countries" && "region" in item && item.region) {

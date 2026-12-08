@@ -47,9 +47,9 @@
       "population": 280000000,
       "foundingYear": 1945,
       "region": "Ásia",
-      "photo": "/assets/countries/photos/indonesia.svg",
-      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Flag_of_Indonesia.svg/330px-Flag_of_Indonesia.svg.png",
-      "photoOk": false
+      "photo": "/assets/countries/photos/indonesia.jpg",
+      "photoSource": "commons-flag:https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Flag_of_Indonesia.svg/960px-Flag_of_Indonesia.svg.png",
+      "photoOk": true
     },
     {
       "id": "paquistao",
@@ -69,9 +69,9 @@
       "population": 230000000,
       "foundingYear": 1960,
       "region": "África",
-      "photo": "/assets/countries/photos/nigeria.svg",
-      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Flag_of_Nigeria.svg/330px-Flag_of_Nigeria.svg.png",
-      "photoOk": false
+      "photo": "/assets/countries/photos/nigeria.jpg",
+      "photoSource": "commons-flag:https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Flag_of_Nigeria.svg/960px-Flag_of_Nigeria.svg.png",
+      "photoOk": true
     },
     {
       "id": "brasil",
@@ -212,9 +212,9 @@
       "population": 84000000,
       "foundingYear": 1990,
       "region": "Europa",
-      "photo": "/assets/countries/photos/alemanha.svg",
-      "photoSource": "https://thumb.wikimedia.org/wikipedia/en/thumb/b/ba/Flag_of_Germany.svg/330px-Flag_of_Germany.svg.png",
-      "photoOk": false
+      "photo": "/assets/countries/photos/alemanha.jpg",
+      "photoSource": "commons-flag:https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Flag_of_Germany.svg/960px-Flag_of_Germany.svg.png",
+      "photoOk": true
     },
     {
       "id": "tailandia",
@@ -245,9 +245,9 @@
       "population": 68000000,
       "foundingYear": 1792,
       "region": "Europa",
-      "photo": "/assets/countries/photos/franca.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/countries/photos/franca.jpg",
+      "photoSource": "commons-flag:https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Flag_of_France.svg/960px-Flag_of_France.svg.png",
+      "photoOk": true
     },
     {
       "id": "italia",
@@ -256,9 +256,9 @@
       "population": 59000000,
       "foundingYear": 1861,
       "region": "Europa",
-      "photo": "/assets/countries/photos/italia.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/countries/photos/italia.jpg",
+      "photoSource": "commons-flag:https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Flag_of_Italy.svg/960px-Flag_of_Italy.svg.png",
+      "photoOk": true
     },
     {
       "id": "africa-do-sul",
@@ -311,9 +311,9 @@
       "population": 52000000,
       "foundingYear": 1810,
       "region": "América do Sul",
-      "photo": "/assets/countries/photos/colombia.svg",
-      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Flag_of_Colombia.svg/330px-Flag_of_Colombia.svg.png",
-      "photoOk": false
+      "photo": "/assets/countries/photos/colombia.jpg",
+      "photoSource": "commons-flag:https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Flag_of_Colombia.svg/960px-Flag_of_Colombia.svg.png",
+      "photoOk": true
     },
     {
       "id": "quenia",
@@ -399,9 +399,9 @@
       "population": 37000000,
       "foundingYear": 1991,
       "region": "Europa",
-      "photo": "/assets/countries/photos/ucrania.svg",
-      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Flag_of_Ukraine.svg/330px-Flag_of_Ukraine.svg.png",
-      "photoOk": false
+      "photo": "/assets/countries/photos/ucrania.jpg",
+      "photoSource": "commons-flag:https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Flag_of_Ukraine.svg/960px-Flag_of_Ukraine.svg.png",
+      "photoOk": true
     },
     {
       "id": "polonia",
@@ -410,9 +410,9 @@
       "population": 38000000,
       "foundingYear": 1918,
       "region": "Europa",
-      "photo": "/assets/countries/photos/polonia.svg",
-      "photoSource": "https://thumb.wikimedia.org/wikipedia/en/thumb/1/12/Flag_of_Poland.svg/330px-Flag_of_Poland.svg.png",
-      "photoOk": false
+      "photo": "/assets/countries/photos/polonia.jpg",
+      "photoSource": "commons-flag:https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Flag_of_Poland.svg/960px-Flag_of_Poland.svg.png",
+      "photoOk": true
     },
     {
       "id": "canada",
@@ -465,9 +465,9 @@
       "population": 34000000,
       "foundingYear": 1821,
       "region": "América do Sul",
-      "photo": "/assets/countries/photos/peru.svg",
-      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Flag_of_Peru.svg/330px-Flag_of_Peru.svg.png",
-      "photoOk": false
+      "photo": "/assets/countries/photos/peru.jpg",
+      "photoSource": "commons-flag:https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Flag_of_Peru.svg/960px-Flag_of_Peru.svg.png",
+      "photoOk": true
     },
     {
       "id": "malasia",
@@ -520,9 +520,9 @@
       "population": 34000000,
       "foundingYear": 1990,
       "region": "Ásia",
-      "photo": "/assets/countries/photos/iemen.svg",
-      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Flag_of_Yemen.svg/330px-Flag_of_Yemen.svg.png",
-      "photoOk": false
+      "photo": "/assets/countries/photos/iemen.jpg",
+      "photoSource": "commons-flag:https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Flag_of_Yemen.svg/960px-Flag_of_Yemen.svg.png",
+      "photoOk": true
     },
     {
       "id": "nepal",
@@ -553,9 +553,9 @@
       "population": 30000000,
       "foundingYear": 1960,
       "region": "África",
-      "photo": "/assets/countries/photos/madagascar.svg",
-      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Flag_of_Madagascar.svg/330px-Flag_of_Madagascar.svg.png",
-      "photoOk": false
+      "photo": "/assets/countries/photos/madagascar.jpg",
+      "photoSource": "commons-flag:https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Flag_of_Madagascar.svg/960px-Flag_of_Madagascar.svg.png",
+      "photoOk": true
     },
     {
       "id": "camaroes",
@@ -575,9 +575,9 @@
       "population": 29000000,
       "foundingYear": 1960,
       "region": "África",
-      "photo": "/assets/countries/photos/costa-do-marfim.svg",
-      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Flag_of_C%C3%B4te_d%27Ivoire.svg/330px-Flag_of_C%C3%B4te_d%27Ivoire.svg.png",
-      "photoOk": false
+      "photo": "/assets/countries/photos/costa-do-marfim.jpg",
+      "photoSource": "commons-flag:https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Flag_of_C%C3%B4te_d%27Ivoire.svg/960px-Flag_of_C%C3%B4te_d%27Ivoire.svg.png",
+      "photoOk": true
     },
     {
       "id": "coreia-do-norte",
@@ -608,9 +608,9 @@
       "population": 27000000,
       "foundingYear": 1960,
       "region": "África",
-      "photo": "/assets/countries/photos/niger.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/countries/photos/niger.jpg",
+      "photoSource": "commons-flag:https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Flag_of_Niger.svg/960px-Flag_of_Niger.svg.png",
+      "photoOk": true
     },
     {
       "id": "taiwan",
@@ -619,9 +619,9 @@
       "population": 23000000,
       "foundingYear": 1949,
       "region": "Ásia",
-      "photo": "/assets/countries/photos/taiwan.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/countries/photos/taiwan.jpg",
+      "photoSource": "commons-flag:https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Flag_of_the_Republic_of_China.svg/960px-Flag_of_the_Republic_of_China.svg.png",
+      "photoOk": true
     },
     {
       "id": "sri-lanka",
@@ -652,9 +652,9 @@
       "population": 23000000,
       "foundingYear": 1960,
       "region": "África",
-      "photo": "/assets/countries/photos/mali.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/countries/photos/mali.jpg",
+      "photoSource": "commons-flag:https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Flag_of_Mali.svg/960px-Flag_of_Mali.svg.png",
+      "photoOk": true
     },
     {
       "id": "romenia",
@@ -663,9 +663,9 @@
       "population": 19000000,
       "foundingYear": 1877,
       "region": "Europa",
-      "photo": "/assets/countries/photos/romenia.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/countries/photos/romenia.jpg",
+      "photoSource": "commons-flag:https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Flag_of_Romania.svg/960px-Flag_of_Romania.svg.png",
+      "photoOk": true
     },
     {
       "id": "malaui",
@@ -707,9 +707,9 @@
       "population": 20000000,
       "foundingYear": 1964,
       "region": "África",
-      "photo": "/assets/countries/photos/zambia.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/countries/photos/zambia.jpg",
+      "photoSource": "commons-flag:https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Flag_of_Zambia.svg/960px-Flag_of_Zambia.svg.png",
+      "photoOk": true
     },
     {
       "id": "guatemala",
@@ -729,9 +729,9 @@
       "population": 18000000,
       "foundingYear": 1822,
       "region": "América do Sul",
-      "photo": "/assets/countries/photos/equador.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/countries/photos/equador.jpg",
+      "photoSource": "commons-flag:https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Flag_of_Ecuador.svg/960px-Flag_of_Ecuador.svg.png",
+      "photoOk": true
     },
     {
       "id": "siria",
@@ -740,9 +740,9 @@
       "population": 23000000,
       "foundingYear": 1946,
       "region": "Ásia",
-      "photo": "/assets/countries/photos/siria.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/countries/photos/siria.jpg",
+      "photoSource": "commons-flag:https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Flag_of_Syria_%282025-%29.svg/960px-Flag_of_Syria_%282025-%29.svg.png",
+      "photoOk": true
     },
     {
       "id": "paises-baixos",
@@ -751,9 +751,9 @@
       "population": 18000000,
       "foundingYear": 1581,
       "region": "Europa",
-      "photo": "/assets/countries/photos/paises-baixos.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/countries/photos/paises-baixos.jpg",
+      "photoSource": "commons-flag:https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Flag_of_the_Netherlands.svg/960px-Flag_of_the_Netherlands.svg.png",
+      "photoOk": true
     },
     {
       "id": "senegal",
@@ -762,9 +762,9 @@
       "population": 18000000,
       "foundingYear": 1960,
       "region": "África",
-      "photo": "/assets/countries/photos/senegal.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/countries/photos/senegal.jpg",
+      "photoSource": "commons-flag:https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Flag_of_Senegal.svg/960px-Flag_of_Senegal.svg.png",
+      "photoOk": true
     },
     {
       "id": "camboja",
@@ -784,9 +784,9 @@
       "population": 18000000,
       "foundingYear": 1960,
       "region": "África",
-      "photo": "/assets/countries/photos/chade.svg",
-      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Flag_of_Chad.svg/330px-Flag_of_Chad.svg.png",
-      "photoOk": false
+      "photo": "/assets/countries/photos/chade.jpg",
+      "photoSource": "commons-flag:https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Flag_of_Chad.svg/960px-Flag_of_Chad.svg.png",
+      "photoOk": true
     },
     {
       "id": "somalia",
@@ -806,9 +806,9 @@
       "population": 16000000,
       "foundingYear": 1980,
       "region": "África",
-      "photo": "/assets/countries/photos/zimbabue.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/countries/photos/zimbabue.jpg",
+      "photoSource": "commons-flag:https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Flag_of_Zimbabwe.svg/960px-Flag_of_Zimbabwe.svg.png",
+      "photoOk": true
     },
     {
       "id": "guine",
@@ -817,9 +817,9 @@
       "population": 14000000,
       "foundingYear": 1958,
       "region": "África",
-      "photo": "/assets/countries/photos/guine.svg",
-      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Flag_of_Guinea.svg/330px-Flag_of_Guinea.svg.png",
-      "photoOk": false
+      "photo": "/assets/countries/photos/guine.jpg",
+      "photoSource": "commons-flag:https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Flag_of_Guinea.svg/960px-Flag_of_Guinea.svg.png",
+      "photoOk": true
     },
     {
       "id": "ruanda",
@@ -828,9 +828,9 @@
       "population": 14000000,
       "foundingYear": 1962,
       "region": "África",
-      "photo": "/assets/countries/photos/ruanda.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/countries/photos/ruanda.jpg",
+      "photoSource": "wikipedia-en-summary:https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Flag_of_Rwanda.svg/330px-Flag_of_Rwanda.svg.png",
+      "photoOk": true
     },
     {
       "id": "benin",
@@ -839,9 +839,9 @@
       "population": 14000000,
       "foundingYear": 1960,
       "region": "África",
-      "photo": "/assets/countries/photos/benin.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/countries/photos/benin.jpg",
+      "photoSource": "commons-flag:https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Flag_of_Benin.svg/960px-Flag_of_Benin.svg.png",
+      "photoOk": true
     },
     {
       "id": "burundi",
@@ -861,9 +861,9 @@
       "population": 12000000,
       "foundingYear": 1956,
       "region": "África",
-      "photo": "/assets/countries/photos/tunisia.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/countries/photos/tunisia.jpg",
+      "photoSource": "commons-flag:https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Flag_of_Tunisia.svg/960px-Flag_of_Tunisia.svg.png",
+      "photoOk": true
     },
     {
       "id": "bolivia",
@@ -872,9 +872,9 @@
       "population": 12000000,
       "foundingYear": 1825,
       "region": "América do Sul",
-      "photo": "/assets/countries/photos/bolivia.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/countries/photos/bolivia.jpg",
+      "photoSource": "commons-flag:https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Flag_of_Bolivia.svg/960px-Flag_of_Bolivia.svg.png",
+      "photoOk": true
     },
     {
       "id": "belgica",
@@ -883,9 +883,9 @@
       "population": 11700000,
       "foundingYear": 1830,
       "region": "Europa",
-      "photo": "/assets/countries/photos/belgica.svg",
-      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Flag_of_Belgium.svg/330px-Flag_of_Belgium.svg.png",
-      "photoOk": false
+      "photo": "/assets/countries/photos/belgica.jpg",
+      "photoSource": "commons-flag:https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Flag_of_Belgium.svg/960px-Flag_of_Belgium.svg.png",
+      "photoOk": true
     },
     {
       "id": "haiti",
@@ -894,9 +894,9 @@
       "population": 11700000,
       "foundingYear": 1804,
       "region": "América Central",
-      "photo": "/assets/countries/photos/haiti.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/countries/photos/haiti.jpg",
+      "photoSource": "commons-flag:https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Flag_of_Haiti.svg/960px-Flag_of_Haiti.svg.png",
+      "photoOk": true
     },
     {
       "id": "cuba",
@@ -905,9 +905,9 @@
       "population": 11000000,
       "foundingYear": 1902,
       "region": "América Central",
-      "photo": "/assets/countries/photos/cuba.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/countries/photos/cuba.jpg",
+      "photoSource": "commons-flag:https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Flag_of_Cuba.svg/960px-Flag_of_Cuba.svg.png",
+      "photoOk": true
     },
     {
       "id": "republica-dominicana",
@@ -916,9 +916,9 @@
       "population": 11300000,
       "foundingYear": 1844,
       "region": "América Central",
-      "photo": "/assets/countries/photos/republica-dominicana.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/countries/photos/republica-dominicana.jpg",
+      "photoSource": "commons-flag:https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Flag_of_the_Dominican_Republic.svg/960px-Flag_of_the_Dominican_Republic.svg.png",
+      "photoOk": true
     },
     {
       "id": "republica-tcheca",
@@ -927,9 +927,9 @@
       "population": 10800000,
       "foundingYear": 1993,
       "region": "Europa",
-      "photo": "/assets/countries/photos/republica-tcheca.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/countries/photos/republica-tcheca.jpg",
+      "photoSource": "commons-flag:https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Flag_of_the_Czech_Republic.svg/960px-Flag_of_the_Czech_Republic.svg.png",
+      "photoOk": true
     },
     {
       "id": "grecia",
@@ -938,9 +938,9 @@
       "population": 10400000,
       "foundingYear": 1830,
       "region": "Europa",
-      "photo": "/assets/countries/photos/grecia.svg",
-      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Flag_of_Greece.svg/330px-Flag_of_Greece.svg.png",
-      "photoOk": false
+      "photo": "/assets/countries/photos/grecia.jpg",
+      "photoSource": "commons-flag:https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Flag_of_Greece.svg/960px-Flag_of_Greece.svg.png",
+      "photoOk": true
     },
     {
       "id": "jordania",
@@ -960,9 +960,9 @@
       "population": 10300000,
       "foundingYear": 1991,
       "region": "Ásia",
-      "photo": "/assets/countries/photos/azerbaijao.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/countries/photos/azerbaijao.jpg",
+      "photoSource": "commons-flag:https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Flag_of_Azerbaijan.svg/960px-Flag_of_Azerbaijan.svg.png",
+      "photoOk": true
     },
     {
       "id": "portugal",
@@ -971,9 +971,9 @@
       "population": 10400000,
       "foundingYear": 1143,
       "region": "Europa",
-      "photo": "/assets/countries/photos/portugal.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/countries/photos/portugal.jpg",
+      "photoSource": "commons-flag:https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Flag_of_Portugal.svg/960px-Flag_of_Portugal.svg.png",
+      "photoOk": true
     },
     {
       "id": "suecia",
@@ -982,9 +982,9 @@
       "population": 10500000,
       "foundingYear": 1523,
       "region": "Europa",
-      "photo": "/assets/countries/photos/suecia.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/countries/photos/suecia.jpg",
+      "photoSource": "commons-flag:https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Flag_of_Sweden.svg/960px-Flag_of_Sweden.svg.png",
+      "photoOk": true
     },
     {
       "id": "hungria",
@@ -993,9 +993,9 @@
       "population": 9600000,
       "foundingYear": 1918,
       "region": "Europa",
-      "photo": "/assets/countries/photos/hungria.svg",
-      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Flag_of_Hungary.svg/330px-Flag_of_Hungary.svg.png",
-      "photoOk": false
+      "photo": "/assets/countries/photos/hungria.jpg",
+      "photoSource": "commons-flag:https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Flag_of_Hungary.svg/960px-Flag_of_Hungary.svg.png",
+      "photoOk": true
     },
     {
       "id": "emirados-arabes-unidos",
@@ -1004,9 +1004,9 @@
       "population": 9500000,
       "foundingYear": 1971,
       "region": "Ásia",
-      "photo": "/assets/countries/photos/emirados-arabes-unidos.svg",
-      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Flag_of_the_United_Arab_Emirates.svg/330px-Flag_of_the_United_Arab_Emirates.svg.png",
-      "photoOk": false
+      "photo": "/assets/countries/photos/emirados-arabes-unidos.jpg",
+      "photoSource": "commons-flag:https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Flag_of_the_United_Arab_Emirates.svg/960px-Flag_of_the_United_Arab_Emirates.svg.png",
+      "photoOk": true
     },
     {
       "id": "belarus",
@@ -1015,9 +1015,9 @@
       "population": 9200000,
       "foundingYear": 1991,
       "region": "Europa",
-      "photo": "/assets/countries/photos/belarus.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/countries/photos/belarus.jpg",
+      "photoSource": "commons-flag:https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Flag_of_Belarus.svg/960px-Flag_of_Belarus.svg.png",
+      "photoOk": true
     },
     {
       "id": "israel",
@@ -1026,9 +1026,9 @@
       "population": 9800000,
       "foundingYear": 1948,
       "region": "Ásia",
-      "photo": "/assets/countries/photos/israel.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/countries/photos/israel.jpg",
+      "photoSource": "commons-flag:https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Flag_of_Israel.svg/960px-Flag_of_Israel.svg.png",
+      "photoOk": true
     },
     {
       "id": "honduras",
@@ -1037,9 +1037,9 @@
       "population": 10600000,
       "foundingYear": 1821,
       "region": "América Central",
-      "photo": "/assets/countries/photos/honduras.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/countries/photos/honduras.jpg",
+      "photoSource": "commons-flag:https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Flag_of_Honduras_%281949%E2%80%932022%2C_2026%E2%80%93present%29.svg/960px-Flag_of_Honduras_%281949%E2%80%932022%2C_2026%E2%80%93present%29.svg.png",
+      "photoOk": true
     },
     {
       "id": "austria",
@@ -1048,9 +1048,9 @@
       "population": 9100000,
       "foundingYear": 1955,
       "region": "Europa",
-      "photo": "/assets/countries/photos/austria.svg",
-      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Flag_of_Austria.svg/330px-Flag_of_Austria.svg.png",
-      "photoOk": false
+      "photo": "/assets/countries/photos/austria.jpg",
+      "photoSource": "commons-flag:https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Flag_of_Austria.svg/960px-Flag_of_Austria.svg.png",
+      "photoOk": true
     },
     {
       "id": "suica",
@@ -1059,9 +1059,9 @@
       "population": 8900000,
       "foundingYear": 1291,
       "region": "Europa",
-      "photo": "/assets/countries/photos/suica.svg",
-      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Flag_of_Switzerland_%28Pantone%29.svg/330px-Flag_of_Switzerland_%28Pantone%29.svg.png",
-      "photoOk": false
+      "photo": "/assets/countries/photos/suica.jpg",
+      "photoSource": "commons-flag:https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Flag_of_Switzerland.svg/960px-Flag_of_Switzerland.svg.png",
+      "photoOk": true
     },
     {
       "id": "tajiquistao",
@@ -1092,9 +1092,9 @@
       "population": 6600000,
       "foundingYear": 2006,
       "region": "Europa",
-      "photo": "/assets/countries/photos/servia.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/countries/photos/servia.jpg",
+      "photoSource": "commons-flag:https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Flag_of_Serbia.svg/960px-Flag_of_Serbia.svg.png",
+      "photoOk": true
     },
     {
       "id": "paraguai",
@@ -1114,9 +1114,9 @@
       "population": 6400000,
       "foundingYear": 1908,
       "region": "Europa",
-      "photo": "/assets/countries/photos/bulgaria.svg",
-      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Flag_of_Bulgaria.svg/330px-Flag_of_Bulgaria.svg.png",
-      "photoOk": false
+      "photo": "/assets/countries/photos/bulgaria.jpg",
+      "photoSource": "commons-flag:https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Flag_of_Bulgaria.svg/960px-Flag_of_Bulgaria.svg.png",
+      "photoOk": true
     },
     {
       "id": "libano",
@@ -1125,9 +1125,9 @@
       "population": 5500000,
       "foundingYear": 1943,
       "region": "Ásia",
-      "photo": "/assets/countries/photos/libano.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/countries/photos/libano.jpg",
+      "photoSource": "commons-flag:https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Flag_of_Lebanon.svg/960px-Flag_of_Lebanon.svg.png",
+      "photoOk": true
     },
     {
       "id": "nicaragua",
@@ -1147,9 +1147,9 @@
       "population": 6300000,
       "foundingYear": 1821,
       "region": "América Central",
-      "photo": "/assets/countries/photos/el-salvador.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/countries/photos/el-salvador.jpg",
+      "photoSource": "commons-flag:https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Flag_of_El_Salvador.svg/960px-Flag_of_El_Salvador.svg.png",
+      "photoOk": true
     },
     {
       "id": "dinamarca",
@@ -1158,9 +1158,9 @@
       "population": 5900000,
       "foundingYear": 1849,
       "region": "Europa",
-      "photo": "/assets/countries/photos/dinamarca.svg",
-      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Flag_of_Denmark.svg/330px-Flag_of_Denmark.svg.png",
-      "photoOk": false
+      "photo": "/assets/countries/photos/dinamarca.jpg",
+      "photoSource": "commons-flag:https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Flag_of_Denmark.svg/960px-Flag_of_Denmark.svg.png",
+      "photoOk": true
     },
     {
       "id": "singapura",
@@ -1180,9 +1180,9 @@
       "population": 5600000,
       "foundingYear": 1917,
       "region": "Europa",
-      "photo": "/assets/countries/photos/finlandia.svg",
-      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Flag_of_Finland.svg/330px-Flag_of_Finland.svg.png",
-      "photoOk": false
+      "photo": "/assets/countries/photos/finlandia.jpg",
+      "photoSource": "commons-flag:https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Flag_of_Finland.svg/960px-Flag_of_Finland.svg.png",
+      "photoOk": true
     },
     {
       "id": "eslovaquia",
@@ -1202,9 +1202,9 @@
       "population": 5500000,
       "foundingYear": 1905,
       "region": "Europa",
-      "photo": "/assets/countries/photos/noruega.svg",
-      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Flag_of_Norway.svg/330px-Flag_of_Norway.svg.png",
-      "photoOk": false
+      "photo": "/assets/countries/photos/noruega.jpg",
+      "photoSource": "commons-flag:https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Flag_of_Norway.svg/960px-Flag_of_Norway.svg.png",
+      "photoOk": true
     },
     {
       "id": "costa-rica",
@@ -1213,9 +1213,9 @@
       "population": 5200000,
       "foundingYear": 1821,
       "region": "América Central",
-      "photo": "/assets/countries/photos/costa-rica.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/countries/photos/costa-rica.jpg",
+      "photoSource": "commons-flag:https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Flag_of_Costa_Rica.svg/960px-Flag_of_Costa_Rica.svg.png",
+      "photoOk": true
     },
     {
       "id": "irlanda",
@@ -1224,9 +1224,9 @@
       "population": 5300000,
       "foundingYear": 1922,
       "region": "Europa",
-      "photo": "/assets/countries/photos/irlanda.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/countries/photos/irlanda.jpg",
+      "photoSource": "commons-flag:https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Flag_of_Ireland.svg/960px-Flag_of_Ireland.svg.png",
+      "photoOk": true
     },
     {
       "id": "nova-zelandia",
@@ -1279,9 +1279,9 @@
       "population": 3700000,
       "foundingYear": 1991,
       "region": "Ásia",
-      "photo": "/assets/countries/photos/georgia.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/countries/photos/georgia.jpg",
+      "photoSource": "commons-flag:https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Flag_of_Georgia.svg/960px-Flag_of_Georgia.svg.png",
+      "photoOk": true
     },
     {
       "id": "mongolia",
@@ -1290,9 +1290,9 @@
       "population": 3400000,
       "foundingYear": 1911,
       "region": "Ásia",
-      "photo": "/assets/countries/photos/mongolia.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/countries/photos/mongolia.jpg",
+      "photoSource": "commons-flag:https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Flag_of_Mongolia.svg/960px-Flag_of_Mongolia.svg.png",
+      "photoOk": true
     },
     {
       "id": "armenia",
@@ -1301,9 +1301,9 @@
       "population": 2800000,
       "foundingYear": 1991,
       "region": "Ásia",
-      "photo": "/assets/countries/photos/armenia.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/countries/photos/armenia.jpg",
+      "photoSource": "commons-flag:https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Flag_of_Armenia.svg/960px-Flag_of_Armenia.svg.png",
+      "photoOk": true
     },
     {
       "id": "lituania",
@@ -1312,9 +1312,9 @@
       "population": 2800000,
       "foundingYear": 1990,
       "region": "Europa",
-      "photo": "/assets/countries/photos/lituania.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/countries/photos/lituania.jpg",
+      "photoSource": "commons-flag:https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Flag_of_Lithuania.svg/960px-Flag_of_Lithuania.svg.png",
+      "photoOk": true
     },
     {
       "id": "qatar",
@@ -1334,9 +1334,9 @@
       "population": 2800000,
       "foundingYear": 1962,
       "region": "América Central",
-      "photo": "/assets/countries/photos/jamaica.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/countries/photos/jamaica.jpg",
+      "photoSource": "wikipedia-en-summary:https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Flag_of_Jamaica.svg/330px-Flag_of_Jamaica.svg.png",
+      "photoOk": true
     },
     {
       "id": "albania",
@@ -1356,9 +1356,9 @@
       "population": 2600000,
       "foundingYear": 1990,
       "region": "África",
-      "photo": "/assets/countries/photos/namibia.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/countries/photos/namibia.jpg",
+      "photoSource": "wikipedia-en-summary:https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Flag_of_Namibia.svg/330px-Flag_of_Namibia.svg.png",
+      "photoOk": true
     },
     {
       "id": "botsuana",
@@ -1367,9 +1367,9 @@
       "population": 2400000,
       "foundingYear": 1966,
       "region": "África",
-      "photo": "/assets/countries/photos/botsuana.svg",
-      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Flag_of_Botswana.svg/330px-Flag_of_Botswana.svg.png",
-      "photoOk": false
+      "photo": "/assets/countries/photos/botsuana.jpg",
+      "photoSource": "commons-flag:https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Flag_of_Botswana.svg/960px-Flag_of_Botswana.svg.png",
+      "photoOk": true
     },
     {
       "id": "eslovenia",
@@ -1389,9 +1389,9 @@
       "population": 1800000,
       "foundingYear": 1991,
       "region": "Europa",
-      "photo": "/assets/countries/photos/letonia.svg",
-      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Flag_of_Latvia.svg/330px-Flag_of_Latvia.svg.png",
-      "photoOk": false
+      "photo": "/assets/countries/photos/letonia.jpg",
+      "photoSource": "commons-flag:https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Flag_of_Latvia.svg/960px-Flag_of_Latvia.svg.png",
+      "photoOk": true
     },
     {
       "id": "bahrein",
@@ -1411,9 +1411,9 @@
       "population": 1300000,
       "foundingYear": 1991,
       "region": "Europa",
-      "photo": "/assets/countries/photos/estonia.svg",
-      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Flag_of_Estonia.svg/330px-Flag_of_Estonia.svg.png",
-      "photoOk": false
+      "photo": "/assets/countries/photos/estonia.jpg",
+      "photoSource": "commons-flag:https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Flag_of_Estonia.svg/960px-Flag_of_Estonia.svg.png",
+      "photoOk": true
     },
     {
       "id": "trinidad-e-tobago",
@@ -1422,9 +1422,9 @@
       "population": 1500000,
       "foundingYear": 1962,
       "region": "América Central",
-      "photo": "/assets/countries/photos/trinidad-e-tobago.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/countries/photos/trinidad-e-tobago.jpg",
+      "photoSource": "commons-flag:https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Flag_of_Trinidad_and_Tobago.svg/960px-Flag_of_Trinidad_and_Tobago.svg.png",
+      "photoOk": true
     },
     {
       "id": "chipre",
@@ -1433,9 +1433,9 @@
       "population": 1300000,
       "foundingYear": 1960,
       "region": "Europa",
-      "photo": "/assets/countries/photos/chipre.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/countries/photos/chipre.jpg",
+      "photoSource": "commons-flag:https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Flag_of_Cyprus.svg/960px-Flag_of_Cyprus.svg.png",
+      "photoOk": true
     },
     {
       "id": "mauricio",
@@ -1444,9 +1444,9 @@
       "population": 1300000,
       "foundingYear": 1968,
       "region": "África",
-      "photo": "/assets/countries/photos/mauricio.svg",
-      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Flag_of_Mauritius.svg/330px-Flag_of_Mauritius.svg.png",
-      "photoOk": false
+      "photo": "/assets/countries/photos/mauricio.jpg",
+      "photoSource": "commons-flag:https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Flag_of_Mauritius.svg/960px-Flag_of_Mauritius.svg.png",
+      "photoOk": true
     },
     {
       "id": "luxemburgo",
@@ -1455,9 +1455,9 @@
       "population": 660000,
       "foundingYear": 1839,
       "region": "Europa",
-      "photo": "/assets/countries/photos/luxemburgo.svg",
-      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Flag_of_Luxembourg.svg/330px-Flag_of_Luxembourg.svg.png",
-      "photoOk": false
+      "photo": "/assets/countries/photos/luxemburgo.jpg",
+      "photoSource": "commons-flag:https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Flag_of_Luxembourg.svg/960px-Flag_of_Luxembourg.svg.png",
+      "photoOk": true
     },
     {
       "id": "malta",
@@ -1466,9 +1466,9 @@
       "population": 540000,
       "foundingYear": 1964,
       "region": "Europa",
-      "photo": "/assets/countries/photos/malta.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/countries/photos/malta.jpg",
+      "photoSource": "commons-flag:https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Flag_of_Malta.svg/960px-Flag_of_Malta.svg.png",
+      "photoOk": true
     },
     {
       "id": "islandia",
@@ -1477,9 +1477,9 @@
       "population": 390000,
       "foundingYear": 1944,
       "region": "Europa",
-      "photo": "/assets/countries/photos/islandia.svg",
-      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Flag_of_Iceland.svg/330px-Flag_of_Iceland.svg.png",
-      "photoOk": false
+      "photo": "/assets/countries/photos/islandia.jpg",
+      "photoSource": "commons-flag:https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Flag_of_Iceland.svg/960px-Flag_of_Iceland.svg.png",
+      "photoOk": true
     },
     {
       "id": "belize",
@@ -1499,9 +1499,9 @@
       "population": 280000,
       "foundingYear": 1966,
       "region": "América Central",
-      "photo": "/assets/countries/photos/barbados.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/countries/photos/barbados.jpg",
+      "photoSource": "commons-flag:https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Flag_of_Barbados.svg/960px-Flag_of_Barbados.svg.png",
+      "photoOk": true
     },
     {
       "id": "monaco",
@@ -1510,9 +1510,9 @@
       "population": 39000,
       "foundingYear": 1297,
       "region": "Europa",
-      "photo": "/assets/countries/photos/monaco.svg",
-      "photoSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Flag_of_Monaco.svg/330px-Flag_of_Monaco.svg.png",
-      "photoOk": false
+      "photo": "/assets/countries/photos/monaco.jpg",
+      "photoSource": "commons-flag:https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Flag_of_Monaco.svg/960px-Flag_of_Monaco.svg.png",
+      "photoOk": true
     },
     {
       "id": "vaticano",
@@ -1521,9 +1521,9 @@
       "population": 800,
       "foundingYear": 1929,
       "region": "Europa",
-      "photo": "/assets/countries/photos/vaticano.svg",
-      "photoSource": null,
-      "photoOk": false
+      "photo": "/assets/countries/photos/vaticano.jpg",
+      "photoSource": "commons-flag:https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Flag_of_Vatican_City_%282023%E2%80%93present%29.svg/960px-Flag_of_Vatican_City_%282023%E2%80%93present%29.svg.png",
+      "photoOk": true
     }
   ]
 }

@@ -35,15 +35,15 @@ def fetch_thumbnail(title: str, lang: str = "en") -> str | None:
         + urllib.parse.quote(title)
     )
     payload: dict | None = None
-    for attempt in range(3):
+    for attempt in range(4):
         req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
         try:
             with urllib.request.urlopen(req, timeout=20) as resp:
                 payload = json.loads(resp.read().decode("utf-8"))
             break
         except urllib.error.HTTPError as err:
-            if err.code == 429 and attempt < 2:
-                time.sleep(2.0 * (attempt + 1))
+            if err.code == 429 and attempt < 3:
+                time.sleep(8.0 * (attempt + 1))
                 continue
             return None
         except (urllib.error.URLError, TimeoutError, json.JSONDecodeError):
@@ -79,7 +79,17 @@ def download_photo(url: str, dest: Path) -> bool:
 
 
 def is_usable_jpg(path: Path) -> bool:
-    return path.exists() and path.stat().st_size > MIN_JPG_BYTES
+    """True for a local raster large enough to be a real photo or a flat flag."""
+    if not path.exists():
+        return False
+    size = path.stat().st_size
+    if size > MIN_JPG_BYTES:
+        return True
+    # Simple national flags compress under 1 KB even at 960px.
+    if size < 300:
+        return False
+    head = path.read_bytes()[:8]
+    return head.startswith(b"\x89PNG\r\n\x1a\n") or head.startswith(b"\xff\xd8\xff")
 
 
 def write_placeholder(

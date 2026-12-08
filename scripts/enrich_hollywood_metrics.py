@@ -12,8 +12,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 
-# name -> (heightCm, firstFilmYear)
-ACTOR_METRICS: dict[str, tuple[int, int]] = {
+# name -> (heightCm, firstFilmYear); either value may be missing
+ACTOR_METRICS: dict[str, tuple[int | None, int | None]] = {
     "Tom Hanks": (183, 1980),
     "Leonardo DiCaprio": (183, 1991),
     "Denzel Washington": (185, 1981),
@@ -114,9 +114,37 @@ ACTOR_METRICS: dict[str, tuple[int, int]] = {
     "Tom Holland": (173, 2012),
     "Austin Butler": (178, 2012),
     "Barry Keoghan": (173, 2016),
+    "Cillian Murphy": (175, 2001),
+    "Glen Powell": (183, 2003),
+    "Jacob Elordi": (196, 2018),
+    "Paul Mescal": (180, 2021),
+    "Jeremy Allen White": (175, None),
+    "Henry Cavill": (185, 2002),
+    "Jason Momoa": (193, 2004),
+    "Zachary Levi": (180, 2006),
+    "Antônio Fagundes": (181, None),
+    "Renato Aragão": (163, None),
+    "Tarcísio Meira": (181, None),
+    "Tony Ramos": (171, None),
+    "Alexandre Borges": (185, None),
+    "Leandro Hassum": (180, None),
+    "Marcos Palmeira": (177, None),
+    "Mateus Solano": (190, None),
+    "Matheus Nachtergaele": (163, None),
+    "Murilo Benício": (176, None),
+    "Pedro Cardoso": (173, None),
+    "Selton Mello": (181, None),
+    "Vladimir Brichta": (182, None),
+    "Bruno Gagliasso": (170, None),
+    "Caio Blat": (170, None),
+    "Chay Suede": (178, None),
+    "Daniel de Oliveira": (174, None),
+    "Gabriel Leone": (178, None),
+    "Irandhir Santos": (181, None),
+    "Reynaldo Gianecchini": (186, None),
 }
 
-ACTRESS_METRICS: dict[str, tuple[int, int]] = {
+ACTRESS_METRICS: dict[str, tuple[int | None, int | None]] = {
     "Meryl Streep": (168, 1977),
     "Scarlett Johansson": (160, 1994),
     "Jennifer Lawrence": (175, 2008),
@@ -217,10 +245,16 @@ ACTRESS_METRICS: dict[str, tuple[int, int]] = {
     "Eiza González": (173, 2013),
     "Daisy Ridley": (170, 2015),
     "Felicity Jones": (160, 2007),
+    "Karen Gillan": (180, 2008),
+    "Hayley Atwell": (170, 2007),
+    "Jennifer Connelly": (170, 1984),
+    "Rachel Weisz": (168, 1994),
+    "Helena Bonham Carter": (157, 1986),
+    "Larissa Manoela": (153, None),
 }
 
 
-def enrich(kind: str, metrics: dict[str, tuple[int, int]]) -> None:
+def enrich(kind: str, metrics: dict[str, tuple[int | None, int | None]]) -> None:
     path = ROOT / "frontend" / "public" / "assets" / kind / f"{kind}.json"
     data = json.loads(path.read_text(encoding="utf-8"))
     items = data[kind]
@@ -233,8 +267,10 @@ def enrich(kind: str, metrics: dict[str, tuple[int, int]]) -> None:
             item["firstFilmYear"] = None
             continue
         height_cm, first_film_year = metrics[name]
-        item["heightCm"] = height_cm
-        item["firstFilmYear"] = first_film_year
+        item["heightCm"] = height_cm if isinstance(height_cm, int) and height_cm >= 1 else None
+        item["firstFilmYear"] = (
+            first_film_year if isinstance(first_film_year, int) and first_film_year > 0 else None
+        )
     data[kind] = items
     path.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     ok_h = sum(1 for i in items if isinstance(i.get("heightCm"), int) and i["heightCm"] >= 1)
