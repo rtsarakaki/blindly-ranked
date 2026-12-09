@@ -5,6 +5,7 @@ import {
   useMemo,
   useRef,
   useState,
+  useSyncExternalStore,
   type CSSProperties,
 } from "react";
 import Link from "next/link";
@@ -45,7 +46,16 @@ import {
   type SlotCount,
 } from "@/lib/catalog";
 import { CategoryIcon } from "@/components/CategoryIcon";
-import { isMathLevel, mathMixLabel, type MathItem } from "@/lib/math";
+import { isMathLevel, mathLevelLabel, mathMixLabel, type MathItem } from "@/lib/math";
+import {
+  SERVER_LOBBY_SCORES,
+  difficultyFactor,
+  formatScore,
+  formatScoreFactor,
+  lobbyScoreSnapshot,
+  persistMatchScore,
+  subscribeScores,
+} from "@/lib/score";
 import { LegalLink } from "@/components/LegalLink";
 import {
   PLAYER_POSITIONS,
@@ -61,10 +71,20 @@ import {
 type RankingGameProps = {
   /** Playable cards for the open category. The lobby does not receive them. */
   items?: CatalogItem[];
-  /** Photo-ready totals for the lobby rundown. */
-  counts?: Partial<Record<GameCategory, number>>;
   /** When set, the page is that category's URL and setup starts on the challenge. */
   initialCategory?: GameCategory;
+};
+
+type LastAward = {
+  awarded: number;
+  correct: number;
+  slots: number;
+  elapsedSeconds: number;
+  improved: boolean;
+  leafBest: number;
+  categoryScore: number;
+  line: string;
+  factor: number;
 };
 
 function openingCriterion(category: GameCategory | undefined): AnyCriterion {
@@ -197,6 +217,24 @@ function factInitial(name: string): string {
   return first.toLocaleUpperCase("pt-BR");
 }
 
+function serverLobbyScores(): Record<GameCategory, number> {
+  return SERVER_LOBBY_SCORES;
+}
+
+function awardLine(
+  category: GameCategory,
+  criterion: AnyCriterion,
+  position: PositionFilter | null,
+): string {
+  if (category === "football") {
+    return `${formatCriterionLabel(category, criterion)} · ${formatFilterLabel(position ?? "ALL")}`;
+  }
+  if (category === "math" && isMathLevel(criterion)) {
+    return mathLevelLabel(criterion);
+  }
+  return formatCriterionLabel(category, criterion);
+}
+
 function itemSubtitle(
   item: CatalogItem,
   category: GameCategory,
@@ -209,7 +247,6 @@ function itemSubtitle(
 
 export function RankingGame({
   items = [],
-  counts,
   initialCategory,
 }: RankingGameProps) {
   const router = useRouter();
@@ -233,7 +270,13 @@ export function RankingGame({
   const [setupError, setSetupError] = useState<string | null>(null);
   const [revealCount, setRevealCount] = useState(0);
   const [celebrationActive, setCelebrationActive] = useState(false);
+  const [lastAward, setLastAward] = useState<LastAward | null>(null);
   const [secondsLeft, setSecondsLeft] = useState<number | null>(null);
+  const categoryScores = useSyncExternalStore(
+    subscribeScores,
+    lobbyScoreSnapshot,
+    serverLobbyScores,
+  );
   const [timeExpired, setTimeExpired] = useState(false);
   const fillDeadlineRef = useRef<number | null>(null);
 
@@ -534,6 +577,7 @@ export function RankingGame({
 
     const limit = fillLimitFor(slotCountChoice, category, criterion);
     fillDeadlineRef.current = Date.now() + limit * 1000;
+    setLastAward(null);
     setSecondsLeft(limit);
     setTimeExpired(false);
     setDeck(drawn);
@@ -629,6 +673,32 @@ export function RankingGame({
       setMessage(`Preencha os ${slotCount} slots antes de confirmar.`);
       return;
     }
+    const limit = fillLimitFor(slotCount, category, criterion);
+    const elapsed = secondsLeft === null ? limit : limit - secondsLeft;
+    const correct = getSlotCorrectness(placedItems, category, criterion).filter(
+      Boolean,
+    ).length;
+    const position = category === "football" ? effectiveFilter : null;
+    const recorded = persistMatchScore({
+      category,
+      criterion,
+      position,
+      correct,
+      slots: slotCount,
+      elapsedSeconds: elapsed,
+      limitSeconds: limit,
+    });
+    setLastAward({
+      awarded: recorded.awarded,
+      correct: recorded.correct,
+      slots: recorded.slots,
+      elapsedSeconds: recorded.elapsedSeconds,
+      improved: recorded.improved,
+      leafBest: recorded.leafBest,
+      categoryScore: recorded.categoryScore,
+      line: awardLine(category, criterion, position),
+      factor: difficultyFactor(category, criterion),
+    });
     setSelectedId(null);
     setMessage(null);
     setRevealCount(0);
@@ -700,7 +770,7 @@ export function RankingGame({
                   <p className="running-group-label">{group.label}</p>
                   {group.rows.map(({ id, index }) => {
                     const item = CATEGORY_META[id];
-                    const ready = counts?.[id] ?? 0;
+                    const score = categoryScores[id] ?? 0;
                     return (
                       <Link
                         key={id}
@@ -719,10 +789,8 @@ export function RankingGame({
                           <small>{item.tagline}</small>
                         </span>
                         <span className="running-count">
-                          {ready}
-                          <span className="running-count-label">
-                            {item.countLabel}
-                          </span>
+                          {formatScore(score)}
+                          <span className="running-count-label">pontos</span>
                         </span>
                       </Link>
                     );
@@ -1215,6 +1283,33 @@ export function RankingGame({
                   ? "Ordem perfeita"
                   : "Quase — ordem errada"}
             </h2>
+            {lastAward ? (
+              <>
+                <p className="finish-score">
+                  <strong>{formatScore(lastAward.awarded)}</strong>
+                  <small>
+                    {lastAward.improved
+                      ? "novo recorde desta linha"
+                      : "não substitui o recorde"}
+                  </small>
+                </p>
+                <p className="finish-score-note">
+                  {lastAward.line}
+                  {" · "}
+                  {lastAward.correct} de {lastAward.slots} no lugar
+                  {" · "}
+                  {formatClockSeconds(lastAward.elapsedSeconds)}
+                  {lastAward.factor > 1
+                    ? ` · dificuldade ×${formatScoreFactor(lastAward.factor)}`
+                    : ""}
+                  {lastAward.improved
+                    ? ""
+                    : ` · recorde ${formatScore(lastAward.leafBest)}`}
+                  {" · "}
+                  média dos recordes {formatScore(lastAward.categoryScore)}
+                </p>
+              </>
+            ) : null}
             <p>
               {rankingCorrect
                 ? category === "math"

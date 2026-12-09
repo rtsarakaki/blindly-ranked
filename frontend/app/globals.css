@@ -2241,6 +2241,38 @@ a,
   justify-items: start;
 }
 
+.finish-score {
+  display: grid;
+  justify-items: start;
+  margin: 0;
+  line-height: 0.8;
+}
+
+.finish-score strong {
+  font-family: var(--font-bebas), "Arial Narrow", sans-serif;
+  font-size: clamp(3.4rem, 10vw, 5.6rem);
+  font-weight: 400;
+  letter-spacing: 0.02em;
+  color: var(--foreground);
+}
+
+.finish-score small {
+  margin-top: 0.35rem;
+  font-family: var(--font-body);
+  font-size: 0.72rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+}
+
+.finish-score-note {
+  margin: 0;
+  max-width: 36rem;
+  color: var(--ink-soft);
+  font-size: 0.92rem;
+  line-height: 1.35;
+}
+
 .finish-card.success {
   background: transparent;
   border-left-color: var(--verdict-right);
@@ -3145,11 +3177,29 @@ a,
     white-space: normal;
   }
 
-  .phase-playing.game-shell:not([data-category="math"]):not([data-category="facts"]):not([data-category="rulers"]) .carousel-rail.tray-grid > .tray-card strong {
+  .phase-playing.game-shell:not([data-category="math"]):not([data-category="facts"]):not([data-category="rulers"]):not([data-category="films"]) .carousel-rail.tray-grid > .tray-card strong {
     display: -webkit-box;
     -webkit-line-clamp: 2;
     -webkit-box-orient: vertical;
     overflow: hidden;
+  }
+
+  .phase-playing.game-shell[data-category="films"] .carousel-rail.tray-grid {
+    align-items: start;
+    overflow-y: visible;
+  }
+
+  .phase-playing.game-shell[data-category="films"] .carousel-rail.tray-grid > .tray-card {
+    height: auto;
+    align-self: start;
+  }
+
+  .phase-playing.game-shell[data-category="films"] .carousel-rail.tray-grid > .tray-card strong {
+    display: block;
+    -webkit-line-clamp: unset;
+    overflow: visible;
+    white-space: normal;
+    overflow-wrap: break-word;
   }
 
   .phase-playing .carousel-rail.tray-grid > .tray-card small {

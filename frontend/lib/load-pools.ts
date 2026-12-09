@@ -1,6 +1,4 @@
 import {
-  GAME_CATEGORIES,
-  photoReadyCount,
   type BandItem,
   type CatalogItem,
   type ClubItem,
@@ -34,8 +32,6 @@ type InventionsDataset = { inventions: InventionItem[] };
 type FactsDataset = { facts: FactItem[] };
 type RulersDataset = { rulers: RulerItem[] };
 type MathDataset = { problems: MathItem[] };
-
-export type LobbyCounts = Record<GameCategory, number>;
 
 /** One universe. Dynamic import so a category page does not embed the others. */
 export async function loadCategory(
@@ -130,15 +126,4 @@ export async function loadCategory(
       return data.problems ?? [];
     }
   }
-}
-
-/** Lobby only needs how many playable cards each universe has. */
-export async function loadLobbyCounts(): Promise<LobbyCounts> {
-  const pairs = await Promise.all(
-    GAME_CATEGORIES.map(async (id) => {
-      const items = await loadCategory(id);
-      return [id, photoReadyCount(items)] as const;
-    }),
-  );
-  return Object.fromEntries(pairs) as LobbyCounts;
 }

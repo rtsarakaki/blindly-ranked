@@ -1,14 +1,14 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 
-const UPDATED = "8 de dezembro de 2026";
+const UPDATED = "9 de dezembro de 2026";
 const CONTACT = "rtsarakaki@gmail.com";
 const SITE = "https://blindly-ranked.ricardoarakaki.com/";
 
 export const metadata: Metadata = {
   title: "Política de privacidade",
   description:
-    "Como o Blindly Ranked trata acesso, clipes do YouTube, medição de audiência e anúncios.",
+    "Como o Blindly Ranked trata acesso, o placar salvo no navegador, clipes do YouTube, medição de audiência e anúncios.",
   alternates: { canonical: "/privacidade" },
 };
 
@@ -44,10 +44,20 @@ export default function PrivacyPage() {
 
         <h2>O que a partida guarda</h2>
         <p>
-          Não há cadastro, login nem perfil. Categoria, ordem dos cards e
-          resultado ficam só na memória do navegador e somem ao recarregar ou
-          fechar a aba. O jogo não envia essa partida para um servidor próprio
-          e não grava cookie para lembrar de você.
+          Não há cadastro, login nem perfil. A rodada em andamento — categoria,
+          ordem dos cards e o resultado da vez — fica só na memória do
+          navegador e some ao recarregar ou fechar a aba.
+        </p>
+        <p>
+          O recorde de cada item fica neste navegador, no armazenamento local
+          (localStorage). Para cada métrica já jogada e, no futebol, para cada
+          posição, o site guarda só a maior nota: pontos, acertos, tamanho do
+          ranking e tempo daquela tentativa. Uma partida menor não soma nem
+          substitui esse recorde. A média da categoria no menu é a média
+          desses recordes, não a soma das partidas. Esse placar não é enviado
+          a um servidor próprio e não identifica quem está jogando. Apagar os
+          dados do site neste navegador zera o placar. O jogo não grava cookie
+          para lembrar de você.
         </p>
 
         <h2>Hospedagem</h2>
@@ -120,9 +130,10 @@ export default function PrivacyPage() {
 
         <h2>Cookies</h2>
         <p>
-          O jogo não grava cookie próprio. Cookies de terceiros podem aparecer
-          no player do YouTube e, quando a medição e os anúncios estiverem
-          ativos, nos serviços do Google descritos acima.
+          O jogo não grava cookie próprio. O placar descrito acima fica no
+          armazenamento local, não em cookie. Cookies de terceiros podem
+          aparecer no player do YouTube e, quando a medição e os anúncios
+          estiverem ativos, nos serviços do Google descritos acima.
         </p>
 
         <h2>Por que esses dados são tratados</h2>
@@ -130,6 +141,11 @@ export default function PrivacyPage() {
           <li>
             Manter o site no ar e seguro: legítimo interesse, pelos registros
             de hospedagem.
+          </li>
+          <li>
+            Mostrar de novo o recorde neste navegador: o armazenamento local
+            só existe para a média dos recordes continuar no menu. O dado não
+            sai do aparelho.
           </li>
           <li>
             Mostrar o clipe que você abriu: o player do YouTube só carrega
@@ -152,10 +168,12 @@ export default function PrivacyPage() {
 
         <h2>Por quanto tempo</h2>
         <p>
-          A partida acaba com a aba. Não há base de usuários neste site. Os
-          registros de acesso ficam pelo prazo que a Vercel aplica à
-          hospedagem. Dados no Google seguem os prazos da conta Analytics e do
-          AdSense, quando esses serviços estiverem ligados.
+          A rodada em andamento acaba com a aba. O recorde permanece no
+          armazenamento local deste navegador até você limpar os dados do
+          site. Não há base de usuários neste site. Os registros de acesso
+          ficam pelo prazo que a Vercel aplica à hospedagem. Dados no Google
+          seguem os prazos da conta Analytics e do AdSense, quando esses
+          serviços estiverem ligados.
         </p>
 
         <h2>Seus direitos</h2>
@@ -163,7 +181,8 @@ export default function PrivacyPage() {
           Você pode pedir confirmação de tratamento, acesso, correção,
           anonimização, eliminação, informação sobre com quem os dados foram
           compartilhados e revisão de decisão automatizada. Este jogo não toma
-          decisão automatizada sobre você. Escreva para{" "}
+          decisão automatizada sobre você. O recorde só existe neste
+          navegador: limpar os dados do site apaga a única cópia. Escreva para{" "}
           <a href={`mailto:${CONTACT}`}>{CONTACT}</a>. Você também pode
           apresentar reclamação à Autoridade Nacional de Proteção de Dados
           (ANPD).
