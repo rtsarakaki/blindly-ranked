@@ -2672,6 +2672,456 @@
       "kind": "power",
       "photo": "",
       "photoOk": true
+    },
+    {
+      "id": "math-298",
+      "name": "2 → 10 | 5 → ?",
+      "answer": 25,
+      "tier": "easy",
+      "kind": "expression",
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "math-299",
+      "name": "3 → 15 | 7 → ?",
+      "answer": 35,
+      "tier": "easy",
+      "kind": "expression",
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "math-300",
+      "name": "4 → 12 | 9 → ?",
+      "answer": 27,
+      "tier": "easy",
+      "kind": "expression",
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "math-301",
+      "name": "5 → 20 | 8 → ?",
+      "answer": 32,
+      "tier": "easy",
+      "kind": "expression",
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "math-302",
+      "name": "2 → 14 | 6 → ?",
+      "answer": 42,
+      "tier": "easy",
+      "kind": "expression",
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "math-303",
+      "name": "3 → 21 | 5 → ?",
+      "answer": 35,
+      "tier": "easy",
+      "kind": "expression",
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "math-304",
+      "name": "4 → 16 | 7 → ?",
+      "answer": 28,
+      "tier": "easy",
+      "kind": "expression",
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "math-305",
+      "name": "6 → 18 | 10 → ?",
+      "answer": 30,
+      "tier": "easy",
+      "kind": "expression",
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "math-306",
+      "name": "2 → 8 | 7 → ?",
+      "answer": 28,
+      "tier": "easy",
+      "kind": "expression",
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "math-307",
+      "name": "5 → 15 | 9 → ?",
+      "answer": 27,
+      "tier": "easy",
+      "kind": "expression",
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "math-308",
+      "name": "3 → 18 | 8 → ?",
+      "answer": 48,
+      "tier": "easy",
+      "kind": "expression",
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "math-309",
+      "name": "4 → 24 | 7 → ?",
+      "answer": 42,
+      "tier": "easy",
+      "kind": "expression",
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "math-310",
+      "name": "6 → 30 | 11 → ?",
+      "answer": 55,
+      "tier": "easy",
+      "kind": "expression",
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "math-311",
+      "name": "2 → 16 | 5 → ?",
+      "answer": 40,
+      "tier": "easy",
+      "kind": "expression",
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "math-312",
+      "name": "3 → 12 | 9 → ?",
+      "answer": 36,
+      "tier": "easy",
+      "kind": "expression",
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "math-313",
+      "name": "7 → 21 | 12 → ?",
+      "answer": 36,
+      "tier": "easy",
+      "kind": "expression",
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "math-314",
+      "name": "5 → 35 | 8 → ?",
+      "answer": 56,
+      "tier": "easy",
+      "kind": "expression",
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "math-315",
+      "name": "4 → 20 | 9 → ?",
+      "answer": 45,
+      "tier": "easy",
+      "kind": "expression",
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "math-316",
+      "name": "8 → 24 | 15 → ?",
+      "answer": 45,
+      "tier": "easy",
+      "kind": "expression",
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "math-317",
+      "name": "6 → 48 | 10 → ?",
+      "answer": 80,
+      "tier": "easy",
+      "kind": "expression",
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "math-318",
+      "name": "10 → 50 | 18 → ?",
+      "answer": 90,
+      "tier": "medium",
+      "kind": "expression",
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "math-319",
+      "name": "12 → 60 | 20 → ?",
+      "answer": 100,
+      "tier": "medium",
+      "kind": "expression",
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "math-320",
+      "name": "15 → 75 | 24 → ?",
+      "answer": 120,
+      "tier": "medium",
+      "kind": "expression",
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "math-321",
+      "name": "8 → 48 | 15 → ?",
+      "answer": 90,
+      "tier": "medium",
+      "kind": "expression",
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "math-322",
+      "name": "14 → 70 | 22 → ?",
+      "answer": 110,
+      "tier": "medium",
+      "kind": "expression",
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "math-323",
+      "name": "18 → 90 | 30 → ?",
+      "answer": 150,
+      "tier": "medium",
+      "kind": "expression",
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "math-324",
+      "name": "20 → 100 | 35 → ?",
+      "answer": 175,
+      "tier": "medium",
+      "kind": "expression",
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "math-325",
+      "name": "16 → 80 | 28 → ?",
+      "answer": 140,
+      "tier": "medium",
+      "kind": "expression",
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "math-326",
+      "name": "25 → 125 | 40 → ?",
+      "answer": 200,
+      "tier": "medium",
+      "kind": "expression",
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "math-327",
+      "name": "22 → 110 | 36 → ?",
+      "answer": 180,
+      "tier": "medium",
+      "kind": "expression",
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "math-328",
+      "name": "30 → 150 | 48 → ?",
+      "answer": 240,
+      "tier": "medium",
+      "kind": "expression",
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "math-329",
+      "name": "24 → 120 | 42 → ?",
+      "answer": 210,
+      "tier": "medium",
+      "kind": "expression",
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "math-330",
+      "name": "28 → 140 | 45 → ?",
+      "answer": 225,
+      "tier": "medium",
+      "kind": "expression",
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "math-331",
+      "name": "32 → 160 | 50 → ?",
+      "answer": 250,
+      "tier": "medium",
+      "kind": "expression",
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "math-332",
+      "name": "36 → 180 | 55 → ?",
+      "answer": 275,
+      "tier": "medium",
+      "kind": "expression",
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "math-333",
+      "name": "40 → 200 | 64 → ?",
+      "answer": 320,
+      "tier": "hard",
+      "kind": "expression",
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "math-334",
+      "name": "45 → 225 | 72 → ?",
+      "answer": 360,
+      "tier": "hard",
+      "kind": "expression",
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "math-335",
+      "name": "50 → 250 | 80 → ?",
+      "answer": 400,
+      "tier": "hard",
+      "kind": "expression",
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "math-336",
+      "name": "48 → 240 | 75 → ?",
+      "answer": 375,
+      "tier": "hard",
+      "kind": "expression",
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "math-337",
+      "name": "54 → 270 | 84 → ?",
+      "answer": 420,
+      "tier": "hard",
+      "kind": "expression",
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "math-338",
+      "name": "60 → 300 | 96 → ?",
+      "answer": 480,
+      "tier": "hard",
+      "kind": "expression",
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "math-339",
+      "name": "64 → 320 | 100 → ?",
+      "answer": 500,
+      "tier": "hard",
+      "kind": "expression",
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "math-340",
+      "name": "70 → 350 | 108 → ?",
+      "answer": 540,
+      "tier": "hard",
+      "kind": "expression",
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "math-341",
+      "name": "75 → 375 | 120 → ?",
+      "answer": 600,
+      "tier": "hard",
+      "kind": "expression",
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "math-342",
+      "name": "80 → 400 | 128 → ?",
+      "answer": 640,
+      "tier": "hard",
+      "kind": "expression",
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "math-343",
+      "name": "84 → 420 | 135 → ?",
+      "answer": 675,
+      "tier": "hard",
+      "kind": "expression",
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "math-344",
+      "name": "90 → 450 | 144 → ?",
+      "answer": 720,
+      "tier": "hard",
+      "kind": "expression",
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "math-345",
+      "name": "96 → 480 | 150 → ?",
+      "answer": 750,
+      "tier": "hard",
+      "kind": "expression",
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "math-346",
+      "name": "100 → 500 | 160 → ?",
+      "answer": 800,
+      "tier": "hard",
+      "kind": "expression",
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "math-347",
+      "name": "110 → 550 | 176 → ?",
+      "answer": 880,
+      "tier": "hard",
+      "kind": "expression",
+      "photo": "",
+      "photoOk": true
     }
   ]
 }
