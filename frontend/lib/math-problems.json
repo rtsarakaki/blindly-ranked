@@ -2672,6 +2672,456 @@
       "kind": "power",
       "photo": "",
       "photoOk": true
+    },
+    {
+      "id": "math-298",
+      "name": "Se 3 laranjas custam 6 reais, quanto custam 5 laranjas?",
+      "answer": 10,
+      "tier": "easy",
+      "kind": "expression",
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "math-299",
+      "name": "Um carro percorre 120 km em 2 horas. Quanto percorre em 3 horas?",
+      "answer": 180,
+      "tier": "easy",
+      "kind": "expression",
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "math-300",
+      "name": "Se 4 cadernos custam 20 reais, quanto custam 6 cadernos?",
+      "answer": 30,
+      "tier": "easy",
+      "kind": "expression",
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "math-301",
+      "name": "Se 5 kg de arroz custam 25 reais, quanto custam 8 kg?",
+      "answer": 40,
+      "tier": "easy",
+      "kind": "expression",
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "math-302",
+      "name": "Uma torneira enche 60 litros em 4 minutos. Quanto enche em 6 minutos?",
+      "answer": 90,
+      "tier": "easy",
+      "kind": "expression",
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "math-303",
+      "name": "Se 2 metros de tecido custam 18 reais, quanto custam 5 metros?",
+      "answer": 45,
+      "tier": "easy",
+      "kind": "expression",
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "math-304",
+      "name": "Uma máquina produz 150 peças em 3 horas. Quantas produz em 5 horas?",
+      "answer": 250,
+      "tier": "easy",
+      "kind": "expression",
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "math-305",
+      "name": "Se 6 canetas custam 24 reais, quanto custam 10 canetas?",
+      "answer": 40,
+      "tier": "easy",
+      "kind": "expression",
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "math-306",
+      "name": "Um atleta corre 400 metros em 50 segundos. Quanto corre em 75 segundos?",
+      "answer": 600,
+      "tier": "easy",
+      "kind": "expression",
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "math-307",
+      "name": "Se 3 pintores pintam 90 m² em um dia, quantos m² pintam 5 pintores?",
+      "answer": 150,
+      "tier": "easy",
+      "kind": "expression",
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "math-308",
+      "name": "Se 4 operários constroem 12 m de muro por dia, quantos m constroem 7 operários?",
+      "answer": 21,
+      "tier": "easy",
+      "kind": "expression",
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "math-309",
+      "name": "Uma receita para 4 pessoas usa 200 g de açúcar. Quanto usa para 10 pessoas?",
+      "answer": 500,
+      "tier": "easy",
+      "kind": "expression",
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "math-310",
+      "name": "Se 5 litros de tinta pintam 30 m², quantos m² pintam 12 litros?",
+      "answer": 72,
+      "tier": "easy",
+      "kind": "expression",
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "math-311",
+      "name": "Um trem percorre 240 km em 3 horas. Quanto percorre em 7 horas?",
+      "answer": 560,
+      "tier": "easy",
+      "kind": "expression",
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "math-312",
+      "name": "Se 8 professores atendem 160 alunos, quantos alunos atendem 12 professores?",
+      "answer": 240,
+      "tier": "easy",
+      "kind": "expression",
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "math-313",
+      "name": "Uma impressora imprime 120 páginas em 6 minutos. Quantas páginas imprime em 15 minutos?",
+      "answer": 300,
+      "tier": "medium",
+      "kind": "expression",
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "math-314",
+      "name": "Se 12 operários terminam uma obra em 15 dias, quantos dias levam 20 operários?",
+      "answer": 9,
+      "tier": "medium",
+      "kind": "expression",
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "math-315",
+      "name": "Uma torneira enche um tanque de 1200 litros em 8 horas. Quantas horas levam 3 torneiras?",
+      "answer": 3,
+      "tier": "medium",
+      "kind": "expression",
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "math-316",
+      "name": "Se 6 máquinas produzem 2400 peças em 4 horas, quantas peças produzem 9 máquinas em 6 horas?",
+      "answer": 5400,
+      "tier": "medium",
+      "kind": "expression",
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "math-317",
+      "name": "Se 15 kg de café custam 180 reais, quanto custam 25 kg?",
+      "answer": 300,
+      "tier": "medium",
+      "kind": "expression",
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "math-318",
+      "name": "Um veículo gasta 48 litros em 600 km. Quantos litros gasta em 1000 km?",
+      "answer": 80,
+      "tier": "medium",
+      "kind": "expression",
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "math-319",
+      "name": "Se 8 pedreiros levam 12 dias, quantos dias levam 6 pedreiros?",
+      "answer": 16,
+      "tier": "medium",
+      "kind": "expression",
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "math-320",
+      "name": "Uma equipe de 5 pessoas faz 300 caixas em 6 horas. Quantas caixas fazem 8 pessoas em 9 horas?",
+      "answer": 720,
+      "tier": "medium",
+      "kind": "expression",
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "math-321",
+      "name": "Se 20 m de corda pesam 800 g, quanto pesam 35 m?",
+      "answer": 1400,
+      "tier": "medium",
+      "kind": "expression",
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "math-322",
+      "name": "Uma bomba retira 3000 litros em 5 horas. Quanto tempo levam 2 bombas para retirar 7200 litros?",
+      "answer": 6,
+      "tier": "medium",
+      "kind": "expression",
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "math-323",
+      "name": "Se 7 livros ocupam 28 cm na estante, quantos cm ocupam 20 livros?",
+      "answer": 80,
+      "tier": "medium",
+      "kind": "expression",
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "math-324",
+      "name": "Um grupo de 4 pessoas consome 36 kg de alimentos em 9 dias. Quanto consome um grupo de 7 pessoas em 12 dias?",
+      "answer": 84,
+      "tier": "medium",
+      "kind": "expression",
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "math-325",
+      "name": "Se 18 metros de arame custam 54 reais, quanto custam 30 metros?",
+      "answer": 90,
+      "tier": "medium",
+      "kind": "expression",
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "math-326",
+      "name": "Uma fábrica com 10 funcionários produz 500 unidades por dia. Quantas unidades produzem 16 funcionários?",
+      "answer": 800,
+      "tier": "medium",
+      "kind": "expression",
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "math-327",
+      "name": "Se 25 caixas pesam 375 kg, quanto pesam 40 caixas?",
+      "answer": 600,
+      "tier": "medium",
+      "kind": "expression",
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "math-328",
+      "name": "Se 10 máquinas fazem um trabalho em 15 dias trabalhando 6 horas por dia, quantos dias levam 12 máquinas trabalhando 5 horas por dia?",
+      "answer": 15,
+      "tier": "hard",
+      "kind": "expression",
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "math-329",
+      "name": "Uma equipe de 8 operários constrói 240 m de muro em 20 dias de 6 horas. Quantos metros constroem 12 operários em 15 dias de 8 horas?",
+      "answer": 360,
+      "tier": "hard",
+      "kind": "expression",
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "math-330",
+      "name": "Se 15 cavalos comem 300 kg de feno em 10 dias, quanto feno comem 25 cavalos em 18 dias?",
+      "answer": 900,
+      "tier": "hard",
+      "kind": "expression",
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "math-331",
+      "name": "Se 20 operários fazem 500 m² em 12 dias trabalhando 8 horas, quantos m² fazem 30 operários em 10 dias trabalhando 6 horas?",
+      "answer": 563,
+      "tier": "hard",
+      "kind": "expression",
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "math-332",
+      "name": "Uma editora imprime 2400 livros com 6 máquinas em 8 dias. Quantos livros imprime com 9 máquinas em 12 dias?",
+      "answer": 5400,
+      "tier": "hard",
+      "kind": "expression",
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "math-333",
+      "name": "Se 12 bombas esvaziam um reservatório em 4 horas, quantas bombas são necessárias para esvaziar em 3 horas?",
+      "answer": 16,
+      "tier": "hard",
+      "kind": "expression",
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "math-334",
+      "name": "Uma fábrica com 18 funcionários produz 1080 peças em 12 dias de 6 horas. Quantas peças produzem 24 funcionários em 15 dias de 8 horas?",
+      "answer": 2400,
+      "tier": "hard",
+      "kind": "expression",
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "math-335",
+      "name": "Se 25 tratores aram 500 hectares em 10 dias, quantos hectares aram 40 tratores em 16 dias?",
+      "answer": 1280,
+      "tier": "hard",
+      "kind": "expression",
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "math-336",
+      "name": "Se 16 pintores pintam 960 m² em 8 dias trabalhando 5 horas, quantos m² pintam 20 pintores em 12 dias trabalhando 6 horas?",
+      "answer": 1800,
+      "tier": "hard",
+      "kind": "expression",
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "math-337",
+      "name": "Uma construtora com 30 operários termina uma obra em 24 dias de 7 horas. Quantos dias levam 35 operários trabalhando 6 horas?",
+      "answer": 24,
+      "tier": "hard",
+      "kind": "expression",
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "math-338",
+      "name": "Se 14 teares produzem 840 metros de tecido em 6 dias, quantos metros produzem 20 teares em 9 dias?",
+      "answer": 1800,
+      "tier": "hard",
+      "kind": "expression",
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "math-339",
+      "name": "Se 22 máquinas fabricam 1320 unidades em 10 dias de 8 horas, quantas unidades fabricam 30 máquinas em 12 dias de 6 horas?",
+      "answer": 1620,
+      "tier": "hard",
+      "kind": "expression",
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "math-340",
+      "name": "Uma equipe de 9 pessoas colhe 540 kg em 6 dias de 5 horas. Quantos kg colhem 15 pessoas em 8 dias de 6 horas?",
+      "answer": 1440,
+      "tier": "hard",
+      "kind": "expression",
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "math-341",
+      "name": "Se 28 funcionários atendem 1680 clientes em 12 dias, quantos clientes atendem 35 funcionários em 15 dias?",
+      "answer": 2625,
+      "tier": "hard",
+      "kind": "expression",
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "math-342",
+      "name": "Se 5 torneiras enchem 250 litros em 10 minutos, quantos litros enchem 8 torneiras em 15 minutos?",
+      "answer": 600,
+      "tier": "medium",
+      "kind": "expression",
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "math-343",
+      "name": "Uma padaria usa 60 kg de farinha para fazer 400 pães. Quantos kg usa para fazer 700 pães?",
+      "answer": 105,
+      "tier": "medium",
+      "kind": "expression",
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "math-344",
+      "name": "Se 7 vacas produzem 280 litros de leite em 4 dias, quantos litros produzem 12 vacas em 6 dias?",
+      "answer": 720,
+      "tier": "medium",
+      "kind": "expression",
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "math-345",
+      "name": "Se 50 metros de fio custam 125 reais, quanto custam 80 metros?",
+      "answer": 200,
+      "tier": "easy",
+      "kind": "expression",
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "math-346",
+      "name": "Uma escola com 450 alunos consome 900 kg de merenda em 10 dias. Quanto consome uma escola com 600 alunos em 15 dias?",
+      "answer": 1800,
+      "tier": "medium",
+      "kind": "expression",
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "math-347",
+      "name": "Se 11 caminhões transportam 440 toneladas em 8 viagens, quantas toneladas transportam 15 caminhões em 12 viagens?",
+      "answer": 900,
+      "tier": "medium",
+      "kind": "expression",
+      "photo": "",
+      "photoOk": true
     }
   ]
 }
