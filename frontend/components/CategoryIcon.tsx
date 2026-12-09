@@ -339,6 +339,49 @@ export function CategoryIcon({ category, className }: CategoryIconProps) {
     );
   }
 
+  if (category === "rulers") {
+    return (
+      <svg {...common}>
+        <path
+          d="M14 42h36l-2.5 8H16.5L14 42Z"
+          stroke="currentColor"
+          strokeWidth="2.3"
+          strokeLinejoin="round"
+        />
+        <path
+          d="M14 42 18.5 24l8.5 10L32 14l5 20 8.5-10L50 42"
+          stroke="currentColor"
+          strokeWidth="2.3"
+          strokeLinejoin="round"
+          strokeLinecap="round"
+        />
+        <circle cx="18.5" cy="22" r="1.7" fill="currentColor" />
+        <circle cx="32" cy="12.2" r="1.7" fill="currentColor" />
+        <circle cx="45.5" cy="22" r="1.7" fill="currentColor" />
+      </svg>
+    );
+  }
+
+  if (category === "facts") {
+    return (
+      <svg {...common}>
+        <path
+          d="M32 12c-6.2 2.4-12.4 2.4-18.5 0v36c6.1 2.4 12.3 2.4 18.5 0 6.2 2.4 12.4 2.4 18.5 0V12c-6.1 2.4-12.3 2.4-18.5 0Z"
+          stroke="currentColor"
+          strokeWidth="2.3"
+          strokeLinejoin="round"
+        />
+        <path d="M32 14.5v33.5" stroke="currentColor" strokeWidth="2" />
+        <path
+          d="M17.5 22h9M17.5 28.5h9M17.5 35h9M37.5 22h9M37.5 28.5h9M37.5 35h7"
+          stroke="currentColor"
+          strokeWidth="1.8"
+          strokeLinecap="round"
+        />
+      </svg>
+    );
+  }
+
   if (category === "math") {
     return (
       <svg {...common}>

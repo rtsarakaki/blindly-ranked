@@ -9,6 +9,8 @@ import {
   type GameCategory,
   type GameItem,
   type InventionItem,
+  type FactItem,
+  type RulerItem,
   type OlympianItem,
   type PersonItem,
   type SingerItem,
@@ -29,6 +31,8 @@ type OlympiansDataset = { olympians: OlympianItem[] };
 type OlympianWomenDataset = { olympianWomen: OlympianItem[] };
 type GamesDataset = { games: GameItem[] };
 type InventionsDataset = { inventions: InventionItem[] };
+type FactsDataset = { facts: FactItem[] };
+type RulersDataset = { rulers: RulerItem[] };
 type MathDataset = { problems: MathItem[] };
 
 export type LobbyCounts = Record<GameCategory, number>;
@@ -109,6 +113,16 @@ export async function loadCategory(
       const data = (await import("@/public/assets/inventions/inventions.json"))
         .default as InventionsDataset;
       return data.inventions ?? [];
+    }
+    case "facts": {
+      const data = (await import("@/public/assets/facts/facts.json"))
+        .default as FactsDataset;
+      return data.facts ?? [];
+    }
+    case "rulers": {
+      const data = (await import("@/public/assets/rulers/rulers.json"))
+        .default as RulersDataset;
+      return data.rulers ?? [];
     }
     case "math": {
       const data = (await import("@/lib/math-problems.json"))

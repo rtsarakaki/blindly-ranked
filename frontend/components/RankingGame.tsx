@@ -39,6 +39,8 @@ import {
   type CatalogItem,
   type AnimalItem,
   type ElementItem,
+  type FactItem,
+  type RulerItem,
   type GameCategory,
   type SlotCount,
 } from "@/lib/catalog";
@@ -128,7 +130,7 @@ const LOBBY_GROUPS: ReadonlyArray<{
     label: "Conhecimento",
     accent: "#3d9aad",
     mixed: true,
-    ids: ["elements", "math", "animals", "countries", "inventions"],
+    ids: ["elements", "math", "animals", "countries", "inventions", "facts", "rulers"],
   },
   {
     label: "Entretenimento",
@@ -138,10 +140,10 @@ const LOBBY_GROUPS: ReadonlyArray<{
   },
 ];
 
-/** Esportes lines up with Música. Conhecimento is the other three-row block. */
+/** Música fecha a primeira coluna. Entretenimento abre a segunda, acima de Conhecimento. */
 const LOBBY_COLUMN_LABELS = [
-  ["Esportes", "Cinema", "Entretenimento"],
-  ["Música", "Conhecimento"],
+  ["Esportes", "Cinema", "Música"],
+  ["Entretenimento", "Conhecimento"],
 ] as const;
 
 const LOBBY_COLUMNS = LOBBY_COLUMN_LABELS.map((labels) => {
@@ -180,6 +182,19 @@ function isAnimalCard(item: CatalogItem): item is AnimalItem {
 
 function isMathCard(item: CatalogItem): item is MathItem {
   return "answer" in item && "tier" in item && "kind" in item;
+}
+
+function isFactCard(item: CatalogItem): item is FactItem {
+  return "eventYear" in item && "era" in item;
+}
+
+function isRulerCard(item: CatalogItem): item is RulerItem {
+  return "accessionYear" in item && "reignYears" in item && "territory" in item;
+}
+
+function factInitial(name: string): string {
+  const first = Array.from(name.trim())[0] ?? "?";
+  return first.toLocaleUpperCase("pt-BR");
 }
 
 function itemSubtitle(
@@ -553,7 +568,13 @@ export function RankingGame({
     // No selection: clicking a filled slot returns it to the tray.
     if (!selectedId) {
       if (!occupant) {
-        setMessage("Toque um rosto primeiro.");
+        setMessage(
+          category === "facts"
+            ? "Toque um fato primeiro."
+            : category === "rulers"
+              ? "Toque um governante primeiro."
+              : "Toque um rosto primeiro.",
+        );
         return;
       }
       const nextSlots = [...slots];
@@ -866,7 +887,11 @@ export function RankingGame({
           <strong>{formatCriterionObjective(category, criterion)}</strong>
           {category === "math"
             ? `. Top ${slotCount} — resolva cada conta e monte a ordem. O resultado só aparece na revelação.`
-            : `. Top ${slotCount} — veja todos, monte a ordem — números só na revelação.`}
+            : category === "facts"
+              ? `. Top ${slotCount} — leia os fatos e monte a ordem. O ano só aparece na revelação.`
+              : category === "rulers"
+                ? `. Top ${slotCount} — leia nome e território e monte a ordem. Posse e duração só aparecem na revelação.`
+                : `. Top ${slotCount} — veja todos, monte a ordem — números só na revelação.`}
         </p>
         <div className="meta-row">
           <span>{progressLabel}</span>
@@ -961,7 +986,15 @@ export function RankingGame({
               {slot ? (
                 <>
                   {category === "math" && isMathCard(slot) ? null : category ===
-                    "elements" && isElementCard(slot) ? (
+                    "facts" && isFactCard(slot) ? (
+                    <span className="element-cell fact-cell">
+                      {factInitial(slot.name)}
+                    </span>
+                  ) : category === "rulers" && isRulerCard(slot) ? (
+                    <span className="element-cell fact-cell">
+                      {factInitial(slot.name)}
+                    </span>
+                  ) : category === "elements" && isElementCard(slot) ? (
                     <span className="element-cell">{slot.symbol}</span>
                   ) : category === "animals" && isAnimalCard(slot) && !slot.photo ? (
                     <span className="element-cell specimen-cell">{slot.tag}</span>
@@ -975,7 +1008,9 @@ export function RankingGame({
                   <span className="slot-identity">
                     <strong>{displayName(slot)}</strong>
                     {itemSubtitle(slot, category) &&
-                    (category === "football" || category === "math") ? (
+                    (category === "football" ||
+                      category === "math" ||
+                      category === "rulers") ? (
                       <em className="slot-pos">{itemSubtitle(slot, category)}</em>
                     ) : null}
                     {phase !== "reveal" && !timeExpired ? (
@@ -1037,14 +1072,24 @@ export function RankingGame({
               <div className="tray-header">
                 <p className="eyebrow">Bandeja</p>
                 <h2>
-                  {category === "math" ? "As contas da prova" : "Ordenar vendo a lista"}
+                  {category === "math"
+                    ? "As contas da prova"
+                    : category === "facts"
+                      ? "A crônica da rodada"
+                      : category === "rulers"
+                        ? "A corte da rodada"
+                        : "Ordenar vendo a lista"}
                 </h2>
                 <p className="hint">
                   {timeExpired
                     ? "Desafio encerrado."
                     : category === "math"
                       ? "Toque numa conta, depois numa linha. Toque numa linha preenchida para devolver ou reposicionar. O resultado continua oculto."
-                      : "Toque num candidato, depois num slot. Toque num slot preenchido para devolver ou reposicionar. Números continuam ocultos."}
+                      : category === "facts"
+                        ? "Toque num fato, depois numa linha. Toque numa linha preenchida para devolver ou reposicionar. O ano continua oculto."
+                        : category === "rulers"
+                          ? "Toque num governante, depois numa linha. Toque numa linha preenchida para devolver ou reposicionar. Posse e duração continuam ocultas."
+                          : "Toque num candidato, depois num slot. Toque num slot preenchido para devolver ou reposicionar. Números continuam ocultos."}
                 </p>
                 <p className="carousel-hint tray-hint" aria-hidden="true">
                   Deslize a bandeja →
@@ -1066,7 +1111,11 @@ export function RankingGame({
                       ? "Toque um elemento, depois a linha."
                       : category === "animals"
                         ? "Toque uma espécie, depois a linha."
-                        : "Toque um rosto, depois a linha."}
+                        : category === "facts"
+                          ? "Toque um fato, depois a linha."
+                          : category === "rulers"
+                            ? "Toque um governante, depois a linha."
+                            : "Toque um rosto, depois a linha."}
               </p>
               )}
               {tray.length === 0 ? (
@@ -1092,6 +1141,8 @@ export function RankingGame({
                       onClick={() => selectTrayItem(item)}
                     >
                       {category === "math" && isMathCard(item) ? null : category ===
+                        "facts" && isFactCard(item) ? null : category ===
+                        "rulers" && isRulerCard(item) ? null : category ===
                         "elements" && isElementCard(item) ? (
                         <span className="element-cell">{item.symbol}</span>
                       ) : category === "animals" && isAnimalCard(item) && !item.photo ? (
@@ -1168,7 +1219,13 @@ export function RankingGame({
               {rankingCorrect
                 ? category === "math"
                   ? "Você ordenou do menor resultado para o maior."
-                  : category === "elements"
+                  : category === "facts"
+                    ? "Você ordenou do acontecimento mais antigo para o mais recente."
+                    : category === "rulers"
+                      ? criterion === "reignYears"
+                        ? "Você ordenou de quem governou mais tempo para quem governou menos."
+                        : "Você ordenou de quem assumiu antes para quem assumiu depois."
+                      : category === "elements"
                   ? `Você ordenou do menor para o maior ${formatCriterionLabel(category, criterion).toLowerCase()}.`
                   : criterion === "firstFilmYear"
                   ? "Você ordenou de quem estreou antes para quem estreou depois."
@@ -1189,7 +1246,13 @@ export function RankingGame({
                                 : `Você ordenou do maior para o menor em ${formatCriterionLabel(category, criterion).toLowerCase()}.`
                 : category === "math"
                   ? "O 1º deveria ter o menor resultado."
-                  : category === "elements"
+                  : category === "facts"
+                    ? "O 1º deveria ser o acontecimento mais antigo."
+                    : category === "rulers"
+                      ? criterion === "reignYears"
+                        ? "O 1º deveria ser quem governou mais tempo."
+                        : "O 1º deveria ser quem assumiu antes."
+                      : category === "elements"
                   ? `O 1º deveria ter o menor ${formatCriterionLabel(category, criterion).toLowerCase()}.`
                   : criterion === "firstFilmYear"
                   ? "O 1º deveria ser quem estreou antes (menor ano)."

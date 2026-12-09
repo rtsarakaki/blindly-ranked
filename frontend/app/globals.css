@@ -430,6 +430,59 @@ a,
   --signal-color: #c4783a;
 }
 
+/* Crônica — margem de rubrica, pauta de arquivo, lacre só no acento */
+.game-shell[data-category="facts"] {
+  --background: #14110d;
+  --foreground: #f3ead7;
+  --panel: rgba(26, 22, 16, 0.94);
+  --ink-soft: #c4b59a;
+  --line: rgba(184, 67, 47, 0.32);
+  --accent: #b8432f;
+  --accent-soft: rgba(184, 67, 47, 0.14);
+  --warn: #d4654a;
+  --warn-soft: rgba(212, 101, 74, 0.16);
+  --success: #d4b483;
+  --success-soft: rgba(212, 180, 131, 0.16);
+  --font-display: var(--font-bebas), "Arial Narrow", sans-serif;
+  --font-body: var(--font-barlow), "Segoe UI", sans-serif;
+  --atmosphere: linear-gradient(
+      90deg,
+      rgba(184, 67, 47, 0.55) 0 3px,
+      transparent 3px
+    ),
+    repeating-linear-gradient(
+      0deg,
+      transparent 0 27px,
+      rgba(243, 234, 215, 0.07) 27px 28px
+    ),
+    linear-gradient(180deg, #100e0b 0%, #1a1611 100%);
+  --signal-color: #d4b483;
+}
+
+/* Sala do trono — filete de ouro, pedra escura, selo no acento */
+.game-shell[data-category="rulers"] {
+  --background: #12100c;
+  --foreground: #f6f0e2;
+  --panel: rgba(22, 18, 12, 0.94);
+  --ink-soft: #cbbfa6;
+  --line: rgba(214, 178, 94, 0.34);
+  --accent: #d6b25e;
+  --accent-soft: rgba(214, 178, 94, 0.16);
+  --warn: #c45c3e;
+  --warn-soft: rgba(196, 92, 62, 0.16);
+  --success: #e7d7a1;
+  --success-soft: rgba(231, 215, 161, 0.16);
+  --font-display: var(--font-bebas), "Arial Narrow", sans-serif;
+  --font-body: var(--font-barlow), "Segoe UI", sans-serif;
+  --atmosphere: linear-gradient(
+      90deg,
+      rgba(214, 178, 94, 0.72) 0 2px,
+      transparent 2px
+    ),
+    linear-gradient(180deg, #0e0c09 0%, #1a160f 100%);
+  --signal-color: #d6b25e;
+}
+
 /* Lousa — quadro verde, pauta de giz, conta em letra de prova */
 .game-shell[data-category="math"] {
   --background: #163028;
@@ -598,6 +651,8 @@ a,
 .game-shell[data-category="elements"] .game-header h1,
 .game-shell[data-category="animals"] .game-header h1,
 .game-shell[data-category="inventions"] .game-header h1,
+.game-shell[data-category="facts"] .game-header h1,
+.game-shell[data-category="rulers"] .game-header h1,
 .game-shell[data-category="math"] .game-header h1 {
   letter-spacing: 0.02em;
   text-transform: uppercase;
@@ -1657,6 +1712,18 @@ a,
   font-size: calc(var(--tray-photo-size) * 0.36);
 }
 
+.slots-grid .fact-cell {
+  font-family: var(--font-bebas), "Arial Narrow", sans-serif;
+  font-weight: 400;
+  letter-spacing: 0.02em;
+  font-size: calc(var(--slot-photo-size) * 0.55);
+  background: linear-gradient(
+    180deg,
+    color-mix(in srgb, var(--foreground) 14%, #1a140f),
+    #120e0b
+  );
+}
+
 .slots-grid .specimen-cell,
 .tray-card .specimen-cell {
   font-family: var(--font-bebas), "Arial Narrow", sans-serif;
@@ -1877,6 +1944,101 @@ a,
   font-size: 0.72rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
+}
+
+/* Crônica: o fato ocupa a linha; a bandeja é uma lista, não um retrato. */
+.game-shell[data-category="facts"] .slots-grid .rank-slot .slot-identity {
+  flex-wrap: wrap;
+}
+
+.game-shell[data-category="facts"] .slots-grid .rank-slot .slot-identity strong,
+.game-shell[data-category="facts"] .tray-card strong {
+  font-family: var(--font-barlow), "Segoe UI", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0;
+  text-transform: none;
+  white-space: normal;
+  overflow: visible;
+  text-overflow: unset;
+  line-height: 1.28;
+}
+
+.game-shell[data-category="facts"] .slots-grid .rank-slot .slot-identity strong {
+  font-size: clamp(0.82rem, 1.35vw, 1.02rem);
+}
+
+.game-shell[data-category="facts"] .slot-identity .slot-stat {
+  flex: 1 0 100%;
+  margin-left: 0;
+  white-space: normal;
+}
+
+.game-shell[data-category="facts"] .carousel-hint {
+  display: none;
+}
+
+.game-shell[data-category="facts"] .tray-grid {
+  grid-template-columns: 1fr;
+}
+
+.game-shell[data-category="facts"] .tray-card {
+  grid-template-rows: auto;
+  padding: 0.7rem 0.15rem 0.75rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.game-shell[data-category="facts"] .tray-card strong {
+  font-size: 1.02rem;
+}
+
+/* Corte: nome e território na lista; a inicial ocupa o selo da linha. */
+.game-shell[data-category="rulers"] .slots-grid .rank-slot .slot-identity {
+  flex-wrap: wrap;
+}
+
+.game-shell[data-category="rulers"] .slots-grid .rank-slot .slot-identity strong,
+.game-shell[data-category="rulers"] .tray-card strong {
+  font-family: var(--font-barlow), "Segoe UI", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0;
+  text-transform: none;
+  white-space: normal;
+  overflow: visible;
+  text-overflow: unset;
+  line-height: 1.28;
+}
+
+.game-shell[data-category="rulers"] .slots-grid .rank-slot .slot-identity strong {
+  font-size: clamp(0.82rem, 1.35vw, 1.02rem);
+}
+
+.game-shell[data-category="rulers"] .slot-identity .slot-pos,
+.game-shell[data-category="rulers"] .slot-identity .slot-stat {
+  flex: 1 0 100%;
+  margin-left: 0;
+  white-space: normal;
+}
+
+.game-shell[data-category="rulers"] .carousel-hint {
+  display: none;
+}
+
+.game-shell[data-category="rulers"] .tray-grid {
+  grid-template-columns: 1fr;
+}
+
+.game-shell[data-category="rulers"] .tray-card {
+  grid-template-rows: auto auto;
+  padding: 0.7rem 0.15rem 0.75rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.game-shell[data-category="rulers"] .tray-card strong {
+  font-size: 1.02rem;
+}
+
+.game-shell[data-category="rulers"] .tray-card small {
+  white-space: normal;
 }
 
 .tray-empty {
@@ -2255,6 +2417,14 @@ a,
 
 .game-shell[data-category="inventions"] .celebration-spark {
   background: color-mix(in srgb, var(--accent) 75%, #f6f1e6);
+}
+
+.game-shell[data-category="facts"] .celebration-spark {
+  background: color-mix(in srgb, var(--accent) 55%, #d4b483);
+}
+
+.game-shell[data-category="rulers"] .celebration-spark {
+  background: color-mix(in srgb, var(--accent) 70%, #f6f0e2);
 }
 
 .game-shell[data-category="math"] .celebration-spark {
@@ -2783,7 +2953,9 @@ a,
     max-height: var(--tray-photo-size);
   }
 
-  .game-shell[data-category="math"] .carousel-rail.tray-grid {
+  .game-shell[data-category="math"] .carousel-rail.tray-grid,
+  .game-shell[data-category="facts"] .carousel-rail.tray-grid,
+  .game-shell[data-category="rulers"] .carousel-rail.tray-grid {
     display: grid;
     grid-template-columns: 1fr;
     overflow: visible;
@@ -2793,10 +2965,20 @@ a,
     scroll-snap-type: none;
   }
 
-  .game-shell[data-category="math"] .carousel-rail.tray-grid > .tray-card {
+  .game-shell[data-category="math"] .carousel-rail.tray-grid > .tray-card,
+  .game-shell[data-category="facts"] .carousel-rail.tray-grid > .tray-card,
+  .game-shell[data-category="rulers"] .carousel-rail.tray-grid > .tray-card {
     flex: none;
     width: 100%;
     min-width: 0;
+    grid-template-rows: auto auto;
+  }
+
+  .game-shell[data-category="facts"] .carousel-rail.tray-grid > .tray-card {
+    grid-template-rows: auto;
+  }
+
+  .game-shell[data-category="rulers"] .carousel-rail.tray-grid > .tray-card {
     grid-template-rows: auto auto;
   }
 
@@ -3169,6 +3351,8 @@ body:has(.lobby-picker) {
 .running-row.cat-animals { --cat-accent: #b7c36a; }
 .running-row.cat-olympians { --cat-accent: #e0b03a; }
 .running-row.cat-inventions { --cat-accent: #c4783a; }
+.running-row.cat-facts { --cat-accent: #b8432f; }
+.running-row.cat-rulers { --cat-accent: #d6b25e; }
 .running-row.cat-math { --cat-accent: #d5e38a; }
 
 .running-group:not(.is-mixed) .running-row {

@@ -1,0 +1,1812 @@
+{
+  "version": 1,
+  "count": 200,
+  "fields": {
+    "territory": "Realm or office. Shown during play. Not a ranking metric.",
+    "accessionYear": "Signed year of first accession. Negative is BCE. Null when unknown. Hidden until reveal. Zero is not a year.",
+    "reignYears": "Total years in power. Hidden until reveal.",
+    "photoOk": "True so the ruler is playable. Cards are text, not portraits."
+  },
+  "rulers": [
+    {
+      "id": "narmer-1",
+      "name": "Narmer",
+      "territory": "Egito Antigo",
+      "accessionYear": -3100,
+      "reignYears": 30,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "djoser-2",
+      "name": "Djoser",
+      "territory": "Egito Antigo",
+      "accessionYear": -2667,
+      "reignYears": 19,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "queops-3",
+      "name": "Quéops",
+      "territory": "Egito Antigo",
+      "accessionYear": -2589,
+      "reignYears": 23,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "hamurabi-4",
+      "name": "Hamurabi",
+      "territory": "Babilônia",
+      "accessionYear": -1792,
+      "reignYears": 42,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "hatshepsut-5",
+      "name": "Hatshepsut",
+      "territory": "Egito Antigo",
+      "accessionYear": -1479,
+      "reignYears": 22,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "tutancamon-6",
+      "name": "Tutancâmon",
+      "territory": "Egito Antigo",
+      "accessionYear": -1332,
+      "reignYears": 10,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "ramses-ii-7",
+      "name": "Ramsés II",
+      "territory": "Egito Antigo",
+      "accessionYear": -1279,
+      "reignYears": 66,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "assurbanipal-8",
+      "name": "Assurbanípal",
+      "territory": "Império Neoassírio",
+      "accessionYear": -668,
+      "reignYears": 42,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "ciro-o-grande-9",
+      "name": "Ciro, o Grande",
+      "territory": "Império Persa",
+      "accessionYear": -559,
+      "reignYears": 29,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "cambises-ii-10",
+      "name": "Cambises II",
+      "territory": "Império Persa",
+      "accessionYear": -530,
+      "reignYears": 7,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "dario-i-11",
+      "name": "Dario I",
+      "territory": "Império Persa",
+      "accessionYear": -522,
+      "reignYears": 36,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "xerxes-i-12",
+      "name": "Xerxes I",
+      "territory": "Império Persa",
+      "accessionYear": -486,
+      "reignYears": 21,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "leonidas-i-13",
+      "name": "Leônidas I",
+      "territory": "Esparta, Grécia",
+      "accessionYear": -490,
+      "reignYears": 10,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "pericles-14",
+      "name": "Péricles",
+      "territory": "Atenas, Grécia",
+      "accessionYear": -461,
+      "reignYears": 32,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "filipe-ii-da-macedonia-15",
+      "name": "Filipe II da Macedônia",
+      "territory": "Macedônia",
+      "accessionYear": -359,
+      "reignYears": 23,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "alexandre-o-grande-16",
+      "name": "Alexandre, o Grande",
+      "territory": "Macedônia / Império Macedônico",
+      "accessionYear": -336,
+      "reignYears": 13,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "qin-shi-huang-17",
+      "name": "Qin Shi Huang",
+      "territory": "China",
+      "accessionYear": -246,
+      "reignYears": 11,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "ashoka-18",
+      "name": "Ashoka",
+      "territory": "Império Maurya, Índia",
+      "accessionYear": -268,
+      "reignYears": 36,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "cleopatra-vii-19",
+      "name": "Cleópatra VII",
+      "territory": "Egito Ptolemaico",
+      "accessionYear": -51,
+      "reignYears": 21,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "julio-cesar-20",
+      "name": "Júlio César",
+      "territory": "República Romana",
+      "accessionYear": -49,
+      "reignYears": 4,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "augusto-21",
+      "name": "Augusto",
+      "territory": "Império Romano",
+      "accessionYear": -27,
+      "reignYears": 41,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "tiberio-22",
+      "name": "Tibério",
+      "territory": "Império Romano",
+      "accessionYear": 14,
+      "reignYears": 23,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "caligula-23",
+      "name": "Calígula",
+      "territory": "Império Romano",
+      "accessionYear": 37,
+      "reignYears": 4,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "claudio-24",
+      "name": "Cláudio",
+      "territory": "Império Romano",
+      "accessionYear": 41,
+      "reignYears": 14,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "nero-25",
+      "name": "Nero",
+      "territory": "Império Romano",
+      "accessionYear": 54,
+      "reignYears": 14,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "trajano-26",
+      "name": "Trajano",
+      "territory": "Império Romano",
+      "accessionYear": 98,
+      "reignYears": 19,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "adriano-27",
+      "name": "Adriano",
+      "territory": "Império Romano",
+      "accessionYear": 117,
+      "reignYears": 21,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "marco-aurelio-28",
+      "name": "Marco Aurélio",
+      "territory": "Império Romano",
+      "accessionYear": 161,
+      "reignYears": 19,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "constantino-o-grande-29",
+      "name": "Constantino, o Grande",
+      "territory": "Império Romano",
+      "accessionYear": 306,
+      "reignYears": 31,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "teodosio-i-30",
+      "name": "Teodósio I",
+      "territory": "Império Romano",
+      "accessionYear": 379,
+      "reignYears": 16,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "clovis-i-31",
+      "name": "Clóvis I",
+      "territory": "Reino dos Francos",
+      "accessionYear": 481,
+      "reignYears": 30,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "justiniano-i-32",
+      "name": "Justiniano I",
+      "territory": "Império Bizantino",
+      "accessionYear": 527,
+      "reignYears": 38,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "maome-33",
+      "name": "Maomé",
+      "territory": "Arábia / Estado Islâmico de Medina",
+      "accessionYear": 622,
+      "reignYears": 10,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "carlos-martel-34",
+      "name": "Carlos Martel",
+      "territory": "Reino Franco",
+      "accessionYear": 718,
+      "reignYears": 23,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "carlos-magno-35",
+      "name": "Carlos Magno",
+      "territory": "Reino Franco / Império Carolíngio",
+      "accessionYear": 768,
+      "reignYears": 46,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "harun-al-rashid-36",
+      "name": "Harun al-Rashid",
+      "territory": "Califado Abássida",
+      "accessionYear": 786,
+      "reignYears": 23,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "alfredo-o-grande-37",
+      "name": "Alfredo, o Grande",
+      "territory": "Wessex, Inglaterra",
+      "accessionYear": 871,
+      "reignYears": 28,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "simeao-i-38",
+      "name": "Simeão I",
+      "territory": "Império Búlgaro",
+      "accessionYear": 893,
+      "reignYears": 34,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "otao-i-39",
+      "name": "Otão I",
+      "territory": "Reino da Germânia / Sacro Império",
+      "accessionYear": 936,
+      "reignYears": 11,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "basilio-ii-40",
+      "name": "Basílio II",
+      "territory": "Império Bizantino",
+      "accessionYear": 976,
+      "reignYears": 49,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "canuto-o-grande-41",
+      "name": "Canuto, o Grande",
+      "territory": "Inglaterra / Dinamarca",
+      "accessionYear": 1016,
+      "reignYears": 19,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "guilherme-o-conquistador-42",
+      "name": "Guilherme, o Conquistador",
+      "territory": "Inglaterra",
+      "accessionYear": 1066,
+      "reignYears": 21,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "henrique-iv-43",
+      "name": "Henrique IV",
+      "territory": "Sacro Império Romano-Germânico",
+      "accessionYear": 1056,
+      "reignYears": 21,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "saladino-44",
+      "name": "Saladino",
+      "territory": "Egito / Síria",
+      "accessionYear": 1174,
+      "reignYears": 19,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "gengis-khan-45",
+      "name": "Gengis Khan",
+      "territory": "Império Mongol",
+      "accessionYear": 1206,
+      "reignYears": 21,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "joao-sem-terra-46",
+      "name": "João Sem Terra",
+      "territory": "Inglaterra",
+      "accessionYear": 1199,
+      "reignYears": 17,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "frederico-ii-47",
+      "name": "Frederico II",
+      "territory": "Sacro Império Romano-Germânico",
+      "accessionYear": 1212,
+      "reignYears": 30,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "kublai-khan-48",
+      "name": "Kublai Khan",
+      "territory": "Império Mongol / China Yuan",
+      "accessionYear": 1260,
+      "reignYears": 34,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "osman-i-49",
+      "name": "Osman I",
+      "territory": "Império Otomano",
+      "accessionYear": 1299,
+      "reignYears": 27,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "eduardo-iii-50",
+      "name": "Eduardo III",
+      "territory": "Inglaterra",
+      "accessionYear": 1327,
+      "reignYears": 50,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "tamerlao-51",
+      "name": "Tamerlão",
+      "territory": "Império Timúrida",
+      "accessionYear": 1370,
+      "reignYears": 35,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "henrique-v-52",
+      "name": "Henrique V",
+      "territory": "Inglaterra",
+      "accessionYear": 1413,
+      "reignYears": 9,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "mehmed-ii-53",
+      "name": "Mehmed II",
+      "territory": "Império Otomano",
+      "accessionYear": 1444,
+      "reignYears": 32,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "isabel-i-de-castela-54",
+      "name": "Isabel I de Castela",
+      "territory": "Castela, Espanha",
+      "accessionYear": 1474,
+      "reignYears": 30,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "fernando-ii-de-aragao-55",
+      "name": "Fernando II de Aragão",
+      "territory": "Aragão, Espanha",
+      "accessionYear": 1479,
+      "reignYears": 37,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "henrique-viii-56",
+      "name": "Henrique VIII",
+      "territory": "Inglaterra",
+      "accessionYear": 1509,
+      "reignYears": 38,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "francisco-i-57",
+      "name": "Francisco I",
+      "territory": "França",
+      "accessionYear": 1515,
+      "reignYears": 32,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "carlos-v-58",
+      "name": "Carlos V",
+      "territory": "Sacro Império / Espanha",
+      "accessionYear": 1519,
+      "reignYears": 37,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "solimao-o-magnifico-59",
+      "name": "Solimão, o Magnífico",
+      "territory": "Império Otomano",
+      "accessionYear": 1520,
+      "reignYears": 46,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "akbar-o-grande-60",
+      "name": "Akbar, o Grande",
+      "territory": "Império Mogol, Índia",
+      "accessionYear": 1556,
+      "reignYears": 49,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "isabel-i-inglaterra-61",
+      "name": "Isabel I (Inglaterra)",
+      "territory": "Inglaterra",
+      "accessionYear": 1558,
+      "reignYears": 45,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "filipe-ii-espanha-62",
+      "name": "Filipe II (Espanha)",
+      "territory": "Espanha",
+      "accessionYear": 1556,
+      "reignYears": 42,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "tokugawa-ieyasu-63",
+      "name": "Tokugawa Ieyasu",
+      "territory": "Japão",
+      "accessionYear": 1603,
+      "reignYears": 2,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "luis-xiii-64",
+      "name": "Luís XIII",
+      "territory": "França",
+      "accessionYear": 1610,
+      "reignYears": 33,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "gustavo-ii-adolfo-65",
+      "name": "Gustavo II Adolfo",
+      "territory": "Suécia",
+      "accessionYear": 1611,
+      "reignYears": 21,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "luis-xiv-66",
+      "name": "Luís XIV",
+      "territory": "França",
+      "accessionYear": 1643,
+      "reignYears": 72,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "pedro-o-grande-67",
+      "name": "Pedro, o Grande",
+      "territory": "Rússia",
+      "accessionYear": 1682,
+      "reignYears": 43,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "frederico-i-68",
+      "name": "Frederico I",
+      "territory": "Prússia",
+      "accessionYear": 1701,
+      "reignYears": 12,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "ana-69",
+      "name": "Ana",
+      "territory": "Inglaterra / Grã-Bretanha",
+      "accessionYear": 1702,
+      "reignYears": 12,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "carlos-xii-70",
+      "name": "Carlos XII",
+      "territory": "Suécia",
+      "accessionYear": 1697,
+      "reignYears": 21,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "jorge-i-71",
+      "name": "Jorge I",
+      "territory": "Grã-Bretanha",
+      "accessionYear": 1714,
+      "reignYears": 13,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "maria-teresa-72",
+      "name": "Maria Teresa",
+      "territory": "Áustria / Monarquia dos Habsburgos",
+      "accessionYear": 1740,
+      "reignYears": 40,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "frederico-ii-prussia-73",
+      "name": "Frederico II (Prússia)",
+      "territory": "Prússia",
+      "accessionYear": 1740,
+      "reignYears": 46,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "catarina-a-grande-74",
+      "name": "Catarina, a Grande",
+      "territory": "Rússia",
+      "accessionYear": 1762,
+      "reignYears": 34,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "george-washington-75",
+      "name": "George Washington",
+      "territory": "Estados Unidos",
+      "accessionYear": 1789,
+      "reignYears": 8,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "napoleao-bonaparte-76",
+      "name": "Napoleão Bonaparte",
+      "territory": "França",
+      "accessionYear": 1799,
+      "reignYears": 10,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "dom-joao-vi-77",
+      "name": "Dom João VI",
+      "territory": "Portugal / Reino Unido de Portugal, Brasil e Algarves",
+      "accessionYear": 1792,
+      "reignYears": 10,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "dom-pedro-i-78",
+      "name": "Dom Pedro I",
+      "territory": "Brasil",
+      "accessionYear": 1822,
+      "reignYears": 9,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "james-monroe-79",
+      "name": "James Monroe",
+      "territory": "Estados Unidos",
+      "accessionYear": 1817,
+      "reignYears": 8,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "simon-bolivar-gra-colombia-80",
+      "name": "Simón Bolívar (Grã-Colômbia)",
+      "territory": "Grã-Colômbia",
+      "accessionYear": 1819,
+      "reignYears": 11,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "dom-miguel-i-81",
+      "name": "Dom Miguel I",
+      "territory": "Portugal",
+      "accessionYear": 1828,
+      "reignYears": 6,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "andrew-jackson-82",
+      "name": "Andrew Jackson",
+      "territory": "Estados Unidos",
+      "accessionYear": 1829,
+      "reignYears": 8,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "vitoria-83",
+      "name": "Vitória",
+      "territory": "Reino Unido",
+      "accessionYear": 1837,
+      "reignYears": 63,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "abraham-lincoln-84",
+      "name": "Abraham Lincoln",
+      "territory": "Estados Unidos",
+      "accessionYear": 1861,
+      "reignYears": 4,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "otto-von-bismarck-prussia-85",
+      "name": "Otto von Bismarck (Prússia)",
+      "territory": "Prússia",
+      "accessionYear": 1862,
+      "reignYears": 9,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "dom-pedro-ii-86",
+      "name": "Dom Pedro II",
+      "territory": "Brasil",
+      "accessionYear": 1831,
+      "reignYears": 58,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "napoleao-iii-87",
+      "name": "Napoleão III",
+      "territory": "França",
+      "accessionYear": 1852,
+      "reignYears": 18,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "alexandre-ii-88",
+      "name": "Alexandre II",
+      "territory": "Império Russo",
+      "accessionYear": 1855,
+      "reignYears": 26,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "otto-von-bismarck-alemanha-89",
+      "name": "Otto von Bismarck (Alemanha)",
+      "territory": "Império Alemão",
+      "accessionYear": 1871,
+      "reignYears": 19,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "meiji-90",
+      "name": "Meiji",
+      "territory": "Japão",
+      "accessionYear": 1867,
+      "reignYears": 45,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "dom-carlos-i-91",
+      "name": "Dom Carlos I",
+      "territory": "Portugal",
+      "accessionYear": 1889,
+      "reignYears": 19,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "guilherme-ii-92",
+      "name": "Guilherme II",
+      "territory": "Império Alemão",
+      "accessionYear": 1888,
+      "reignYears": 30,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "nicolau-ii-93",
+      "name": "Nicolau II",
+      "territory": "Império Russo",
+      "accessionYear": 1894,
+      "reignYears": 23,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "theodore-roosevelt-94",
+      "name": "Theodore Roosevelt",
+      "territory": "Estados Unidos",
+      "accessionYear": 1901,
+      "reignYears": 7,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "eduardo-vii-95",
+      "name": "Eduardo VII",
+      "territory": "Reino Unido",
+      "accessionYear": 1901,
+      "reignYears": 9,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "getulio-vargas-96",
+      "name": "Getúlio Vargas",
+      "territory": "Brasil",
+      "accessionYear": 1930,
+      "reignYears": 19,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "franklin-d-roosevelt-97",
+      "name": "Franklin D. Roosevelt",
+      "territory": "Estados Unidos",
+      "accessionYear": 1933,
+      "reignYears": 12,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "adolf-hitler-98",
+      "name": "Adolf Hitler",
+      "territory": "Alemanha",
+      "accessionYear": 1933,
+      "reignYears": 12,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "benito-mussolini-99",
+      "name": "Benito Mussolini",
+      "territory": "Itália",
+      "accessionYear": 1922,
+      "reignYears": 21,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "stalin-100",
+      "name": "Stalin",
+      "territory": "União Soviética",
+      "accessionYear": 1922,
+      "reignYears": 29,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "winston-churchill-101",
+      "name": "Winston Churchill",
+      "territory": "Reino Unido",
+      "accessionYear": 1940,
+      "reignYears": 9,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "hirohito-102",
+      "name": "Hirohito",
+      "territory": "Japão",
+      "accessionYear": 1926,
+      "reignYears": 63,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "charles-de-gaulle-franca-livre-103",
+      "name": "Charles de Gaulle (França Livre)",
+      "territory": "França Livre",
+      "accessionYear": 1940,
+      "reignYears": 4,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "mao-tse-tung-104",
+      "name": "Mao Tsé-Tung",
+      "territory": "China",
+      "accessionYear": 1949,
+      "reignYears": 27,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "harry-truman-105",
+      "name": "Harry Truman",
+      "territory": "Estados Unidos",
+      "accessionYear": 1945,
+      "reignYears": 8,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "konrad-adenauer-106",
+      "name": "Konrad Adenauer",
+      "territory": "Alemanha Ocidental",
+      "accessionYear": 1949,
+      "reignYears": 14,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "juscelino-kubitschek-107",
+      "name": "Juscelino Kubitschek",
+      "territory": "Brasil",
+      "accessionYear": 1956,
+      "reignYears": 5,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "fidel-castro-108",
+      "name": "Fidel Castro",
+      "territory": "Cuba",
+      "accessionYear": 1959,
+      "reignYears": 49,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "john-f-kennedy-109",
+      "name": "John F. Kennedy",
+      "territory": "Estados Unidos",
+      "accessionYear": 1961,
+      "reignYears": 2,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "nikita-khrushchev-110",
+      "name": "Nikita Khrushchev",
+      "territory": "União Soviética",
+      "accessionYear": 1953,
+      "reignYears": 11,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "charles-de-gaulle-presidente-franca-111",
+      "name": "Charles de Gaulle (presidente França)",
+      "territory": "França",
+      "accessionYear": 1959,
+      "reignYears": 10,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "joao-goulart-112",
+      "name": "João Goulart",
+      "territory": "Brasil",
+      "accessionYear": 1961,
+      "reignYears": 3,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "lyndon-b-johnson-113",
+      "name": "Lyndon B. Johnson",
+      "territory": "Estados Unidos",
+      "accessionYear": 1963,
+      "reignYears": 5,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "leonid-brezhnev-114",
+      "name": "Leonid Brezhnev",
+      "territory": "União Soviética",
+      "accessionYear": 1964,
+      "reignYears": 18,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "richard-nixon-115",
+      "name": "Richard Nixon",
+      "territory": "Estados Unidos",
+      "accessionYear": 1969,
+      "reignYears": 6,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "indira-gandhi-116",
+      "name": "Indira Gandhi",
+      "territory": "Índia",
+      "accessionYear": 1966,
+      "reignYears": 15,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "ernesto-geisel-117",
+      "name": "Ernesto Geisel",
+      "territory": "Brasil",
+      "accessionYear": 1974,
+      "reignYears": 5,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "margaret-thatcher-118",
+      "name": "Margaret Thatcher",
+      "territory": "Reino Unido",
+      "accessionYear": 1979,
+      "reignYears": 11,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "deng-xiaoping-119",
+      "name": "Deng Xiaoping",
+      "territory": "China",
+      "accessionYear": 1978,
+      "reignYears": 14,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "ronald-reagan-120",
+      "name": "Ronald Reagan",
+      "territory": "Estados Unidos",
+      "accessionYear": 1981,
+      "reignYears": 8,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "mikhail-gorbachev-121",
+      "name": "Mikhail Gorbachev",
+      "territory": "União Soviética",
+      "accessionYear": 1985,
+      "reignYears": 6,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "jose-sarney-122",
+      "name": "José Sarney",
+      "territory": "Brasil",
+      "accessionYear": 1985,
+      "reignYears": 5,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "fernando-collor-123",
+      "name": "Fernando Collor",
+      "territory": "Brasil",
+      "accessionYear": 1990,
+      "reignYears": 3,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "nelson-mandela-124",
+      "name": "Nelson Mandela",
+      "territory": "África do Sul",
+      "accessionYear": 1994,
+      "reignYears": 5,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "bill-clinton-125",
+      "name": "Bill Clinton",
+      "territory": "Estados Unidos",
+      "accessionYear": 1993,
+      "reignYears": 8,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "boris-yeltsin-126",
+      "name": "Boris Yeltsin",
+      "territory": "Rússia",
+      "accessionYear": 1991,
+      "reignYears": 8,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "tony-blair-127",
+      "name": "Tony Blair",
+      "territory": "Reino Unido",
+      "accessionYear": 1997,
+      "reignYears": 10,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "hugo-chavez-128",
+      "name": "Hugo Chávez",
+      "territory": "Venezuela",
+      "accessionYear": 1999,
+      "reignYears": 14,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "fernando-henrique-cardoso-129",
+      "name": "Fernando Henrique Cardoso",
+      "territory": "Brasil",
+      "accessionYear": 1995,
+      "reignYears": 8,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "vladimir-putin-lideranca-total-130",
+      "name": "Vladimir Putin (liderança total)",
+      "territory": "Rússia",
+      "accessionYear": 1999,
+      "reignYears": 26,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "george-w-bush-131",
+      "name": "George W. Bush",
+      "territory": "Estados Unidos",
+      "accessionYear": 2001,
+      "reignYears": 8,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "luiz-inacio-lula-da-silva-132",
+      "name": "Luiz Inácio Lula da Silva",
+      "territory": "Brasil",
+      "accessionYear": 2003,
+      "reignYears": 12,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "angela-merkel-133",
+      "name": "Angela Merkel",
+      "territory": "Alemanha",
+      "accessionYear": 2005,
+      "reignYears": 16,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "mahmoud-ahmadinejad-134",
+      "name": "Mahmoud Ahmadinejad",
+      "territory": "Irã",
+      "accessionYear": 2005,
+      "reignYears": 8,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "barack-obama-135",
+      "name": "Barack Obama",
+      "territory": "Estados Unidos",
+      "accessionYear": 2009,
+      "reignYears": 8,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "dilma-rousseff-136",
+      "name": "Dilma Rousseff",
+      "territory": "Brasil",
+      "accessionYear": 2011,
+      "reignYears": 6,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "xi-jinping-137",
+      "name": "Xi Jinping",
+      "territory": "China",
+      "accessionYear": 2013,
+      "reignYears": 13,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "narendra-modi-138",
+      "name": "Narendra Modi",
+      "territory": "Índia",
+      "accessionYear": 2014,
+      "reignYears": 12,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "vladimir-putin-presidente-139",
+      "name": "Vladimir Putin (presidente)",
+      "territory": "Rússia",
+      "accessionYear": 2000,
+      "reignYears": 22,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "donald-trump-140",
+      "name": "Donald Trump",
+      "territory": "Estados Unidos",
+      "accessionYear": 2017,
+      "reignYears": 6,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "emmanuel-macron-141",
+      "name": "Emmanuel Macron",
+      "territory": "França",
+      "accessionYear": 2017,
+      "reignYears": 9,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "jair-bolsonaro-142",
+      "name": "Jair Bolsonaro",
+      "territory": "Brasil",
+      "accessionYear": 2019,
+      "reignYears": 4,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "boris-johnson-143",
+      "name": "Boris Johnson",
+      "territory": "Reino Unido",
+      "accessionYear": 2019,
+      "reignYears": 3,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "joe-biden-144",
+      "name": "Joe Biden",
+      "territory": "Estados Unidos",
+      "accessionYear": 2021,
+      "reignYears": 4,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "luiz-inacio-lula-da-silva-repetido-145",
+      "name": "Luiz Inácio Lula da Silva (repetido)",
+      "territory": "Brasil",
+      "accessionYear": 2003,
+      "reignYears": 12,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "rishi-sunak-146",
+      "name": "Rishi Sunak",
+      "territory": "Reino Unido",
+      "accessionYear": 2022,
+      "reignYears": 2,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "giorgia-meloni-147",
+      "name": "Giorgia Meloni",
+      "territory": "Itália",
+      "accessionYear": 2022,
+      "reignYears": 4,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "charles-iii-148",
+      "name": "Charles III",
+      "territory": "Reino Unido",
+      "accessionYear": 2022,
+      "reignYears": 4,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "javier-milei-149",
+      "name": "Javier Milei",
+      "territory": "Argentina",
+      "accessionYear": 2023,
+      "reignYears": 3,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "claudia-sheinbaum-150",
+      "name": "Claudia Sheinbaum",
+      "territory": "México",
+      "accessionYear": 2024,
+      "reignYears": 2,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "ramses-iii-151",
+      "name": "Ramsés III",
+      "territory": "Egito Antigo",
+      "accessionYear": -1186,
+      "reignYears": 31,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "nabucodonosor-ii-152",
+      "name": "Nabucodonosor II",
+      "territory": "Babilônia",
+      "accessionYear": -605,
+      "reignYears": 43,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "dario-iii-153",
+      "name": "Dario III",
+      "territory": "Império Persa",
+      "accessionYear": -336,
+      "reignYears": 4,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "ptolomeu-i-154",
+      "name": "Ptolomeu I",
+      "territory": "Egito Ptolemaico",
+      "accessionYear": -305,
+      "reignYears": 23,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "julio-cesar-repetido-155",
+      "name": "Júlio César (repetido)",
+      "territory": "República Romana",
+      "accessionYear": -49,
+      "reignYears": 4,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "vespasiano-156",
+      "name": "Vespasiano",
+      "territory": "Império Romano",
+      "accessionYear": 69,
+      "reignYears": 10,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "diocleciano-157",
+      "name": "Diocleciano",
+      "territory": "Império Romano",
+      "accessionYear": 284,
+      "reignYears": 21,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "atila-158",
+      "name": "Átila",
+      "territory": "Império Huno",
+      "accessionYear": 434,
+      "reignYears": 19,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "justiniano-ii-159",
+      "name": "Justiniano II",
+      "territory": "Império Bizantino",
+      "accessionYear": 685,
+      "reignYears": 16,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "leao-iii-160",
+      "name": "Leão III",
+      "territory": "Império Bizantino",
+      "accessionYear": 717,
+      "reignYears": 24,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "ricardo-coracao-de-leao-161",
+      "name": "Ricardo Coração de Leão",
+      "territory": "Inglaterra",
+      "accessionYear": 1189,
+      "reignYears": 10,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "filipe-iv-162",
+      "name": "Filipe IV",
+      "territory": "França",
+      "accessionYear": 1285,
+      "reignYears": 29,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "joana-d-arc-163",
+      "name": "Joana d’Arc",
+      "territory": "França (liderança militar)",
+      "accessionYear": 1429,
+      "reignYears": 1,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "henrique-vii-164",
+      "name": "Henrique VII",
+      "territory": "Inglaterra",
+      "accessionYear": 1485,
+      "reignYears": 24,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "carlos-ix-165",
+      "name": "Carlos IX",
+      "territory": "França",
+      "accessionYear": 1560,
+      "reignYears": 14,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "jaime-i-166",
+      "name": "Jaime I",
+      "territory": "Inglaterra / Escócia",
+      "accessionYear": 1603,
+      "reignYears": 22,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "carlos-i-inglaterra-167",
+      "name": "Carlos I (Inglaterra)",
+      "territory": "Inglaterra",
+      "accessionYear": 1625,
+      "reignYears": 24,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "oliver-cromwell-168",
+      "name": "Oliver Cromwell",
+      "territory": "Comunidade da Inglaterra",
+      "accessionYear": 1653,
+      "reignYears": 5,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "guilherme-iii-169",
+      "name": "Guilherme III",
+      "territory": "Inglaterra / Escócia / Irlanda",
+      "accessionYear": 1689,
+      "reignYears": 13,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "luis-xvi-170",
+      "name": "Luís XVI",
+      "territory": "França",
+      "accessionYear": 1774,
+      "reignYears": 18,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "james-madison-171",
+      "name": "James Madison",
+      "territory": "Estados Unidos",
+      "accessionYear": 1809,
+      "reignYears": 8,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "simon-bolivar-bolivia-172",
+      "name": "Simón Bolívar (Bolívia)",
+      "territory": "Bolívia",
+      "accessionYear": 1825,
+      "reignYears": 1,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "napoleao-iii-repetido-173",
+      "name": "Napoleão III (repetido)",
+      "territory": "França",
+      "accessionYear": 1852,
+      "reignYears": 18,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "benito-juarez-174",
+      "name": "Benito Juárez",
+      "territory": "México",
+      "accessionYear": 1858,
+      "reignYears": 14,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "ulysses-s-grant-175",
+      "name": "Ulysses S. Grant",
+      "territory": "Estados Unidos",
+      "accessionYear": 1869,
+      "reignYears": 8,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "pedro-ii-repetido-176",
+      "name": "Pedro II (repetido)",
+      "territory": "Brasil",
+      "accessionYear": 1831,
+      "reignYears": 58,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "porfirio-diaz-177",
+      "name": "Porfirio Díaz",
+      "territory": "México",
+      "accessionYear": 1876,
+      "reignYears": 31,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "woodrow-wilson-178",
+      "name": "Woodrow Wilson",
+      "territory": "Estados Unidos",
+      "accessionYear": 1913,
+      "reignYears": 8,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "mustafa-kemal-ataturk-179",
+      "name": "Mustafa Kemal Atatürk",
+      "territory": "Turquia",
+      "accessionYear": 1923,
+      "reignYears": 15,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "francisco-franco-180",
+      "name": "Francisco Franco",
+      "territory": "Espanha",
+      "accessionYear": 1936,
+      "reignYears": 36,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "juan-peron-181",
+      "name": "Juan Perón",
+      "territory": "Argentina",
+      "accessionYear": 1946,
+      "reignYears": 10,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "eva-peron-182",
+      "name": "Eva Perón",
+      "territory": "Argentina (influência política; não foi chefe de Estado)",
+      "accessionYear": null,
+      "reignYears": 6,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "charles-de-gaulle-repetido-183",
+      "name": "Charles de Gaulle (repetido)",
+      "territory": "França",
+      "accessionYear": 1940,
+      "reignYears": 10,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "gamal-abdel-nasser-184",
+      "name": "Gamal Abdel Nasser",
+      "territory": "Egito",
+      "accessionYear": 1954,
+      "reignYears": 14,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "ho-chi-minh-185",
+      "name": "Ho Chi Minh",
+      "territory": "Vietnã do Norte",
+      "accessionYear": 1945,
+      "reignYears": 24,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "kwame-nkrumah-186",
+      "name": "Kwame Nkrumah",
+      "territory": "Gana",
+      "accessionYear": 1957,
+      "reignYears": 9,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "anwar-sadat-187",
+      "name": "Anwar Sadat",
+      "territory": "Egito",
+      "accessionYear": 1970,
+      "reignYears": 11,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "saddam-hussein-188",
+      "name": "Saddam Hussein",
+      "territory": "Iraque",
+      "accessionYear": 1979,
+      "reignYears": 24,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "ayatollah-khomeini-189",
+      "name": "Ayatollah Khomeini",
+      "territory": "Irã",
+      "accessionYear": 1979,
+      "reignYears": 10,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "lech-walesa-190",
+      "name": "Lech Wałęsa",
+      "territory": "Polônia",
+      "accessionYear": 1990,
+      "reignYears": 5,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "yasser-arafat-191",
+      "name": "Yasser Arafat",
+      "territory": "Autoridade Palestina",
+      "accessionYear": 1994,
+      "reignYears": 8,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "thabo-mbeki-192",
+      "name": "Thabo Mbeki",
+      "territory": "África do Sul",
+      "accessionYear": 1999,
+      "reignYears": 9,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "recep-tayyip-erdogan-193",
+      "name": "Recep Tayyip Erdoğan",
+      "territory": "Turquia",
+      "accessionYear": 2003,
+      "reignYears": 23,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "shinzo-abe-194",
+      "name": "Shinzo Abe",
+      "territory": "Japão",
+      "accessionYear": 2006,
+      "reignYears": 9,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "mohammed-bin-salman-195",
+      "name": "Mohammed bin Salman",
+      "territory": "Arábia Saudita",
+      "accessionYear": 2017,
+      "reignYears": 9,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "pedro-sanchez-196",
+      "name": "Pedro Sánchez",
+      "territory": "Espanha",
+      "accessionYear": 2018,
+      "reignYears": 8,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "volodymyr-zelensky-197",
+      "name": "Volodymyr Zelensky",
+      "territory": "Ucrânia",
+      "accessionYear": 2019,
+      "reignYears": 7,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "nayib-bukele-198",
+      "name": "Nayib Bukele",
+      "territory": "El Salvador",
+      "accessionYear": 2019,
+      "reignYears": 7,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "giorgia-meloni-repetida-199",
+      "name": "Giorgia Meloni (repetida)",
+      "territory": "Itália",
+      "accessionYear": 2022,
+      "reignYears": 4,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "keir-starmer-200",
+      "name": "Keir Starmer",
+      "territory": "Reino Unido",
+      "accessionYear": 2024,
+      "reignYears": 2,
+      "photo": "",
+      "photoOk": true
+    }
+  ]
+}

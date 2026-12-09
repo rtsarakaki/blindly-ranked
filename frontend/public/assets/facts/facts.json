@@ -1,0 +1,1611 @@
+{
+  "version": 1,
+  "count": 200,
+  "fields": {
+    "era": "Period label. Shown only when the year is revealed.",
+    "eventYear": "Signed calendar year. Negative is BCE. Hidden until reveal. Zero is not a year.",
+    "photoOk": "True so the fact is playable. Cards are text, not portraits."
+  },
+  "facts": [
+    {
+      "id": "surgimento-da-escrita-cuneiforme-na-mesopotamia",
+      "name": "Surgimento da escrita cuneiforme na Mesopotâmia",
+      "era": "Antiguidade",
+      "eventYear": -3200,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "construcao-da-grande-piramide-de-gize",
+      "name": "Construção da Grande Pirâmide de Gizé",
+      "era": "Antiguidade",
+      "eventYear": -2560,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "codigo-de-hamurabi",
+      "name": "Código de Hamurabi",
+      "era": "Antiguidade",
+      "eventYear": -1754,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "desenvolvimento-da-escrita-alfabetica-fenicia",
+      "name": "Desenvolvimento da escrita alfabética fenícia",
+      "era": "Antiguidade",
+      "eventYear": -1050,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "guerra-de-troia-data-tradicional-aproximada",
+      "name": "Guerra de Troia (data tradicional aproximada)",
+      "era": "Antiguidade",
+      "eventYear": -1200,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "fundacao-tradicional-de-roma",
+      "name": "Fundação tradicional de Roma",
+      "era": "Antiguidade",
+      "eventYear": -753,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "primeiros-jogos-olimpicos-registrados",
+      "name": "Primeiros Jogos Olímpicos registrados",
+      "era": "Antiguidade",
+      "eventYear": -776,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "reformas-de-solon-em-atenas",
+      "name": "Reformas de Sólon em Atenas",
+      "era": "Antiguidade",
+      "eventYear": -594,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "estabelecimento-da-democracia-ateniense",
+      "name": "Estabelecimento da democracia ateniense",
+      "era": "Antiguidade",
+      "eventYear": -508,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "batalha-de-maratona",
+      "name": "Batalha de Maratona",
+      "era": "Antiguidade",
+      "eventYear": -490,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "batalha-das-termopilas",
+      "name": "Batalha das Termópilas",
+      "era": "Antiguidade",
+      "eventYear": -480,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "batalha-de-salamina",
+      "name": "Batalha de Salamina",
+      "era": "Antiguidade",
+      "eventYear": -480,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "inicio-da-guerra-do-peloponeso",
+      "name": "Início da Guerra do Peloponeso",
+      "era": "Antiguidade",
+      "eventYear": -431,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "socrates-e-condenado-a-morte",
+      "name": "Sócrates é condenado à morte",
+      "era": "Antiguidade",
+      "eventYear": -399,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "alexandre-o-grande-inicia-suas-conquistas",
+      "name": "Alexandre, o Grande, inicia suas conquistas",
+      "era": "Antiguidade",
+      "eventYear": -334,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "fundacao-de-alexandria-no-egito",
+      "name": "Fundação de Alexandria, no Egito",
+      "era": "Antiguidade",
+      "eventYear": -331,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "unificacao-da-china-pela-dinastia-qin",
+      "name": "Unificação da China pela dinastia Qin",
+      "era": "Antiguidade",
+      "eventYear": -221,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "inicio-da-construcao-da-grande-muralha-na-dinastia-qin",
+      "name": "Início da construção da Grande Muralha na dinastia Qin",
+      "era": "Antiguidade",
+      "eventYear": -214,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "inicio-da-dinastia-han-na-china",
+      "name": "Início da dinastia Han na China",
+      "era": "Antiguidade",
+      "eventYear": -202,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "roma-destroi-cartago",
+      "name": "Roma destrói Cartago",
+      "era": "Antiguidade",
+      "eventYear": -146,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "assassinato-de-julio-cesar",
+      "name": "Assassinato de Júlio César",
+      "era": "Antiguidade",
+      "eventYear": -44,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "otaviano-torna-se-augusto-primeiro-imperador-romano",
+      "name": "Otaviano torna-se Augusto, primeiro imperador romano",
+      "era": "Antiguidade",
+      "eventYear": -27,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "nascimento-de-jesus-cristo-data-tradicional",
+      "name": "Nascimento de Jesus Cristo (data tradicional)",
+      "era": "Antiguidade",
+      "eventYear": 1,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "destruicao-de-pompeia-pela-erupcao-do-vesuvio",
+      "name": "Destruição de Pompeia pela erupção do Vesúvio",
+      "era": "Antiguidade",
+      "eventYear": 79,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "edito-de-milao-permite-o-cristianismo-no-imperio-romano",
+      "name": "Édito de Milão permite o cristianismo no Império Romano",
+      "era": "Antiguidade",
+      "eventYear": 313,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "fundacao-de-constantinopla-como-capital-imperial",
+      "name": "Fundação de Constantinopla como capital imperial",
+      "era": "Antiguidade",
+      "eventYear": 330,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "queda-do-imperio-romano-do-ocidente",
+      "name": "Queda do Império Romano do Ocidente",
+      "era": "Antiguidade",
+      "eventYear": 476,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "nascimento-de-maome",
+      "name": "Nascimento de Maomé",
+      "era": "Idade Média",
+      "eventYear": 570,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "hegira-migracao-de-maome-para-medina",
+      "name": "Hégira: migração de Maomé para Medina",
+      "era": "Idade Média",
+      "eventYear": 622,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "inicio-da-dinastia-omiada",
+      "name": "Início da dinastia Omíada",
+      "era": "Idade Média",
+      "eventYear": 661,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "expansao-muculmana-chega-a-peninsula-iberica",
+      "name": "Expansão muçulmana chega à Península Ibérica",
+      "era": "Idade Média",
+      "eventYear": 711,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "batalha-de-tours",
+      "name": "Batalha de Tours",
+      "era": "Idade Média",
+      "eventYear": 732,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "carlos-magno-e-coroado-imperador",
+      "name": "Carlos Magno é coroado imperador",
+      "era": "Idade Média",
+      "eventYear": 800,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "fundacao-da-dinastia-song-na-china",
+      "name": "Fundação da dinastia Song na China",
+      "era": "Idade Média",
+      "eventYear": 960,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "cisma-entre-as-igrejas-catolica-e-ortodoxa",
+      "name": "Cisma entre as igrejas Católica e Ortodoxa",
+      "era": "Idade Média",
+      "eventYear": 1054,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "conquista-normanda-da-inglaterra",
+      "name": "Conquista normanda da Inglaterra",
+      "era": "Idade Média",
+      "eventYear": 1066,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "inicio-da-primeira-cruzada",
+      "name": "Início da Primeira Cruzada",
+      "era": "Idade Média",
+      "eventYear": 1096,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "fundacao-do-imperio-mongol-por-gengis-khan",
+      "name": "Fundação do Império Mongol por Gengis Khan",
+      "era": "Idade Média",
+      "eventYear": 1206,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "assinatura-da-magna-carta",
+      "name": "Assinatura da Magna Carta",
+      "era": "Idade Média",
+      "eventYear": 1215,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "viagem-de-marco-polo-a-asia-inicio-tradicional",
+      "name": "Viagem de Marco Polo à Ásia (início tradicional)",
+      "era": "Idade Média",
+      "eventYear": 1271,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "inicio-da-peste-negra-na-europa",
+      "name": "Início da Peste Negra na Europa",
+      "era": "Idade Média",
+      "eventYear": 1347,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "fundacao-da-dinastia-ming-na-china",
+      "name": "Fundação da dinastia Ming na China",
+      "era": "Idade Média",
+      "eventYear": 1368,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "conquista-portuguesa-de-ceuta",
+      "name": "Conquista portuguesa de Ceuta",
+      "era": "Idade Média",
+      "eventYear": 1415,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "invencao-da-prensa-de-tipos-moveis-por-gutenberg-c",
+      "name": "Invenção da prensa de tipos móveis por Gutenberg (c.)",
+      "era": "Idade Média",
+      "eventYear": 1450,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "queda-de-constantinopla",
+      "name": "Queda de Constantinopla",
+      "era": "Idade Média",
+      "eventYear": 1453,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "primeira-viagem-de-cristovao-colombo-a-america",
+      "name": "Primeira viagem de Cristóvão Colombo à América",
+      "era": "Expansão marítima e Idade Moderna",
+      "eventYear": 1492,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "tratado-de-tordesilhas",
+      "name": "Tratado de Tordesilhas",
+      "era": "Expansão marítima e Idade Moderna",
+      "eventYear": 1494,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "chegada-da-expedicao-portuguesa-ao-brasil",
+      "name": "Chegada da expedição portuguesa ao Brasil",
+      "era": "Expansão marítima e Idade Moderna",
+      "eventYear": 1500,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "inicio-da-reforma-protestante",
+      "name": "Início da Reforma Protestante",
+      "era": "Expansão marítima e Idade Moderna",
+      "eventYear": 1517,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "conquista-de-tenochtitlan-pelos-espanhois",
+      "name": "Conquista de Tenochtitlán pelos espanhóis",
+      "era": "Expansão marítima e Idade Moderna",
+      "eventYear": 1521,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "conquista-do-imperio-inca-pelos-espanhois",
+      "name": "Conquista do Império Inca pelos espanhóis",
+      "era": "Expansão marítima e Idade Moderna",
+      "eventYear": 1532,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "publicacao-da-teoria-heliocentrica-de-copernico",
+      "name": "Publicação da teoria heliocêntrica de Copérnico",
+      "era": "Expansão marítima e Idade Moderna",
+      "eventYear": 1543,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "fundacao-da-cidade-de-sao-paulo",
+      "name": "Fundação da cidade de São Paulo",
+      "era": "Expansão marítima e Idade Moderna",
+      "eventYear": 1554,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "fundacao-da-cidade-do-rio-de-janeiro",
+      "name": "Fundação da cidade do Rio de Janeiro",
+      "era": "Expansão marítima e Idade Moderna",
+      "eventYear": 1565,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "derrota-da-armada-espanhola-pela-inglaterra",
+      "name": "Derrota da Armada Espanhola pela Inglaterra",
+      "era": "Expansão marítima e Idade Moderna",
+      "eventYear": 1588,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "fundacao-da-companhia-inglesa-das-indias-orientais",
+      "name": "Fundação da Companhia Inglesa das Índias Orientais",
+      "era": "Expansão marítima e Idade Moderna",
+      "eventYear": 1600,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "fundacao-de-jamestown-primeira-colonia-inglesa-permanente-na-america-do",
+      "name": "Fundação de Jamestown, primeira colônia inglesa permanente na América do Norte",
+      "era": "Expansão marítima e Idade Moderna",
+      "eventYear": 1607,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "galileu-aperfeicoa-o-uso-astronomico-do-telescopio",
+      "name": "Galileu aperfeiçoa o uso astronômico do telescópio",
+      "era": "Expansão marítima e Idade Moderna",
+      "eventYear": 1609,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "inicio-da-guerra-dos-trinta-anos",
+      "name": "Início da Guerra dos Trinta Anos",
+      "era": "Expansão marítima e Idade Moderna",
+      "eventYear": 1618,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "publicacao-do-discurso-do-metodo-de-rene-descartes",
+      "name": "Publicação do Discurso do Método, de René Descartes",
+      "era": "Expansão marítima e Idade Moderna",
+      "eventYear": 1637,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "fim-da-guerra-dos-trinta-anos-e-paz-de-vestfalia",
+      "name": "Fim da Guerra dos Trinta Anos e Paz de Vestfália",
+      "era": "Expansão marítima e Idade Moderna",
+      "eventYear": 1648,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "publicacao-dos-principia-de-isaac-newton",
+      "name": "Publicação dos Principia, de Isaac Newton",
+      "era": "Expansão marítima e Idade Moderna",
+      "eventYear": 1687,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "revolucao-gloriosa-na-inglaterra",
+      "name": "Revolução Gloriosa na Inglaterra",
+      "era": "Expansão marítima e Idade Moderna",
+      "eventYear": 1688,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "fundacao-da-cidade-de-ouro-preto",
+      "name": "Fundação da cidade de Ouro Preto",
+      "era": "Expansão marítima e Idade Moderna",
+      "eventYear": 1711,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "terremoto-de-lisboa",
+      "name": "Terremoto de Lisboa",
+      "era": "Expansão marítima e Idade Moderna",
+      "eventYear": 1755,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "inicio-aproximado-da-revolucao-industrial",
+      "name": "Início aproximado da Revolução Industrial",
+      "era": "Expansão marítima e Idade Moderna",
+      "eventYear": 1760,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "independencia-dos-estados-unidos",
+      "name": "Independência dos Estados Unidos",
+      "era": "Expansão marítima e Idade Moderna",
+      "eventYear": 1776,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "inicio-da-revolucao-francesa",
+      "name": "Início da Revolução Francesa",
+      "era": "Expansão marítima e Idade Moderna",
+      "eventYear": 1789,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "inicio-da-revolucao-haitiana",
+      "name": "Início da Revolução Haitiana",
+      "era": "Expansão marítima e Idade Moderna",
+      "eventYear": 1791,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "independencia-do-haiti",
+      "name": "Independência do Haiti",
+      "era": "Expansão marítima e Idade Moderna",
+      "eventYear": 1804,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "chegada-da-familia-real-portuguesa-ao-brasil",
+      "name": "Chegada da família real portuguesa ao Brasil",
+      "era": "Século XIX",
+      "eventYear": 1808,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "inicio-das-guerras-napoleonicas-fase-imperial",
+      "name": "Início das Guerras Napoleônicas (fase imperial)",
+      "era": "Século XIX",
+      "eventYear": 1803,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "batalha-de-waterloo",
+      "name": "Batalha de Waterloo",
+      "era": "Século XIX",
+      "eventYear": 1815,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "independencia-do-brasil",
+      "name": "Independência do Brasil",
+      "era": "Século XIX",
+      "eventYear": 1822,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "primeira-constituicao-brasileira",
+      "name": "Primeira Constituição brasileira",
+      "era": "Século XIX",
+      "eventYear": 1824,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "abdicacao-de-dom-pedro-i",
+      "name": "Abdicação de Dom Pedro I",
+      "era": "Século XIX",
+      "eventYear": 1831,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "inicio-da-era-vitoriana",
+      "name": "Início da Era Vitoriana",
+      "era": "Século XIX",
+      "eventYear": 1837,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "publicacao-do-manifesto-comunista",
+      "name": "Publicação do Manifesto Comunista",
+      "era": "Século XIX",
+      "eventYear": 1848,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "publicacao-de-a-origem-das-especies",
+      "name": "Publicação de A Origem das Espécies",
+      "era": "Século XIX",
+      "eventYear": 1859,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "inicio-da-guerra-civil-americana",
+      "name": "Início da Guerra Civil Americana",
+      "era": "Século XIX",
+      "eventYear": 1861,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "unificacao-da-italia",
+      "name": "Unificação da Itália",
+      "era": "Século XIX",
+      "eventYear": 1861,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "abolicao-da-escravidao-nos-estados-unidos",
+      "name": "Abolição da escravidão nos Estados Unidos",
+      "era": "Século XIX",
+      "eventYear": 1865,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "restauracao-meiji-no-japao",
+      "name": "Restauração Meiji no Japão",
+      "era": "Século XIX",
+      "eventYear": 1868,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "unificacao-da-alemanha",
+      "name": "Unificação da Alemanha",
+      "era": "Século XIX",
+      "eventYear": 1871,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "invencao-do-telefone-por-alexander-graham-bell",
+      "name": "Invenção do telefone por Alexander Graham Bell",
+      "era": "Século XIX",
+      "eventYear": 1876,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "invencao-da-lampada-incandescente-comercial-por-edison",
+      "name": "Invenção da lâmpada incandescente comercial por Edison",
+      "era": "Século XIX",
+      "eventYear": 1879,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "conferencia-de-berlim-sobre-a-africa",
+      "name": "Conferência de Berlim sobre a África",
+      "era": "Século XIX",
+      "eventYear": 1884,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "abolicao-da-escravidao-no-brasil",
+      "name": "Abolição da escravidão no Brasil",
+      "era": "Século XIX",
+      "eventYear": 1888,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "proclamacao-da-republica-no-brasil",
+      "name": "Proclamação da República no Brasil",
+      "era": "Século XIX",
+      "eventYear": 1889,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "invencao-do-cinema-pelos-irmaos-lumiere",
+      "name": "Invenção do cinema pelos irmãos Lumière",
+      "era": "Século XIX",
+      "eventYear": 1895,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "descoberta-dos-raios-x",
+      "name": "Descoberta dos raios X",
+      "era": "Século XIX",
+      "eventYear": 1895,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "descoberta-da-radioatividade-por-henri-becquerel",
+      "name": "Descoberta da radioatividade por Henri Becquerel",
+      "era": "Século XIX",
+      "eventYear": 1896,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "guerra-hispano-americana",
+      "name": "Guerra Hispano-Americana",
+      "era": "Século XIX",
+      "eventYear": 1898,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "primeiro-voo-dos-irmaos-wright",
+      "name": "Primeiro voo dos irmãos Wright",
+      "era": "Primeira metade do século XX",
+      "eventYear": 1903,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "publicacao-da-teoria-da-relatividade-especial",
+      "name": "Publicação da teoria da relatividade especial",
+      "era": "Primeira metade do século XX",
+      "eventYear": 1905,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "revolucao-constitucionalista-de-1905-na-russia",
+      "name": "Revolução Constitucionalista de 1905 na Rússia",
+      "era": "Primeira metade do século XX",
+      "eventYear": 1905,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "inicio-da-revolucao-mexicana",
+      "name": "Início da Revolução Mexicana",
+      "era": "Primeira metade do século XX",
+      "eventYear": 1910,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "proclamacao-da-republica-em-portugal",
+      "name": "Proclamação da República em Portugal",
+      "era": "Primeira metade do século XX",
+      "eventYear": 1910,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "naufragio-do-titanic",
+      "name": "Naufrágio do Titanic",
+      "era": "Primeira metade do século XX",
+      "eventYear": 1912,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "inicio-da-primeira-guerra-mundial",
+      "name": "Início da Primeira Guerra Mundial",
+      "era": "Primeira metade do século XX",
+      "eventYear": 1914,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "revolucao-russa-de-fevereiro",
+      "name": "Revolução Russa de Fevereiro",
+      "era": "Primeira metade do século XX",
+      "eventYear": 1917,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "revolucao-russa-de-outubro",
+      "name": "Revolução Russa de Outubro",
+      "era": "Primeira metade do século XX",
+      "eventYear": 1917,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "fim-da-primeira-guerra-mundial",
+      "name": "Fim da Primeira Guerra Mundial",
+      "era": "Primeira metade do século XX",
+      "eventYear": 1918,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "assinatura-do-tratado-de-versalhes",
+      "name": "Assinatura do Tratado de Versalhes",
+      "era": "Primeira metade do século XX",
+      "eventYear": 1919,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "fundacao-do-partido-nazista",
+      "name": "Fundação do Partido Nazista",
+      "era": "Primeira metade do século XX",
+      "eventYear": 1920,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "fundacao-da-uniao-sovietica",
+      "name": "Fundação da União Soviética",
+      "era": "Primeira metade do século XX",
+      "eventYear": 1922,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "semana-de-arte-moderna-no-brasil",
+      "name": "Semana de Arte Moderna no Brasil",
+      "era": "Primeira metade do século XX",
+      "eventYear": 1922,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "primeira-transmissao-de-televisao-demonstrada-por-john-baird",
+      "name": "Primeira transmissão de televisão demonstrada por John Baird",
+      "era": "Primeira metade do século XX",
+      "eventYear": 1926,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "descoberta-da-penicilina-por-alexander-fleming",
+      "name": "Descoberta da penicilina por Alexander Fleming",
+      "era": "Primeira metade do século XX",
+      "eventYear": 1928,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "quebra-da-bolsa-de-nova-york",
+      "name": "Quebra da Bolsa de Nova York",
+      "era": "Primeira metade do século XX",
+      "eventYear": 1929,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "revolucao-de-1930-no-brasil",
+      "name": "Revolução de 1930 no Brasil",
+      "era": "Primeira metade do século XX",
+      "eventYear": 1930,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "adolf-hitler-torna-se-chanceler-da-alemanha",
+      "name": "Adolf Hitler torna-se chanceler da Alemanha",
+      "era": "Primeira metade do século XX",
+      "eventYear": 1933,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "inicio-da-guerra-civil-espanhola",
+      "name": "Início da Guerra Civil Espanhola",
+      "era": "Primeira metade do século XX",
+      "eventYear": 1936,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "inauguracao-da-radio-nacional-do-brasil",
+      "name": "Inauguração da Rádio Nacional do Brasil",
+      "era": "Primeira metade do século XX",
+      "eventYear": 1936,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "inicio-da-segunda-guerra-mundial",
+      "name": "Início da Segunda Guerra Mundial",
+      "era": "Primeira metade do século XX",
+      "eventYear": 1939,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "inicio-da-batalha-da-inglaterra",
+      "name": "Início da Batalha da Inglaterra",
+      "era": "Primeira metade do século XX",
+      "eventYear": 1940,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "ataque-a-pearl-harbor",
+      "name": "Ataque a Pearl Harbor",
+      "era": "Primeira metade do século XX",
+      "eventYear": 1941,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "desembarque-aliado-na-normandia",
+      "name": "Desembarque aliado na Normandia",
+      "era": "Primeira metade do século XX",
+      "eventYear": 1944,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "fim-da-segunda-guerra-mundial",
+      "name": "Fim da Segunda Guerra Mundial",
+      "era": "Primeira metade do século XX",
+      "eventYear": 1945,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "fundacao-da-organizacao-das-nacoes-unidas",
+      "name": "Fundação da Organização das Nações Unidas",
+      "era": "Primeira metade do século XX",
+      "eventYear": 1945,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "independencia-da-india",
+      "name": "Independência da Índia",
+      "era": "Primeira metade do século XX",
+      "eventYear": 1947,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "fundacao-do-estado-de-israel",
+      "name": "Fundação do Estado de Israel",
+      "era": "Primeira metade do século XX",
+      "eventYear": 1948,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "fundacao-da-republica-popular-da-china",
+      "name": "Fundação da República Popular da China",
+      "era": "Primeira metade do século XX",
+      "eventYear": 1949,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "inicio-da-guerra-da-coreia",
+      "name": "Início da Guerra da Coreia",
+      "era": "Primeira metade do século XX",
+      "eventYear": 1950,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "descoberta-da-estrutura-de-dupla-helice-do-dna",
+      "name": "Descoberta da estrutura de dupla hélice do DNA",
+      "era": "Segunda metade do século XX",
+      "eventYear": 1953,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "conferencia-de-bandung",
+      "name": "Conferência de Bandung",
+      "era": "Segunda metade do século XX",
+      "eventYear": 1955,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "crise-do-canal-de-suez",
+      "name": "Crise do Canal de Suez",
+      "era": "Segunda metade do século XX",
+      "eventYear": 1956,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "lancamento-do-sputnik-1",
+      "name": "Lançamento do Sputnik 1",
+      "era": "Segunda metade do século XX",
+      "eventYear": 1957,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "fundacao-da-nasa",
+      "name": "Fundação da NASA",
+      "era": "Segunda metade do século XX",
+      "eventYear": 1958,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "revolucao-cubana",
+      "name": "Revolução Cubana",
+      "era": "Segunda metade do século XX",
+      "eventYear": 1959,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "inauguracao-de-brasilia",
+      "name": "Inauguração de Brasília",
+      "era": "Segunda metade do século XX",
+      "eventYear": 1960,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "primeiro-voo-espacial-tripulado-de-yuri-gagarin",
+      "name": "Primeiro voo espacial tripulado, de Yuri Gagarin",
+      "era": "Segunda metade do século XX",
+      "eventYear": 1961,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "construcao-do-muro-de-berlim",
+      "name": "Construção do Muro de Berlim",
+      "era": "Segunda metade do século XX",
+      "eventYear": 1961,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "crise-dos-misseis-de-cuba",
+      "name": "Crise dos Mísseis de Cuba",
+      "era": "Segunda metade do século XX",
+      "eventYear": 1962,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "discurso-i-have-a-dream-de-martin-luther-king-jr",
+      "name": "Discurso \"I Have a Dream\", de Martin Luther King Jr.",
+      "era": "Segunda metade do século XX",
+      "eventYear": 1963,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "golpe-militar-no-brasil",
+      "name": "Golpe militar no Brasil",
+      "era": "Segunda metade do século XX",
+      "eventYear": 1964,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "aprovacao-da-lei-dos-direitos-civis-nos-estados-unidos",
+      "name": "Aprovação da Lei dos Direitos Civis nos Estados Unidos",
+      "era": "Segunda metade do século XX",
+      "eventYear": 1964,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "inicio-da-revolucao-cultural-chinesa",
+      "name": "Início da Revolução Cultural Chinesa",
+      "era": "Segunda metade do século XX",
+      "eventYear": 1966,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "guerra-dos-seis-dias",
+      "name": "Guerra dos Seis Dias",
+      "era": "Segunda metade do século XX",
+      "eventYear": 1967,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "promulgacao-do-ai-5-no-brasil",
+      "name": "Promulgação do AI-5 no Brasil",
+      "era": "Segunda metade do século XX",
+      "eventYear": 1968,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "primeiro-pouso-tripulado-na-lua",
+      "name": "Primeiro pouso tripulado na Lua",
+      "era": "Segunda metade do século XX",
+      "eventYear": 1969,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "criacao-da-arpanet",
+      "name": "Criação da ARPANET",
+      "era": "Segunda metade do século XX",
+      "eventYear": 1969,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "lancamento-do-primeiro-microprocessador-comercial-intel-4004",
+      "name": "Lançamento do primeiro microprocessador comercial, Intel 4004",
+      "era": "Segunda metade do século XX",
+      "eventYear": 1971,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "crise-mundial-do-petroleo",
+      "name": "Crise mundial do petróleo",
+      "era": "Segunda metade do século XX",
+      "eventYear": 1973,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "revolucao-dos-cravos-em-portugal",
+      "name": "Revolução dos Cravos em Portugal",
+      "era": "Segunda metade do século XX",
+      "eventYear": 1974,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "fim-da-guerra-do-vietna",
+      "name": "Fim da Guerra do Vietnã",
+      "era": "Segunda metade do século XX",
+      "eventYear": 1975,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "lancamento-do-apple-ii",
+      "name": "Lançamento do Apple II",
+      "era": "Segunda metade do século XX",
+      "eventYear": 1977,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "inicio-das-reformas-economicas-de-deng-xiaoping-na-china",
+      "name": "Início das reformas econômicas de Deng Xiaoping na China",
+      "era": "Segunda metade do século XX",
+      "eventYear": 1978,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "revolucao-iraniana",
+      "name": "Revolução Iraniana",
+      "era": "Segunda metade do século XX",
+      "eventYear": 1979,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "fundacao-do-movimento-solidariedade-na-polonia",
+      "name": "Fundação do movimento Solidariedade na Polônia",
+      "era": "Segunda metade do século XX",
+      "eventYear": 1980,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "guerra-das-malvinas",
+      "name": "Guerra das Malvinas",
+      "era": "Segunda metade do século XX",
+      "eventYear": 1982,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "movimento-diretas-ja-no-brasil",
+      "name": "Movimento Diretas Já no Brasil",
+      "era": "Segunda metade do século XX",
+      "eventYear": 1984,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "fim-do-regime-militar-brasileiro",
+      "name": "Fim do regime militar brasileiro",
+      "era": "Segunda metade do século XX",
+      "eventYear": 1985,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "descoberta-do-naufragio-do-titanic",
+      "name": "Descoberta do naufrágio do Titanic",
+      "era": "Segunda metade do século XX",
+      "eventYear": 1985,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "acidente-nuclear-de-chernobyl",
+      "name": "Acidente nuclear de Chernobyl",
+      "era": "Segunda metade do século XX",
+      "eventYear": 1986,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "constituicao-brasileira-e-promulgada",
+      "name": "Constituição brasileira é promulgada",
+      "era": "Segunda metade do século XX",
+      "eventYear": 1988,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "queda-do-muro-de-berlim",
+      "name": "Queda do Muro de Berlim",
+      "era": "Segunda metade do século XX",
+      "eventYear": 1989,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "reunificacao-da-alemanha",
+      "name": "Reunificação da Alemanha",
+      "era": "Segunda metade do século XX",
+      "eventYear": 1990,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "dissolucao-da-uniao-sovietica",
+      "name": "Dissolução da União Soviética",
+      "era": "Segunda metade do século XX",
+      "eventYear": 1991,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "conferencia-das-nacoes-unidas-sobre-meio-ambiente-no-rio-de-janeiro",
+      "name": "Conferência das Nações Unidas sobre Meio Ambiente no Rio de Janeiro",
+      "era": "Segunda metade do século XX",
+      "eventYear": 1992,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "impeachment-de-fernando-collor",
+      "name": "Impeachment de Fernando Collor",
+      "era": "Segunda metade do século XX",
+      "eventYear": 1992,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "nelson-mandela-e-eleito-presidente-da-africa-do-sul",
+      "name": "Nelson Mandela é eleito presidente da África do Sul",
+      "era": "Segunda metade do século XX",
+      "eventYear": 1994,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "lancamento-do-plano-real-no-brasil",
+      "name": "Lançamento do Plano Real no Brasil",
+      "era": "Segunda metade do século XX",
+      "eventYear": 1994,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "fundacao-da-organizacao-mundial-do-comercio",
+      "name": "Fundação da Organização Mundial do Comércio",
+      "era": "Segunda metade do século XX",
+      "eventYear": 1995,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "protocolo-de-kyoto-e-adotado",
+      "name": "Protocolo de Kyoto é adotado",
+      "era": "Segunda metade do século XX",
+      "eventYear": 1997,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "fundacao-do-google",
+      "name": "Fundação do Google",
+      "era": "Segunda metade do século XX",
+      "eventYear": 1998,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "lancamento-do-euro-como-moeda-escritural",
+      "name": "Lançamento do euro como moeda escritural",
+      "era": "Segunda metade do século XX",
+      "eventYear": 1999,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "ataques-terroristas-de-11-de-setembro-nos-estados-unidos",
+      "name": "Ataques terroristas de 11 de setembro nos Estados Unidos",
+      "era": "Século XXI",
+      "eventYear": 2001,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "introducao-das-notas-e-moedas-de-euro",
+      "name": "Introdução das notas e moedas de euro",
+      "era": "Século XXI",
+      "eventYear": 2002,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "invasao-do-iraque-por-forcas-lideradas-pelos-estados-unidos",
+      "name": "Invasão do Iraque por forças lideradas pelos Estados Unidos",
+      "era": "Século XXI",
+      "eventYear": 2003,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "fundacao-do-facebook",
+      "name": "Fundação do Facebook",
+      "era": "Século XXI",
+      "eventYear": 2004,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "lancamento-do-youtube",
+      "name": "Lançamento do YouTube",
+      "era": "Século XXI",
+      "eventYear": 2005,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "lancamento-do-twitter",
+      "name": "Lançamento do Twitter",
+      "era": "Século XXI",
+      "eventYear": 2006,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "lancamento-do-primeiro-iphone",
+      "name": "Lançamento do primeiro iPhone",
+      "era": "Século XXI",
+      "eventYear": 2007,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "crise-financeira-global",
+      "name": "Crise financeira global",
+      "era": "Século XXI",
+      "eventYear": 2008,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "eleicao-de-barack-obama-como-presidente-dos-estados-unidos",
+      "name": "Eleição de Barack Obama como presidente dos Estados Unidos",
+      "era": "Século XXI",
+      "eventYear": 2008,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "inicio-da-primavera-arabe",
+      "name": "Início da Primavera Árabe",
+      "era": "Século XXI",
+      "eventYear": 2010,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "acidente-nuclear-de-fukushima",
+      "name": "Acidente nuclear de Fukushima",
+      "era": "Século XXI",
+      "eventYear": 2011,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "descoberta-do-boson-de-higgs",
+      "name": "Descoberta do bóson de Higgs",
+      "era": "Século XXI",
+      "eventYear": 2012,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "eleicao-do-papa-francisco",
+      "name": "Eleição do papa Francisco",
+      "era": "Século XXI",
+      "eventYear": 2013,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "anexacao-da-crimeia-pela-russia",
+      "name": "Anexação da Crimeia pela Rússia",
+      "era": "Século XXI",
+      "eventYear": 2014,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "assinatura-do-acordo-de-paris-sobre-o-clima",
+      "name": "Assinatura do Acordo de Paris sobre o clima",
+      "era": "Século XXI",
+      "eventYear": 2015,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "referendo-do-brexit-no-reino-unido",
+      "name": "Referendo do Brexit no Reino Unido",
+      "era": "Século XXI",
+      "eventYear": 2016,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "descoberta-de-sete-planetas-no-sistema-trappist-1",
+      "name": "Descoberta de sete planetas no sistema TRAPPIST-1",
+      "era": "Século XXI",
+      "eventYear": 2017,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "primeira-imagem-de-um-buraco-negro",
+      "name": "Primeira imagem de um buraco negro",
+      "era": "Século XXI",
+      "eventYear": 2019,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "inicio-da-pandemia-de-covid-19",
+      "name": "Início da pandemia de COVID-19",
+      "era": "Século XXI",
+      "eventYear": 2020,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "lancamento-do-telescopio-espacial-james-webb",
+      "name": "Lançamento do telescópio espacial James Webb",
+      "era": "Século XXI",
+      "eventYear": 2021,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "invasao-russa-em-larga-escala-da-ucrania",
+      "name": "Invasão russa em larga escala da Ucrânia",
+      "era": "Século XXI",
+      "eventYear": 2022,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "lancamento-do-chatgpt",
+      "name": "Lançamento do ChatGPT",
+      "era": "Século XXI",
+      "eventYear": 2022,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "primeira-imagem-cientifica-do-telescopio-james-webb",
+      "name": "Primeira imagem científica do telescópio James Webb",
+      "era": "Século XXI",
+      "eventYear": 2022,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "india-realiza-pouso-lunar-com-a-missao-chandrayaan-3",
+      "name": "Índia realiza pouso lunar com a missão Chandrayaan-3",
+      "era": "Século XXI",
+      "eventYear": 2023,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "oms-declara-fim-da-emergencia-global-da-covid-19",
+      "name": "OMS declara fim da emergência global da COVID-19",
+      "era": "Século XXI",
+      "eventYear": 2023,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "primeira-missao-comercial-a-pousar-na-lua-im-1",
+      "name": "Primeira missão comercial a pousar na Lua, IM-1",
+      "era": "Século XXI",
+      "eventYear": 2024,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "jogos-olimpicos-de-paris",
+      "name": "Jogos Olímpicos de Paris",
+      "era": "Século XXI",
+      "eventYear": 2024,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "inicio-da-operacao-do-supercomputador-el-capitan",
+      "name": "Início da operação do supercomputador El Capitan",
+      "era": "Século XXI",
+      "eventYear": 2024,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "lancamento-do-modelo-deepseek-r1",
+      "name": "Lançamento do modelo DeepSeek-R1",
+      "era": "Século XXI",
+      "eventYear": 2025,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "eleicao-de-claudia-sheinbaum-primeira-mulher-presidente-do-mexico",
+      "name": "Eleição de Claudia Sheinbaum, primeira mulher presidente do México",
+      "era": "Século XXI",
+      "eventYear": 2024,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "lancamento-da-missao-europa-clipper",
+      "name": "Lançamento da missão Europa Clipper",
+      "era": "Século XXI",
+      "eventYear": 2024,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "missao-chinesa-chang-e-6-traz-amostras-do-lado-oculto-da-lua",
+      "name": "Missão chinesa Chang'e 6 traz amostras do lado oculto da Lua",
+      "era": "Século XXI",
+      "eventYear": 2024,
+      "photo": "",
+      "photoOk": true
+    },
+    {
+      "id": "reabertura-da-catedral-de-notre-dame-de-paris",
+      "name": "Reabertura da Catedral de Notre-Dame de Paris",
+      "era": "Século XXI",
+      "eventYear": 2024,
+      "photo": "",
+      "photoOk": true
+    }
+  ]
+}

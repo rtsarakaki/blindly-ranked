@@ -41,6 +41,8 @@ export type GameCategory =
   | "elements"
   | "animals"
   | "inventions"
+  | "facts"
+  | "rulers"
   | "math";
 
 /** Selectable ranking length for metric challenges (draw size = slot count). */
@@ -268,6 +270,37 @@ export type AnimalItem = {
   photoSource?: string | null;
 };
 
+export type FactItem = {
+  id: string;
+  name: string;
+  /** Period label. Shown only when the year is revealed. */
+  era: string;
+  /**
+   * Signed calendar year. Negative is BCE.
+   * Hidden until reveal. There is no year 0.
+   */
+  eventYear: number;
+  photo: string;
+  photoOk?: boolean;
+};
+
+export type RulerItem = {
+  id: string;
+  name: string;
+  /** Realm or office. Shown during play. Not a ranking metric. */
+  territory: string;
+  /**
+   * Signed year of first accession. Negative is BCE.
+   * Null when the year is unknown. Hidden until reveal.
+   * There is no year 0.
+   */
+  accessionYear: number | null;
+  /** Total years in power. Hidden until reveal. */
+  reignYears: number;
+  photo: string;
+  photoOk?: boolean;
+};
+
 export type InventionItem = {
   id: string;
   name: string;
@@ -302,6 +335,8 @@ export type CatalogItem =
   | ElementItem
   | AnimalItem
   | InventionItem
+  | FactItem
+  | RulerItem
   | MathItem;
 
 export type ActorCriterion = "birthYear" | "heightCm" | "firstFilmYear";
@@ -321,6 +356,8 @@ export type AnimalCriterion =
   | "lifespanYears"
   | "sizeM";
 export type InventionCriterion = "inventionYear" | "birthYear";
+export type FactCriterion = "eventYear";
+export type RulerCriterion = "accessionYear" | "reignYears";
 
 export type AnyCriterion =
   | FootballCriterion
@@ -337,6 +374,8 @@ export type AnyCriterion =
   | ElementCriterion
   | AnimalCriterion
   | InventionCriterion
+  | FactCriterion
+  | RulerCriterion
   | MathLevel;
 
 /** @deprecated Prefer SlotCount / DEFAULT_SLOT_COUNT — kept as default draw size. */
@@ -359,6 +398,8 @@ export const GAME_CATEGORIES: readonly GameCategory[] = [
   "elements",
   "animals",
   "inventions",
+  "facts",
+  "rulers",
   "math",
 ] as const;
 
@@ -532,6 +573,28 @@ export const CATEGORY_META: Record<GameCategory, CategoryMeta> = {
       "Ranking às cegas de invenções. Ordene pelo ano de criação ou, quando há um só inventor com data, pelo ano de nascimento.",
     perfectTitle: "Patente perfeita",
   },
+  facts: {
+    id: "facts",
+    slug: "fatos-historicos",
+    label: "Fatos históricos",
+    countLabel: "fatos",
+    eyebrow: "Crônica",
+    tagline: "Arquivo às cegas — o ano do fato só aparece no carimbo final.",
+    seoDescription:
+      "Ranking às cegas de fatos históricos. Ordene acontecimentos do mais antigo para o mais recente, sem ver o ano.",
+    perfectTitle: "Crônica fechada",
+  },
+  rulers: {
+    id: "rulers",
+    slug: "governantes",
+    label: "Governantes",
+    countLabel: "governantes",
+    eyebrow: "Sala do trono",
+    tagline: "Corte às cegas — o território fica à vista; posse e duração, só no selo.",
+    seoDescription:
+      "Ranking às cegas de governantes. Ordene pela primeira posse ou pelo tempo total no poder, sem ver os números.",
+    perfectTitle: "Selo perfeito",
+  },
   math: {
     id: "math",
     slug: "matematica",
@@ -603,6 +666,12 @@ export function criteriaForCategory(category: GameCategory): AnyCriterion[] {
   if (category === "inventions") {
     return ["inventionYear", "birthYear"];
   }
+  if (category === "facts") {
+    return ["eventYear"];
+  }
+  if (category === "rulers") {
+    return ["accessionYear", "reignYears"];
+  }
   if (category === "math") {
     return ["easy", "medium", "hard"];
   }
@@ -671,6 +740,12 @@ export function displaySubtitle(
   }
   if (category === "inventions" && "inventor" in item && item.inventor) {
     return item.inventor;
+  }
+  if (category === "facts") {
+    return null;
+  }
+  if (category === "rulers" && "territory" in item && item.territory) {
+    return item.territory;
   }
   if (
     category === "math" &&
@@ -904,6 +979,37 @@ function animalEligible(
   });
 }
 
+function hasHistoricalYear(value: number | null | undefined): boolean {
+  return typeof value === "number" && Number.isInteger(value) && value !== 0;
+}
+
+function factEligible(pool: FactItem[], criterion: AnyCriterion): FactItem[] {
+  return pool.filter((item) => {
+    if (!isPhotoOk(item)) {
+      return false;
+    }
+    if (criterion === "eventYear") {
+      return hasHistoricalYear(item.eventYear);
+    }
+    return false;
+  });
+}
+
+function rulerEligible(pool: RulerItem[], criterion: AnyCriterion): RulerItem[] {
+  return pool.filter((item) => {
+    if (!isPhotoOk(item)) {
+      return false;
+    }
+    if (criterion === "accessionYear") {
+      return hasHistoricalYear(item.accessionYear);
+    }
+    if (criterion === "reignYears") {
+      return Number.isInteger(item.reignYears) && item.reignYears >= 1;
+    }
+    return false;
+  });
+}
+
 function inventionEligible(
   pool: InventionItem[],
   criterion: AnyCriterion,
@@ -997,6 +1103,12 @@ export function filterEligible(
   if (category === "inventions") {
     return inventionEligible(items as InventionItem[], criterion);
   }
+  if (category === "facts") {
+    return factEligible(items as FactItem[], criterion);
+  }
+  if (category === "rulers") {
+    return rulerEligible(items as RulerItem[], criterion);
+  }
   if (category === "math") {
     const mode = isMathLevel(criterion) ? criterion : "easy";
     const tiers = new Set(mathTiersInMix(mode));
@@ -1058,7 +1170,9 @@ export function isAscendingCriterion(
     criterion === "foundedYear" ||
     criterion === "atomicNumber" ||
     criterion === "massNumber" ||
-    criterion === "inventionYear"
+    criterion === "inventionYear" ||
+    criterion === "eventYear" ||
+    criterion === "accessionYear"
   );
 }
 
@@ -1144,6 +1258,27 @@ export function getMetricValue(
   }
   if (criterion === "inventionYear" && "inventionYear" in item) {
     return item.inventionYear;
+  }
+  if (
+    criterion === "eventYear" &&
+    "eventYear" in item &&
+    typeof item.eventYear === "number"
+  ) {
+    return item.eventYear;
+  }
+  if (
+    criterion === "accessionYear" &&
+    "accessionYear" in item &&
+    typeof item.accessionYear === "number"
+  ) {
+    return item.accessionYear;
+  }
+  if (
+    criterion === "reignYears" &&
+    "reignYears" in item &&
+    typeof item.reignYears === "number"
+  ) {
+    return item.reignYears;
   }
   return 0;
 }
@@ -1235,6 +1370,15 @@ export function formatCriterionLabel(
   }
   if (criterion === "inventionYear") {
     return "Ano de criação";
+  }
+  if (criterion === "eventYear") {
+    return "Ano";
+  }
+  if (criterion === "accessionYear") {
+    return "Primeira posse";
+  }
+  if (criterion === "reignYears") {
+    return "Tempo total";
   }
   return String(criterion);
 }
@@ -1334,6 +1478,15 @@ export function matchHeadline(
     }
     return "Quem é mais velho?";
   }
+  if (category === "facts") {
+    return "Qual aconteceu antes?";
+  }
+  if (category === "rulers") {
+    if (criterion === "reignYears") {
+      return "Quem governou mais tempo?";
+    }
+    return "Quem assumiu antes?";
+  }
   if (category === "heroes" && criterion === "year") {
     return "Quem estreou antes?";
   }
@@ -1370,6 +1523,15 @@ export function formatCriterionObjective(
   }
   if (category === "inventions" && criterion === "birthYear") {
     return "Ordene do inventor mais velho para o mais novo";
+  }
+  if (category === "facts" && criterion === "eventYear") {
+    return "Ordene do acontecimento mais antigo para o mais recente";
+  }
+  if (category === "rulers" && criterion === "accessionYear") {
+    return "Ordene de quem assumiu antes para quem assumiu depois";
+  }
+  if (category === "rulers" && criterion === "reignYears") {
+    return "Ordene de quem governou mais tempo para quem governou menos";
   }
   if (criterion === "birthYear") {
     return "Ordene do mais velho para o mais novo";
@@ -1442,6 +1604,15 @@ function formatAnimalQuantity(value: number, digits: number): string {
     maximumFractionDigits: digits,
     minimumFractionDigits: 0,
   });
+}
+
+/** Chronicle stamp. Negative years are BCE; there is no year 0. */
+export function formatHistoricalYear(year: number): string {
+  const digits = String(Math.abs(year));
+  if (year < 0) {
+    return `${digits} a.C.`;
+  }
+  return `${digits} d.C.`;
 }
 
 export function formatMetricValue(
@@ -1542,6 +1713,19 @@ export function formatMetricValue(
   }
   if (criterion === "inventionYear") {
     return `Criada em ${value}`;
+  }
+  if (criterion === "eventYear") {
+    const stamp = formatHistoricalYear(value);
+    if ("era" in item && typeof item.era === "string" && item.era) {
+      return `${stamp} · ${item.era}`;
+    }
+    return stamp;
+  }
+  if (criterion === "accessionYear") {
+    return `Posse ${formatHistoricalYear(value)}`;
+  }
+  if (criterion === "reignYears") {
+    return value === 1 ? "1 ano" : `${value} anos`;
   }
   return String(value);
 }
