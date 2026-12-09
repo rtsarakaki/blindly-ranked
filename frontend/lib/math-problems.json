@@ -2675,7 +2675,7 @@
     },
     {
       "id": "math-298",
-      "name": "Se 3 laranjas custam 6 reais, quanto custam 5 laranjas?",
+      "name": "3 → 6 | 5 → ?",
       "answer": 10,
       "tier": "easy",
       "kind": "expression",
@@ -2684,7 +2684,7 @@
     },
     {
       "id": "math-299",
-      "name": "Um carro percorre 120 km em 2 horas. Quanto percorre em 3 horas?",
+      "name": "2 → 120 | 3 → ?",
       "answer": 180,
       "tier": "easy",
       "kind": "expression",
@@ -2693,7 +2693,7 @@
     },
     {
       "id": "math-300",
-      "name": "Se 4 cadernos custam 20 reais, quanto custam 6 cadernos?",
+      "name": "4 → 20 | 6 → ?",
       "answer": 30,
       "tier": "easy",
       "kind": "expression",
@@ -2702,7 +2702,7 @@
     },
     {
       "id": "math-301",
-      "name": "Se 5 kg de arroz custam 25 reais, quanto custam 8 kg?",
+      "name": "5 → 25 | 8 → ?",
       "answer": 40,
       "tier": "easy",
       "kind": "expression",
@@ -2711,7 +2711,7 @@
     },
     {
       "id": "math-302",
-      "name": "Uma torneira enche 60 litros em 4 minutos. Quanto enche em 6 minutos?",
+      "name": "4 → 60 | 6 → ?",
       "answer": 90,
       "tier": "easy",
       "kind": "expression",
@@ -2720,7 +2720,7 @@
     },
     {
       "id": "math-303",
-      "name": "Se 2 metros de tecido custam 18 reais, quanto custam 5 metros?",
+      "name": "2 → 18 | 5 → ?",
       "answer": 45,
       "tier": "easy",
       "kind": "expression",
@@ -2729,7 +2729,7 @@
     },
     {
       "id": "math-304",
-      "name": "Uma máquina produz 150 peças em 3 horas. Quantas produz em 5 horas?",
+      "name": "3 → 150 | 5 → ?",
       "answer": 250,
       "tier": "easy",
       "kind": "expression",
@@ -2738,7 +2738,7 @@
     },
     {
       "id": "math-305",
-      "name": "Se 6 canetas custam 24 reais, quanto custam 10 canetas?",
+      "name": "6 → 24 | 10 → ?",
       "answer": 40,
       "tier": "easy",
       "kind": "expression",
@@ -2747,7 +2747,7 @@
     },
     {
       "id": "math-306",
-      "name": "Um atleta corre 400 metros em 50 segundos. Quanto corre em 75 segundos?",
+      "name": "50 → 400 | 75 → ?",
       "answer": 600,
       "tier": "easy",
       "kind": "expression",
@@ -2756,7 +2756,7 @@
     },
     {
       "id": "math-307",
-      "name": "Se 3 pintores pintam 90 m² em um dia, quantos m² pintam 5 pintores?",
+      "name": "3 → 90 | 5 → ?",
       "answer": 150,
       "tier": "easy",
       "kind": "expression",
@@ -2765,7 +2765,7 @@
     },
     {
       "id": "math-308",
-      "name": "Se 4 operários constroem 12 m de muro por dia, quantos m constroem 7 operários?",
+      "name": "4 → 12 | 7 → ?",
       "answer": 21,
       "tier": "easy",
       "kind": "expression",
@@ -2774,7 +2774,7 @@
     },
     {
       "id": "math-309",
-      "name": "Uma receita para 4 pessoas usa 200 g de açúcar. Quanto usa para 10 pessoas?",
+      "name": "4 → 200 | 10 → ?",
       "answer": 500,
       "tier": "easy",
       "kind": "expression",
@@ -2783,7 +2783,7 @@
     },
     {
       "id": "math-310",
-      "name": "Se 5 litros de tinta pintam 30 m², quantos m² pintam 12 litros?",
+      "name": "5 → 30 | 12 → ?",
       "answer": 72,
       "tier": "easy",
       "kind": "expression",
@@ -2792,7 +2792,7 @@
     },
     {
       "id": "math-311",
-      "name": "Um trem percorre 240 km em 3 horas. Quanto percorre em 7 horas?",
+      "name": "3 → 240 | 7 → ?",
       "answer": 560,
       "tier": "easy",
       "kind": "expression",
@@ -2801,7 +2801,7 @@
     },
     {
       "id": "math-312",
-      "name": "Se 8 professores atendem 160 alunos, quantos alunos atendem 12 professores?",
+      "name": "8 → 160 | 12 → ?",
       "answer": 240,
       "tier": "easy",
       "kind": "expression",
@@ -2810,7 +2810,7 @@
     },
     {
       "id": "math-313",
-      "name": "Uma impressora imprime 120 páginas em 6 minutos. Quantas páginas imprime em 15 minutos?",
+      "name": "6 → 120 | 15 → ?",
       "answer": 300,
       "tier": "medium",
       "kind": "expression",
@@ -2819,7 +2819,7 @@
     },
     {
       "id": "math-314",
-      "name": "Se 12 operários terminam uma obra em 15 dias, quantos dias levam 20 operários?",
+      "name": "12 oper. → 15 dias | 20 oper. → ?",
       "answer": 9,
       "tier": "medium",
       "kind": "expression",
@@ -2828,7 +2828,7 @@
     },
     {
       "id": "math-315",
-      "name": "Uma torneira enche um tanque de 1200 litros em 8 horas. Quantas horas levam 3 torneiras?",
+      "name": "1 torn. → 8 h | 3 torn. → ?",
       "answer": 3,
       "tier": "medium",
       "kind": "expression",
@@ -2837,7 +2837,7 @@
     },
     {
       "id": "math-316",
-      "name": "Se 6 máquinas produzem 2400 peças em 4 horas, quantas peças produzem 9 máquinas em 6 horas?",
+      "name": "6 máq., 4 h → 2400 | 9 máq., 6 h → ?",
       "answer": 5400,
       "tier": "medium",
       "kind": "expression",
@@ -2846,7 +2846,7 @@
     },
     {
       "id": "math-317",
-      "name": "Se 15 kg de café custam 180 reais, quanto custam 25 kg?",
+      "name": "15 → 180 | 25 → ?",
       "answer": 300,
       "tier": "medium",
       "kind": "expression",
@@ -2855,7 +2855,7 @@
     },
     {
       "id": "math-318",
-      "name": "Um veículo gasta 48 litros em 600 km. Quantos litros gasta em 1000 km?",
+      "name": "600 → 48 | 1000 → ?",
       "answer": 80,
       "tier": "medium",
       "kind": "expression",
@@ -2864,7 +2864,7 @@
     },
     {
       "id": "math-319",
-      "name": "Se 8 pedreiros levam 12 dias, quantos dias levam 6 pedreiros?",
+      "name": "8 pedr. → 12 dias | 6 pedr. → ?",
       "answer": 16,
       "tier": "medium",
       "kind": "expression",
@@ -2873,7 +2873,7 @@
     },
     {
       "id": "math-320",
-      "name": "Uma equipe de 5 pessoas faz 300 caixas em 6 horas. Quantas caixas fazem 8 pessoas em 9 horas?",
+      "name": "5 pess., 6 h → 300 | 8 pess., 9 h → ?",
       "answer": 720,
       "tier": "medium",
       "kind": "expression",
@@ -2882,7 +2882,7 @@
     },
     {
       "id": "math-321",
-      "name": "Se 20 m de corda pesam 800 g, quanto pesam 35 m?",
+      "name": "20 → 800 | 35 → ?",
       "answer": 1400,
       "tier": "medium",
       "kind": "expression",
@@ -2891,7 +2891,7 @@
     },
     {
       "id": "math-322",
-      "name": "Uma bomba retira 3000 litros em 5 horas. Quanto tempo levam 2 bombas para retirar 7200 litros?",
+      "name": "1 bomb., 5 h → 3000 | 2 bomb., ? → 7200",
       "answer": 6,
       "tier": "medium",
       "kind": "expression",
@@ -2900,7 +2900,7 @@
     },
     {
       "id": "math-323",
-      "name": "Se 7 livros ocupam 28 cm na estante, quantos cm ocupam 20 livros?",
+      "name": "7 → 28 | 20 → ?",
       "answer": 80,
       "tier": "medium",
       "kind": "expression",
@@ -2909,7 +2909,7 @@
     },
     {
       "id": "math-324",
-      "name": "Um grupo de 4 pessoas consome 36 kg de alimentos em 9 dias. Quanto consome um grupo de 7 pessoas em 12 dias?",
+      "name": "4 pess., 9 dias → 36 | 7 pess., 12 dias → ?",
       "answer": 84,
       "tier": "medium",
       "kind": "expression",
@@ -2918,7 +2918,7 @@
     },
     {
       "id": "math-325",
-      "name": "Se 18 metros de arame custam 54 reais, quanto custam 30 metros?",
+      "name": "18 → 54 | 30 → ?",
       "answer": 90,
       "tier": "medium",
       "kind": "expression",
@@ -2927,7 +2927,7 @@
     },
     {
       "id": "math-326",
-      "name": "Uma fábrica com 10 funcionários produz 500 unidades por dia. Quantas unidades produzem 16 funcionários?",
+      "name": "10 → 500 | 16 → ?",
       "answer": 800,
       "tier": "medium",
       "kind": "expression",
@@ -2936,7 +2936,7 @@
     },
     {
       "id": "math-327",
-      "name": "Se 25 caixas pesam 375 kg, quanto pesam 40 caixas?",
+      "name": "25 → 375 | 40 → ?",
       "answer": 600,
       "tier": "medium",
       "kind": "expression",
@@ -2945,7 +2945,7 @@
     },
     {
       "id": "math-328",
-      "name": "Se 10 máquinas fazem um trabalho em 15 dias trabalhando 6 horas por dia, quantos dias levam 12 máquinas trabalhando 5 horas por dia?",
+      "name": "10 máq., 15 dias, 6 h → obra | 12 máq., ?, 5 h → obra",
       "answer": 15,
       "tier": "hard",
       "kind": "expression",
@@ -2954,7 +2954,7 @@
     },
     {
       "id": "math-329",
-      "name": "Uma equipe de 8 operários constrói 240 m de muro em 20 dias de 6 horas. Quantos metros constroem 12 operários em 15 dias de 8 horas?",
+      "name": "8 op., 20 d, 6 h → 240 | 12 op., 15 d, 8 h → ?",
       "answer": 360,
       "tier": "hard",
       "kind": "expression",
@@ -2963,7 +2963,7 @@
     },
     {
       "id": "math-330",
-      "name": "Se 15 cavalos comem 300 kg de feno em 10 dias, quanto feno comem 25 cavalos em 18 dias?",
+      "name": "15 cav., 10 d → 300 | 25 cav., 18 d → ?",
       "answer": 900,
       "tier": "hard",
       "kind": "expression",
@@ -2972,7 +2972,7 @@
     },
     {
       "id": "math-331",
-      "name": "Se 20 operários fazem 500 m² em 12 dias trabalhando 8 horas, quantos m² fazem 30 operários em 10 dias trabalhando 6 horas?",
+      "name": "20 op., 12 d, 8 h → 500 | 30 op., 10 d, 6 h → ?",
       "answer": 563,
       "tier": "hard",
       "kind": "expression",
@@ -2981,7 +2981,7 @@
     },
     {
       "id": "math-332",
-      "name": "Uma editora imprime 2400 livros com 6 máquinas em 8 dias. Quantos livros imprime com 9 máquinas em 12 dias?",
+      "name": "6 máq., 8 d → 2400 | 9 máq., 12 d → ?",
       "answer": 5400,
       "tier": "hard",
       "kind": "expression",
@@ -2990,7 +2990,7 @@
     },
     {
       "id": "math-333",
-      "name": "Se 12 bombas esvaziam um reservatório em 4 horas, quantas bombas são necessárias para esvaziar em 3 horas?",
+      "name": "12 bomb. → 4 h | ? → 3 h",
       "answer": 16,
       "tier": "hard",
       "kind": "expression",
@@ -2999,7 +2999,7 @@
     },
     {
       "id": "math-334",
-      "name": "Uma fábrica com 18 funcionários produz 1080 peças em 12 dias de 6 horas. Quantas peças produzem 24 funcionários em 15 dias de 8 horas?",
+      "name": "18 func., 12 d, 6 h → 1080 | 24 func., 15 d, 8 h → ?",
       "answer": 2400,
       "tier": "hard",
       "kind": "expression",
@@ -3008,7 +3008,7 @@
     },
     {
       "id": "math-335",
-      "name": "Se 25 tratores aram 500 hectares em 10 dias, quantos hectares aram 40 tratores em 16 dias?",
+      "name": "25 trat., 10 d → 500 | 40 trat., 16 d → ?",
       "answer": 1280,
       "tier": "hard",
       "kind": "expression",
@@ -3017,7 +3017,7 @@
     },
     {
       "id": "math-336",
-      "name": "Se 16 pintores pintam 960 m² em 8 dias trabalhando 5 horas, quantos m² pintam 20 pintores em 12 dias trabalhando 6 horas?",
+      "name": "16 pint., 8 d, 5 h → 960 | 20 pint., 12 d, 6 h → ?",
       "answer": 1800,
       "tier": "hard",
       "kind": "expression",
@@ -3026,7 +3026,7 @@
     },
     {
       "id": "math-337",
-      "name": "Uma construtora com 30 operários termina uma obra em 24 dias de 7 horas. Quantos dias levam 35 operários trabalhando 6 horas?",
+      "name": "30 op., 24 d, 7 h → obra | 35 op., ?, 6 h → obra",
       "answer": 24,
       "tier": "hard",
       "kind": "expression",
@@ -3035,7 +3035,7 @@
     },
     {
       "id": "math-338",
-      "name": "Se 14 teares produzem 840 metros de tecido em 6 dias, quantos metros produzem 20 teares em 9 dias?",
+      "name": "14 tear., 6 d → 840 | 20 tear., 9 d → ?",
       "answer": 1800,
       "tier": "hard",
       "kind": "expression",
@@ -3044,7 +3044,7 @@
     },
     {
       "id": "math-339",
-      "name": "Se 22 máquinas fabricam 1320 unidades em 10 dias de 8 horas, quantas unidades fabricam 30 máquinas em 12 dias de 6 horas?",
+      "name": "22 máq., 10 d, 8 h → 1320 | 30 máq., 12 d, 6 h → ?",
       "answer": 1620,
       "tier": "hard",
       "kind": "expression",
@@ -3053,7 +3053,7 @@
     },
     {
       "id": "math-340",
-      "name": "Uma equipe de 9 pessoas colhe 540 kg em 6 dias de 5 horas. Quantos kg colhem 15 pessoas em 8 dias de 6 horas?",
+      "name": "9 pess., 6 d, 5 h → 540 | 15 pess., 8 d, 6 h → ?",
       "answer": 1440,
       "tier": "hard",
       "kind": "expression",
@@ -3062,7 +3062,7 @@
     },
     {
       "id": "math-341",
-      "name": "Se 28 funcionários atendem 1680 clientes em 12 dias, quantos clientes atendem 35 funcionários em 15 dias?",
+      "name": "28 func., 12 d → 1680 | 35 func., 15 d → ?",
       "answer": 2625,
       "tier": "hard",
       "kind": "expression",
@@ -3071,7 +3071,7 @@
     },
     {
       "id": "math-342",
-      "name": "Se 5 torneiras enchem 250 litros em 10 minutos, quantos litros enchem 8 torneiras em 15 minutos?",
+      "name": "5 torn., 10 min → 250 | 8 torn., 15 min → ?",
       "answer": 600,
       "tier": "medium",
       "kind": "expression",
@@ -3080,7 +3080,7 @@
     },
     {
       "id": "math-343",
-      "name": "Uma padaria usa 60 kg de farinha para fazer 400 pães. Quantos kg usa para fazer 700 pães?",
+      "name": "400 → 60 | 700 → ?",
       "answer": 105,
       "tier": "medium",
       "kind": "expression",
@@ -3089,7 +3089,7 @@
     },
     {
       "id": "math-344",
-      "name": "Se 7 vacas produzem 280 litros de leite em 4 dias, quantos litros produzem 12 vacas em 6 dias?",
+      "name": "7 vacas, 4 d → 280 | 12 vacas, 6 d → ?",
       "answer": 720,
       "tier": "medium",
       "kind": "expression",
@@ -3098,7 +3098,7 @@
     },
     {
       "id": "math-345",
-      "name": "Se 50 metros de fio custam 125 reais, quanto custam 80 metros?",
+      "name": "50 → 125 | 80 → ?",
       "answer": 200,
       "tier": "easy",
       "kind": "expression",
@@ -3107,7 +3107,7 @@
     },
     {
       "id": "math-346",
-      "name": "Uma escola com 450 alunos consome 900 kg de merenda em 10 dias. Quanto consome uma escola com 600 alunos em 15 dias?",
+      "name": "450 al., 10 d → 900 | 600 al., 15 d → ?",
       "answer": 1800,
       "tier": "medium",
       "kind": "expression",
@@ -3116,7 +3116,7 @@
     },
     {
       "id": "math-347",
-      "name": "Se 11 caminhões transportam 440 toneladas em 8 viagens, quantas toneladas transportam 15 caminhões em 12 viagens?",
+      "name": "11 cam., 8 viag. → 440 | 15 cam., 12 viag. → ?",
       "answer": 900,
       "tier": "medium",
       "kind": "expression",
