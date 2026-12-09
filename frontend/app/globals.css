@@ -13,6 +13,10 @@
   --warn-soft: rgba(239, 68, 68, 0.18);
   --success: #22c55e;
   --success-soft: rgba(34, 197, 94, 0.16);
+  --verdict-right: #22c55e;
+  --verdict-right-soft: rgba(34, 197, 94, 0.16);
+  --verdict-wrong: #ef4444;
+  --verdict-wrong-soft: rgba(239, 68, 68, 0.18);
   --font-cinzel: "Cinzel", "Times New Roman", serif;
   --font-instrument: "Instrument Serif", Georgia, serif;
   --font-oswald: "Oswald", "Arial Narrow", sans-serif;
@@ -1511,9 +1515,9 @@ a,
 }
 
 .slots-grid .rank-slot strong {
-  font-size: clamp(1rem, 1.6vw, 1.35rem);
-  line-height: 1;
-  font-weight: 400;
+  font-size: clamp(0.95rem, 1.5vw, 1.15rem);
+  line-height: 1.25;
+  font-weight: 600;
 }
 
 .slot-pos {
@@ -1556,13 +1560,13 @@ a,
 }
 
 .rank-slot.slot-correct {
-  background: var(--success-soft);
-  box-shadow: inset 3px 0 0 var(--success);
+  background: var(--verdict-right-soft);
+  box-shadow: inset 3px 0 0 var(--verdict-right);
 }
 
 .rank-slot.slot-wrong {
-  background: var(--warn-soft);
-  box-shadow: inset 3px 0 0 var(--warn);
+  background: var(--verdict-wrong-soft);
+  box-shadow: inset 3px 0 0 var(--verdict-wrong);
 }
 
 .slot-mark {
@@ -1585,15 +1589,15 @@ a,
 }
 
 .slot-mark.is-correct {
-  color: color-mix(in srgb, var(--success) 85%, white);
-  background: color-mix(in srgb, var(--success) 22%, transparent);
-  border: 1px solid color-mix(in srgb, var(--success) 35%, transparent);
+  color: var(--verdict-right);
+  background: var(--verdict-right-soft);
+  border: 1px solid var(--verdict-right);
 }
 
 .slot-mark.is-wrong {
-  color: color-mix(in srgb, var(--warn) 80%, white);
-  background: color-mix(in srgb, var(--warn) 20%, transparent);
-  border: 1px solid color-mix(in srgb, var(--warn) 32%, transparent);
+  color: var(--verdict-wrong);
+  background: var(--verdict-wrong-soft);
+  border: 1px solid var(--verdict-wrong);
 }
 
 @keyframes mark-fade {
@@ -1747,7 +1751,13 @@ a,
   border: 1px solid color-mix(in srgb, var(--foreground) 22%, transparent);
 }
 
-.rank-slot strong,
+.rank-slot strong {
+  font-family: var(--font-body), "Segoe UI", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0;
+  text-transform: none;
+}
+
 .current-copy h2 {
   font-family: var(--font-display);
 }
@@ -1878,9 +1888,12 @@ a,
 }
 
 .tray-card strong {
-  font-family: var(--font-display);
-  font-size: clamp(0.68rem, 1vw, 0.9rem);
-  line-height: 1.15;
+  font-family: var(--font-body), "Segoe UI", sans-serif;
+  font-size: clamp(0.82rem, 1.05vw, 1rem);
+  font-weight: 600;
+  letter-spacing: 0;
+  line-height: 1.25;
+  text-transform: none;
 }
 
 .tray-card small {
@@ -2230,7 +2243,7 @@ a,
 
 .finish-card.success {
   background: transparent;
-  border-left-color: var(--success);
+  border-left-color: var(--verdict-right);
 }
 
 .finish-card.perfect-finish h2 {
@@ -2239,7 +2252,7 @@ a,
 
 .finish-card.warn {
   background: transparent;
-  border-left-color: var(--warn);
+  border-left-color: var(--verdict-wrong);
 }
 
 .finish-actions {
@@ -2758,10 +2771,15 @@ a,
     margin: 0;
   }
 
+  .match-shell .game-header h1,
   .match-header h1 {
-    font-size: clamp(1.25rem, 5.8vw, 1.65rem);
+    max-width: 100%;
+    font-size: clamp(1.2rem, 5.4vw, 1.55rem);
     white-space: normal;
-    line-height: 1.05;
+    overflow: visible;
+    text-overflow: unset;
+    overflow-wrap: break-word;
+    line-height: 1.15;
   }
 
   .match-lede {
@@ -2894,6 +2912,19 @@ a,
     padding: 0.7rem 0.75rem;
   }
 
+  .setup-shell .criterion-grid .filter-option {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.15rem 0;
+  }
+
+  .setup-shell .criterion-grid .filter-option strong,
+  .setup-shell .criterion-grid .filter-option small {
+    max-width: 100%;
+    white-space: normal;
+    overflow-wrap: break-word;
+  }
+
   .setup-shell .actions:not(.sticky-actions) {
     display: none;
   }
@@ -3004,8 +3035,19 @@ a,
   .phase-playing.game-shell {
     display: flex;
     flex-direction: column;
-    min-height: 100dvh;
+    height: 100dvh;
+    max-height: 100dvh;
+    min-height: 0;
+    overflow: hidden;
     padding-bottom: calc(12.5rem + var(--safe-bottom));
+  }
+
+  .phase-playing .match-header,
+  .phase-reveal .match-header {
+    flex: 0 0 auto;
+    overflow: visible;
+    height: auto;
+    max-height: none;
   }
 
   .phase-playing .stage {
@@ -3016,6 +3058,13 @@ a,
 
   .phase-playing .slots-grid {
     flex: 1 1 auto;
+    min-height: 0;
+    overflow-x: hidden;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    -webkit-overflow-scrolling: touch;
+    touch-action: pan-y;
+    padding-bottom: 0.35rem;
   }
 
   .phase-playing .play-dock {
@@ -3051,9 +3100,11 @@ a,
 
   .phase-playing .dock-holding {
     display: block;
-    overflow: hidden;
-    text-overflow: ellipsis;
-    white-space: nowrap;
+    overflow: visible;
+    text-overflow: unset;
+    white-space: normal;
+    overflow-wrap: break-word;
+    line-height: 1.25;
     font-size: 0.72rem;
     font-weight: 700;
     letter-spacing: 0.06em;
@@ -3085,10 +3136,20 @@ a,
   }
 
   .phase-playing .carousel-rail.tray-grid > .tray-card strong {
-    font-size: 0.68rem;
+    font-family: var(--font-body), "Segoe UI", sans-serif;
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0;
+    line-height: 1.25;
+    text-transform: none;
+    white-space: normal;
+  }
+
+  .phase-playing.game-shell:not([data-category="math"]):not([data-category="facts"]):not([data-category="rulers"]) .carousel-rail.tray-grid > .tray-card strong {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
     overflow: hidden;
-    text-overflow: ellipsis;
-    white-space: nowrap;
   }
 
   .phase-playing .carousel-rail.tray-grid > .tray-card small {
@@ -3105,9 +3166,10 @@ a,
     grid-template-columns: 2.3rem var(--slot-photo-size) minmax(0, 1fr);
     grid-template-rows: auto;
     grid-template-areas: "rank photo name";
-    flex: 1 1 auto;
+    flex: 0 0 auto;
     min-height: 52px;
     padding-block: 0.22rem;
+    touch-action: pan-y;
   }
 
   .phase-playing .slots-grid {
@@ -3120,6 +3182,164 @@ a,
 
   .phase-playing .slots-grid .slot-rank {
     font-size: 1.45rem;
+  }
+
+  /* Vertical lists: the bench stays short and scrolls, so the scoreboard can too. */
+  .phase-playing.game-shell[data-category="math"],
+  .phase-playing.game-shell[data-category="facts"],
+  .phase-playing.game-shell[data-category="rulers"] {
+    padding-bottom: calc(min(42dvh, 18rem) + var(--safe-bottom));
+  }
+
+  .phase-playing.game-shell[data-category="math"] .play-dock,
+  .phase-playing.game-shell[data-category="facts"] .play-dock,
+  .phase-playing.game-shell[data-category="rulers"] .play-dock {
+    max-height: min(42dvh, 18rem);
+    grid-template-rows: minmax(0, 1fr) auto;
+    overflow: hidden;
+  }
+
+  .phase-playing.game-shell[data-category="math"] .play-dock .candidate-tray,
+  .phase-playing.game-shell[data-category="facts"] .play-dock .candidate-tray,
+  .phase-playing.game-shell[data-category="rulers"] .play-dock .candidate-tray {
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+    overflow: hidden;
+  }
+
+  .phase-playing.game-shell[data-category="math"] .carousel-rail.tray-grid,
+  .phase-playing.game-shell[data-category="facts"] .carousel-rail.tray-grid,
+  .phase-playing.game-shell[data-category="rulers"] .carousel-rail.tray-grid {
+    flex: 1 1 auto;
+    min-height: 0;
+    overflow-x: hidden;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    -webkit-overflow-scrolling: touch;
+    touch-action: pan-y;
+  }
+
+  .phase-playing.game-shell[data-category="math"] .tray-card,
+  .phase-playing.game-shell[data-category="facts"] .tray-card,
+  .phase-playing.game-shell[data-category="rulers"] .tray-card {
+    flex: none;
+    width: 100%;
+    min-width: 0;
+    padding: 0.55rem 0.35rem 0.65rem 0.15rem;
+    touch-action: pan-y;
+  }
+
+  .phase-playing.game-shell[data-category="math"] .carousel-rail.tray-grid > .tray-card strong,
+  .phase-playing.game-shell[data-category="facts"] .carousel-rail.tray-grid > .tray-card strong,
+  .phase-playing.game-shell[data-category="rulers"] .carousel-rail.tray-grid > .tray-card strong {
+    font-family: var(--font-barlow), "Segoe UI", sans-serif;
+    font-size: 1.05rem;
+    font-weight: 600;
+    line-height: 1.35;
+    letter-spacing: 0;
+    text-transform: none;
+    white-space: normal;
+    overflow: hidden;
+    text-overflow: unset;
+    overflow-wrap: break-word;
+  }
+
+  .phase-playing.game-shell[data-category="math"] .carousel-rail.tray-grid > .tray-card strong,
+  .phase-playing.game-shell[data-category="math"] .slots-grid .rank-slot .slot-identity strong {
+    font-size: 1.2rem;
+    font-variant-numeric: tabular-nums;
+    line-height: 1.3;
+    white-space: normal;
+    overflow-wrap: break-word;
+  }
+
+  .phase-playing.game-shell[data-category="math"] .carousel-rail.tray-grid > .tray-card small,
+  .phase-playing.game-shell[data-category="facts"] .carousel-rail.tray-grid > .tray-card small,
+  .phase-playing.game-shell[data-category="rulers"] .carousel-rail.tray-grid > .tray-card small {
+    white-space: normal;
+    overflow: hidden;
+    text-overflow: unset;
+    overflow-wrap: break-word;
+    font-size: 0.78rem;
+    line-height: 1.3;
+  }
+
+  /* Math: the kind label sits under the expression, never across it. */
+  .phase-playing.game-shell[data-category="math"] .carousel-rail.tray-grid {
+    align-items: start;
+    grid-auto-rows: max-content;
+  }
+
+  .phase-playing.game-shell[data-category="math"] .carousel-rail.tray-grid > .tray-card {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    align-self: start;
+    justify-content: flex-start;
+    height: auto;
+    min-height: max-content;
+    gap: 0.15rem;
+    overflow: visible;
+  }
+
+  .phase-playing.game-shell[data-category="math"] .carousel-rail.tray-grid > .tray-card strong,
+  .phase-playing.game-shell[data-category="math"] .carousel-rail.tray-grid > .tray-card small {
+    overflow: visible;
+    min-height: min-content;
+    position: static;
+  }
+
+  .phase-playing.game-shell[data-category="math"] .slots-grid .rank-slot .slot-identity {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.05rem;
+  }
+
+  /* Rulers: the name keeps its full height; the territory stays underneath. */
+  .phase-playing.game-shell[data-category="math"] .candidate-tray .carousel-rail.tray-grid,
+  .phase-playing.game-shell[data-category="facts"] .candidate-tray .carousel-rail.tray-grid,
+  .phase-playing.game-shell[data-category="rulers"] .candidate-tray .carousel-rail.tray-grid {
+    margin-inline: 0;
+    padding-inline: 0.7rem 0.2rem;
+  }
+
+  .phase-playing.game-shell[data-category="facts"] .carousel-rail.tray-grid,
+  .phase-playing.game-shell[data-category="rulers"] .carousel-rail.tray-grid {
+    align-items: start;
+    grid-auto-rows: max-content;
+  }
+
+  .phase-playing.game-shell[data-category="facts"] .carousel-rail.tray-grid > .tray-card,
+  .phase-playing.game-shell[data-category="rulers"] .carousel-rail.tray-grid > .tray-card {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    align-self: start;
+    height: auto;
+    min-height: max-content;
+    gap: 0.12rem;
+    overflow: visible;
+  }
+
+  .phase-playing.game-shell[data-category="facts"] .carousel-rail.tray-grid > .tray-card strong,
+  .phase-playing.game-shell[data-category="facts"] .carousel-rail.tray-grid > .tray-card small,
+  .phase-playing.game-shell[data-category="rulers"] .carousel-rail.tray-grid > .tray-card strong,
+  .phase-playing.game-shell[data-category="rulers"] .carousel-rail.tray-grid > .tray-card small {
+    overflow: visible;
+    min-height: min-content;
+    white-space: normal;
+    overflow-wrap: break-word;
+  }
+
+  .phase-playing.game-shell[data-category="math"] .slots-grid .rank-slot .slot-identity strong {
+    width: 100%;
+    flex: none;
+  }
+
+  .phase-playing.game-shell[data-category="math"] .slot-identity .slot-pos {
+    margin: 0;
+    line-height: 1.2;
   }
 
   .match-header .meta-row > span:not(.meta-count) {
@@ -3147,24 +3367,24 @@ a,
 
 .legal-footer {
   margin: 0;
-  padding-top: 0.45rem;
-  border-top: 1px solid var(--line);
+  padding: 0.15rem 0 0.2rem;
+  border: 0;
   font-family: var(--font-body);
-  font-size: 0.68rem;
-  font-weight: 600;
-  letter-spacing: 0.16em;
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.01em;
   line-height: 1.3;
-  text-transform: uppercase;
+  text-transform: none;
 }
 
 .legal-footer a {
-  color: var(--ink-soft);
+  color: color-mix(in srgb, var(--ink-soft) 62%, transparent);
   text-decoration: none;
 }
 
 .legal-footer a:hover,
 .legal-footer a:focus-visible {
-  color: var(--foreground);
+  color: var(--ink-soft);
   text-decoration: underline;
   text-underline-offset: 0.18em;
 }
