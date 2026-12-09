@@ -48,12 +48,15 @@ import {
 import { CategoryIcon } from "@/components/CategoryIcon";
 import { isMathLevel, mathLevelLabel, mathMixLabel, type MathItem } from "@/lib/math";
 import {
-  SERVER_LOBBY_SCORES,
   difficultyFactor,
   formatScore,
   formatScoreFactor,
-  lobbyScoreSnapshot,
+  lobbyScores,
+  metricRecord,
   persistMatchScore,
+  positionRecord,
+  scoreBookSnapshot,
+  serverScoreBook,
   subscribeScores,
 } from "@/lib/score";
 import { LegalLink } from "@/components/LegalLink";
@@ -217,10 +220,6 @@ function factInitial(name: string): string {
   return first.toLocaleUpperCase("pt-BR");
 }
 
-function serverLobbyScores(): Record<GameCategory, number> {
-  return SERVER_LOBBY_SCORES;
-}
-
 function awardLine(
   category: GameCategory,
   criterion: AnyCriterion,
@@ -272,10 +271,14 @@ export function RankingGame({
   const [celebrationActive, setCelebrationActive] = useState(false);
   const [lastAward, setLastAward] = useState<LastAward | null>(null);
   const [secondsLeft, setSecondsLeft] = useState<number | null>(null);
-  const categoryScores = useSyncExternalStore(
+  const scoreBook = useSyncExternalStore(
     subscribeScores,
-    lobbyScoreSnapshot,
-    serverLobbyScores,
+    scoreBookSnapshot,
+    serverScoreBook,
+  );
+  const categoryScores = useMemo(
+    () => lobbyScores(scoreBook),
+    [scoreBook],
   );
   const [timeExpired, setTimeExpired] = useState(false);
   const fillDeadlineRef = useRef<number | null>(null);
@@ -325,52 +328,6 @@ export function RankingGame({
     filter,
     (criterion === "cleanSheets" ? "cleanSheets" : "goals") as RankingCriterion,
   );
-
-  const setupEligibleCount = useMemo(() => {
-    return filterEligible(
-      items,
-      category,
-      criterion,
-      category === "football" ? effectiveFilter : "ALL",
-    ).length;
-  }, [category, criterion, effectiveFilter, items]);
-
-  const criterionCounts = useMemo(() => {
-    const totals: Partial<Record<AnyCriterion, number>> = {};
-    for (const choice of categoryCriteria) {
-      totals[choice] = filterEligible(items, category, choice, "ALL").length;
-    }
-    return totals;
-  }, [category, categoryCriteria, items]);
-
-  const filterCounts = useMemo(() => {
-    if (category !== "football") {
-      return null;
-    }
-    const footballCriterion = criterion as RankingCriterion;
-    const base = filterMatchPool(
-      items as Player[],
-      "ALL",
-      footballCriterion,
-    );
-    const counts: Record<PositionFilter, number> = {
-      ALL: base.length,
-      GK: 0,
-      DF: 0,
-      MF: 0,
-      FW: 0,
-    };
-    for (const player of base) {
-      counts[player.position] += 1;
-    }
-    if (positionLockedToGk) {
-      counts.ALL = counts.GK;
-      counts.DF = 0;
-      counts.MF = 0;
-      counts.FW = 0;
-    }
-    return counts;
-  }, [category, criterion, items, positionLockedToGk]);
 
   const rankingCorrect = useMemo(() => {
     if (placedItems.length !== slotCount) {
@@ -814,7 +771,7 @@ export function RankingGame({
           <p className="category-signal">{meta.label}</p>
           <h1>{setupModeHeadline()}</h1>
           <p className="lede setup-lede">
-            {meta.tagline} · {setupEligibleCount} elegíveis
+            {meta.tagline} · {formatScore(categoryScores[category] ?? 0)} pontos
           </p>
         </header>
 
@@ -868,7 +825,7 @@ export function RankingGame({
           >
             {categoryCriteria.map((choice) => {
               const selected = criterion === choice;
-              const count = criterionCounts[choice];
+              const record = metricRecord(scoreBook, category, choice);
               return (
                 <button
                   key={choice}
@@ -881,7 +838,7 @@ export function RankingGame({
                     {category === "math" && isMathLevel(choice)
                       ? mathMixLabel(choice)
                       : formatCriterionObjective(category, choice)}
-                    {typeof count === "number" ? ` · ${count}` : ""}
+                    {` · ${formatScore(record)} pontos`}
                   </small>
                 </button>
               );
@@ -889,7 +846,7 @@ export function RankingGame({
           </div>
         </section>
 
-        {category === "football" && filterCounts ? (
+        {category === "football" ? (
           <section className="setup-card" aria-label="Filtro de posição">
             <div className="setup-card-head">
               <p className="eyebrow">Posição</p>
@@ -897,7 +854,7 @@ export function RankingGame({
             </div>
             <div className="filter-grid filter-grid-compact" role="group">
               {FILTER_CHOICES.map((choice) => {
-                const count = filterCounts[choice];
+                const record = positionRecord(scoreBook, choice);
                 const selected = effectiveFilter === choice;
                 const disabled = positionLockedToGk && choice !== "GK";
                 return (
@@ -913,9 +870,7 @@ export function RankingGame({
                     }}
                   >
                     <strong>{formatFilterLabel(choice)}</strong>
-                    <small>
-                      {String(count)}
-                    </small>
+                    <small>{formatScore(record)} pontos</small>
                   </button>
                 );
               })}

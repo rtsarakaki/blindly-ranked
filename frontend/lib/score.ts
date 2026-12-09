@@ -238,9 +238,55 @@ export function formatScoreFactor(value: number): string {
   return value.toLocaleString("pt-BR", { maximumFractionDigits: 1 });
 }
 
+/** Stable empty book for the server render. Do not mutate. */
+export const EMPTY_SCORE_BOOK: ScoreBook = { version: 1, categories: {} };
+
 const listeners = new Set<() => void>();
 let cachedRaw: string | null | undefined;
+let cachedBook: ScoreBook = EMPTY_SCORE_BOOK;
 let cachedScores: Record<GameCategory, number> = SERVER_LOBBY_SCORES;
+
+/** Highest saved note for one metric. Football averages that metric across positions already played. */
+export function metricRecord(
+  book: ScoreBook,
+  category: GameCategory,
+  criterion: AnyCriterion,
+): number {
+  const leaves = book.categories[category]?.leaves;
+  if (!leaves) {
+    return 0;
+  }
+  if (category === "football") {
+    const suffix = `:${criterion}`;
+    const bests: number[] = [];
+    for (const [key, leaf] of Object.entries(leaves)) {
+      if (key.endsWith(suffix)) {
+        bests.push(leaf.best);
+      }
+    }
+    return bests.length === 0 ? 0 : Math.round(average(bests));
+  }
+  if (category === "math") {
+    return leaves[MATH_LEAF]?.best ?? 0;
+  }
+  return leaves[criterion]?.best ?? 0;
+}
+
+/** Highest-note average for one football position, including the mixed "Todas" line. */
+export function positionRecord(book: ScoreBook, position: PositionFilter): number {
+  const leaves = book.categories.football?.leaves;
+  if (!leaves) {
+    return 0;
+  }
+  const prefix = `${position}:`;
+  const bests: number[] = [];
+  for (const [key, leaf] of Object.entries(leaves)) {
+    if (key.startsWith(prefix)) {
+      bests.push(leaf.best);
+    }
+  }
+  return bests.length === 0 ? 0 : Math.round(average(bests));
+}
 
 export function subscribeScores(listener: () => void): () => void {
   listeners.add(listener);
@@ -262,21 +308,31 @@ export function subscribeScores(listener: () => void): () => void {
   };
 }
 
-export function lobbyScoreSnapshot(): Record<GameCategory, number> {
+export function serverScoreBook(): ScoreBook {
+  return EMPTY_SCORE_BOOK;
+}
+
+export function scoreBookSnapshot(): ScoreBook {
   if (typeof window === "undefined") {
-    return SERVER_LOBBY_SCORES;
+    return EMPTY_SCORE_BOOK;
   }
   let raw: string | null = null;
   try {
     raw = window.localStorage.getItem(STORAGE_KEY);
   } catch {
-    return SERVER_LOBBY_SCORES;
+    return EMPTY_SCORE_BOOK;
   }
   if (raw === cachedRaw) {
-    return cachedScores;
+    return cachedBook;
   }
   cachedRaw = raw;
-  cachedScores = lobbyScores(parseScoreBook(raw));
+  cachedBook = parseScoreBook(raw);
+  cachedScores = lobbyScores(cachedBook);
+  return cachedBook;
+}
+
+export function lobbyScoreSnapshot(): Record<GameCategory, number> {
+  scoreBookSnapshot();
   return cachedScores;
 }
 
@@ -294,6 +350,7 @@ export function readScoreBook(): ScoreBook {
 export function writeScoreBook(book: ScoreBook): void {
   const raw = JSON.stringify(book);
   cachedRaw = raw;
+  cachedBook = book;
   cachedScores = lobbyScores(book);
   if (typeof window !== "undefined") {
     try {
