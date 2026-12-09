@@ -430,6 +430,35 @@ a,
   --signal-color: #c4783a;
 }
 
+/* Lousa — quadro verde, pauta de giz, conta em letra de prova */
+.game-shell[data-category="math"] {
+  --background: #163028;
+  --foreground: #f4f7ef;
+  --panel: rgba(14, 36, 28, 0.94);
+  --ink-soft: #b7cbb8;
+  --line: rgba(231, 212, 138, 0.28);
+  --accent: #e7d48a;
+  --accent-soft: rgba(231, 212, 138, 0.16);
+  --warn: #e07a5f;
+  --warn-soft: rgba(224, 122, 95, 0.16);
+  --success: #c6e07a;
+  --success-soft: rgba(198, 224, 122, 0.16);
+  --font-display: var(--font-bebas), "Arial Narrow", sans-serif;
+  --font-body: var(--font-barlow), "Segoe UI", sans-serif;
+  --atmosphere: radial-gradient(
+      circle at 18% 8%,
+      rgba(255, 255, 255, 0.05),
+      transparent 26%
+    ),
+    repeating-linear-gradient(
+      0deg,
+      transparent 0 47px,
+      rgba(231, 212, 138, 0.08) 47px 48px
+    ),
+    linear-gradient(180deg, #10241c 0%, #1a3328 100%);
+  --signal-color: #e7d48a;
+}
+
 /* Quadrinhos — tinta chapada, vermelho de banca, sem néon */
 .game-shell[data-category="heroes"] {
   --background: #14080c;
@@ -568,7 +597,8 @@ a,
 .game-shell[data-category="games"] .game-header h1,
 .game-shell[data-category="elements"] .game-header h1,
 .game-shell[data-category="animals"] .game-header h1,
-.game-shell[data-category="inventions"] .game-header h1 {
+.game-shell[data-category="inventions"] .game-header h1,
+.game-shell[data-category="math"] .game-header h1 {
   letter-spacing: 0.02em;
   text-transform: uppercase;
 }
@@ -1795,6 +1825,60 @@ a,
   white-space: nowrap;
 }
 
+/* Prova: a conta ocupa a linha inteira, sem retrato. */
+.game-shell[data-category="math"] .slots-grid .rank-slot {
+  grid-template-columns: 3.4rem minmax(0, 1fr);
+  grid-template-areas:
+    "rank name"
+    "rank stat";
+}
+
+.game-shell[data-category="math"] .slot-placeholder,
+.game-shell[data-category="math"] .carousel-hint {
+  display: none;
+}
+
+.game-shell[data-category="math"] .slots-grid .rank-slot .slot-identity {
+  flex-wrap: wrap;
+}
+
+.game-shell[data-category="math"] .slots-grid .rank-slot .slot-identity strong,
+.game-shell[data-category="math"] .tray-card strong {
+  font-family: var(--font-barlow), "Segoe UI", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0;
+  text-transform: none;
+  white-space: normal;
+  overflow: visible;
+  text-overflow: unset;
+  line-height: 1.35;
+}
+
+.game-shell[data-category="math"] .slots-grid .rank-slot .slot-identity strong {
+  font-size: clamp(0.95rem, 1.5vw, 1.15rem);
+}
+
+.game-shell[data-category="math"] .tray-grid {
+  grid-template-columns: 1fr;
+}
+
+.game-shell[data-category="math"] .tray-card {
+  grid-template-rows: auto auto;
+  padding: 0.7rem 0.15rem 0.75rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.game-shell[data-category="math"] .tray-card strong {
+  font-size: 1.05rem;
+}
+
+.game-shell[data-category="math"] .tray-card small {
+  white-space: normal;
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
 .tray-empty {
   margin: 0;
   width: 100%;
@@ -2171,6 +2255,10 @@ a,
 
 .game-shell[data-category="inventions"] .celebration-spark {
   background: color-mix(in srgb, var(--accent) 75%, #f6f1e6);
+}
+
+.game-shell[data-category="math"] .celebration-spark {
+  background: color-mix(in srgb, var(--accent) 70%, #f4f7ef);
 }
 
 @keyframes perfect-title-pulse {
@@ -2695,6 +2783,23 @@ a,
     max-height: var(--tray-photo-size);
   }
 
+  .game-shell[data-category="math"] .carousel-rail.tray-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    overflow: visible;
+    mask-image: none;
+    touch-action: pan-y;
+    padding-inline: 0;
+    scroll-snap-type: none;
+  }
+
+  .game-shell[data-category="math"] .carousel-rail.tray-grid > .tray-card {
+    flex: none;
+    width: 100%;
+    min-width: 0;
+    grid-template-rows: auto auto;
+  }
+
   .carousel-rail.tray-grid > .tray-empty {
     flex: 0 0 min(82vw, 18rem);
     width: min(82vw, 18rem);
@@ -3064,6 +3169,7 @@ body:has(.lobby-picker) {
 .running-row.cat-animals { --cat-accent: #b7c36a; }
 .running-row.cat-olympians { --cat-accent: #e0b03a; }
 .running-row.cat-inventions { --cat-accent: #c4783a; }
+.running-row.cat-math { --cat-accent: #d5e38a; }
 
 .running-group:not(.is-mixed) .running-row {
   --cat-accent: var(--group-accent);

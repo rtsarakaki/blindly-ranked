@@ -13,8 +13,8 @@ import {
   CATEGORY_META,
   DEFAULT_SLOT_COUNT,
   FILL_CLOCK_URGENT_SECONDS,
-  FILL_LIMIT_SECONDS,
   SLOT_COUNT_OPTIONS,
+  fillLimitFor,
   formatClockSeconds,
   countFilled,
   criteriaForCategory,
@@ -43,6 +43,7 @@ import {
   type SlotCount,
 } from "@/lib/catalog";
 import { CategoryIcon } from "@/components/CategoryIcon";
+import { isMathLevel, mathMixLabel, type MathItem } from "@/lib/math";
 import { LegalLink } from "@/components/LegalLink";
 import {
   PLAYER_POSITIONS,
@@ -124,10 +125,10 @@ const LOBBY_GROUPS: ReadonlyArray<{
     ids: ["songs", "bands", "singers"],
   },
   {
-    label: "Mundo",
+    label: "Conhecimento",
     accent: "#3d9aad",
     mixed: true,
-    ids: ["elements", "animals", "countries", "inventions"],
+    ids: ["elements", "math", "animals", "countries", "inventions"],
   },
   {
     label: "Entretenimento",
@@ -137,10 +138,10 @@ const LOBBY_GROUPS: ReadonlyArray<{
   },
 ];
 
-/** Esportes lines up with Música. Mundo is the other three-row block. */
+/** Esportes lines up with Música. Conhecimento is the other three-row block. */
 const LOBBY_COLUMN_LABELS = [
   ["Esportes", "Cinema", "Entretenimento"],
-  ["Música", "Mundo"],
+  ["Música", "Conhecimento"],
 ] as const;
 
 const LOBBY_COLUMNS = LOBBY_COLUMN_LABELS.map((labels) => {
@@ -175,6 +176,10 @@ function isElementCard(item: CatalogItem): item is ElementItem {
 
 function isAnimalCard(item: CatalogItem): item is AnimalItem {
   return "weightKg" in item && "tag" in item;
+}
+
+function isMathCard(item: CatalogItem): item is MathItem {
+  return "answer" in item && "tier" in item && "kind" in item;
 }
 
 function itemSubtitle(
@@ -512,7 +517,7 @@ export function RankingGame({
         ? `Só há ${drawn.length} elegíveis — a partida usará todos eles.`
         : null;
 
-    const limit = FILL_LIMIT_SECONDS[slotCountChoice];
+    const limit = fillLimitFor(slotCountChoice, category, criterion);
     fillDeadlineRef.current = Date.now() + limit * 1000;
     setSecondsLeft(limit);
     setTimeExpired(false);
@@ -748,7 +753,10 @@ export function RankingGame({
                 >
                   <strong>{choice}</strong>
                   <small>
-                    top {choice} · {formatClockSeconds(FILL_LIMIT_SECONDS[choice])}
+                    top {choice} ·{" "}
+                    {formatClockSeconds(
+                      fillLimitFor(choice, category, criterion),
+                    )}
                   </small>
                 </button>
               );
@@ -756,10 +764,13 @@ export function RankingGame({
           </div>
         </section>
 
-        <section className="setup-card" aria-label="Critério do ranking">
+        <section
+          className="setup-card"
+          aria-label={category === "math" ? "Dificuldade da prova" : "Critério do ranking"}
+        >
           <div className="setup-card-head">
-            <p className="eyebrow">Critério</p>
-            <h2>O que ordenar?</h2>
+            <p className="eyebrow">{category === "math" ? "Dificuldade" : "Critério"}</p>
+            <h2>{category === "math" ? "Qual prova?" : "O que ordenar?"}</h2>
           </div>
           <div
             className="filter-grid criterion-grid"
@@ -778,7 +789,9 @@ export function RankingGame({
                 >
                   <strong>{formatCriterionLabel(category, choice)}</strong>
                   <small>
-                    {formatCriterionObjective(category, choice)}
+                    {category === "math" && isMathLevel(choice)
+                      ? mathMixLabel(choice)
+                      : formatCriterionObjective(category, choice)}
                     {typeof count === "number" ? ` · ${count}` : ""}
                   </small>
                 </button>
@@ -851,8 +864,9 @@ export function RankingGame({
         <h1>{matchHeadline(category, criterion)}</h1>
         <p className="lede match-lede">
           <strong>{formatCriterionObjective(category, criterion)}</strong>
-          . Top {slotCount} — veja todos, monte a ordem — números só na
-          revelação.
+          {category === "math"
+            ? `. Top ${slotCount} — resolva cada conta e monte a ordem. O resultado só aparece na revelação.`
+            : `. Top ${slotCount} — veja todos, monte a ordem — números só na revelação.`}
         </p>
         <div className="meta-row">
           <span>{progressLabel}</span>
@@ -946,7 +960,8 @@ export function RankingGame({
               ) : null}
               {slot ? (
                 <>
-                  {category === "elements" && isElementCard(slot) ? (
+                  {category === "math" && isMathCard(slot) ? null : category ===
+                    "elements" && isElementCard(slot) ? (
                     <span className="element-cell">{slot.symbol}</span>
                   ) : category === "animals" && isAnimalCard(slot) && !slot.photo ? (
                     <span className="element-cell specimen-cell">{slot.tag}</span>
@@ -959,7 +974,8 @@ export function RankingGame({
                   )}
                   <span className="slot-identity">
                     <strong>{displayName(slot)}</strong>
-                    {itemSubtitle(slot, category) && category === "football" ? (
+                    {itemSubtitle(slot, category) &&
+                    (category === "football" || category === "math") ? (
                       <em className="slot-pos">{itemSubtitle(slot, category)}</em>
                     ) : null}
                     {phase !== "reveal" && !timeExpired ? (
@@ -1020,11 +1036,15 @@ export function RankingGame({
             >
               <div className="tray-header">
                 <p className="eyebrow">Bandeja</p>
-                <h2>Ordenar vendo a lista</h2>
+                <h2>
+                  {category === "math" ? "As contas da prova" : "Ordenar vendo a lista"}
+                </h2>
                 <p className="hint">
                   {timeExpired
                     ? "Desafio encerrado."
-                    : "Toque num candidato, depois num slot. Toque num slot preenchido para devolver ou reposicionar. Números continuam ocultos."}
+                    : category === "math"
+                      ? "Toque numa conta, depois numa linha. Toque numa linha preenchida para devolver ou reposicionar. O resultado continua oculto."
+                      : "Toque num candidato, depois num slot. Toque num slot preenchido para devolver ou reposicionar. Números continuam ocultos."}
                 </p>
                 <p className="carousel-hint tray-hint" aria-hidden="true">
                   Deslize a bandeja →
@@ -1040,7 +1060,9 @@ export function RankingGame({
                           ? `, ${itemSubtitle(selectedItem, category)}`
                           : ""
                       }. Toque a linha.`
-                    : category === "elements"
+                    : category === "math"
+                      ? "Toque uma conta, depois a linha."
+                      : category === "elements"
                       ? "Toque um elemento, depois a linha."
                       : category === "animals"
                         ? "Toque uma espécie, depois a linha."
@@ -1069,7 +1091,8 @@ export function RankingGame({
                       className={`tray-card ${selected ? "selected" : ""}`}
                       onClick={() => selectTrayItem(item)}
                     >
-                      {category === "elements" && isElementCard(item) ? (
+                      {category === "math" && isMathCard(item) ? null : category ===
+                        "elements" && isElementCard(item) ? (
                         <span className="element-cell">{item.symbol}</span>
                       ) : category === "animals" && isAnimalCard(item) && !item.photo ? (
                         <span className="element-cell specimen-cell">
@@ -1143,7 +1166,9 @@ export function RankingGame({
             </h2>
             <p>
               {rankingCorrect
-                ? category === "elements"
+                ? category === "math"
+                  ? "Você ordenou do menor resultado para o maior."
+                  : category === "elements"
                   ? `Você ordenou do menor para o maior ${formatCriterionLabel(category, criterion).toLowerCase()}.`
                   : criterion === "firstFilmYear"
                   ? "Você ordenou de quem estreou antes para quem estreou depois."
@@ -1162,7 +1187,9 @@ export function RankingGame({
                               : criterion === "sizeM"
                                 ? "Você ordenou do maior para o menor."
                                 : `Você ordenou do maior para o menor em ${formatCriterionLabel(category, criterion).toLowerCase()}.`
-                : category === "elements"
+                : category === "math"
+                  ? "O 1º deveria ter o menor resultado."
+                  : category === "elements"
                   ? `O 1º deveria ter o menor ${formatCriterionLabel(category, criterion).toLowerCase()}.`
                   : criterion === "firstFilmYear"
                   ? "O 1º deveria ser quem estreou antes (menor ano)."
@@ -1198,7 +1225,9 @@ export function RankingGame({
                 </span>
                 <span className="finish-action-copy">
                   <strong>Configurações</strong>
-                  <small>Espaços e critério</small>
+                  <small>
+                    {category === "math" ? "Espaços e dificuldade" : "Espaços e critério"}
+                  </small>
                 </span>
               </button>
               <button type="button" onClick={returnToCategory}>

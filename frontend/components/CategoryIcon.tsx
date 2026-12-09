@@ -339,6 +339,26 @@ export function CategoryIcon({ category, className }: CategoryIconProps) {
     );
   }
 
+  if (category === "math") {
+    return (
+      <svg {...common}>
+        <path
+          d="M8 34h9l7 16L40 12h16"
+          stroke="currentColor"
+          strokeWidth="2.6"
+          strokeLinejoin="round"
+          strokeLinecap="round"
+        />
+        <path
+          d="M14 50h8M44 50h8"
+          stroke="currentColor"
+          strokeWidth="2.2"
+          strokeLinecap="round"
+        />
+      </svg>
+    );
+  }
+
   if (category === "elements") {
     return (
       <svg {...common}>

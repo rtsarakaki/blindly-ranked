@@ -15,6 +15,7 @@ import {
   type SongItem,
 } from "@/lib/catalog";
 import type { PlayersDataset } from "@/lib/players";
+import type { MathItem } from "@/lib/math";
 
 type ActorsDataset = { actors: PersonItem[] };
 type ActressesDataset = { actresses: PersonItem[] };
@@ -28,6 +29,7 @@ type OlympiansDataset = { olympians: OlympianItem[] };
 type OlympianWomenDataset = { olympianWomen: OlympianItem[] };
 type GamesDataset = { games: GameItem[] };
 type InventionsDataset = { inventions: InventionItem[] };
+type MathDataset = { problems: MathItem[] };
 
 export type LobbyCounts = Record<GameCategory, number>;
 
@@ -107,6 +109,11 @@ export async function loadCategory(
       const data = (await import("@/public/assets/inventions/inventions.json"))
         .default as InventionsDataset;
       return data.inventions ?? [];
+    }
+    case "math": {
+      const data = (await import("@/lib/math-problems.json"))
+        .default as MathDataset;
+      return data.problems ?? [];
     }
   }
 }

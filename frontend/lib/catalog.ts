@@ -14,6 +14,17 @@ import {
   type PositionFilter,
   type RankingCriterion as FootballCriterion,
 } from "@/lib/players";
+import {
+  drawMathProblems,
+  formatMathAnswer,
+  isMathLevel,
+  MATH_TIME_FACTOR,
+  mathKindLabel,
+  mathLevelLabel,
+  mathTiersInMix,
+  type MathItem,
+  type MathLevel,
+} from "@/lib/math";
 
 export type GameCategory =
   | "football"
@@ -29,7 +40,8 @@ export type GameCategory =
   | "heroes"
   | "elements"
   | "animals"
-  | "inventions";
+  | "inventions"
+  | "math";
 
 /** Selectable ranking length for metric challenges (draw size = slot count). */
 export const SLOT_COUNT_OPTIONS = [6, 8, 10] as const;
@@ -42,6 +54,19 @@ export const FILL_LIMIT_SECONDS: Record<SlotCount, number> = {
   8: 75,
   10: 90,
 };
+
+/** Fill clock for a match. Math starts at double the usual time, then stretches by difficulty. */
+export function fillLimitFor(
+  slotCount: SlotCount,
+  category: GameCategory,
+  criterion: AnyCriterion,
+): number {
+  const base = FILL_LIMIT_SECONDS[slotCount];
+  if (category === "math" && isMathLevel(criterion)) {
+    return Math.round(base * MATH_TIME_FACTOR[criterion]);
+  }
+  return base;
+}
 
 /** Last seconds of the fill clock, shown in the warning color. */
 export const FILL_CLOCK_URGENT_SECONDS = 20;
@@ -276,7 +301,8 @@ export type CatalogItem =
   | HeroItem
   | ElementItem
   | AnimalItem
-  | InventionItem;
+  | InventionItem
+  | MathItem;
 
 export type ActorCriterion = "birthYear" | "heightCm" | "firstFilmYear";
 export type ActressCriterion = "birthYear" | "heightCm" | "firstFilmYear";
@@ -310,7 +336,8 @@ export type AnyCriterion =
   | HeroCriterion
   | ElementCriterion
   | AnimalCriterion
-  | InventionCriterion;
+  | InventionCriterion
+  | MathLevel;
 
 /** @deprecated Prefer SlotCount / DEFAULT_SLOT_COUNT — kept as default draw size. */
 export const METRIC_DRAW = FOOTBALL_MATCH;
@@ -332,6 +359,7 @@ export const GAME_CATEGORIES: readonly GameCategory[] = [
   "elements",
   "animals",
   "inventions",
+  "math",
 ] as const;
 
 export type CategoryMeta = {
@@ -504,6 +532,17 @@ export const CATEGORY_META: Record<GameCategory, CategoryMeta> = {
       "Ranking às cegas de invenções. Ordene pelo ano de criação ou, quando há um só inventor com data, pelo ano de nascimento.",
     perfectTitle: "Patente perfeita",
   },
+  math: {
+    id: "math",
+    slug: "matematica",
+    label: "Matemática",
+    countLabel: "contas",
+    eyebrow: "Lousa",
+    tagline: "Giz no quadro — ordene as contas pelo resultado, sem ver o número.",
+    seoDescription:
+      "Ranking às cegas de matemática. Resolva contas, equações e potências e ordene do menor resultado para o maior. Fácil, médio e difícil mudam o tempo e a mistura da prova.",
+    perfectTitle: "Prova nota dez",
+  },
 };
 
 export function categoryPath(category: GameCategory): string {
@@ -563,6 +602,9 @@ export function criteriaForCategory(category: GameCategory): AnyCriterion[] {
   }
   if (category === "inventions") {
     return ["inventionYear", "birthYear"];
+  }
+  if (category === "math") {
+    return ["easy", "medium", "hard"];
   }
   return ["foundedYear", "majorTitles", "lastTitleYear"];
 }
@@ -629,6 +671,15 @@ export function displaySubtitle(
   }
   if (category === "inventions" && "inventor" in item && item.inventor) {
     return item.inventor;
+  }
+  if (
+    category === "math" &&
+    "kind" in item &&
+    (item.kind === "expression" ||
+      item.kind === "equation" ||
+      item.kind === "power")
+  ) {
+    return mathKindLabel(item.kind);
   }
   // Never leak ranking metrics (years, titles, population, streams, etc.) until reveal.
   return null;
@@ -946,6 +997,13 @@ export function filterEligible(
   if (category === "inventions") {
     return inventionEligible(items as InventionItem[], criterion);
   }
+  if (category === "math") {
+    const mode = isMathLevel(criterion) ? criterion : "easy";
+    const tiers = new Set(mathTiersInMix(mode));
+    return (items as MathItem[]).filter(
+      (item) => item.photoOk !== false && tiers.has(item.tier),
+    );
+  }
   return clubEligible(items as ClubItem[], criterion);
 }
 
@@ -969,6 +1027,9 @@ export function drawForMatch(
   if (eligible.length === 0) {
     return [];
   }
+  if (category === "math" && isMathLevel(criterion)) {
+    return drawMathProblems(eligible as MathItem[], criterion, size);
+  }
   return shuffleFisherYates(eligible).slice(0, Math.min(size, eligible.length));
 }
 
@@ -982,6 +1043,9 @@ export function isAscendingCriterion(
 ): boolean {
   if (category === "football") {
     return isFootballAscending(criterion as FootballCriterion);
+  }
+  if (category === "math") {
+    return true;
   }
   return (
     criterion === "birthYear" ||
@@ -1005,6 +1069,9 @@ export function getMetricValue(
 ): number {
   if (category === "football") {
     return getFootballCriterionValue(item as Player, criterion as FootballCriterion);
+  }
+  if (category === "math" && "answer" in item && typeof item.answer === "number") {
+    return item.answer;
   }
   if (criterion === "birthYear" && "birthYear" in item) {
     return item.birthYear ?? 0;
@@ -1087,6 +1154,9 @@ export function formatCriterionLabel(
 ): string {
   if (category === "football") {
     return formatFootballCriterionLabel(criterion as FootballCriterion);
+  }
+  if (category === "math" && isMathLevel(criterion)) {
+    return mathLevelLabel(criterion);
   }
   if (category === "games" && criterion === "releaseYear") {
     return "Ano";
@@ -1189,6 +1259,9 @@ export function matchHeadline(
   category: GameCategory,
   criterion: AnyCriterion,
 ): string {
+  if (category === "math") {
+    return "Qual tem o menor resultado?";
+  }
   if (category === "football") {
     if (criterion === "goals") {
       return "Quem fez mais gols?";
@@ -1289,6 +1362,9 @@ export function formatCriterionObjective(
   if (category === "football") {
     return formatFootballCriterionObjective(criterion as FootballCriterion);
   }
+  if (category === "math") {
+    return "Ordene do menor resultado para o maior";
+  }
   if (category === "inventions" && criterion === "inventionYear") {
     return "Ordene da invenção mais antiga para a mais recente";
   }
@@ -1375,6 +1451,14 @@ export function formatMetricValue(
 ): string {
   if (category === "football") {
     return formatFootballCriterionValue(item as Player, criterion as FootballCriterion);
+  }
+  if (
+    category === "math" &&
+    "answer" in item &&
+    "kind" in item &&
+    typeof item.answer === "number"
+  ) {
+    return formatMathAnswer(item as MathItem);
   }
   const value = getMetricValue(item, category, criterion);
   if (criterion === "birthYear") {
